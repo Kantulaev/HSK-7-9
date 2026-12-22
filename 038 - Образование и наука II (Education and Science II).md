@@ -43,6 +43,11 @@
 - 提升 (tí shēng) — повышать, улучшать (HSK 5)
 - 收获 (shōu huò) — урожай, плоды, получить (HSK 5)
 
+To elevate service quality, we sent a team specifically to visit benchmark companies in the industry and learn best practices, gaining tons of practical insights.
+
+- 提升 (tí shēng) — to elevate, to improve (HSK 5)
+- 收获 (shōu huò) — gain, harvest (HSK 5)
+
 ---
 
 听说小王做短视频特别有一套，不少同行都跑来向他取经，请教涨粉秘诀。
@@ -51,6 +56,11 @@
 
 - 同行 (tóng háng) — коллега по отрасли (HSK 6)
 - 请教 (qǐng jiào) — просить совета, учиться у (HSK 5)
+
+Hearing Xiao Wang had a real knack for short videos, plenty of peers came by to pick his brain for secrets to growing followers.
+
+- 同行 (tóng háng) — peer, industry colleague (HSK 6)
+- 请教 (qǐng jiào) — to seek advice (HSK 5)
 
 ---
 
@@ -63,6 +73,11 @@
 - 志愿 (zhì yuàn) — выбор (при поступлении), желание (HSK 6)
 - 知名 (zhī míng) — известный, знаменитый (HSK 6)
 
+She dreamed of standing at the lectern since childhood and listed renowned normal universities for all her college application choices.
+
+- 志愿 (zhì yuàn) — application preference (HSK 6)
+- 知名 (zhī míng) — well-known (HSK 6)
+
 ---
 
 国家不断加大对师范教育的投入力度，鼓励更多优秀青年投身基础教育事业。
@@ -71,6 +86,11 @@
 
 - 投入 (tóu rù) — вложения, инвестировать (HSK 5)
 - 基础 (jī chǔ) — основа, базовый (HSK 4)
+
+The country keeps boosting investment in teacher-training education, encouraging more talented young people to enter basic education.
+
+- 投入 (tóu rù) — investment, input (HSK 5)
+- 基础 (jī chǔ) — basic, foundational (HSK 4)
 
 ---
 
@@ -83,6 +103,11 @@
 - 教导 (jiào dǎo) — наставлять, обучать (HSK 6)
 - 格外 (gé wài) — особенно, исключительно (HSK 5)
 
+Returning to our alma mater ten years after graduation and seeing the teachers who guided us so carefully stirred everyone deeply.
+
+- 教导 (jiào dǎo) — to instruct, to guide (HSK 6)
+- 格外 (gé wài) — especially (HSK 5)
+
 ---
 
 在人生迷茫的十字路口，能得到一位阅历丰富的师长指点，往往能少走许多弯路。
@@ -91,6 +116,11 @@
 
 - 迷茫 (mí máng) — растерянный, в недоумении (HSK 6)
 - 指点 (zhǐ diǎn) — давать указания, направлять (HSK 6)
+
+At a confusing crossroads in life, getting guidance from an experienced mentor can often spare you many detours.
+
+- 迷茫 (mí máng) — lost, confused (HSK 6)
+- 指点 (zhǐ diǎn) — to guide, to point out (HSK 6)
 
 ---
 
@@ -103,6 +133,11 @@
 - 家乡 (jiā xiāng) — родина, родные края (HSK 5)
 - 小学 (xiǎo xué) — начальная школа (HSK 4)
 
+In the 1980s, after graduating from the county normal school, Mom returned to her hometown and taught elementary school her whole life.
+
+- 家乡 (jiā xiāng) — hometown (HSK 5)
+- 小学 (xiǎo xué) — elementary school (HSK 4)
+
 ---
 
 这所老牌师范培养了数以万计的乡村教师，为当地教育普及作出了巨大贡献。
@@ -111,6 +146,11 @@
 
 - 培养 (péi yǎng) — воспитывать, готовить кадры (HSK 5)
 - 贡献 (gòng xiàn) — вклад (HSK 5)
+
+This long-standing teachers' college trained tens of thousands of rural teachers, making a massive contribution to expanding local education.
+
+- 培养 (péi yǎng) — to train, to cultivate (HSK 5)
+- 贡献 (gòng xiàn) — contribution (HSK 5)
 
 ---
 
@@ -123,6 +163,11 @@
 - 设施 (shè shī) — оборудование, инфраструктура (HSK 5)
 - 看重 (kàn zhòng) — высоко ценить, придавать значение (HSK 6)
 
+Beyond hardware and facilities, what parents care most about when picking a school is how strong its teaching staff is.
+
+- 设施 (shè shī) — facilities (HSK 5)
+- 看重 (kàn zhòng) — to value highly (HSK 6)
+
 ---
 
 为了弥补偏远地区师资短缺的问题，许多大学毕业生主动报名去西部支教。
@@ -131,6 +176,11 @@
 
 - 弥补 (mí bǔ) — восполнять, компенсировать (HSK 6)
 - 短缺 (duǎn quē) — нехватка, дефицит (HSK 6)
+
+To ease teacher shortages in remote areas, many university graduates volunteer to teach in western regions.
+
+- 弥补 (mí bǔ) — to make up for (HSK 6)
+- 短缺 (duǎn quē) — shortage (HSK 6)
 
 ---
 
@@ -143,6 +193,11 @@
 - 开阔 (kāi kuò) — расширять, просторный (HSK 6)
 - 人文 (rén wén) — гуманитарный, культурный (HSK 6)
 
+Broad, consistent reading not only widens your horizons, but also subtly elevates your cultural and humanistic literacy.
+
+- 开阔 (kāi kuò) — broad, wide (HSK 6)
+- 人文 (rén wén) — humanities, cultural (HSK 6)
+
 ---
 
 面对突发的直播失误，主持人临危不乱，展现出了极高的专业素养和应变能力。
@@ -151,6 +206,11 @@
 
 - 失误 (shī wù) — ошибка, промах (HSK 6)
 - 展现 (zhǎn xiàn) — демонстрировать, проявлять (HSK 5)
+
+Facing a sudden livestream glitch, the host stayed completely calm under pressure, showing remarkable professionalism and adaptability.
+
+- 失误 (shī wù) — slip-up, mistake (HSK 6)
+- 展现 (zhǎn xiàn) — to display, to demonstrate (HSK 5)
 
 ---
 
@@ -163,6 +223,11 @@
 - 深入 (shēn rù) — углубляться (HSK 5)
 - 珍贵 (zhēn guì) — ценный, драгоценный (HSK 5)
 
+This scientific expedition plans to venture deep into uninhabited wilderness to gather precious climate samples and wildlife data.
+
+- 深入 (shēn rù) — to go deep into (HSK 5)
+- 珍贵 (zhēn guì) — precious (HSK 5)
+
 ---
 
 户外探险虽然充满刺激与未知，但出发前必须做好充分的路线规划和安全准备。
@@ -171,6 +236,11 @@
 
 - 刺激 (cì jī) — волнующий, острые ощущения (HSK 5)
 - 充分 (chōng fèn) — достаточный, полный (HSK 5)
+
+Outdoor expeditions are full of excitement and the unknown, yet thorough route planning and safety prep must be done beforehand.
+
+- 刺激 (cì jī) — thrilling, exciting (HSK 5)
+- 充分 (chōng fèn) — thorough, sufficient (HSK 5)
 
 ---
 
@@ -183,6 +253,11 @@
 - 兼职 (jiān zhí) — подработка, совмещать (HSK 5)
 - 出色 (chū sè) — выдающийся, блестящий (HSK 5)
 
+While working part-time to ease her family's burden, she still kept up with her university studies brilliantly.
+
+- 兼职 (jiān zhí) — part-time job (HSK 5)
+- 出色 (chū sè) — outstanding, excellent (HSK 5)
+
 ---
 
 为了顺利完成研究生学业，他几乎每天都泡在实验室里做实验、写论文。
@@ -191,6 +266,11 @@
 
 - 顺利 (shùn lì) — успешно, гладко (HSK 4)
 - 论文 (lùn wén) — диссертация, научная статья (HSK 5)
+
+To finish his graduate studies smoothly, he spent practically every day in the lab running experiments and writing papers.
+
+- 顺利 (shùn lì) — smoothly (HSK 4)
+- 论文 (lùn wén) — thesis, paper (HSK 5)
 
 ---
 
@@ -203,6 +283,11 @@
 - 流行 (liú xíng) — популярный, модный (HSK 4)
 - 充实 (chōng shí) — насыщать, обогащать (HSK 5)
 
+Lately it's become popular for young professionals to attend night school after work, picking up calligraphy, baking, or a foreign language to enrich themselves.
+
+- 流行 (liú xíng) — popular, trendy (HSK 4)
+- 充实 (chōng shí) — to enrich, to fulfill (HSK 5)
+
 ---
 
 爸爸年轻时白天在工厂干活，晚上坚持读夜校，硬是靠自学拿到了大专学历。
@@ -211,6 +296,11 @@
 
 - 干活 (gàn huó) — работать, трудиться (HSK 5)
 - 学历 (xué lì) — уровень образования (HSK 5)
+
+When Dad was young he worked at a factory by day and attended night school at night, earning an associate's degree purely through self-study.
+
+- 干活 (gàn huó) — to work, to labor (HSK 5)
+- 学历 (xué lì) — educational background, degree (HSK 5)
 
 ---
 
@@ -223,6 +313,11 @@
 - 欣赏 (xīn shǎng) — любоваться, ценить (HSK 5)
 - 华丽 (huá lì) — роскошный, нарядный (HSK 6)
 
+As the saying goes, outsiders watch the spectacle while insiders see the craft—those who don't know Peking opera usually just admire the gorgeous costumes.
+
+- 欣赏 (xīn shǎng) — to appreciate, to admire (HSK 5)
+- 华丽 (huá lì) — gorgeous, splendid (HSK 6)
+
 ---
 
 在金融投资领域我完全是个外行，不敢盲目跟风买股票，只能选择稳健的理财方式。
@@ -231,6 +326,11 @@
 
 - 领域 (lǐng yù) — область, сфера (HSK 5)
 - 盲目 (máng mù) — слепо, бездумно (HSK 6)
+
+I'm a total outsider when it comes to finance, so I wouldn't dare blindly chase stocks—I just stick with conservative savings plans.
+
+- 领域 (lǐng yù) — field, domain (HSK 5)
+- 盲目 (máng mù) — blindly (HSK 6)
 
 ---
 
@@ -243,6 +343,11 @@
 - 系统 (xì tǒng) — системно; система (HSK 5)
 - 概念 (gài niàn) — понятие, концепция (HSK 5)
 
+In the final week before an exam, there's no need to cram endless hard problems—what matters most is quietly and systematically reviewing core textbook concepts.
+
+- 系统 (xì tǒng) — systematically; system (HSK 5)
+- 概念 (gài niàn) — concept (HSK 5)
+
 ---
 
 每天睡前花二十分钟温习当天记下的生词，记忆效果比考前突击好得多。
@@ -251,6 +356,11 @@
 
 - 生词 (shēng cí) — новые слова (HSK 4)
 - 效果 (xiào guǒ) — эффект, результат (HSK 4)
+
+Spending twenty minutes before bed each night reviewing that day's new vocabulary yields far better retention than last-minute cramming.
+
+- 生词 (shēng cí) — new words, vocabulary (HSK 4)
+- 效果 (xiào guǒ) — effect, result (HSK 4)
 
 ---
 
@@ -263,6 +373,11 @@
 - 水平 (shuǐ píng) — уровень (HSK 4)
 - 历史 (lì shǐ) — история (HSK 4)
 
+After decades of universal basic education, China's illiteracy rate has fallen to its lowest level in history.
+
+- 水平 (shuǐ píng) — level (HSK 4)
+- 历史 (lì shǐ) — history (HSK 4)
+
 ---
 
 过去村里不少老人是文盲，连自己的名字都不会写，如今孙辈个个都上了大学。
@@ -271,6 +386,11 @@
 
 - 村 (cūn) — деревня (HSK 4)
 - 如今 (rú jīn) — ныне, в наши дни (HSK 5)
+
+Years ago many elderly villagers were illiterate and couldn't even write their own names; today every single grandchild is attending college.
+
+- 村 (cūn) — village (HSK 4)
+- 如今 (rú jīn) — nowadays (HSK 5)
 
 ---
 
@@ -283,6 +403,11 @@
 - 面试 (miàn shì) — собеседование (HSK 4)
 - 本事 (běn shì) — умение, мастерство (HSK 5)
 
+While a prestigious diploma helps open the door to an interview, how far you go in your career ultimately depends on real skill.
+
+- 面试 (miàn shì) — interview (HSK 4)
+- 本事 (běn shì) — ability, real skill (HSK 5)
+
 ---
 
 找工作时千万不要轻信花钱买假文凭的广告，一旦被查出来后果不堪设想。
@@ -291,6 +416,11 @@
 
 - 轻信 (qīng xìn) — легковерно доверять (HSK 6)
 - 后果 (hòu guǒ) — последствия (HSK 5)
+
+Never fall for ads selling fake diplomas when job hunting—once caught, the consequences are unthinkable.
+
+- 轻信 (qīng xìn) — to credulously trust (HSK 6)
+- 后果 (hòu guǒ) — consequences (HSK 5)
 
 ---
 
@@ -303,6 +433,11 @@
 - 古代 (gǔ dài) — древность, древний (HSK 5)
 - 流传 (liú chuán) — передаваться из поколения в поколение (HSK 6)
 
+Ancient literati loved making friends through poetry, penning countless timeless masterpieces while roaming mountains and rivers.
+
+- 古代 (gǔ dài) — ancient times (HSK 5)
+- 流传 (liú chuán) — to be handed down (HSK 6)
+
 ---
 
 这座江南园林亭台楼阁错落有致，处处透露着中国传统文人的雅致情趣。
@@ -311,6 +446,11 @@
 
 - 透露 (tòu lù) — проявлять, выдавать (HSK 6)
 - 情趣 (qíng qù) — вкус, душевный интерес (HSK 6)
+
+With its artfully arranged pavilions and terraces, this Jiangnan garden reveals the refined taste of traditional Chinese scholars at every turn.
+
+- 透露 (tòu lù) — to reveal, to show (HSK 6)
+- 情趣 (qíng qù) — taste, aesthetic interest (HSK 6)
 
 ---
 
@@ -323,6 +463,11 @@
 - 年少 (nián shào) — юный, молодой (HSK 6)
 - 愧疚 (kuì jiù) — чувство вины, раскаяние (HSK 6)
 
+I said quite a few hurtful things when I was young and naive; looking back now, I still feel deeply ashamed.
+
+- 年少 (nián shào) — young, youthful (HSK 6)
+- 愧疚 (kuì jiù) — remorseful, guilty (HSK 6)
+
 ---
 
 面对浩瀚无垠的宇宙，人类永远要保持谦虚，承认自己在许多未知领域依然无知。
@@ -331,6 +476,11 @@
 
 - 宇宙 (yǔ zhòu) — Вселенная, космос (HSK 5)
 - 谦虚 (qiān xū) — скромный (HSK 5)
+
+Facing the vast, boundless universe, humanity must always stay humble and admit we remain ignorant in many unknown realms.
+
+- 宇宙 (yǔ zhòu) — universe, cosmos (HSK 5)
+- 谦虚 (qiān xū) — humble (HSK 5)
 
 ---
 
@@ -343,6 +493,11 @@
 - 感悟 (gǎn wù) — осознание, прозрение (HSK 6)
 - 记录 (jì lù) — записывать (HSK 5)
 
+Every time she finishes a good book, she habitually jots down a reading reflection recording her thoughts and takeaways.
+
+- 感悟 (gǎn wù) — insight, realization (HSK 6)
+- 记录 (jì lù) — to record (HSK 5)
+
 ---
 
 在这次交流会上，两位资深教师毫无保留地分享了他们多年积累的教学心得。
@@ -351,6 +506,11 @@
 
 - 保留 (bǎo liú) — утаивать, сохранять (HSK 5)
 - 分享 (fēn xiǎng) — делиться (HSK 5)
+
+At this exchange session, the two veteran teachers generously shared teaching insights accumulated over many years without holding anything back.
+
+- 保留 (bǎo liú) — to hold back, to retain (HSK 5)
+- 分享 (fēn xiǎng) — to share (HSK 5)
 
 ---
 
@@ -363,6 +523,11 @@
 - 刻苦 (kè kǔ) — упорный, старательный (HSK 5)
 - 学位 (xué wèi) — учёная степень (HSK 5)
 
+After four years of diligent study, Xiao Zhang smoothly earned his bachelor's degree in computer science this summer.
+
+- 刻苦 (kè kǔ) — hardworking, diligent (HSK 5)
+- 学位 (xué wèi) — academic degree (HSK 5)
+
 ---
 
 毕业典礼上，大家穿着整齐的学士服在图书馆前合影，留下了最珍贵的青春记忆。
@@ -371,6 +536,11 @@
 
 - 典礼 (diǎn lǐ) — церемония, торжество (HSK 6)
 - 合影 (hé yǐng) — совместное фото (HSK 5)
+
+At graduation, everyone stood in front of the library in matching gowns for a group photo, capturing their most cherished youthful memories.
+
+- 典礼 (diǎn lǐ) — ceremony (HSK 6)
+- 合影 (hé yǐng) — group photo (HSK 5)
 
 ---
 
@@ -383,6 +553,11 @@
 - 轰动 (hōng dòng) — сенсация, фурор (HSK 6)
 - 认知 (rèn zhī) — познание, восприятие (HSK 6)
 
+Darwin's theory of evolution caused a huge sensation in its day, completely transforming humanity's understanding of the natural world.
+
+- 轰动 (hōng dòng) — sensation, stir (HSK 6)
+- 认知 (rèn zhī) — understanding, cognition (HSK 6)
+
 ---
 
 任何一种科学学说都必须经得起实验反复验证，才能真正被学术界广泛接受。
@@ -391,6 +566,11 @@
 
 - 验证 (yàn zhèng) — проверять, подтверждать (HSK 6)
 - 广泛 (guǎng fàn) — широкий, широко (HSK 5)
+
+Any scientific theory must withstand repeated experimental verification before gaining wide acceptance in academia.
+
+- 验证 (yàn zhèng) — to verify (HSK 6)
+- 广泛 (guǎng fàn) — widely, broad (HSK 5)
 
 ---
 
@@ -403,6 +583,11 @@
 - 应急 (yìng jí) — экстренный, на случай ЧП (HSK 6)
 - 逃生 (táo shēng) — спасаться бегством (HSK 6)
 
+To improve emergency escape skills among teachers and students, the school runs an all-hands fire drill every semester.
+
+- 应急 (yìng jí) — emergency (HSK 6)
+- 逃生 (táo shēng) — to escape (HSK 6)
+
 ---
 
 在正式上台演讲前，她在镜子前把整篇稿子演练了好几遍，连手势和停顿都仔细打磨。
@@ -411,6 +596,11 @@
 
 - 演讲 (yǎn jiǎng) — выступать с речью (HSK 5)
 - 停顿 (tíng dùn) — пауза, остановка (HSK 6)
+
+Before stepping onstage for the real speech, she rehearsed the whole draft in front of the mirror several times, polishing every gesture and pause.
+
+- 演讲 (yǎn jiǎng) — to give a speech (HSK 5)
+- 停顿 (tíng dùn) — pause (HSK 6)
 
 ---
 
@@ -423,6 +613,11 @@
 - 退休 (tuì xiū) — выходить на пенсию (HSK 5)
 - 指导 (zhǐ dǎo) — руководить, наставлять (HSK 5)
 
+Although this academician in his eighties retired long ago, he still visits the research institute regularly to mentor young scholars.
+
+- 退休 (tuì xiū) — to retire (HSK 5)
+- 指导 (zhǐ dǎo) — to guide, to mentor (HSK 5)
+
 ---
 
 听说能邀请到著名院士来校作科普讲座，大礼堂的座位不到十分钟就被预约一空。
@@ -431,6 +626,11 @@
 
 - 邀请 (yāo qǐng) — приглашать (HSK 4)
 - 讲座 (jiǎng zuò) — лекция (HSK 5)
+
+As soon as word got out that a famous academician would give a public science lecture on campus, every seat in the main hall was booked in under ten minutes.
+
+- 邀请 (yāo qǐng) — to invite (HSK 4)
+- 讲座 (jiǎng zuò) — lecture (HSK 5)
 
 ---
 
@@ -443,6 +643,11 @@
 - 典型 (diǎn xíng) — типичный (HSK 6)
 - 核对 (hé duì) — сверять, проверять (HSK 6)
 
+He is a classic perfectionist—even a routine meeting summary gets double-checked repeatedly until there are zero errors.
+
+- 典型 (diǎn xíng) — typical, classic (HSK 6)
+- 核对 (hé duì) — to verify, to cross-check (HSK 6)
+
 ---
 
 遇到困难时不能一味陷入悲观主义，而应该积极寻找解决问题的突破口。
@@ -451,6 +656,11 @@
 
 - 悲观 (bēi guān) — пессимистичный (HSK 5)
 - 突破 (tū pò) — прорыв, прорываться (HSK 6)
+
+When facing setbacks, don't sink blindly into pessimism; instead, actively hunt for a breakthrough to solve the problem.
+
+- 悲观 (bēi guān) — pessimistic (HSK 5)
+- 突破 (tū pò) — breakthrough (HSK 6)
 
 ---
 
@@ -463,6 +673,11 @@
 - 查阅 (chá yuè) — просматривать, сверяться (HSK 6)
 - 出版 (chū bǎn) — издавать, публиковать (HSK 5)
 
+The professor spent a full ten years consulting ancient texts before finally publishing this deeply valuable historical monograph.
+
+- 查阅 (chá yuè) — to consult, to look up (HSK 6)
+- 出版 (chū bǎn) — to publish (HSK 5)
+
 ---
 
 图书馆特藏室里保存着许多稀缺的学术专著，只允许读者在馆内借阅参考。
@@ -471,6 +686,11 @@
 
 - 保存 (bǎo cún) — сохранять, хранить (HSK 5)
 - 参考 (cān kǎo) — справляться, использовать как справочник (HSK 5)
+
+The library's special-collections room holds many scarce academic monographs that readers may only borrow for reference inside the building.
+
+- 保存 (bǎo cún) — to preserve, to keep (HSK 5)
+- 参考 (cān kǎo) — to consult for reference (HSK 5)
 
 ---
 
@@ -483,6 +703,11 @@
 - 浓厚 (nóng hòu) — глубокий, сильный (об интересе) (HSK 6)
 - 算法 (suàn fǎ) — алгоритм (HSK 6)
 
+He developed a deep fascination with AI algorithms and studies them alone late into the night every day after work.
+
+- 浓厚 (nóng hòu) — strong, deep (interest) (HSK 6)
+- 算法 (suàn fǎ) — algorithm (HSK 6)
+
 ---
 
 不管从事哪个行业，只有静下心来潜心钻研业务，才能成为不可替代的专家。
@@ -491,6 +716,11 @@
 
 - 从事 (cóng shì) — заниматься (профессией) (HSK 5)
 - 替代 (tì dài) — заменять, подменять (HSK 6)
+
+No matter what field you work in, only by quietly immersing yourself in studying your craft can you become an irreplaceable expert.
+
+- 从事 (cóng shì) — to engage in (a career) (HSK 5)
+- 替代 (tì dài) — to replace (HSK 6)
 
 ---
 
@@ -503,6 +733,11 @@
 - 理念 (lǐ niàn) — идея, концепция (HSK 6)
 - 环保 (huán bǎo) — охрана окружающей среды (HSK 5)
 
+The focus of this meeting is to discuss in depth how to genuinely embed green, eco-friendly principles into everyday manufacturing.
+
+- 理念 (lǐ niàn) — concept, idea (HSK 6)
+- 环保 (huán bǎo) — environmental protection (HSK 5)
+
 ---
 
 小孩子好奇心强，总喜欢追着大人讨教各种稀奇古怪的问题。
@@ -511,6 +746,11 @@
 
 - 好奇 (hào qí) — любопытный (HSK 5)
 - 追 (zhuī) — преследовать, ходить следом (HSK 5)
+
+Children are intensely curious and love tagging after adults to ask all kinds of quirky questions.
+
+- 好奇 (hào qí) — curious (HSK 5)
+- 追 (zhuī) — to chase, to tag after (HSK 5)
 
 ---
 
@@ -523,6 +763,11 @@
 - 灵活 (líng huó) — гибкий, подвижный (HSK 5)
 - 应对 (yìng duì) — справляться, реагировать (HSK 6)
 
+Learning can't rely purely on rote memorization—only by connecting earlier and later concepts into a unified whole can you adapt flexibly to new problem types.
+
+- 灵活 (líng huó) — flexible (HSK 5)
+- 应对 (yìng duì) — to respond, to handle (HSK 6)
+
 ---
 
 这条新修建的穿山隧道正式贯通后，两座城市之间的车程从三小时缩短到了四十分钟。
@@ -531,3 +776,8 @@
 
 - 隧道 (suì dào) — тоннель (HSK 6)
 - 车程 (chē chéng) — время в пути на машине (HSK 6)
+
+Once this newly built mountain tunnel opened all the way through, the drive between the two cities shrank from three hours to forty minutes.
+
+- 隧道 (suì dào) — tunnel (HSK 6)
+- 车程 (chē chéng) — driving time (HSK 6)

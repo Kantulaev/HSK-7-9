@@ -64,6 +64,11 @@
 - 砂锅 (shā guō) — глиняный горшок (HSK 5)
 - 稠 (chóu) — густой (о супе, каше) (HSK 6)
 
+Mom started simmering congee slowly in a clay pot at five in the morning, and it turned out fragrant and thick.
+
+- 砂锅 (shā guō) — clay pot (HSK 5)
+- 稠 (chóu) — thick (of soup or porridge) (HSK 6)
+
 ---
 
 为了赶完明天的汇报方案，他不得不在书房里苦苦熬了一个通宵。
@@ -72,6 +77,11 @@
 
 - 汇报 (huì bào) — доклад, презентация (HSK 5)
 - 通宵 (tōng xiāo) — всю ночь напролёт (HSK 6)
+
+To finish tomorrow's presentation plan on time, he had no choice but to grind through an all-nighter in his study.
+
+- 汇报 (huì bào) — report, presentation (HSK 5)
+- 通宵 (tōng xiāo) — all night long (HSK 6)
 
 ---
 
@@ -84,6 +94,11 @@
 - 耐心 (nài xīn) — терпеливый (HSK 4)
 - 干净 (gān jìng) — чистый (HSK 3)
 
+While watching TV, Grandpa always patiently peels tangerines segment by segment for his little grandson.
+
+- 耐心 (nài xīn) — patient (HSK 4)
+- 干净 (gān jìng) — clean (HSK 3)
+
 ---
 
 包饺子之前得先把大蒜剥好，虽然手指有点沾味但味道特别香。
@@ -92,6 +107,11 @@
 
 - 大蒜 (dà suàn) — чеснок (HSK 5)
 - 味道 (wèi dào) — вкус, аромат (HSK 4)
+
+You have to peel the garlic first before wrapping dumplings—your fingers pick up a bit of scent, though it smells amazing.
+
+- 大蒜 (dà suàn) — garlic (HSK 5)
+- 味道 (wèi dào) — smell, flavor (HSK 4)
 
 ---
 
@@ -104,6 +124,11 @@
 - 玉米 (yù mǐ) — кукуруза (HSK 4)
 - 热乎乎 (rè hū hū) — горяченький, тёплый (HSK 5)
 
+The weather's turning chilly—Grandma plans to slow-cook a piping hot pot of corn and pork rib soup in the earthenware pot.
+
+- 玉米 (yù mǐ) — corn (HSK 4)
+- 热乎乎 (rè hū hū) — piping hot, toasty (HSK 5)
+
 ---
 
 广东人特别讲究老火靓汤，通常要开小火慢煲两三个小时才关火。
@@ -112,6 +137,11 @@
 
 - 讲究 (jiǎng jiu) — знать толк, щепетильно относиться (HSK 5)
 - 通常 (tōng cháng) — обычно (HSK 4)
+
+Cantonese people are especially particular about slow-simmered soups, usually letting them simmer gently over low heat for two or three hours.
+
+- 讲究 (jiǎng jiu) — to be particular about (HSK 5)
+- 通常 (tōng cháng) — usually (HSK 4)
 
 ---
 
@@ -124,6 +154,11 @@
 - 爽口 (shuǎng kǒu) — освежающий на вкус (HSK 6)
 - 香油 (xiāng yóu) — кунжутное масло (HSK 5)
 
+When you don't feel like turning on the stove in summer, smashed cucumber tossed with minced garlic and sesame oil is super refreshing.
+
+- 爽口 (shuǎng kǒu) — refreshing (HSK 6)
+- 香油 (xiāng yóu) — sesame oil (HSK 5)
+
 ---
 
 拌凉菜的时候醋和盐别一下子放太多，最好边尝味道边慢慢调整。
@@ -132,6 +167,11 @@
 
 - 凉菜 (liáng cài) — холодная закуска (HSK 4)
 - 调整 (tiáo zhěng) — регулировать (HSK 5)
+
+When tossing a cold dish, don't add too much vinegar or salt all at once—it's best to taste and adjust slowly.
+
+- 凉菜 (liáng cài) — cold dish (HSK 4)
+- 调整 (tiáo zhěng) — to adjust (HSK 5)
 
 ---
 
@@ -144,6 +184,11 @@
 - 冰箱 (bīng xiāng) — холодильник (HSK 3)
 - 蔬菜 (shū cài) — овощи (HSK 4)
 
+Leafy greens are best sealed in fresh-keeping bags before going into the fridge so they stay crisp for several extra days.
+
+- 冰箱 (bīng xiāng) — refrigerator (HSK 3)
+- 蔬菜 (shū cài) — vegetables (HSK 4)
+
 ---
 
 现代冷链物流技术让远距离运输的海鲜也能很好地保持原有保鲜效果。
@@ -152,6 +197,11 @@
 
 - 运输 (yùn shū) — перевозка, доставка (HSK 5)
 - 效果 (xiào guǒ) — эффект, результат (HSK 4)
+
+Modern cold-chain logistics allow seafood shipped over long distances to keep its original freshness.
+
+- 运输 (yùn shū) — transportation (HSK 5)
+- 效果 (xiào guǒ) — effect, result (HSK 4)
 
 ---
 
@@ -164,6 +214,11 @@
 - 顺路 (shùn lù) — по пути (HSK 5)
 - 顺便 (shùn biàn) — заодно (HSK 4)
 
+Don't waste money eating out this weekend—swing by my place for a simple home-cooked meal and a chat.
+
+- 顺路 (shùn lù) — on the way (HSK 5)
+- 顺便 (shùn biàn) — while we're at it (HSK 4)
+
 ---
 
 虽然只是两菜一汤的便饭，但在异乡能吃上家里的味道实在太幸福了。
@@ -172,6 +227,11 @@
 
 - 异乡 (yì xiāng) — чужбина (HSK 6)
 - 幸福 (xìng fú) — счастливый (HSK 4)
+
+Even though it was just a simple meal of two dishes and a soup, tasting home cooking far from home felt truly blissful.
+
+- 异乡 (yì xiāng) — foreign land, away from home (HSK 6)
+- 幸福 (xìng fú) — happy, blissful (HSK 4)
 
 ---
 
@@ -184,6 +244,11 @@
 - 正宗 (zhèng zōng) — аутентичный, настоящий (HSK 6)
 - 舌头 (shé tou) — язык (HSK 5)
 
+This authentic Sichuan boiled fish has plenty of Sichuan peppercorns—my tongue went slightly numb on the very first bite.
+
+- 正宗 (zhèng zōng) — authentic (HSK 6)
+- 舌头 (shé tou) — tongue (HSK 5)
+
 ---
 
 她平时不太能吃川菜，每次碰上又麻又辣的菜就得不停喝冰水。
@@ -192,6 +257,11 @@
 
 - 川菜 (chuān cài) — сычуаньская кухня (HSK 4)
 - 不停 (bù tíng) — беспрестанно (HSK 4)
+
+She can't handle Sichuan food very well—whenever she runs into a spicy, numbing dish, she has to chug ice water nonstop.
+
+- 川菜 (chuān cài) — Sichuan cuisine (HSK 4)
+- 不停 (bù tíng) — nonstop (HSK 4)
 
 ---
 
@@ -204,6 +274,11 @@
 - 散发 (sàn fā) — источать, распространять (HSK 6)
 - 清香 (qīng xiāng) — тонкий аромат (HSK 6)
 
+As soon as I entered the office, Sister Li warmly stood up and steeped me a cup of delicately fragrant green tea.
+
+- 散发 (sàn fā) — to emit, to give off (HSK 6)
+- 清香 (qīng xiāng) — light fragrance (HSK 6)
+
 ---
 
 沏龙井茶水温不能太高，用八十度左右的温开水冲泡口感最鲜甜。
@@ -212,6 +287,11 @@
 
 - 水温 (shuǐ wēn) — температура воды (HSK 5)
 - 口感 (kǒu gǎn) — вкус, текстура во рту (HSK 6)
+
+Water for steeping Longjing tea shouldn't be too hot—warm water around 80°C brings out the freshest, sweetest flavor.
+
+- 水温 (shuǐ wēn) — water temperature (HSK 5)
+- 口感 (kǒu gǎn) — mouthfeel, taste (HSK 6)
 
 ---
 
@@ -224,6 +304,11 @@
 - 聘请 (pìn qǐng) — нанимать (специалиста) (HSK 6)
 - 营养 (yíng yǎng) — питание, нутриенты (HSK 5)
 
+To improve student nutrition, the school specifically hired a nutritionist to design daily meals.
+
+- 聘请 (pìn qǐng) — to hire (a specialist) (HSK 6)
+- 营养 (yíng yǎng) — nutrition (HSK 5)
+
 ---
 
 想要保持健康体重，光靠节食不行，关键还是要做到合理膳食。
@@ -232,6 +317,11 @@
 
 - 合理 (hé lǐ) — разумный, сбалансированный (HSK 4)
 - 保持 (bǎo chí) — сохранять (HSK 4)
+
+Maintaining a healthy weight isn't about dieting alone—the key is still a balanced diet.
+
+- 合理 (hé lǐ) — reasonable, balanced (HSK 4)
+- 保持 (bǎo chí) — to maintain (HSK 4)
 
 ---
 
@@ -244,6 +334,11 @@
 - 火锅 (huǒ guō) — китайский самовар, хого (HSK 4)
 - 过瘾 (guò yǐn) — доставлять огромное удовольствие (HSK 6)
 
+Hot pot is the ultimate treat in winter—paper-thin slices of lamb cooked in the bubbling broth for just a few seconds are ready to eat.
+
+- 火锅 (huǒ guō) — hot pot (HSK 4)
+- 过瘾 (guò yǐn) — deeply satisfying (HSK 6)
+
 ---
 
 喝完牛奶的玻璃杯最好立刻用水涮一下，放干了以后就不好洗了。
@@ -252,6 +347,11 @@
 
 - 立刻 (lì kè) — сразу (HSK 4)
 - 玻璃杯 (bō li bēi) — стеклянный стакан (HSK 3)
+
+It's best to rinse a glass right after drinking milk; once it dries, it's much harder to wash.
+
+- 立刻 (lì kè) — immediately (HSK 4)
+- 玻璃杯 (bō li bēi) — glass cup (HSK 3)
 
 ---
 
@@ -264,6 +364,11 @@
 - 维生素 (wéi shēng sù) — витамин (HSK 5)
 - 补充 (bǔ chōng) — восполнять (HSK 5)
 
+Before leaving in the morning, she likes to squeeze fresh orange juice—both natural and rich in vitamins.
+
+- 维生素 (wéi shēng sù) — vitamin (HSK 5)
+- 补充 (bǔ chōng) — to replenish (HSK 5)
+
 ---
 
 把半个柠檬的汁水轻轻榨在烤鱼上，立刻就能去腥并增添清香。
@@ -272,6 +377,11 @@
 
 - 增添 (zēng tiān) — добавлять, придавать (HSK 6)
 - 清香 (qīng xiāng) — свежий аромат (HSK 6)
+
+Squeezing half a lemon over grilled fish instantly cuts the fishy smell and adds a fresh aroma.
+
+- 增添 (zēng tiān) — to add (HSK 6)
+- 清香 (qīng xiāng) — fresh aroma (HSK 6)
 
 ---
 
@@ -284,6 +394,11 @@
 - 角落 (jiǎo luò) — угол (HSK 5)
 - 腌制 (yān zhì) — солить, мариновать (HSK 6)
 
+In the corner of Grandma's courtyard sits a large earthenware crock used specifically for pickling winter sauerkraut.
+
+- 角落 (jiǎo luò) — corner (HSK 5)
+- 腌制 (yān zhì) — to pickle, to brine (HSK 6)
+
 ---
 
 客厅窗边摆了一只青花瓷鱼缸，里面养着几尾悠闲游动的金鱼。
@@ -292,6 +407,11 @@
 
 - 悠闲 (yōu xián) — неспешный, беззаботный (HSK 6)
 - 金鱼 (jīn yú) — золотая рыбка (HSK 4)
+
+A blue-and-white porcelain fishbowl stands by the living room window with several goldfish gliding leisurely inside.
+
+- 悠闲 (yōu xián) — leisurely (HSK 6)
+- 金鱼 (jīn yú) — goldfish (HSK 4)
 
 ---
 
@@ -304,6 +424,11 @@
 - 切碎 (qiē suì) — мелко нарезать (HSK 5)
 - 香味 (xiāng wèi) — аромат (HSK 4)
 
+Sprinkle a small handful of chopped scallions over the noodles right before serving and the aroma bursts forth immediately.
+
+- 切碎 (qiē suì) — to chop finely (HSK 5)
+- 香味 (xiāng wèi) — aroma (HSK 4)
+
 ---
 
 他去餐厅点菜时总不忘提醒服务员，自己不吃香菜也不爱放太多葱。
@@ -312,6 +437,11 @@
 
 - 提醒 (tí xǐng) — предупреждать, напоминать (HSK 4)
 - 点菜 (diǎn cài) — заказывать блюда (HSK 3)
+
+When ordering at a restaurant, he never forgets to tell the waiter he doesn't eat cilantro or too much green onion.
+
+- 提醒 (tí xǐng) — to remind (HSK 4)
+- 点菜 (diǎn cài) — to order dishes (HSK 3)
 
 ---
 
@@ -324,6 +454,11 @@
 - 招牌菜 (zhāo pái cài) — фирменное блюдо (HSK 5)
 - 汤汁 (tāng zhī) — бульон, соус (HSK 6)
 
+Steamed scallops with garlic and vermicelli are a signature dish at coastal restaurants, with the noodles soaking up all the savory broth.
+
+- 招牌菜 (zhāo pái cài) — signature dish (HSK 5)
+- 汤汁 (tāng zhī) — broth, juice (HSK 6)
+
 ---
 
 那位科普博主凭借幽默的讲解，短短半年就在网上积累了百万粉丝。
@@ -332,6 +467,11 @@
 
 - 积累 (jī lěi) — накопить (HSK 5)
 - 讲解 (jiǎng jiě) — объяснять (HSK 5)
+
+Thanks to witty explanations, that science blogger racked up a million followers online in just six months.
+
+- 积累 (jī lěi) — to accumulate (HSK 5)
+- 讲解 (jiǎng jiě) — to explain (HSK 5)
 
 ---
 
@@ -344,6 +484,11 @@
 - 香浓 (xiāng nóng) — насыщенный и ароматный (HSK 5)
 - 黄豆 (huáng dòu) — соевые бобы (HSK 5)
 
+Toss soaked soybeans into the soy milk maker and in under twenty minutes you'll have rich, freshly ground bean milk.
+
+- 香浓 (xiāng nóng) — rich and fragrant (HSK 5)
+- 黄豆 (huáng dòu) — soybean (HSK 5)
+
 ---
 
 这袋红豆子要先在清水里浸泡一整晚，第二天煮粥的时候才容易烂。
@@ -352,6 +497,11 @@
 
 - 浸泡 (jìn pào) — замачивать (HSK 6)
 - 清水 (qīng shuǐ) — чистая вода (HSK 4)
+
+These red beans need to soak in clean water overnight so they soften easily when making porridge the next day.
+
+- 浸泡 (jìn pào) — to soak (HSK 6)
+- 清水 (qīng shuǐ) — clean water (HSK 4)
 
 ---
 
@@ -364,6 +514,11 @@
 - 入味 (rù wèi) — пропитаться вкусом (HSK 6)
 - 以上 (yǐ shàng) — более, свыше (HSK 3)
 
+Beef must simmer slowly over low heat for more than two hours until it's tender, flavorful, and doesn't stick in your teeth.
+
+- 入味 (rù wèi) — well-seasoned, flavorful (HSK 6)
+- 以上 (yǐ shàng) — more than, over (HSK 3)
+
 ---
 
 冬天的傍晚，屋里飘出土豆炖排骨的阵阵香味，特别有家的感觉。
@@ -372,6 +527,11 @@
 
 - 傍晚 (bàng wǎn) — под вечер (HSK 5)
 - 飘出 (piāo chū) — доноситься (о запахе) (HSK 5)
+
+On winter evenings, the drifting aroma of potato and pork rib stew really makes the house feel like home.
+
+- 傍晚 (bàng wǎn) — dusk, evening (HSK 5)
+- 飘出 (piāo chū) — to waft out (HSK 5)
 
 ---
 
@@ -384,6 +544,11 @@
 - 亲戚 (qīn qi) — родственники (HSK 4)
 - 舀 (yǎo) — зачерпывать (HSK 6)
 
+Grandma scooped a dou of rice from the jar with an old wooden measure to cook dinner for visiting relatives.
+
+- 亲戚 (qīn qi) — relatives (HSK 4)
+- 舀 (yǎo) — to scoop (HSK 6)
+
 ---
 
 哪怕在人生最困难的阶段，他也从未为了五斗米而放弃原则。
@@ -392,6 +557,11 @@
 
 - 阶段 (jiē duàn) — этап (HSK 5)
 - 放弃 (fàng qì) — отказываться (HSK 4)
+
+Even in the hardest phase of his life, he never abandoned his principles for a mere pittance.
+
+- 阶段 (jiē duàn) — stage, phase (HSK 5)
+- 放弃 (fàng qì) — to give up (HSK 4)
 
 ---
 
@@ -404,6 +574,11 @@
 - 赶时间 (gǎn shí jiān) — торопиться (HSK 4)
 - 随手 (suí shǒu) — на скорую руку, мимоходом (HSK 6)
 
+Rushing for work in the morning, she quickly fried two eggs in a skillet and slipped them between slices of bread.
+
+- 赶时间 (gǎn shí jiān) — to be in a hurry (HSK 4)
+- 随手 (suí shǒu) — casually, effortlessly (HSK 6)
+
 ---
 
 煎牛排的时候火候要把握准确，翻面太早或者太晚都会影响肉质。
@@ -412,6 +587,11 @@
 
 - 火候 (huǒ hou) — степень нагрева, мастерство (HSK 6)
 - 准确 (zhǔn què) — точно (HSK 4)
+
+When pan-searing steak, timing the heat is crucial—flipping too early or too late ruins the texture.
+
+- 火候 (huǒ hou) — heat control, skill (HSK 6)
+- 准确 (zhǔn què) — accurate (HSK 4)
 
 ---
 
@@ -424,6 +604,11 @@
 - 犯困 (fàn kùn) — клонить в сон (HSK 5)
 - 提神 (tí shén) — взбодриться (HSK 6)
 
+When he starts feeling drowsy on long drives, he chews a piece of mint gum to perk up.
+
+- 犯困 (fàn kùn) — to get sleepy (HSK 5)
+- 提神 (tí shén) — to refresh, to perk up (HSK 6)
+
 ---
 
 吃过的口香糖千万别随便吐在地上，最好用纸巾包好再扔进垃圾桶。
@@ -432,6 +617,11 @@
 
 - 随便 (suí biàn) — как попало (HSK 4)
 - 垃圾桶 (lā jī tǒng) — мусорное ведро (HSK 4)
+
+Never spit used chewing gum onto the ground—wrap it in a tissue first and toss it in the trash can.
+
+- 随便 (suí biàn) — carelessly (HSK 4)
+- 垃圾桶 (lā jī tǒng) — trash can (HSK 4)
 
 ---
 
@@ -444,6 +634,11 @@
 - 排队 (pái duì) — стоять в очереди (HSK 4)
 - 特别 (tè bié) — очень, особенно (HSK 3)
 
+The malatang broth at this little corner shop is so aromatic that a line forms outside every evening.
+
+- 排队 (pái duì) — to line up (HSK 4)
+- 特别 (tè bié) — especially, very (HSK 3)
+
 ---
 
 刚到成都的那几天，他被那股又香又烈的麻辣味辣得直擦眼泪。
@@ -452,6 +647,11 @@
 
 - 眼泪 (yǎn lèi) — слёзы (HSK 5)
 - 烈 (liè) — крепкий, острый (HSK 6)
+
+During his first few days in Chengdu, the intensely aromatic and fiery mala flavor had him wiping away tears.
+
+- 眼泪 (yǎn lèi) — tears (HSK 5)
+- 烈 (liè) — strong, fiery (HSK 6)
 
 ---
 
@@ -464,6 +664,11 @@
 - 浪费 (làng fèi) — тратить зря (HSK 4)
 - 香甜 (xiāng tián) — ароматный и сладкий (HSK 5)
 
+Freshly baked walnut shortbread is sweet, flaky, and crisp—even the crumbs on the table feel too good to waste.
+
+- 浪费 (làng fèi) — to waste (HSK 4)
+- 香甜 (xiāng tián) — sweet and fragrant (HSK 5)
+
 ---
 
 走了一整天山路，晚上回到旅馆觉得两条腿又酸又酥。
@@ -472,6 +677,11 @@
 
 - 旅馆 (lǚ guǎn) — гостиница (HSK 4)
 - 酸 (suān) — ломить (о мышцах) (HSK 4)
+
+After hiking mountain trails all day, my legs felt both sore and limp when I got back to the inn.
+
+- 旅馆 (lǚ guǎn) — inn, hotel (HSK 4)
+- 酸 (suān) — sore, aching (HSK 4)
 
 ---
 
@@ -484,6 +694,11 @@
 - 锋利 (fēng lì) — острый (о ноже) (HSK 6)
 - 娴熟 (xián shú) — искусный, умелый (HSK 6)
 
+Grandpa pulled out a sharp little knife and deftly peeled a crisp red apple for me.
+
+- 锋利 (fēng lì) — sharp (HSK 6)
+- 娴熟 (xián shú) — deft, skillful (HSK 6)
+
 ---
 
 这支木头铅笔写秃了，能借你的卷笔刀帮我重新削尖一点吗？
@@ -492,6 +707,11 @@
 
 - 铅笔 (qiān bǐ) — карандаш (HSK 3)
 - 尖 (jiān) — острый (о кончике) (HSK 5)
+
+This wooden pencil has gone dull—could I borrow your sharpener to give it a fresh point?
+
+- 铅笔 (qiān bǐ) — pencil (HSK 3)
+- 尖 (jiān) — sharp (of a tip) (HSK 5)
 
 ---
 
@@ -504,6 +724,11 @@
 - 表面 (biǎo miàn) — поверхность (HSK 5)
 - 坚果 (jiān guǒ) — орехи (HSK 5)
 
+Freshly baked flatbreads are dusted with white sesame seeds, filling your mouth with a nutty aroma on the first bite.
+
+- 表面 (biǎo miàn) — surface (HSK 5)
+- 坚果 (jiān guǒ) — nuts (HSK 5)
+
 ---
 
 做事不能只盯着眼前的小便宜，否则容易捡了芝麻丢了西瓜。
@@ -512,6 +737,11 @@
 
 - 否则 (fǒu zé) — в противном случае (HSK 5)
 - 眼前 (yǎn qián) — ближайший, сиюминутный (HSK 5)
+
+Don't fixate only on tiny short-term gains, or you'll end up picking up sesame seeds and losing the watermelon.
+
+- 否则 (fǒu zé) — otherwise (HSK 5)
+- 眼前 (yǎn qián) — immediate, in front of one (HSK 5)
 
 ---
 
@@ -524,6 +754,11 @@
 - 保留 (bǎo liú) — сохранять (HSK 5)
 - 调料 (tiáo liào) — приправа, специи (HSK 5)
 
+Steamed fish is all about preserving the natural sweetness of the ingredients, using heavy seasonings sparingly.
+
+- 保留 (bǎo liú) — to preserve (HSK 5)
+- 调料 (tiáo liào) — seasoning, condiment (HSK 5)
+
 ---
 
 妈妈的烹调手艺非常高超，哪怕是简单的青菜也能炒得让人赞不绝口。
@@ -532,6 +767,11 @@
 
 - 高超 (gāo chāo) — высочайший (о мастерстве) (HSK 6)
 - 赞不绝口 (zàn bù jué kǒu) — без устали хвалить (HSK 6)
+
+Mom's cooking skills are superb—she can stir-fry even simple greens so well everyone raves nonstop.
+
+- 高超 (gāo chāo) — superb, masterly (HSK 6)
+- 赞不绝口 (zàn bù jué kǒu) — to praise endlessly (HSK 6)
 
 ---
 
@@ -544,6 +784,11 @@
 - 发呆 (fā dāi) — задуматься, уставиться в одну точку (HSK 5)
 - 窗边 (chuāng biān) — у окна (HSK 3)
 
+Holding his rice bowl by the window, he took big bites while staring blankly out at the rain.
+
+- 发呆 (fā dāi) — to zone out, to daydream (HSK 5)
+- 窗边 (chuāng biān) — by the window (HSK 3)
+
 ---
 
 在不少年轻人眼里，端着稳定饭碗固然安心，但创业也同样精彩。
@@ -552,6 +797,11 @@
 
 - 固然 (gù rán) — конечно, безусловно (HSK 6)
 - 创业 (chuàng yè) — создавать свой бизнес (HSK 5)
+
+To many young people, holding down a stable job certainly feels safe, yet starting a business is just as exciting.
+
+- 固然 (gù rán) — admittedly, certainly (HSK 6)
+- 创业 (chuàng yè) — to start a business (HSK 5)
 
 ---
 
@@ -564,6 +814,11 @@
 - 醒来 (xǐng lái) — проснуться (HSK 4)
 - 舒服 (shū fu) — приятный, комфортный (HSK 3)
 
+Mixing a mug of warm honey lemon water after waking up feels really soothing on both throat and stomach.
+
+- 醒来 (xǐng lái) — to wake up (HSK 4)
+- 舒服 (shū fu) — comfortable, soothing (HSK 3)
+
 ---
 
 这罐土蜂蜜是朋友从大山养蜂场带回来的，闻起来带着淡淡花香。
@@ -572,6 +827,11 @@
 
 - 淡淡 (dàn dàn) — лёгкий, едва уловимый (HSK 6)
 - 花香 (huā xiāng) — цветочный аромат (HSK 5)
+
+This jar of raw honey was brought back by a friend from a mountain apiary and carries a delicate floral scent.
+
+- 淡淡 (dàn dàn) — faint, delicate (HSK 6)
+- 花香 (huā xiāng) — floral scent (HSK 5)
 
 ---
 
@@ -584,6 +844,11 @@
 - 除夕 (chú xī) — канун Нового года (HSK 6)
 - 团圆饭 (tuán yuán fàn) — новогодний семейный ужин (HSK 5)
 
+On New Year's Eve, Grandma busied herself all day before finally laying out a lavish reunion feast.
+
+- 除夕 (chú xī) — New Year's Eve (HSK 6)
+- 团圆饭 (tuán yuán fàn) — reunion dinner (HSK 5)
+
 ---
 
 酒店的自助早餐品种非常丰盛，中西式点心和新鲜水果应有尽有。
@@ -592,6 +857,11 @@
 
 - 品种 (pǐn zhǒng) — разновидность, выбор (HSK 5)
 - 应有尽有 (yīng yǒu jìn yǒu) — есть всё, чего душа пожелает (HSK 6)
+
+The hotel's breakfast buffet offers a generous spread, with Chinese and Western pastries and fresh fruit galore.
+
+- 品种 (pǐn zhǒng) — variety, selection (HSK 5)
+- 应有尽有 (yīng yǒu jìn yǒu) — to have everything one could want (HSK 6)
 
 ---
 
@@ -604,6 +874,11 @@
 - 围坐 (wéi zuò) — сидеть кругом (HSK 6)
 - 花生 (huā shēng) — арахис (HSK 5)
 
+During New Year, relatives gather around to watch the Gala with plates of roasted sunflower seeds and peanuts always on the coffee table.
+
+- 围坐 (wéi zuò) — to sit in a circle (HSK 6)
+- 花生 (huā shēng) — peanut (HSK 5)
+
 ---
 
 吃瓜子虽然解压又打发时间，但嗑太多容易上火导致嘴角干裂。
@@ -612,6 +887,11 @@
 
 - 解压 (jiě yā) — снимать стресс (HSK 5)
 - 打发 (dǎ fa) — коротать (время) (HSK 6)
+
+Cracking sunflower seeds relieves stress and passes the time, though eating too many can cause heatiness and cracked lip corners.
+
+- 解压 (jiě yā) — to relieve stress (HSK 5)
+- 打发 (dǎ fa) — to pass (time) (HSK 6)
 
 ---
 
@@ -624,6 +904,11 @@
 - 方便 (fāng biàn) — удобный (HSK 3)
 - 通常 (tōng cháng) — обычно (HSK 4)
 
+Although canned yellow peaches are easy to store, their sugar content is usually much higher than fresh fruit.
+
+- 方便 (fāng biàn) — convenient (HSK 3)
+- 通常 (tōng cháng) — usually (HSK 4)
+
 ---
 
 去野外露营之前，他顺手在背包里塞了两盒金枪鱼罐头以备不时之需。
@@ -632,6 +917,11 @@
 
 - 露营 (lù yíng) — кемпинг, поход с палаткой (HSK 5)
 - 以备不时之需 (yǐ bèi bù shí zhī xū) — на случай непредвиденной нужды (HSK 6)
+
+Before heading out camping, he tucked two cans of tuna into his backpack just in case.
+
+- 露营 (lù yíng) — camping (HSK 5)
+- 以备不时之需 (yǐ bèi bù shí zhī xū) — in case of emergency (HSK 6)
 
 ---
 
@@ -644,6 +934,11 @@
 - 樱桃 (yīng táo) — вишня, черешня (HSK 5)
 - 剔除 (tī chú) — удалять, вынимать (HSK 6)
 
+When giving cherries or red dates to small children, it's best to carefully remove the hard pits first.
+
+- 樱桃 (yīng táo) — cherry (HSK 5)
+- 剔除 (tī chú) — to remove, to pick out (HSK 6)
+
 ---
 
 桃子的核虽然又硬又粗糙，但不少手工艺人能把它雕刻成精美挂件。
@@ -652,6 +947,11 @@
 
 - 雕刻 (diāo kè) — вырезать (по кости, дереву) (HSK 6)
 - 挂件 (guà jiàn) — подвеска, брелок (HSK 5)
+
+Although a peach pit is hard and rough, many artisans carve it into exquisite pendants.
+
+- 雕刻 (diāo kè) — to carve (HSK 6)
+- 挂件 (guà jiàn) — pendant, charm (HSK 5)
 
 ---
 
@@ -664,6 +964,11 @@
 - 适量 (shì liàng) — в умеренном количестве (HSK 6)
 - 零食 (líng shí) — закуски, снеки (HSK 4)
 
+Eating a few walnuts daily provides unsaturated fats and makes a great afternoon snack.
+
+- 适量 (shì liàng) — in moderation (HSK 6)
+- 零食 (líng shí) — snack (HSK 4)
+
 ---
 
 妈妈把核桃仁压碎拌进燕麦粥里，整碗早餐喝起来又香又暖胃。
@@ -672,6 +977,11 @@
 
 - 早餐 (zǎo cān) — завтрак (HSK 4)
 - 拌进 (bàn jìn) — добавить и перемешать (HSK 5)
+
+Mom crushed walnut kernels into the oatmeal, making the whole bowl of breakfast rich, nutty, and warming.
+
+- 早餐 (zǎo cān) — breakfast (HSK 4)
+- 拌进 (bàn jìn) — to mix into (HSK 5)
 
 ---
 
@@ -684,6 +994,11 @@
 - 滚烫 (gǔn tàng) — обжигающе горячий (HSK 6)
 - 暖和 (nuǎn huo) — тёплый (HSK 4)
 
+Standing by a street stall on a freezing winter night cradling a piping hot roasted sweet potato warms both hands right away.
+
+- 滚烫 (gǔn tàng) — piping hot, scalding (HSK 6)
+- 暖和 (nuǎn huo) — warm (HSK 4)
+
 ---
 
 红薯不仅味道甘甜软糯，而且富含膳食纤维，深受健身人群喜爱。
@@ -692,6 +1007,11 @@
 
 - 甘甜 (gān tián) — сладкий, нежный (HSK 6)
 - 富含 (fù hán) — богатый (чем-л.) (HSK 6)
+
+Sweet potatoes are not only naturally sweet and tender, they're also rich in fiber—a favorite among fitness fans.
+
+- 甘甜 (gān tián) — sweet (HSK 6)
+- 富含 (fù hán) — rich in (HSK 6)
 
 ---
 
@@ -704,6 +1024,11 @@
 - 狼吞虎咽 (láng tūn hǔ yàn) — жадно заглатывать еду (HSK 6)
 - 细细 (xì xì) — тщательно (HSK 5)
 
+Be sure to chew your food slowly—wolfing it down like you're racing the clock is bad for your stomach.
+
+- 狼吞虎咽 (láng tūn hǔ yàn) — to wolf down food (HSK 6)
+- 细细 (xì xì) — thoroughly, carefully (HSK 5)
+
 ---
 
 这块牛肉干有点太硬了，他嚼了半天觉得腮帮子都酸了。
@@ -712,6 +1037,11 @@
 
 - 硬 (yìng) — твёрдый, жёсткий (HSK 4)
 - 半天 (bàn tiān) — долгое время (HSK 4)
+
+This piece of beef jerky is a bit too tough; after chewing for ages, his jaws ached.
+
+- 硬 (yìng) — hard, tough (HSK 4)
+- 半天 (bàn tiān) — a long time (HSK 4)
 
 ---
 
@@ -724,6 +1054,11 @@
 - 小心 (xiǎo xīn) — осторожно (HSK 3)
 - 烫 (tàng) — обжечь, горячий (HSK 4)
 
+Freshly steamed xiaolongbao come out piping hot—be careful not to burn yourself on the savory broth when biting a small hole.
+
+- 小心 (xiǎo xīn) — careful (HSK 3)
+- 烫 (tàng) — to scald, scalding hot (HSK 4)
+
 ---
 
 下班冒雪回到家，桌上已经摆好一碗热腾腾的番茄鸡蛋面。
@@ -732,6 +1067,11 @@
 
 - 冒雪 (mào xuě) — сквозь снег (HSK 5)
 - 番茄 (fān qié) — помидор (HSK 4)
+
+Coming home from work through the snow, a steaming bowl of tomato and egg noodles was already waiting on the table.
+
+- 冒雪 (mào xuě) — braving the snow (HSK 5)
+- 番茄 (fān qié) — tomato (HSK 4)
 
 ---
 
@@ -744,6 +1084,11 @@
 - 清淡 (qīng dàn) — лёгкий, диетический (HSK 6)
 - 专门 (zhuān mén) — специально (HSK 4)
 
+This guest usually keeps a fairly light diet, so when ordering he specifically asked the waiter to add two vegetarian dishes.
+
+- 清淡 (qīng dàn) — light, mild (HSK 6)
+- 专门 (zhuān mén) — specifically (HSK 4)
+
 ---
 
 她今天只化了一点淡妆，几乎素着一张脸却显得格外清新自然。
@@ -752,6 +1097,11 @@
 
 - 清新 (qīng xīn) — свежий, чистый (HSK 6)
 - 自然 (zì rán) — естественный (HSK 4)
+
+She wore only the lightest touch of makeup today—nearly bare-faced, yet looking wonderfully fresh and natural.
+
+- 清新 (qīng xīn) — fresh, pure (HSK 6)
+- 自然 (zì rán) — natural (HSK 4)
 
 ---
 
@@ -764,6 +1114,11 @@
 - 打捞 (dǎ lāo) — вылавливать (HSK 6)
 - 肉质 (ròu zhì) — текстура мяса (HSK 6)
 
+Freshly caught sea crabs steamed plain taste so sweet and delicate they don't need any dipping sauce at all.
+
+- 打捞 (dǎ lāo) — to catch, to fish up (HSK 6)
+- 肉质 (ròu zhì) — meat texture (HSK 6)
+
 ---
 
 这碗菌菇鸡汤炖得非常用心，喝一口鲜美无比，整个人都舒坦了。
@@ -772,6 +1127,11 @@
 
 - 无比 (wú bǐ) — необычайно (HSK 6)
 - 舒坦 (shū tan) — приятно, уютно (HSK 6)
+
+This mushroom chicken soup was simmered with real care—one sip is extraordinarily savory and comforting.
+
+- 无比 (wú bǐ) — incomparably (HSK 6)
+- 舒坦 (shū tan) — cozy, comfortable (HSK 6)
 
 ---
 
@@ -784,6 +1144,11 @@
 - 化 (huà) — таять (HSK 4)
 - 伸出 (shēn chū) — высовывать, протягивать (HSK 5)
 
+Ice cream melts super fast in summer, so the kid ran along sticking out his tongue to lick it quickly.
+
+- 化 (huà) — to melt (HSK 4)
+- 伸出 (shēn chū) — to stick out, to extend (HSK 5)
+
 ---
 
 小猫喝完牛奶后，正蹲在太阳底下认真地舔着自己的爪子。
@@ -792,6 +1157,11 @@
 
 - 蹲 (dūn) — сидеть на корточках (HSK 5)
 - 爪子 (zhuǎ zi) — лапа (HSK 5)
+
+After finishing its milk, the kitten crouched in the sunshine carefully licking its paws.
+
+- 蹲 (dūn) — to crouch, to squat (HSK 5)
+- 爪子 (zhuǎ zi) — paw (HSK 5)
 
 ---
 
@@ -804,6 +1174,11 @@
 - 节省 (jié shěng) — экономить (HSK 4)
 - 生菜 (shēng cài) — листовой салат (HSK 5)
 
+Whole-wheat toast with lettuce and ham saves time at breakfast and keeps you full all morning.
+
+- 节省 (jié shěng) — to save (HSK 4)
+- 生菜 (shēng cài) — lettuce (HSK 5)
+
 ---
 
 金华火腿腌制工艺讲究，切几薄片放在蒸蛋上味道立刻鲜美倍增。
@@ -812,6 +1187,11 @@
 
 - 工艺 (gōng yì) — технология, ремесло (HSK 6)
 - 倍增 (bèi zēng) — удваиваться, усиливаться (HSK 6)
+
+Jinhua ham is cured with great craftsmanship; a few thin slices over steamed egg instantly double the flavor.
+
+- 工艺 (gōng yì) — craft, technique (HSK 6)
+- 倍增 (bèi zēng) — to multiply (HSK 6)
 
 ---
 
@@ -824,6 +1204,11 @@
 - 迷上 (mí shàng) — увлечься (HSK 5)
 - 食谱 (shí pǔ) — рецепт (HSK 6)
 
+After retiring, Dad fell in love with studying cooking and tries a new recipe every weekend.
+
+- 迷上 (mí shàng) — to become obsessed with (HSK 5)
+- 食谱 (shí pǔ) — recipe (HSK 6)
+
 ---
 
 这所职业学院的烹饪专业很受欢迎，毕业生大多能进知名酒店工作。
@@ -832,6 +1217,11 @@
 
 - 专业 (zhuān yè) — специальность (HSK 4)
 - 知名 (zhī míng) — известный (HSK 5)
+
+This vocational college's culinary program is very popular, with most graduates landing jobs at well-known hotels.
+
+- 专业 (zhuān yè) — major, specialty (HSK 4)
+- 知名 (zhī míng) — well-known (HSK 5)
 
 ---
 
@@ -844,6 +1234,11 @@
 - 减轻 (jiǎn qīng) — облегчать (HSK 5)
 - 消化 (xiāo huà) — пищеварение (HSK 5)
 
+People with sensitive stomachs should chew even more slowly to greatly ease the burden on digestion.
+
+- 减轻 (jiǎn qīng) — to reduce, to ease (HSK 5)
+- 消化 (xiāo huà) — digestion (HSK 5)
+
 ---
 
 读经典散文不能走马观花，要像品茶一样静下心来反复咀嚼。
@@ -852,6 +1247,11 @@
 
 - 走马观花 (zǒu mǎ guān huā) — смотреть мельком, поверхностно (HSK 6)
 - 反复 (fǎn fù) — вновь и вновь (HSK 5)
+
+Don't skim classic essays superficially—slow down and savor them over and over, just like tasting fine tea.
+
+- 走马观花 (zǒu mǎ guān huā) — to glance superficially (HSK 6)
+- 反复 (fǎn fù) — repeatedly (HSK 5)
 
 ---
 
@@ -864,6 +1264,11 @@
 - 湿透 (shī tòu) — промокнуть насквозь (HSK 5)
 - 只好 (zhǐ hǎo) — пришлось (HSK 4)
 
+His shoes got completely soaked in the rain, so he had to dry the insides bit by bit with a hair dryer.
+
+- 湿透 (shī tòu) — soaked through (HSK 5)
+- 只好 (zhǐ hǎo) — to have no choice but to (HSK 4)
+
 ---
 
 烘焙店里刚烘出来的可颂面包散发着诱人的黄油香气。
@@ -872,6 +1277,11 @@
 
 - 诱人 (yòu rén) — манящий, аппетитный (HSK 5)
 - 香气 (xiāng qì) — аромат (HSK 5)
+
+Croissants fresh out of the bakery oven fill the air with an irresistible buttery aroma.
+
+- 诱人 (yòu rén) — tempting, inviting (HSK 5)
+- 香气 (xiāng qì) — aroma (HSK 5)
 
 ---
 
@@ -884,6 +1294,11 @@
 - 闷热 (mēn rè) — душный (HSK 5)
 - 清爽 (qīng shuǎng) — освежающий, лёгкий (HSK 6)
 
+In stifling summer heat when appetites dip, most people prefer refreshing dishes over greasy foods.
+
+- 闷热 (mēn rè) — sweltering, stuffy (HSK 5)
+- 清爽 (qīng shuǎng) — refreshing, light (HSK 6)
+
 ---
 
 吃完油腻的炸鸡以后，来一杯冰凉的柠檬绿茶刚好能解解腻。
@@ -892,6 +1307,11 @@
 
 - 冰凉 (bīng liáng) — ледяной, прохладный (HSK 5)
 - 刚好 (gāng hǎo) — в самый раз (HSK 4)
+
+After greasy fried chicken, an iced lemon green tea hits the spot to cut the richness.
+
+- 冰凉 (bīng liáng) — ice-cold (HSK 5)
+- 刚好 (gāng hǎo) — just right (HSK 4)
 
 ---
 
@@ -904,6 +1324,11 @@
 - 深秋 (shēn qiū) — поздняя осень (HSK 5)
 - 饱满 (bǎo mǎn) — спелый, полный (HSK 6)
 
+In late autumn, the persimmon trees on the hillside are heavy with plump fruit like little red lanterns.
+
+- 深秋 (shēn qiū) — late autumn (HSK 5)
+- 饱满 (bǎo mǎn) — plump, full (HSK 6)
+
 ---
 
 空腹的时候最好不要吃太多生柿子，免得刺激肠胃引起不适。
@@ -912,6 +1337,11 @@
 
 - 空腹 (kōng fù) — натощак (HSK 6)
 - 刺激 (cì jī) — раздражать (HSK 5)
+
+Avoid eating too many raw persimmons on an empty stomach, lest they irritate your digestive tract.
+
+- 空腹 (kōng fù) — empty stomach (HSK 6)
+- 刺激 (cì jī) — to irritate (HSK 5)
 
 ---
 
@@ -924,6 +1354,11 @@
 - 应季 (yìng jì) — сезонный (HSK 6)
 - 艺术品 (yì shù pǐn) — произведение искусства (HSK 5)
 
+The head chef specially prepared several exquisite seasonal dishes for us, plated like works of art.
+
+- 应季 (yìng jì) — seasonal (HSK 6)
+- 艺术品 (yì shù pǐn) — work of art (HSK 5)
+
 ---
 
 即使桌上有满汉全席般的佳肴，没有家人陪伴也总觉得少了点味道。
@@ -932,6 +1367,11 @@
 
 - 即使 (jí shǐ) — даже если (HSK 4)
 - 陪伴 (péi bàn) — сопровождение, быть рядом (HSK 5)
+
+Even with an imperial banquet spread across the table, something still feels missing without family around.
+
+- 即使 (jí shǐ) — even if (HSK 4)
+- 陪伴 (péi bàn) — companionship (HSK 5)
 
 ---
 
@@ -944,6 +1384,11 @@
 - 保证 (bǎo zhèng) — обеспечивать (HSK 4)
 - 摄入 (shè rù) — потреблять (пищу, нутриенты) (HSK 6)
 
+To support growing children, doctors recommend moderate daily servings of dairy products like milk and yogurt.
+
+- 保证 (bǎo zhèng) — to ensure (HSK 4)
+- 摄入 (shè rù) — to consume, to take in (HSK 6)
+
 ---
 
 买酸奶这类乳制品时，一定要养成先看保质期和配料表的好习惯。
@@ -952,6 +1397,11 @@
 
 - 保质期 (bǎo zhì qī) — срок годности (HSK 5)
 - 习惯 (xí guàn) — привычка (HSK 3)
+
+When buying dairy products like yogurt, get into the habit of checking the expiration date and ingredient list first.
+
+- 保质期 (bǎo zhì qī) — shelf life, expiration date (HSK 5)
+- 习惯 (xí guàn) — habit (HSK 3)
 
 ---
 
@@ -964,6 +1414,11 @@
 - 开心 (kāi xīn) — радостный (HSK 3)
 - 记得 (jì de) — помнить (HSK 3)
 
+I remember after school on summer days as a kid, spending fifty cents on a mung bean popsicle made me happy all evening.
+
+- 开心 (kāi xīn) — happy (HSK 3)
+- 记得 (jì de) — to remember (HSK 3)
+
 ---
 
 大热天的刚从外面跑回来，咬上一口透心凉的冰棍儿真是太解暑了。
@@ -972,3 +1427,8 @@
 
 - 解暑 (jiě shǔ) — спасать от жары (HSK 6)
 - 透心凉 (tòu xīn liáng) — пробирающе холодный (HSK 6)
+
+Coming back indoors from the scorching heat, taking a bite of an ice-cold popsicle is the ultimate relief.
+
+- 解暑 (jiě shǔ) — to beat the heat (HSK 6)
+- 透心凉 (tòu xīn liáng) — chilled to the bone (HSK 6)

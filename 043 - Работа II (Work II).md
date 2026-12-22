@@ -54,6 +54,11 @@
 - 流露 (liú lù) — проявляться, проглядывать (HSK 6)
 - 连续 (lián xù) — непрерывно, подряд (HSK 5)
 
+After four straight hours of video calls, she rubbed her aching eyes, unmistakable weariness showing on her face.
+
+- 流露 (liú lù) — to show, to reveal (HSK 6)
+- 连续 (lián xù) — consecutive (HSK 5)
+
 ---
 
 长途自驾游虽然风景绝美，但开久了容易精神疲倦，最好每两小时进服务区休息一次。
@@ -62,6 +67,11 @@
 
 - 长途 (cháng tú) — дальний (HSK 5)
 - 风景 (fēng jǐng) — пейзаж (HSK 4)
+
+Long road trips offer gorgeous scenery, yet fatigue sets in fast behind the wheel—stop at a rest area every two hours.
+
+- 长途 (cháng tú) — long-distance (HSK 5)
+- 风景 (fēng jǐng) — scenery (HSK 4)
 
 ---
 
@@ -74,6 +84,11 @@
 - 精通 (jīng tōng) — в совершенстве владеть (HSK 6)
 - 一致 (yī zhì) — единогласно (HSK 5)
 
+This multinational negotiation is tough; everyone unanimously agreed Director Lin—fluent in three languages and seasoned—is the ideal pick.
+
+- 精通 (jīng tōng) — to master fluently (HSK 6)
+- 一致 (yī zhì) — unanimously (HSK 5)
+
 ---
 
 为了找到最合适的女主角人选，导演组在全国各大艺术院校试镜了将近三百位演员。
@@ -82,6 +97,11 @@
 
 - 合适 (hé shì) — подходящий (HSK 4)
 - 将近 (jiāng jìn) — почти, около (HSK 5)
+
+Hunting for the perfect lead actress, the directors auditioned nearly three hundred performers across art schools nationwide.
+
+- 合适 (hé shì) — suitable (HSK 4)
+- 将近 (jiāng jìn) — nearly, almost (HSK 5)
 
 ---
 
@@ -94,6 +114,11 @@
 - 翻修 (fān xiū) — ремонтировать, обновлять (HSK 6)
 - 延长 (yán cháng) — продлевать (HSK 5)
 
+Less than six months after taking office, the new principal pushed through gym renovations and extended evening library hours.
+
+- 翻修 (fān xiū) — to renovate (HSK 6)
+- 延长 (yán cháng) — to extend (HSK 5)
+
 ---
 
 俗话说新官上任三把火，他一接手市场部就立即取消了繁琐的周报制度，大大提高了效率。
@@ -102,6 +127,11 @@
 
 - 接手 (jiē shǒu) — принимать дела, брать на себя (HSK 6)
 - 繁琐 (fán suǒ) — громоздкий, хлопотный (HSK 6)
+
+True to "a new broom sweeps clean," he scrapped tedious weekly reports the day he took over marketing, boosting efficiency overnight.
+
+- 接手 (jiē shǒu) — to take over (HSK 6)
+- 繁琐 (fán suǒ) — cumbersome, tedious (HSK 6)
 
 ---
 
@@ -114,6 +144,11 @@
 - 集团 (jí tuán) — группа компаний, концерн (HSK 6)
 - 财务 (cái wù) — финансы (HSK 6)
 
+Group headquarters sent a notice to all affiliated subsidiaries requiring annual financial safety self-audits before month's end.
+
+- 集团 (jí tuán) — corporate group (HSK 6)
+- 财务 (cái wù) — finance (HSK 6)
+
 ---
 
 填写报名表时，别忘了准确写明自己的姓名、联系方式以及目前所属的工作单位。
@@ -122,6 +157,11 @@
 
 - 填写 (tián xiě) — заполнять (анкету) (HSK 4)
 - 准确 (zhǔn què) — точный (HSK 4)
+
+When filling out the registration form, remember to state your full name, contact info, and current employer accurately.
+
+- 填写 (tián xiě) — to fill out (HSK 4)
+- 准确 (zhǔn què) — accurate (HSK 4)
 
 ---
 
@@ -134,6 +174,11 @@
 - 汇报 (huì bào) — докладывать, отчитываться (HSK 5)
 - 倾听 (qīng tīng) — внимательно слушать (HSK 6)
 
+Good managers don't just report wins upward—they also listen closely to real-world hurdles faced by junior staff.
+
+- 汇报 (huì bào) — to report (HSK 5)
+- 倾听 (qīng tīng) — to listen carefully (HSK 6)
+
 ---
 
 上级部门制定宏观政策，下级机关则要结合本地实际情况，因地制宜地抓好落实。
@@ -142,6 +187,11 @@
 
 - 制定 (zhì dìng) — разрабатывать, устанавливать (HSK 5)
 - 落实 (luò shí) — воплощать в жизнь (HSK 6)
+
+Higher agencies set broad policy, while local offices tailor execution flexibly to fit conditions on the ground.
+
+- 制定 (zhì dìng) — to formulate (HSK 5)
+- 落实 (luò shí) — to implement (HSK 6)
 
 ---
 
@@ -154,6 +204,11 @@
 - 提升 (tí shēng) — повышать (HSK 5)
 - 攻读 (gōng dú) — усердно изучать, получать степень (HSK 6)
 
+To sharpen his competitive edge, after three years on the job he pursued an executive master's part-time at a top university.
+
+- 提升 (tí shēng) — to improve, to boost (HSK 5)
+- 攻读 (gōng dú) — to study for (a degree) (HSK 6)
+
 ---
 
 申请欧洲旅游签证时，除了银行流水，通常还需要由公司人事开具一份正式的在职证明。
@@ -162,6 +217,11 @@
 
 - 申请 (shēn qǐng) — подавать заявление (HSK 4)
 - 证明 (zhèng míng) — справка, доказательство (HSK 4)
+
+Applying for a European tourist visa usually requires bank statements plus an official employment letter from HR.
+
+- 申请 (shēn qǐng) — to apply (HSK 4)
+- 证明 (zhèng míng) — certificate, letter (HSK 4)
 
 ---
 
@@ -174,6 +234,11 @@
 - 优化 (yōu huà) — оптимизировать (HSK 6)
 - 认可 (rèn kě) — признание, одобрять (HSK 6)
 
+Though newest in seniority on the team, his stunning algorithm optimization quickly won everyone's respect.
+
+- 优化 (yōu huà) — to optimize (HSK 6)
+- 认可 (rèn kě) — approval, recognition (HSK 6)
+
 ---
 
 这家现代化企业破除了论资排辈的旧观念，提拔干部看重真本事，不再单纯比拼资历。
@@ -182,6 +247,11 @@
 
 - 观念 (guān niàn) — взгляд, представление (HSK 5)
 - 单纯 (dān chún) — простой, исключительно (HSK 5)
+
+This modern firm broke away from ranking purely by tenure, promoting leaders on real skill rather than seniority alone.
+
+- 观念 (guān niàn) — mindset, concept (HSK 5)
+- 单纯 (dān chún) — solely, simply (HSK 5)
 
 ---
 
@@ -194,6 +264,11 @@
 - 代表团 (dài biǎo tuán) — делегация (HSK 6)
 - 主动 (zhǔ dòng) — по своей инициативе (HSK 4)
 
+At the international youth forum, Xiao Lin—fluent in Russian and Chinese—volunteered as accompanying interpreter for both delegations.
+
+- 代表团 (dài biǎo tuán) — delegation (HSK 6)
+- 主动 (zhǔ dòng) — voluntarily, proactively (HSK 4)
+
 ---
 
 为了帮助农村手工艺品走出大山，这位返乡创业者充当起了连接山村与大市场的桥梁。
@@ -202,6 +277,11 @@
 
 - 连接 (lián jiē) — соединять, связывать (HSK 5)
 - 桥梁 (qiáo liáng) — мост (HSK 6)
+
+To help rural crafts reach beyond the mountains, this returning entrepreneur serves as a bridge linking villages to big markets.
+
+- 连接 (lián jiē) — to connect (HSK 5)
+- 桥梁 (qiáo liáng) — bridge (HSK 6)
 
 ---
 
@@ -214,6 +294,11 @@
 - 学费 (xué fèi) — плата за обучение (HSK 5)
 - 负担 (fù dān) — нагрузка, бремя (HSK 5)
 
+Across four college years, she shelved library books and tutored through work-study, paying full tuition while easing her family's load.
+
+- 学费 (xué fèi) — tuition (HSK 5)
+- 负担 (fù dān) — burden (HSK 5)
+
 ---
 
 学校专门设立了勤工俭学指导中心，为有需要的学生提供安全合法的校内兼职岗位。
@@ -222,6 +307,11 @@
 
 - 兼职 (jiān zhí) — подработка (HSK 5)
 - 岗位 (gǎng wèi) — должность, рабочее место (HSK 6)
+
+The university set up a dedicated work-study center connecting students in need with safe, legitimate on-campus jobs.
+
+- 兼职 (jiān zhí) — part-time job (HSK 5)
+- 岗位 (gǎng wèi) — position, post (HSK 6)
 
 ---
 
@@ -234,6 +324,11 @@
 - 业绩 (yè jì) — показатели, достижения (HSK 6)
 - 总裁 (zǒng cái) — президент компании (HSK 6)
 
+By formal board decision, Li Ming—whose overseas sales stood out—was appointed president of Asia-Pacific operations.
+
+- 业绩 (yè jì) — performance, results (HSK 6)
+- 总裁 (zǒng cái) — president (of a company) (HSK 6)
+
 ---
 
 收到正式的职务任命书后，她既感到无比光荣，也深知肩上的责任比以往更重了。
@@ -242,6 +337,11 @@
 
 - 光荣 (guāng róng) — почётный, славный (HSK 5)
 - 责任 (zé rèn) — ответственность (HSK 4)
+
+Receiving the formal appointment letter brought deep pride along with a keen awareness that the weight on her shoulders had grown.
+
+- 光荣 (guāng róng) — honored, proud (HSK 5)
+- 责任 (zé rèn) — responsibility (HSK 4)
 
 ---
 
@@ -254,6 +354,11 @@
 - 开明 (kāi míng) — просвещённый, открытый (HSK 6)
 - 形式 (xíng shì) — форма, формальность (HSK 5)
 
+My direct boss is refreshingly open-minded, skipping empty formalities and giving wide freedom as long as work lands on time and sharp.
+
+- 开明 (kāi míng) — open-minded (HSK 6)
+- 形式 (xíng shì) — formality (HSK 5)
+
 ---
 
 当与上司在项目方案上出现不同看法时，用客观数据冷静沟通比盲目服从更有价值。
@@ -262,6 +367,11 @@
 
 - 客观 (kè guān) — объективный (HSK 5)
 - 服从 (fú cóng) — подчиняться (HSK 6)
+
+When you disagree with a boss on a project plan, calmly discussing objective data beats blind obedience every time.
+
+- 客观 (kè guān) — objective (HSK 5)
+- 服从 (fú cóng) — to obey (HSK 6)
 
 ---
 
@@ -274,6 +384,11 @@
 - 律师 (lǜ shī) — адвокат, юрист (HSK 4)
 - 保护 (bǎo hù) — защищать (HSK 4)
 
+After passing the bar, she landed at a top Beijing law firm specializing in intellectual-property disputes.
+
+- 律师 (lǜ shī) — lawyer (HSK 4)
+- 保护 (bǎo hù) — protection (HSK 4)
+
 ---
 
 年底审计季来临，会计师事务所里灯火通明，团队成员几乎每天都在核对财务报表。
@@ -282,6 +397,11 @@
 
 - 核对 (hé duì) — сверять (HSK 6)
 - 报表 (bào biǎo) — отчётность, ведомость (HSK 6)
+
+As year-end audit season peaks, lights burn bright inside the accounting firm as teams cross-check financial statements nightly.
+
+- 核对 (hé duì) — to verify, to cross-check (HSK 6)
+- 报表 (bào biǎo) — financial statement (HSK 6)
 
 ---
 
@@ -294,6 +414,11 @@
 - 宣布 (xuān bù) — объявлять (HSK 5)
 - 观众 (guān zhòng) — зрители (HSK 4)
 
+After fifteen years on the international tour, the tennis star announced her retirement through tears last night to a thunderous standing ovation.
+
+- 宣布 (xuān bù) — to announce (HSK 5)
+- 观众 (guān zhòng) — audience, spectators (HSK 4)
+
 ---
 
 从部队光荣退役回到家乡后，他利用补贴创办了一家生态农场，带动几十位乡亲就业。
@@ -302,6 +427,11 @@
 
 - 创办 (chuàng bàn) — основать, учредить (HSK 6)
 - 就业 (jiù yè) — трудоустройство (HSK 6)
+
+Returning home after honorable military service, he used a startup grant to launch an eco-farm employing dozens of neighbors.
+
+- 创办 (chuàng bàn) — to found (HSK 6)
+- 就业 (jiù yè) — employment (HSK 6)
 
 ---
 
@@ -314,6 +444,11 @@
 - 欣赏 (xīn shǎng) — ценить, восхищаться (HSK 5)
 - 推荐 (tuī jiàn) — рекомендовать (HSK 5)
 
+Supervisor Wang truly values young drive, nominating and promoting two standout Gen-Z employees this year.
+
+- 欣赏 (xīn shǎng) — to appreciate (HSK 5)
+- 推荐 (tuī jiàn) — to recommend (HSK 5)
+
 ---
 
 他刚进公司时只是普通技术员，凭借过硬的研发实力，短短三年就被提拔为项目经理。
@@ -322,6 +457,11 @@
 
 - 实力 (shí lì) — потенциал, мастерство (HSK 5)
 - 经理 (jīng lǐ) — менеджер, директор (HSK 3)
+
+Starting out as a junior technician, his rock-solid R&D skills propelled him to project manager in just three short years.
+
+- 实力 (shí lì) — strength, ability (HSK 5)
+- 经理 (jīng lǐ) — manager (HSK 3)
 
 ---
 
@@ -334,6 +474,11 @@
 - 信任 (xìn rèn) — доверять (HSK 5)
 - 创造力 (chuàng zào lì) — творческая сила (HSK 6)
 
+Great leaders genuinely trust their subordinates—setting clear goals, then stepping back to let creativity shine instead of micromanaging.
+
+- 信任 (xìn rèn) — to trust (HSK 5)
+- 创造力 (chuàng zào lì) — creativity (HSK 6)
+
 ---
 
 遇到客户投诉时，张经理总是先自己承担管理责任，从不把过错一股脑推给下属。
@@ -342,6 +487,11 @@
 
 - 投诉 (tóu sù) — жаловаться, подавать жалобу (HSK 6)
 - 过错 (guò cuò) — ошибка, вина (HSK 6)
+
+When clients complain, Manager Zhang always owns leadership responsibility first rather than pinning blame on junior staff.
+
+- 投诉 (tóu sù) — to complain (HSK 6)
+- 过错 (guò cuò) — fault, mistake (HSK 6)
 
 ---
 
@@ -354,6 +504,11 @@
 - 轮流 (lún liú) — по очереди (HSK 5)
 - 随时 (suí shí) — в любой момент (HSK 5)
 
+ER doctors and nurses rotate regular night shifts, staying wide awake all night ready to jump into emergency rescues.
+
+- 轮流 (lún liú) — to take turns (HSK 5)
+- 随时 (suí shí) — at any moment (HSK 5)
+
 ---
 
 长期上夜班很容易打乱人体生物钟，所以公司给夜班员工发放额外津贴并安排调休。
@@ -362,6 +517,11 @@
 
 - 打乱 (dǎ luàn) — нарушать, сбивать (HSK 6)
 - 额外 (é wài) — дополнительный (HSK 6)
+
+Long-term night shifts easily scramble the body clock, so the firm pays shift stipends and arranges recovery days off.
+
+- 打乱 (dǎ luàn) — to disrupt (HSK 6)
+- 额外 (é wài) — extra, additional (HSK 6)
 
 ---
 
@@ -374,6 +534,11 @@
 - 邀请 (yāo qǐng) — приглашать (HSK 4)
 - 栏目 (lán mù) — рубрика, передача (HSK 6)
 
+To elevate this popular-science segment, the TV station invited several veteran physicists as standing advisors.
+
+- 邀请 (yāo qǐng) — to invite (HSK 4)
+- 栏目 (lán mù) — column, segment (HSK 6)
+
 ---
 
 这位在出版行业摸爬滚打二十年的资深编辑，一眼就能看出一部小说书稿的市场潜力。
@@ -382,6 +547,11 @@
 
 - 编辑 (biān jí) — редактор (HSK 5)
 - 潜力 (qián lì) — потенциал (HSK 6)
+
+With twenty years weathered in publishing, this senior editor spots a manuscript's market potential at a glance.
+
+- 编辑 (biān jí) — editor (HSK 5)
+- 潜力 (qián lì) — potential (HSK 6)
 
 ---
 
@@ -394,6 +564,11 @@
 - 流程 (liú chéng) — процесс, порядок работы (HSK 6)
 - 餐厅 (cān tīng) — ресторан (HSK 4)
 
+The young man is remarkably nimble and diligent—just one week into his restaurant job, he mastered wiping tables, running dishes, and taking orders.
+
+- 流程 (liú chéng) — workflow, procedure (HSK 6)
+- 餐厅 (cān tīng) — restaurant (HSK 4)
+
 ---
 
 奶奶虽然年纪大了，但人依然非常勤快，每天清晨都要把院子扫得干干净净才吃早饭。
@@ -402,6 +577,11 @@
 
 - 清晨 (qīng chén) — раннее утро (HSK 5)
 - 院子 (yuàn zi) — двор (HSK 5)
+
+Even in old age Grandma stays industrious, sweeping the courtyard spotless every morning before breakfast.
+
+- 清晨 (qīng chén) — early morning (HSK 5)
+- 院子 (yuàn zi) — courtyard (HSK 5)
 
 ---
 
@@ -414,6 +594,11 @@
 - 章程 (zhāng chéng) — устав, положение (HSK 6)
 - 选举 (xuǎn jǔ) — выборы (HSK 6)
 
+Under association bylaws, each president serves a four-year term before members hold a fresh vote.
+
+- 章程 (zhāng chéng) — bylaws, charter (HSK 6)
+- 选举 (xuǎn jǔ) — election (HSK 6)
+
 ---
 
 他在四年任期内不仅把社区环境治理得焕然一新，还帮大家建起了一座便民菜市场。
@@ -422,6 +607,11 @@
 
 - 治理 (zhì lǐ) — приводить в порядок (HSK 6)
 - 焕然一新 (huàn rán yī xīn) — полностью преобразиться (HSK 6)
+
+During his four-year term he not only transformed the neighborhood environment, he also opened a convenient community farmers' market.
+
+- 治理 (zhì lǐ) — to manage, to clean up (HSK 6)
+- 焕然一新 (huàn rán yī xīn) — brand-new look (HSK 6)
 
 ---
 
@@ -434,6 +624,11 @@
 - 温情 (wēn qíng) — душевное тепло (HSK 6)
 - 剧本 (jù běn) — сценарий (HSK 6)
 
+This low-budget indie steeped in everyday warmth scored a surprise Best Screenplay nomination at an international film festival.
+
+- 温情 (wēn qíng) — warmth, tenderness (HSK 6)
+- 剧本 (jù běn) — script, screenplay (HSK 6)
+
 ---
 
 虽然最终没能捧回奖杯，但能获得全球顶尖奖项的提名，对年轻导演而言已是莫大肯定。
@@ -442,6 +637,11 @@
 
 - 奖杯 (jiǎng bēi) — кубок, награда (HSK 6)
 - 肯定 (kěn dìng) — признание, одобрение (HSK 4)
+
+Even without taking home the trophy, earning a nomination for a top global award is already tremendous validation for a young director.
+
+- 奖杯 (jiǎng bēi) — trophy (HSK 6)
+- 肯定 (kěn dìng) — recognition, approval (HSK 4)
 
 ---
 
@@ -454,6 +654,11 @@
 - 丑闻 (chǒu wén) — скандал (HSK 6)
 - 压力 (yā lì) — давление (HSK 4)
 
+Reeling from nonstop financial scandals and record-low approval, the prime minister was forced by parliamentary pressure to step down.
+
+- 丑闻 (chǒu wén) — scandal (HSK 6)
+- 压力 (yā lì) — pressure (HSK 4)
+
 ---
 
 球队本赛季战绩一落千丈，看台上的愤怒球迷纷纷高喊口号，要求主教练引咎下台。
@@ -462,6 +667,11 @@
 
 - 愤怒 (fèn nù) — гневный, разъярённый (HSK 6)
 - 口号 (kǒu hào) — лозунг (HSK 6)
+
+As the team's season collapsed, furious fans in the stands chanted slogans demanding the head coach resign.
+
+- 愤怒 (fèn nù) — furious, angry (HSK 6)
+- 口号 (kǒu hào) — slogan (HSK 6)
 
 ---
 
@@ -474,6 +684,11 @@
 - 青睐 (qīng lài) — симпатия, предпочтение (HSK 6)
 - 创业 (chuàng yè) — открывать бизнес (HSK 5)
 
+Investors clearly favor grounded, pragmatic startup teams over founders tossing around grand buzzwords.
+
+- 青睐 (qīng lài) — favor, preference (HSK 6)
+- 创业 (chuàng yè) — to start a business (HSK 5)
+
 ---
 
 这次会议不念空洞稿件，而是直接聚焦解决一线难题，务实的会风让与会者赞不绝口。
@@ -482,6 +697,11 @@
 
 - 空洞 (kōng dòng) — пустой, бессодержательный (HSK 6)
 - 聚焦 (jù jiāo) — фокусироваться (HSK 6)
+
+Skipping hollow scripts to tackle frontline bottlenecks directly gave this meeting a pragmatic tone attendees raved about.
+
+- 空洞 (kōng dòng) — empty, hollow (HSK 6)
+- 聚焦 (jù jiāo) — to focus on (HSK 6)
 
 ---
 
@@ -494,6 +714,11 @@
 - 进度 (jìn dù) — темп, ход выполнения (HSK 6)
 - 背景 (bèi jǐng) — фон, опыт (HSK 5)
 
+To speed up drug R&D, the institute recruited over a dozen core researchers with overseas PhDs at competitive salaries this year.
+
+- 进度 (jìn dù) — progress, pace (HSK 6)
+- 背景 (bèi jǐng) — background (HSK 5)
+
 ---
 
 新成立的社区养老中心优先聘用本地下岗阿姨担任护工，既解决了照护需求又创造了就业。
@@ -502,6 +727,11 @@
 
 - 优先 (yōu xiān) — в первую очередь (HSK 6)
 - 需求 (xū qiú) — потребность, спрос (HSK 5)
+
+The new neighborhood eldercare center gives hiring priority to local laid-off women as caregivers, meeting care needs while creating jobs.
+
+- 优先 (yōu xiān) — priority, first (HSK 6)
+- 需求 (xū qiú) — demand, need (HSK 5)
 
 ---
 
@@ -514,6 +744,11 @@
 - 积累 (jī lěi) — накапливать (HSK 5)
 - 深厚 (shēn hòu) — глубокий, прочный (HSK 6)
 
+Having served as R&D director at three top internet firms, he accumulated extraordinarily deep systems-architecture experience.
+
+- 积累 (jī lěi) — to accumulate (HSK 5)
+- 深厚 (shēn hòu) — deep, solid (HSK 6)
+
 ---
 
 面试官仔细核对了她简历上的任职时间，并重点询问了她在上家公司主导过的核心项目。
@@ -522,6 +757,11 @@
 
 - 简历 (jiǎn lì) — резюме (HSK 5)
 - 主导 (zhǔ dǎo) — возглавлять, направлять (HSK 6)
+
+The interviewer verified her tenure dates on her résumé closely and probed the core projects she led at her previous company.
+
+- 简历 (jiǎn lì) — résumé (HSK 5)
+- 主导 (zhǔ dǎo) — to lead, to spearhead (HSK 6)
 
 ---
 
@@ -534,6 +774,11 @@
 - 回顾 (huí gù) — оглядываться назад, вспоминать (HSK 6)
 - 自豪 (zì háo) — гордиться (HSK 5)
 
+Looking back over a thirty-year teaching career, the professor said his proudest achievement is nurturing countless standout students.
+
+- 回顾 (huí gù) — to look back (HSK 6)
+- 自豪 (zì háo) — proud (HSK 5)
+
 ---
 
 对职场新人来说，尽早做好清晰的职业生涯规划，能帮助自己少走许多不必要的弯路。
@@ -542,6 +787,11 @@
 
 - 清晰 (qīng xī) — чёткий, ясный (HSK 5)
 - 规划 (guī huà) — планирование (HSK 6)
+
+Mapping out a clear career path early helps workplace newcomers dodge plenty of unnecessary detours.
+
+- 清晰 (qīng xī) — clear (HSK 5)
+- 规划 (guī huà) — planning (HSK 6)
 
 ---
 
@@ -554,6 +804,11 @@
 - 推行 (tuī xíng) — внедрять, проводить (HSK 6)
 - 联赛 (lián sài) — лига, чемпионат (HSK 6)
 
+Upon taking charge, the current club president launched a youth academy that lifted this mid-table team into the league's top three in three years.
+
+- 推行 (tuī xíng) — to roll out, to implement (HSK 6)
+- 联赛 (lián sài) — league (HSK 6)
+
 ---
 
 按照传统，卸任市长在交接仪式上向现任市长移交了象征城市钥匙的纪念徽章。
@@ -562,6 +817,11 @@
 
 - 传统 (chuán tǒng) — традиция (HSK 5)
 - 仪式 (yí shì) — церемония (HSK 6)
+
+By tradition, the outgoing mayor handed a ceremonial key-of-the-city emblem to the incumbent at the handover ceremony.
+
+- 传统 (chuán tǒng) — tradition (HSK 5)
+- 仪式 (yí shì) — ceremony (HSK 6)
 
 ---
 
@@ -574,6 +834,11 @@
 - 涉及 (shè jí) — касаться, затрагивать (HSK 6)
 - 跟踪 (gēn zōng) — отслеживать (HSK 6)
 
+Because substantial funds are involved, the department assigned a dedicated officer for approvals and follow-up tracking to leave nothing to chance.
+
+- 涉及 (shè jí) — to involve (HSK 6)
+- 跟踪 (gēn zōng) — to track, to follow up (HSK 6)
+
 ---
 
 实验室里的精密光学仪器价值连城，平时必须由专人妥善保管并定期校准维护。
@@ -582,6 +847,11 @@
 
 - 精密 (jīng mì) — точный, прецизионный (HSK 6)
 - 保管 (bǎo guǎn) — хранить, беречь (HSK 6)
+
+The lab's priceless precision optical instruments must be safely stored and periodically calibrated by designated staff.
+
+- 精密 (jīng mì) — precision (HSK 6)
+- 保管 (bǎo guǎn) — to keep safe (HSK 6)
 
 ---
 
@@ -594,6 +864,11 @@
 - 接待 (jiē dài) — принимать (гостей) (HSK 5)
 - 手续 (shǒu xù) — формальности, процедуры (HSK 5)
 
+The moment we stepped into the hotel lobby, the front-desk receptionist greeted us with a warm smile and checked us in within minutes.
+
+- 接待 (jiē dài) — to receive, to greet (HSK 5)
+- 手续 (shǒu xù) — formalities, procedures (HSK 5)
+
 ---
 
 麻烦您下楼时顺便把房间门卡交给前台，顺便确认一下明早送机班车的发车时间。
@@ -602,6 +877,11 @@
 
 - 麻烦 (má fan) — побеспокоить; хлопоты (HSK 4)
 - 顺便 (shùn biàn) — заодно, попутно (HSK 4)
+
+Could you please drop your room key at the front desk on your way down and double-check tomorrow morning's airport shuttle time?
+
+- 麻烦 (má fan) — to trouble; bother (HSK 4)
+- 顺便 (shùn biàn) — while you're at it (HSK 4)
 
 ---
 
@@ -614,6 +894,11 @@
 - 高峰 (gāo fēng) — пик (HSK 5)
 - 临时 (lín shí) — временный (HSK 5)
 
+With the year-end shipping peak closing in and the warehouse badly short-handed, the boss hurried to contact a temp agency.
+
+- 高峰 (gāo fēng) — peak (HSK 5)
+- 临时 (lín shí) — temporary (HSK 5)
+
 ---
 
 只要大家齐心协力、合理分工，哪怕眼下人手紧张，我们也一定能按期交付任务。
@@ -622,6 +907,11 @@
 
 - 齐心协力 (qí xīn xié lì) — действовать сплочённо (HSK 6)
 - 分工 (fēn gōng) — разделение труда (HSK 6)
+
+As long as we pull together and divide tasks smartly, we'll deliver on schedule even while short-handed.
+
+- 齐心协力 (qí xīn xié lì) — to pull together (HSK 6)
+- 分工 (fēn gōng) — division of labor (HSK 6)
 
 ---
 
@@ -634,6 +924,11 @@
 - 培训 (péi xùn) — обучение, тренинг (HSK 5)
 - 合格 (hé gé) — соответствующий стандарту (HSK 5)
 
+Every newly hired high-speed rail attendant must finish three months of strict etiquette and first-aid training and pass assessment before reporting for duty.
+
+- 培训 (péi xùn) — training (HSK 5)
+- 合格 (hé gé) — qualified (HSK 5)
+
 ---
 
 大年初一清晨，环卫工人依然像往常一样早早上岗，把放完烟花的街道清扫得一尘不染。
@@ -642,6 +937,11 @@
 
 - 往常 (wǎng cháng) — как обычно (HSK 5)
 - 清扫 (qīng sǎo) — подметать, убирать (HSK 6)
+
+At dawn on Lunar New Year's Day, sanitation workers still clocked in right on time as usual, sweeping firework-strewn streets spotless.
+
+- 往常 (wǎng cháng) — as usual (HSK 5)
+- 清扫 (qīng sǎo) — to sweep, to clean (HSK 6)
 
 ---
 
@@ -654,6 +954,11 @@
 - 挑战 (tiǎo zhàn) — вызов, испытание (HSK 5)
 - 独立 (dú lì) — самостоятельно (HSK 5)
 
+After six months of cross-departmental rotation, Xiao Yang is fully ready to handle the demanding overseas account manager role independently.
+
+- 挑战 (tiǎo zhàn) — challenge (HSK 5)
+- 独立 (dú lì) — independently (HSK 5)
+
 ---
 
 如果发现自己暂时无法胜任新岗位的专业要求，千万别灰心，虚心向老同事请教很快就能跟上。
@@ -662,6 +967,11 @@
 
 - 灰心 (huī xīn) — падать духом (HSK 5)
 - 虚心 (xū xīn) — скромно, без гордыни (HSK 5)
+
+If you feel temporarily underprepared for a new role, don't lose heart—humbly learning from veteran colleagues will catch you right up.
+
+- 灰心 (huī xīn) — to lose heart (HSK 5)
+- 虚心 (xū xīn) — modestly, humbly (HSK 5)
 
 ---
 
@@ -674,6 +984,11 @@
 - 果断 (guǒ duàn) — решительный (HSK 6)
 - 有限 (yǒu xiàn) — ограниченный (HSK 5)
 
+With promotion space capped at his old firm, once he nailed the core craft he decisively jumped ship to a major tech company this spring.
+
+- 果断 (guǒ duàn) — decisive (HSK 6)
+- 有限 (yǒu xiàn) — limited (HSK 5)
+
 ---
 
 求职专家建议职场新人不要因为一点小委屈就频繁跳槽，否则简历看起来会缺乏稳定性。
@@ -682,6 +997,11 @@
 
 - 频繁 (pín fán) — частый (HSK 6)
 - 委屈 (wěi qu) — обида (HSK 5)
+
+Career advisors warn newcomers not to job-hop over tiny slights, or their résumé starts looking unstable.
+
+- 频繁 (pín fán) — frequently (HSK 6)
+- 委屈 (wěi qu) — grievance, slight (HSK 5)
 
 ---
 
@@ -694,6 +1014,11 @@
 - 标志 (biāo zhì) — знак, эмблема (HSK 6)
 - 关照 (guān zhào) — проявлять заботу, внимание (HSK 6)
 
+Seeing a car with a "New Driver—Please Be Kind" sticker, veteran drivers usually leave a little extra following distance.
+
+- 标志 (biāo zhì) — sign, sticker (HSK 6)
+- 关照 (guān zhào) — consideration, care (HSK 6)
+
 ---
 
 虽然她是刚入行的烘焙新手，但特别肯琢磨配方，烤出的牛角面包已经很像专业水准了。
@@ -702,6 +1027,11 @@
 
 - 琢磨 (zuó mo) — обдумывать, доводить до ума (HSK 6)
 - 水准 (shuǐ zhǔn) — уровень, стандарт (HSK 6)
+
+Even though she's new to baking, tinkering relentlessly with recipes already has her croissants rivaling pro quality.
+
+- 琢磨 (zuó mo) — to refine, to ponder (HSK 6)
+- 水准 (shuǐ zhǔn) — standard, level (HSK 6)
 
 ---
 
@@ -714,6 +1044,11 @@
 - 发扬 (fā yáng) — развивать, преумножать (традицию) (HSK 6)
 - 荒漠 (huāng mò) — пустыня, пустошь (HSK 6)
 
+Channeling the spirit of the Foolish Old Man who moved mountains, generations of Saihanba foresters turned blowing sand dunes into vast green woods.
+
+- 发扬 (fā yáng) — to carry forward (HSK 6)
+- 荒漠 (huāng mò) — barren desert (HSK 6)
+
 ---
 
 攻克核心芯片技术不可能一蹴而就，需要科研团队抱着愚公移山的毅力持续深耕多年。
@@ -722,6 +1057,11 @@
 
 - 毅力 (yì lì) — сила воли, упорство (HSK 6)
 - 持续 (chí xù) — непрерывно, стойко (HSK 5)
+
+Core chip breakthroughs never happen overnight—research teams need mountain-moving persistence to dig deep for years.
+
+- 毅力 (yì lì) — perseverance (HSK 6)
+- 持续 (chí xù) — continuous (HSK 5)
 
 ---
 
@@ -734,6 +1074,11 @@
 - 配备 (pèi bèi) — оснащать, укомплектовывать (HSK 6)
 - 心理 (xīn lǐ) — психологический (HSK 5)
 
+To better safeguard student mental health, every primary and secondary school now appoints at least one full-time counselor.
+
+- 配备 (pèi bèi) — to equip, to staff (HSK 6)
+- 心理 (xīn lǐ) — psychological (HSK 5)
+
 ---
 
 她辞去了朝九晚五的办公室工作，专职在家创作儿童绘本，第一本书就卖成了畅销书。
@@ -742,6 +1087,11 @@
 
 - 创作 (chuàng zuò) — творить, создавать (HSK 5)
 - 畅销 (chàng xiāo) — хорошо продаваться, бестселлер (HSK 6)
+
+She left her nine-to-five office job to illustrate children's picture books full-time—her very first book became a bestseller.
+
+- 创作 (chuàng zuò) — to create (HSK 5)
+- 畅销 (chàng xiāo) — bestselling (HSK 6)
 
 ---
 
@@ -754,6 +1104,11 @@
 - 打破 (dǎ pò) — сломать, разрушить (HSK 5)
 - 激发 (jī fā) — пробуждать, стимулировать (HSK 6)
 
+This top university ended lifelong tenure in favor of flexible faculty appointments, energizing research among younger scholars.
+
+- 打破 (dǎ pò) — to break (HSK 5)
+- 激发 (jī fā) — to spark, to stimulate (HSK 6)
+
 ---
 
 公司在官网正式公布了新一届法律顾问聘任名单，所有获聘专家均为行业知名人士。
@@ -762,3 +1117,8 @@
 
 - 公布 (gōng bù) — обнародовать (HSK 5)
 - 名单 (míng dān) — список (HSK 6)
+
+On its website, the company formally posted its new legal-advisor appointment list—every selected expert is a recognized industry leader.
+
+- 公布 (gōng bù) — to announce, to publish (HSK 5)
+- 名单 (míng dān) — name list (HSK 6)

@@ -51,6 +51,11 @@
 - 逐渐 (zhú jiàn) — постепенно (HSK 4)
 - 揭开 (jiē kāi) — раскрыть, приоткрыть (HSK 6)
 
+It took scientists ten full years to gradually uncover the mysteries of this deep-sea creature.
+
+- 逐渐 (zhú jiàn) — gradually (HSK 4)
+- 揭开 (jiē kāi) — to uncover, to reveal (HSK 6)
+
 ---
 
 小时候他总喜欢抬头看星空，想弄明白宇宙到底藏着什么奥秘。
@@ -59,6 +64,11 @@
 
 - 宇宙 (yǔ zhòu) — вселенная, космос (HSK 5)
 - 弄明白 (nòng míng bai) — разобраться, понять (HSK 4)
+
+As a child, he loved gazing up at the starry sky, eager to understand what secrets the universe held.
+
+- 宇宙 (yǔ zhòu) — universe, cosmos (HSK 5)
+- 弄明白 (nòng míng bai) — to figure out (HSK 4)
 
 ---
 
@@ -71,6 +81,11 @@
 - 方案 (fāng àn) — план, проект (HSK 5)
 - 反对 (fǎn duì) — возражать, выступать против (HSK 4)
 
+On the surface he claims to back the new plan, yet behind the scenes he's been urging others to vote against it.
+
+- 方案 (fāng àn) — plan, proposal (HSK 5)
+- 反对 (fǎn duì) — to oppose (HSK 4)
+
 ---
 
 妈妈怕我考试太紧张，暗地里找老师问了我最近的复习情况。
@@ -79,6 +94,11 @@
 
 - 紧张 (jǐn zhāng) — нервничать, волноваться (HSK 4)
 - 复习 (fù xí) — повторять (учебный материал) (HSK 3)
+
+Afraid I'd get too anxious about exams, Mom quietly asked my teacher how my review was going.
+
+- 紧张 (jǐn zhāng) — nervous, anxious (HSK 4)
+- 复习 (fù xí) — to review (HSK 3)
 
 ---
 
@@ -91,6 +111,11 @@
 - 庆祝 (qìng zhù) — праздновать (HSK 5)
 - 医药费 (yī yào fèi) — расходы на лечение (HSK 5)
 
+While everyone was busy celebrating, that anonymous benefactor had already quietly settled their medical bills.
+
+- 庆祝 (qìng zhù) — to celebrate (HSK 5)
+- 医药费 (yī yào fèi) — medical expenses (HSK 5)
+
 ---
 
 为了不影响调查结果，警察决定暗中观察这个可疑的人几天。
@@ -99,6 +124,11 @@
 
 - 调查 (diào chá) — расследовать, выяснять (HSK 4)
 - 可疑 (kě yí) — подозрительный (HSK 6)
+
+So as not to disrupt the investigation, police decided to observe the suspicious man discreetly for a few days.
+
+- 调查 (diào chá) — to investigate (HSK 4)
+- 可疑 (kě yí) — suspicious (HSK 6)
 
 ---
 
@@ -111,6 +141,11 @@
 - 项链 (xiàng liàn) — ожерелье (HSK 5)
 - 鞋盒 (xié hé) — коробка из-под обуви (HSK 5)
 
+The thief hid the stolen necklace inside an old shoebox under the bed, yet police still found it.
+
+- 项链 (xiàng liàn) — necklace (HSK 5)
+- 鞋盒 (xié hé) — shoebox (HSK 5)
+
 ---
 
 无论他怎么藏匿证据，最终都逃不过法律的严格审查。
@@ -119,6 +154,11 @@
 
 - 证据 (zhèng jù) — улика, доказательство (HSK 5)
 - 审查 (shěn chá) — проверка, экспертиза (HSK 6)
+
+No matter how cleverly he conceals evidence, he still can't escape strict legal scrutiny.
+
+- 证据 (zhèng jù) — evidence (HSK 5)
+- 审查 (shěn chá) — review, inspection (HSK 6)
 
 ---
 
@@ -131,6 +171,11 @@
 - 流浪 (liú làng) — бродячий, скитаться (HSK 6)
 - 急忙 (jí máng) — поспешно (HSK 5)
 
+When the downpour started, several stray kittens hurried into the roadside bushes to take cover.
+
+- 流浪 (liú làng) — stray, wandering (HSK 6)
+- 急忙 (jí máng) — hurriedly (HSK 5)
+
 ---
 
 逃犯以为藏身在偏僻的小山村里，就不会被人轻易发现了。
@@ -139,6 +184,11 @@
 
 - 偏僻 (piān pì) — глухой, отдалённый (HSK 6)
 - 轻易 (qīng yì) — легко, запросто (HSK 5)
+
+The fugitive assumed hiding out in a remote mountain village meant nobody would easily track him down.
+
+- 偏僻 (piān pì) — remote, secluded (HSK 6)
+- 轻易 (qīng yì) — easily (HSK 5)
 
 ---
 
@@ -151,6 +201,11 @@
 - 怀疑 (huái yí) — подозревать (HSK 4)
 - 抬高 (tái gāo) — завышать, поднимать (HSK 6)
 
+Some suspect these two companies colluded to deliberately drive up raw material prices on the market.
+
+- 怀疑 (huái yí) — to suspect (HSK 4)
+- 抬高 (tái gāo) — to drive up, to inflate (HSK 6)
+
 ---
 
 正因为个别员工和外人勾结，公司的重要资料才会流失。
@@ -159,6 +214,11 @@
 
 - 个别 (gè bié) — отдельный, единичный (HSK 5)
 - 资料 (zī liào) — материалы, данные (HSK 4)
+
+It was precisely because a few employees colluded with outsiders that important company data leaked.
+
+- 个别 (gè bié) — individual, isolated (HSK 5)
+- 资料 (zī liào) — materials, data (HSK 4)
 
 ---
 
@@ -171,6 +231,11 @@
 - 属于 (shǔ yú) — принадлежать, относиться к (HSK 5)
 - 权限 (quán xiàn) — полномочия, права доступа (HSK 6)
 
+This document is classified as top company secret; only department heads have clearance to view it.
+
+- 属于 (shǔ yú) — to belong to (HSK 5)
+- 权限 (quán xiàn) — access permission, authority (HSK 6)
+
 ---
 
 他从不在公共场合谈论工作细节，生怕不小心说出机密。
@@ -179,6 +244,11 @@
 
 - 场合 (chǎng hé) — обстановка, случай (HSK 5)
 - 细节 (xì jié) — деталь, подробность (HSK 5)
+
+He never discusses work details in public for fear of accidentally letting slip confidential information.
+
+- 场合 (chǎng hé) — occasion, setting (HSK 5)
+- 细节 (xì jié) — detail (HSK 5)
 
 ---
 
@@ -191,6 +261,11 @@
 - 脸色 (liǎn sè) — выражение, цвет лица (HSK 5)
 - 烦心 (fán xīn) — тревожный, досадный (HSK 6)
 
+You look so pale—is something troubling you that you're still hiding from me?
+
+- 脸色 (liǎn sè) — complexion, expression (HSK 5)
+- 烦心 (fán xīn) — troubling, vexing (HSK 6)
+
 ---
 
 其实我早就知道你换工作了，只是怕你尴尬没说破，你瞒不过我。
@@ -199,6 +274,11 @@
 
 - 尴尬 (gān gà) — неловкий, смущённый (HSK 5)
 - 说破 (shuō pò) — прямо высказать, раскрыть (HSK 6)
+
+Honestly I knew long ago you'd switched jobs; I just stayed quiet to spare you embarrassment—you can't keep it from me.
+
+- 尴尬 (gān gà) — awkward, embarrassed (HSK 5)
+- 说破 (shuō pò) — to state openly (HSK 6)
 
 ---
 
@@ -211,6 +291,11 @@
 - 主持人 (zhǔ chí rén) — ведущий (HSK 5)
 - 公布 (gōng bù) — объявить, обнародовать (HSK 5)
 
+After everyone guessed for ages without getting it, the host smiled and revealed the final answer.
+
+- 主持人 (zhǔ chí rén) — host, emcee (HSK 5)
+- 公布 (gōng bù) — to announce (HSK 5)
+
 ---
 
 看到小说最后一页时，前面所有的线索一下子连起来，谜底终于揭开了。
@@ -219,6 +304,11 @@
 
 - 线索 (xiàn suǒ) — зацепка, нить (HSK 6)
 - 揭开 (jiē kāi) — раскрыть (HSK 6)
+
+Upon reaching the novel's last page, every earlier clue clicked into place and the mystery finally unraveled.
+
+- 线索 (xiàn suǒ) — clue (HSK 6)
+- 揭开 (jiē kāi) — to reveal, to uncover (HSK 6)
 
 ---
 
@@ -231,6 +321,11 @@
 - 倾斜 (qīng xié) — наклоняться (HSK 6)
 - 至今 (zhì jīn) — до сих пор (HSK 5)
 
+Why this ancient stone tower suddenly began to lean remains an unsolved mystery to this day.
+
+- 倾斜 (qīng xié) — to tilt, to lean (HSK 6)
+- 至今 (zhì jīn) — to this day (HSK 5)
+
 ---
 
 他的真实身份一直是个谜，连共事多年的老同事也说不清楚。
@@ -239,6 +334,11 @@
 
 - 身份 (shēn fèn) — личность, статус (HSK 5)
 - 共事 (gòng shì) — работать вместе (HSK 6)
+
+His true identity has always been a mystery—even coworkers of many years can't quite explain it.
+
+- 身份 (shēn fèn) — identity, status (HSK 5)
+- 共事 (gòng shì) — to work together (HSK 6)
 
 ---
 
@@ -251,6 +351,11 @@
 - 困扰 (kùn rǎo) — беспокоить, ставить в тупик (HSK 6)
 - 考古 (kǎo gǔ) — археология (HSK 6)
 
+With the discovery of new records, a puzzle that baffled archaeologists for decades was finally solved.
+
+- 困扰 (kùn rǎo) — to puzzle, to trouble (HSK 6)
+- 考古 (kǎo gǔ) — archaeology (HSK 6)
+
 ---
 
 这次离奇失踪案背后似乎还有不少谜团，需要警方继续追查。
@@ -259,6 +364,11 @@
 
 - 离奇 (lí qí) — странный, причудливый (HSK 6)
 - 追查 (zhuī chá) — выяснять, вести розыск (HSK 6)
+
+Plenty of unanswered questions still surround this bizarre disappearance, requiring police to keep investigating.
+
+- 离奇 (lí qí) — bizarre, strange (HSK 6)
+- 追查 (zhuī chá) — to investigate further (HSK 6)
 
 ---
 
@@ -271,6 +381,11 @@
 - 元宵节 (yuán xiāo jié) — Праздник фонарей (HSK 5)
 - 灯笼 (dēng long) — фонарь (HSK 5)
 
+On the evening of the Lantern Festival, the park glowed with red lanterns pasted with riddles of every kind.
+
+- 元宵节 (yuán xiāo jié) — Lantern Festival (HSK 5)
+- 灯笼 (dēng long) — lantern (HSK 5)
+
 ---
 
 爷爷特别爱给我出谜语，每次猜对了都会奖励我一颗水果糖。
@@ -279,6 +394,11 @@
 
 - 奖励 (jiǎng lì) — награждать, поощрять (HSK 5)
 - 颗 (kē) — счётное слово для мелких круглых предметов (HSK 4)
+
+Grandpa loves giving me riddles to solve, rewarding me with a piece of fruit candy every time I get one right.
+
+- 奖励 (jiǎng lì) — to reward (HSK 5)
+- 颗 (kē) — measure word for small round objects (HSK 4)
 
 ---
 
@@ -291,6 +411,11 @@
 - 格外 (gé wài) — особенно, исключительно (HSK 5)
 - 祖传 (zǔ chuán) — передаваемый от предков (HSK 6)
 
+The reason this century-old shop's beef soup tastes so rich and mellow lies entirely in its ancestral secret recipe.
+
+- 格外 (gé wài) — especially (HSK 5)
+- 祖传 (zǔ chuán) — ancestral, handed down (HSK 6)
+
 ---
 
 老中医开了一剂治咳嗽的秘方，没想到喝了三天就明显见效了。
@@ -299,6 +424,11 @@
 
 - 咳嗽 (ké sou) — кашель, кашлять (HSK 4)
 - 见效 (jiàn xiào) — дать эффект, подействовать (HSK 6)
+
+The old Chinese medicine doctor prescribed a secret cough remedy, and surprisingly it showed clear results in just three days.
+
+- 咳嗽 (ké sou) — cough, to cough (HSK 4)
+- 见效 (jiàn xiào) — to take effect (HSK 6)
 
 ---
 
@@ -311,6 +441,11 @@
 - 保持 (bǎo chí) — поддерживать, сохранять (HSK 4)
 - 健康 (jiàn kāng) — здоровье, здоровый (HSK 3)
 
+Asked his secret to staying healthy, he chuckled and said it's nothing more than early to bed, early to rise, and lots of walking.
+
+- 保持 (bǎo chí) — to maintain (HSK 4)
+- 健康 (jiàn kāng) — health, healthy (HSK 3)
+
 ---
 
 学外语其实没有什么神奇的秘诀，每天坚持开口练习最管用。
@@ -319,6 +454,11 @@
 
 - 神奇 (shén qí) — волшебный, чудесный (HSK 5)
 - 坚持 (jiān chí) — упорствовать, придерживаться (HSK 4)
+
+There's really no magic trick to learning a foreign language—practicing speaking every single day works best.
+
+- 神奇 (shén qí) — magical, miraculous (HSK 5)
+- 坚持 (jiān chí) — to persist (HSK 4)
 
 ---
 
@@ -331,6 +471,11 @@
 - 慈善 (cí shàn) — благотворительность (HSK 6)
 - 捐款 (juān kuǎn) — жертвовать деньги (HSK 5)
 
+This charity event received an anonymous donation from someone who preferred not to leave a name.
+
+- 慈善 (cí shàn) — charity (HSK 6)
+- 捐款 (juān kuǎn) — to donate money (HSK 5)
+
 ---
 
 为了保护员工说出真实想法，公司在年底设置了匿名意见箱。
@@ -339,6 +484,11 @@
 
 - 保护 (bǎo hù) — защищать (HSK 4)
 - 意见 (yì jiàn) — мнение, замечание (HSK 4)
+
+To help employees share honest thoughts safely, the company set up an anonymous suggestion box at year-end.
+
+- 保护 (bǎo hù) — to protect (HSK 4)
+- 意见 (yì jiàn) — opinion, suggestion (HSK 4)
 
 ---
 
@@ -351,6 +501,11 @@
 - 明明 (míng míng) — явно, ведь очевидно (HSK 5)
 - 肯定 (kěn dìng) — несомненно, точно (HSK 4)
 
+This machine was just repaired and broke down again—someone clearly tampered with it behind the scenes.
+
+- 明明 (míng míng) — clearly, obviously (HSK 5)
+- 肯定 (kěn dìng) — undoubtedly (HSK 4)
+
 ---
 
 检查财务账目时，会计敏锐地发现有人在数据上做了手脚。
@@ -359,6 +514,11 @@
 
 - 账目 (zhàng mù) — бухгалтерские счета (HSK 6)
 - 敏锐 (mǐn ruì) — чуткий, проницательный (HSK 6)
+
+While auditing the accounts, the accountant sharply spotted that someone had tampered with the figures.
+
+- 账目 (zhàng mù) — accounts, ledgers (HSK 6)
+- 敏锐 (mǐn ruì) — sharp, keen (HSK 6)
 
 ---
 
@@ -371,6 +531,11 @@
 - 解释 (jiě shì) — объяснять (HSK 4)
 - 自然 (zì rán) — естественно, само собой (HSK 4)
 
+Hold off on explaining for now; once police finish investigating, the truth will naturally come to light.
+
+- 解释 (jiě shì) — to explain (HSK 4)
+- 自然 (zì rán) — naturally (HSK 4)
+
 ---
 
 经过几个月的仔细取证，这起误会终于水落石出，还了他清白。
@@ -379,6 +544,11 @@
 
 - 误会 (wù huì) — недоразумение (HSK 4)
 - 清白 (qīng bái) — невиновность, чистота (HSK 6)
+
+After months of careful evidence-gathering, the misunderstanding was finally cleared up and his name restored.
+
+- 误会 (wù huì) — misunderstanding (HSK 4)
+- 清白 (qīng bái) — innocence, clean name (HSK 6)
 
 ---
 
@@ -391,6 +561,11 @@
 - 名誉 (míng yù) — репутация, доброе имя (HSK 6)
 - 商量 (shāng liang) — советоваться, обсуждать (HSK 4)
 
+This affects the team's reputation, so we'd better discuss it privately first before making it public.
+
+- 名誉 (míng yù) — reputation (HSK 6)
+- 商量 (shāng liang) — to discuss (HSK 4)
+
 ---
 
 他在会议上没多说什么，散会后才私下给我提了个很中肯的建议。
@@ -399,6 +574,11 @@
 
 - 中肯 (zhòng kěn) — меткий, дельный (HSK 6)
 - 建议 (jiàn yì) — совет, предложение (HSK 4)
+
+He said little during the meeting, only pulling me aside afterward to offer a very constructive suggestion.
+
+- 中肯 (zhòng kěn) — pertinent, on-point (HSK 6)
+- 建议 (jiàn yì) — suggestion (HSK 4)
 
 ---
 
@@ -411,6 +591,11 @@
 - 破坏 (pò huài) — разрушать, портить (HSK 5)
 - 信任 (xìn rèn) — доверие, доверять (HSK 5)
 
+Peeking at someone else's phone messages is very rude and easily destroys mutual trust.
+
+- 破坏 (pò huài) — to ruin, to damage (HSK 5)
+- 信任 (xìn rèn) — trust (HSK 5)
+
 ---
 
 小女孩躲在门缝后面偷偷偷窥客厅里的礼物盒，脸上满是期待。
@@ -419,6 +604,11 @@
 
 - 门缝 (mén fèng) — дверная щель (HSK 6)
 - 期待 (qī dài) — ждать с нетерпением (HSK 5)
+
+The little girl hid behind the cracked door, sneaking a peek at the gift boxes in the living room, eyes full of anticipation.
+
+- 门缝 (mén fèng) — crack in a door (HSK 6)
+- 期待 (qī dài) — anticipation (HSK 5)
 
 ---
 
@@ -431,6 +621,11 @@
 - 提前 (tí qián) — заранее, досрочно (HSK 4)
 - 内部 (nèi bù) — внутренний (HSK 5)
 
+The new product launch plan was leaked ahead of time, prompting the company to launch an immediate internal probe.
+
+- 提前 (tí qián) — in advance, prematurely (HSK 4)
+- 内部 (nèi bù) — internal (HSK 5)
+
 ---
 
 签了保密协议后，不管出于什么原因，都不能向外人泄密。
@@ -439,6 +634,11 @@
 
 - 协议 (xié yì) — соглашение (HSK 5)
 - 出于 (chū yú) — исходя из (HSK 6)
+
+Once you sign a non-disclosure agreement, you cannot leak secrets to outsiders for any reason.
+
+- 协议 (xié yì) — agreement (HSK 5)
+- 出于 (chū yú) — out of, due to (HSK 6)
 
 ---
 
@@ -451,6 +651,11 @@
 - 叮嘱 (dīng zhǔ) — наставлять, предупреждать (HSK 6)
 - 暗藏 (àn cáng) — таить, скрывать (HSK 6)
 
+He always speaks half-cryptically, making those few simple reminders feel like they hide a deeper meaning.
+
+- 叮嘱 (dīng zhǔ) — to warn, to advise (HSK 6)
+- 暗藏 (àn cáng) — to conceal secretly (HSK 6)
+
 ---
 
 这幅古画乍看普通，细看才发现角落的印章里另有玄机。
@@ -459,6 +664,11 @@
 
 - 乍看 (zhà kàn) — на первый взгляд (HSK 6)
 - 印章 (yìn zhāng) — печать, штамп (HSK 6)
+
+This ancient painting looks ordinary at first glance; only up close do you notice the seal in the corner hides a secret.
+
+- 乍看 (zhà kàn) — at first glance (HSK 6)
+- 印章 (yìn zhāng) — seal, stamp (HSK 6)
 
 ---
 
@@ -471,6 +681,11 @@
 - 悬疑 (xuán yí) — саспенс, детективный (HSK 6)
 - 剧情 (jù qíng) — сюжет (HSK 6)
 
+This suspense movie's plot gets so twisty that I almost didn't follow it by the end.
+
+- 悬疑 (xuán yí) — suspense (HSK 6)
+- 剧情 (jù qíng) — plot (HSK 6)
+
 ---
 
 你说的这个赚钱办法听起来有点玄，还是脚踏实地更让人放心。
@@ -479,6 +694,11 @@
 
 - 脚踏实地 (jiǎo tà shí dì) — крепко стоять на земле, быть практичным (HSK 6)
 - 放心 (fàng xīn) — быть спокойным (HSK 4)
+
+That moneymaking scheme you mentioned sounds a little far-fetched—staying grounded feels much safer.
+
+- 脚踏实地 (jiǎo tà shí dì) — down-to-earth, practical (HSK 6)
+- 放心 (fàng xīn) — at ease (HSK 4)
 
 ---
 
@@ -491,6 +711,11 @@
 - 文物 (wén wù) — культурные реликвии (HSK 6)
 - 措施 (cuò shī) — меры (HSK 5)
 
+During the exhibition of precious relics, ultra-tight security measures were put in place around the gallery.
+
+- 文物 (wén wù) — cultural relics (HSK 6)
+- 措施 (cuò shī) — measures (HSK 5)
+
 ---
 
 这篇文章的逻辑非常严密，每一个结论都有扎实的数据支持。
@@ -499,6 +724,11 @@
 
 - 逻辑 (luó ji) — логика (HSK 5)
 - 结论 (jié lùn) — вывод, заключение (HSK 5)
+
+The essay's logic is airtight, with every single conclusion backed by solid data.
+
+- 逻辑 (luó ji) — logic (HSK 5)
+- 结论 (jié lùn) — conclusion (HSK 5)
 
 ---
 
@@ -511,6 +741,11 @@
 - 弥漫 (mí màn) — стелиться, распространяться (HSK 6)
 - 轮廓 (lún kuò) — контур, очертания (HSK 6)
 
+Heavy fog blanketed the lake, leaving only the faint silhouette of a distant boat visible.
+
+- 弥漫 (mí màn) — to fill the air, to spread (HSK 6)
+- 轮廓 (lún kuò) — outline, silhouette (HSK 6)
+
 ---
 
 我隐约记得以前来过这条巷子，但周围的变化实在太大了。
@@ -519,6 +754,11 @@
 
 - 巷子 (xiàng zi) — переулок (HSK 5)
 - 变化 (biàn huà) — изменение (HSK 3)
+
+I vaguely remember visiting this lane before, though everything around it has changed beyond recognition.
+
+- 巷子 (xiàng zi) — lane, alley (HSK 5)
+- 变化 (biàn huà) — change (HSK 3)
 
 ---
 
@@ -531,6 +771,11 @@
 - 透明 (tòu míng) — прозрачный (HSK 5)
 - 特地 (tè dì) — специально (HSK 5)
 
+To look more natural in photos, my sister specifically put in clear contact lenses.
+
+- 透明 (tòu míng) — transparent (HSK 5)
+- 特地 (tè dì) — specifically (HSK 5)
+
 ---
 
 长期熬夜带来的疲劳往往是隐形的，等身体报警时就晚了。
@@ -539,6 +784,11 @@
 
 - 熬夜 (áo yè) — не спать по ночам (HSK 5)
 - 疲劳 (pí láo) — усталость, переутомление (HSK 5)
+
+Fatigue from chronic late nights is often hidden—by the time your body rings the alarm, it's already late.
+
+- 熬夜 (áo yè) — to stay up late (HSK 5)
+- 疲劳 (pí láo) — fatigue (HSK 5)
 
 ---
 
@@ -551,6 +801,11 @@
 - 山洞 (shān dòng) — пещера (HSK 5)
 - 熟悉 (shú xī) — знакомый, хорошо знать (HSK 4)
 
+This little mountain cave sits in a very tucked-away spot—anyone unfamiliar with the terrain would struggle to find the entrance.
+
+- 山洞 (shān dòng) — cave (HSK 5)
+- 熟悉 (shú xī) — familiar with (HSK 4)
+
 ---
 
 野生动物大多会把巢穴隐蔽在茂密的树丛中以防天敌。
@@ -559,6 +814,11 @@
 
 - 野生 (yě shēng) — дикий, дикорастущий (HSK 5)
 - 茂密 (mào mì) — густой (о растительности) (HSK 6)
+
+Most wild animals conceal their nests deep inside dense thickets to guard against predators.
+
+- 野生 (yě shēng) — wild (HSK 5)
+- 茂密 (mào mì) — dense, lush (HSK 6)
 
 ---
 
@@ -571,6 +831,11 @@
 - 失业 (shī yè) — потерять работу (HSK 5)
 - 照常 (zhào cháng) — как обычно (HSK 5)
 
+Afraid of worrying his parents, he kept quiet about losing his job and still headed out every morning as usual.
+
+- 失业 (shī yè) — to lose one's job (HSK 5)
+- 照常 (zhào cháng) — as usual (HSK 5)
+
 ---
 
 医患之间贵在坦诚，如果故意隐瞒病情反而会耽误治疗。
@@ -579,6 +844,11 @@
 
 - 坦诚 (tǎn chéng) — искренний, откровенный (HSK 6)
 - 耽误 (dān wu) — задерживать, упускать время (HSK 5)
+
+Candor between doctor and patient is essential—deliberately hiding symptoms only delays treatment.
+
+- 坦诚 (tǎn chéng) — candid, frank (HSK 6)
+- 耽误 (dān wu) — to delay (HSK 5)
 
 ---
 
@@ -591,6 +861,11 @@
 - 高薪 (gāo xīn) — высокая зарплата (HSK 6)
 - 猜测 (cāi cè) — предполагать, догадываться (HSK 5)
 
+She suddenly quit her high-paying job to return home and start a business—everyone guesses there's a hidden story behind it.
+
+- 高薪 (gāo xīn) — high salary (HSK 6)
+- 猜测 (cāi cè) — to speculate (HSK 5)
+
 ---
 
 看他支支吾吾不敢直视我的眼睛，我便明白这件事肯定有隐情。
@@ -599,6 +874,11 @@
 
 - 直视 (zhí shì) — смотреть прямо (HSK 6)
 - 肯定 (kěn dìng) — определённо (HSK 4)
+
+Seeing him hem and haw and avoid my eyes, I knew right away there was more to the story.
+
+- 直视 (zhí shì) — to look straight at (HSK 6)
+- 肯定 (kěn dìng) — certainly (HSK 4)
 
 ---
 
@@ -611,6 +891,11 @@
 - 录取 (lù qǔ) — зачислять, принимать (HSK 5)
 - 喜悦 (xǐ yuè) — радость, ликование (HSK 6)
 
+The moment he heard the admission news, he couldn't hide the joy inside any longer and burst out laughing.
+
+- 录取 (lù qǔ) — to admit, to enroll (HSK 5)
+- 喜悦 (xǐ yuè) — joy, delight (HSK 6)
+
 ---
 
 与其费力掩饰自己的错误，不如大方承认并想办法改正。
@@ -619,6 +904,11 @@
 
 - 与其 (yǔ qí) — чем... (HSK 5)
 - 承认 (chéng rèn) — признавать (HSK 4)
+
+Rather than straining to cover up your mistake, own up to it openly and find a way to fix it.
+
+- 与其 (yǔ qí) — rather than (HSK 5)
+- 承认 (chéng rèn) — to admit (HSK 4)
 
 ---
 
@@ -631,6 +921,11 @@
 - 刺鼻 (cì bí) — резкий, едкий (о запахе) (HSK 6)
 - 煤气 (méi qì) — бытовой газ (HSK 5)
 
+A sharp, pungent smell drifted through the kitchen, so my parents immediately checked for a gas leak.
+
+- 刺鼻 (cì bí) — pungent, acrid (HSK 6)
+- 煤气 (méi qì) — household gas (HSK 5)
+
 ---
 
 由于水管老化破裂，地下室昨晚发生了严重的漏水泄漏。
@@ -639,6 +934,11 @@
 
 - 老化 (lǎo huà) — изнашиваться, стареть (HSK 6)
 - 破裂 (pò liè) — лопнуть, растрескаться (HSK 6)
+
+Because an aging water pipe burst, the basement suffered a severe water leak last night.
+
+- 老化 (lǎo huà) — to age, to deteriorate (HSK 6)
+- 破裂 (pò liè) — to burst, to crack (HSK 6)
 
 ---
 
@@ -651,6 +951,11 @@
 - 链接 (liàn jiē) — ссылка (HSK 5)
 - 隐私 (yǐn sī) — конфиденциальность, личная тайна (HSK 6)
 
+Don't tap unfamiliar links casually online, lest your personal private information be leaked.
+
+- 链接 (liàn jiē) — link (HSK 5)
+- 隐私 (yǐn sī) — privacy (HSK 6)
+
 ---
 
 惊喜派对的安排差点被弟弟说漏嘴泄露给了寿星。
@@ -659,6 +964,11 @@
 
 - 安排 (ān pái) — организация, план (HSK 4)
 - 寿星 (shòu xīng) — именинник (HSK 6)
+
+Plans for the surprise party were almost blurted out and spoiled to the birthday star by my little brother.
+
+- 安排 (ān pái) — arrangement, plan (HSK 4)
+- 寿星 (shòu xīng) — birthday person (HSK 6)
 
 ---
 
@@ -671,6 +981,11 @@
 - 暂时 (zàn shí) — временно, пока (HSK 4)
 - 聚餐 (jù cān) — совместный обед/ужин (HSK 5)
 
+Let's keep this good news under wraps for now and tell everyone in person at Friday's dinner.
+
+- 暂时 (zàn shí) — temporarily, for now (HSK 4)
+- 聚餐 (jù cān) — group dinner (HSK 5)
+
 ---
 
 医生必须严格为患者保密，不得随意向他人透露病历内容。
@@ -679,6 +994,11 @@
 
 - 患者 (huàn zhě) — пациент (HSK 6)
 - 透露 (tòu lù) — выдать, сообщить (HSK 5)
+
+Doctors must strictly safeguard patient confidentiality and never casually disclose medical records.
+
+- 患者 (huàn zhě) — patient (HSK 6)
+- 透露 (tòu lù) — to disclose (HSK 5)
 
 ---
 
@@ -691,6 +1011,11 @@
 - 风声 (fēng shēng) — слух, вести (HSK 6)
 - 议论 (yì lùn) — обсуждать, судачить (HSK 5)
 
+Nobody expected word to leak out this fast—the entire office is buzzing about it.
+
+- 风声 (fēng shēng) — rumor, word (HSK 6)
+- 议论 (yì lùn) — to gossip, to discuss (HSK 5)
+
 ---
 
 他平时嘴巴挺严实的，这次不知道怎么就把秘密给走漏了。
@@ -699,3 +1024,8 @@
 
 - 严实 (yán shi) — надёжный, плотный (HSK 6)
 - 秘密 (mì mì) — секрет, тайна (HSK 4)
+
+He's usually pretty tight-lipped; no idea how the secret slipped out this time.
+
+- 严实 (yán shi) — tight, reliable (HSK 6)
+- 秘密 (mì mì) — secret (HSK 4)

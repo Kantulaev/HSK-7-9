@@ -52,6 +52,11 @@
 - 酷热 (kù rè) — сильный зной (HSK 6)
 - 租房 (zū fáng) — снимать жильё (HSK 5)
 
+When southern cities bake in July and August, retirees often rent summer escapes for two months in cool Guizhou or northeastern mountain towns.
+
+- 酷热 (kù rè) — sweltering heat (HSK 6)
+- 租房 (zū fáng) — to rent a place (HSK 5)
+
 ---
 
 河北承德的避暑山庄依山傍水、林木葱郁，曾是清代皇帝夏季处理政务和纳凉休闲的皇家园林。
@@ -60,6 +65,11 @@
 
 - 葱郁 (cōng yù) — пышно-зелёный (HSK 6)
 - 皇家 (huáng jiā) — императорский (HSK 6)
+
+Surrounded by green hills and lush woods, Chengde's Mountain Resort served Qing emperors as a cool summer palace.
+
+- 葱郁 (cōng yù) — lush green (HSK 6)
+- 皇家 (huáng jiā) — imperial (HSK 6)
 
 ---
 
@@ -72,6 +82,11 @@
 - 冷空气 (lěng kōng qì) — холодный воздушный фронт (HSK 5)
 - 围巾 (wéi jīn) — шарф (HSK 4)
 
+A strong cold front swept south overnight—opening the stairwell door brought biting northwest wind and sleet, making me tighten my scarf fast.
+
+- 冷空气 (lěng kōng qì) — cold front (HSK 5)
+- 围巾 (wéi jīn) — scarf (HSK 4)
+
 ---
 
 那位冬泳爱好者毫无惧色地跃入冰冷刺骨的湖水中畅游了十分钟，上岸后却显得格外精神抖擞。
@@ -80,6 +95,11 @@
 
 - 毫无 (háo wú) — совершенно не (HSK 6)
 - 跃入 (yuè rù) — прыгнуть в (HSK 6)
+
+Fearless, the winter swimmer plunged into bone-chilling lake water for ten minutes and climbed back out beaming with vigor.
+
+- 毫无 (háo wú) — without any (HSK 6)
+- 跃入 (yuè rù) — to leap into (HSK 6)
 
 ---
 
@@ -92,6 +112,11 @@
 - 启动 (qǐ dòng) — запускать (HSK 6)
 - 暖和 (nuǎn huo) — тёплый (HSK 4)
 
+Northern cities fire up central heating right on schedule mid-November—minus twenty outside, short sleeves inside.
+
+- 启动 (qǐ dòng) — to start up (HSK 6)
+- 暖和 (nuǎn huo) — warm (HSK 4)
+
 ---
 
 为了防止老旧管网在极寒天气爆裂影响居民供暖，热力公司提前一个月就完成了全城检修试压。
@@ -100,6 +125,11 @@
 
 - 检修 (jiǎn xiū) — осматривать и ремонтировать (HSK 6)
 - 提前 (tí qián) — заранее (HSK 4)
+
+To prevent burst pipes during deep freezes, heating utilities pressure-test city networks a full month early.
+
+- 检修 (jiǎn xiū) — to inspect and repair (HSK 6)
+- 提前 (tí qián) — in advance (HSK 4)
 
 ---
 
@@ -112,6 +142,11 @@
 - 增强 (zēng qiáng) — усиливаться (HSK 5)
 - 拍打 (pāi dǎ) — бить, ударяться о (HSK 6)
 
+As outer typhoon winds ramped up, the calm East China Sea erupted into towering waves slamming the breakwater.
+
+- 增强 (zēng qiáng) — to intensify (HSK 5)
+- 拍打 (pāi dǎ) — to slap, to beat (HSK 6)
+
 ---
 
 站在钱塘江大堤上观看八月十八大潮，滚滚波涛如万马奔腾般呼啸而来，气势蔚为壮观。
@@ -120,6 +155,11 @@
 
 - 呼啸 (hū xiào) — свистеть, реветь (о ветре/воде) (HSK 6)
 - 壮观 (zhuàng guān) — величественный, грандиозный (HSK 6)
+
+Watching the Qiantang River tidal bore from the seawall, rolling waves thundered in like ten thousand charging horses.
+
+- 呼啸 (hū xiào) — to roar, to howl (HSK 6)
+- 壮观 (zhuàng guān) — spectacular (HSK 6)
 
 ---
 
@@ -132,6 +172,11 @@
 - 包裹 (bāo guǒ) — окутывать, обволакивать (HSK 5)
 - 必需 (bì xū) — необходимый (HSK 5)
 
+A thick blanket of atmosphere wraps Earth—supplying oxygen while shielding us from most cosmic rays.
+
+- 包裹 (bāo guǒ) — to wrap (HSK 5)
+- 必需 (bì xū) — essential (HSK 5)
+
 ---
 
 这栋新落成的音乐厅外观设计简洁大气，流畅的白色屋顶曲线与周围湖景完美融为一体。
@@ -140,6 +185,11 @@
 
 - 简洁 (jiǎn jié) — лаконичный (HSK 6)
 - 流畅 (liú chàng) — плавный (HSK 6)
+
+Sleek and understated, the new concert hall's flowing white roofline blends seamlessly with the lake.
+
+- 简洁 (jiǎn jié) — minimalist, clean (HSK 6)
+- 流畅 (liú chàng) — flowing, smooth (HSK 6)
 
 ---
 
@@ -152,6 +202,11 @@
 - 难得 (nán dé) — редкий (HSK 5)
 - 明媚 (míng mèi) — светлый, радостный (HSK 6)
 
+On a rare mild, sunny day without harsh wind, the whole class packed sketchbooks for the botanical garden in high spirits.
+
+- 难得 (nán dé) — rare (HSK 5)
+- 明媚 (míng mèi) — bright, sunny (HSK 6)
+
 ---
 
 原本预报周末有小雨，没想到一觉醒来窗外风和日丽，我们临时决定开车去郊区水库野餐。
@@ -160,6 +215,11 @@
 
 - 临时 (lín shí) — экспромтом, временно (HSK 5)
 - 预报 (yù bào) — прогноз (HSK 5)
+
+Forecasts warned of weekend showers, yet waking up to clear, gentle skies sparked a spontaneous picnic by the reservoir.
+
+- 临时 (lín shí) — spontaneous, temporary (HSK 5)
+- 预报 (yù bào) — forecast (HSK 5)
 
 ---
 
@@ -172,6 +232,11 @@
 - 见识 (jiàn shi) — повидать, кругозор (HSK 5)
 - 驾驶 (jià shǐ) — управлять (судном/машиной) (HSK 5)
 
+Thirty years steering ocean freighters let the old captain weather every storm calmly—steady as a mountain.
+
+- 见识 (jiàn shi) — experience, to see (HSK 5)
+- 驾驶 (jià shǐ) — to drive/pilot (HSK 5)
+
 ---
 
 一家百年老店之所以能历经市场风浪依然屹立不倒，靠的就是始终如一的产品品质和客户信任。
@@ -180,6 +245,11 @@
 
 - 屹立 (yì lì) — непоколебимо стоять (HSK 6)
 - 信任 (xìn rèn) — доверие (HSK 5)
+
+Consistent quality and customer trust are what keep a century-old shop standing through rough market storms.
+
+- 屹立 (yì lì) — to stand tall (HSK 6)
+- 信任 (xìn rèn) — trust (HSK 5)
 
 ---
 
@@ -192,6 +262,11 @@
 - 耀眼 (yào yǎn) — ослепительный (HSK 6)
 - 防护 (fáng hù) — защита, защитный (HSK 6)
 
+Behind his protective mask, the welder's torch hit steel plate and sent dazzling golden sparks showering.
+
+- 耀眼 (yào yǎn) — dazzling (HSK 6)
+- 防护 (fáng hù) — protective (HSK 6)
+
 ---
 
 不同专业背景的年轻人聚在一起头脑风暴，观点的碰撞常常能激发出意想不到的创意火花。
@@ -200,6 +275,11 @@
 
 - 碰撞 (pèng zhuàng) — столкновение (HSK 6)
 - 创意 (chuàng yì) — креатив, творческая идея (HSK 6)
+
+When young minds from different fields brainstorm together, colliding views often strike unexpected creative sparks.
+
+- 碰撞 (pèng zhuàng) — collision (HSK 6)
+- 创意 (chuàng yì) — creative idea (HSK 6)
 
 ---
 
@@ -212,6 +292,11 @@
 - 跳跃 (tiào yuè) — прыгать, плясать (HSK 6)
 - 篝火 (gōu huǒ) — костёр (HSK 6)
 
+As night fell over the grassland, orange bonfire flames danced wildly as everyone linked hands singing and dancing.
+
+- 跳跃 (tiào yuè) — to leap, to dance (HSK 6)
+- 篝火 (gōu huǒ) — bonfire (HSK 6)
+
 ---
 
 实验课上老师提醒大家点燃酒精灯后务必远离书本和衣物，千万不要用手直接靠近蓝色火焰。
@@ -220,6 +305,11 @@
 
 - 点燃 (diǎn rán) — зажигать (HSK 6)
 - 靠近 (kào jìn) — приближаться (HSK 5)
+
+In lab class, keep books and sleeves clear once the alcohol burner lights—never reach near the blue flame.
+
+- 点燃 (diǎn rán) — to ignite (HSK 6)
+- 靠近 (kào jìn) — to approach (HSK 5)
 
 ---
 
@@ -232,6 +322,11 @@
 - 激情 (jī qíng) — страсть, азарт (HSK 6)
 - 拼搏 (pīn bó) — упорно бороться (HSK 6)
 
+Blazing midsummer sun couldn't cool the teams' fiery drive as the two campus squads battled dead even.
+
+- 激情 (jī qíng) — passion (HSK 6)
+- 拼搏 (pīn bó) — to fight hard (HSK 6)
+
 ---
 
 刚认识不到半小时，这两个同样热爱古典音乐的年轻人就聊得打得火热，仿佛相识多年的老友。
@@ -240,6 +335,11 @@
 
 - 相识 (xiāng shí) — знакомиться (HSK 6)
 - 仿佛 (fǎng fú) — словно, будто (HSK 5)
+
+Barely half an hour after meeting, both classical-music lovers clicked like old friends.
+
+- 相识 (xiāng shí) — to get to know (HSK 6)
+- 仿佛 (fǎng fú) — as if (HSK 5)
 
 ---
 
@@ -252,6 +352,11 @@
 - 清澈 (qīng chè) — прозрачный (HSK 6)
 - 滋润 (zī rùn) — питать влагой (HSK 6)
 
+Snowmelt gathers into clear brooks winding cheerfully through green meadows, watering valley villages.
+
+- 清澈 (qīng chè) — clear (HSK 6)
+- 滋润 (zī rùn) — to nourish (HSK 6)
+
 ---
 
 大提琴低沉温柔的乐声在安静的音乐厅里缓缓流淌，让每一位听众都深深沉醉其中。
@@ -260,6 +365,11 @@
 
 - 沉醉 (chén zuì) — упиваться, погружаться (HSK 6)
 - 听众 (tīng zhòng) — слушатели (HSK 5)
+
+Warm, deep cello notes flowed gently across the silent concert hall, spellbinding every listener.
+
+- 沉醉 (chén zuì) — to be absorbed in (HSK 6)
+- 听众 (tīng zhòng) — listener (HSK 5)
 
 ---
 
@@ -272,6 +382,11 @@
 - 清醒 (qīng xǐng) — ясный, бодрый (HSK 6)
 - 深吸 (shēn xī) — глубоко вдохнуть (HSK 5)
 
+Opening the window after rain for a deep breath of pine-scented fresh air clears your head instantaneously.
+
+- 清醒 (qīng xǐng) — clear-headed (HSK 6)
+- 深吸 (shēn xī) — to inhale deeply (HSK 5)
+
 ---
 
 这部校园青春电影画面干净、配乐舒缓，整体风格非常清新自然，像夏日里的一阵凉风。
@@ -280,6 +395,11 @@
 
 - 舒缓 (shū huǎn) — мягкий, плавный (HSK 6)
 - 风格 (fēng gé) — стиль (HSK 5)
+
+Clean framing and mellow music give this coming-of-age film a crisp, natural feel like a summer breeze.
+
+- 舒缓 (shū huǎn) — soothing (HSK 6)
+- 风格 (fēng gé) — style (HSK 5)
 
 ---
 
@@ -292,6 +412,11 @@
 - 冰凉 (bīng liáng) — ледяной (HSK 6)
 - 围坐 (wéi zuò) — сидеть вокруг (HSK 6)
 
+Hands and feet frozen from the winter night outside, gathering around Grandma's charcoal brazier roasting sweet potatoes warmed everyone up.
+
+- 冰凉 (bīng liáng) — ice-cold (HSK 6)
+- 围坐 (wéi zuò) — to sit around (HSK 6)
+
 ---
 
 消防部门提醒居民，冬季在室内使用电暖器或炭火取暖时一定要注意通风，远离窗帘等易燃物品。
@@ -300,6 +425,11 @@
 
 - 易燃 (yì rán) — легковоспламеняющийся (HSK 6)
 - 通风 (tōng fēng) — проветривать (HSK 5)
+
+Fire officials remind households using space heaters or charcoal to keep rooms ventilated and curtains well clear.
+
+- 易燃 (yì rán) — flammable (HSK 6)
+- 通风 (tōng fēng) — to ventilate (HSK 5)
 
 ---
 
@@ -312,6 +442,11 @@
 - 潮湿 (cháo shī) — влажный, сырой (HSK 5)
 - 栖息 (qī xī) — обитать (HSK 6)
 
+Lush and humid year-round, Xishuangbanna's rainforest shelters rare peacocks and Asian elephants under towering canopies.
+
+- 潮湿 (cháo shī) — humid, damp (HSK 5)
+- 栖息 (qī xī) — to inhabit (HSK 6)
+
 ---
 
 芒果、榴莲、山竹和椰子都是深受大家喜爱的热带水果，如今靠冷链物流几天就能送到北方超市。
@@ -320,6 +455,11 @@
 
 - 物流 (wù liú) — логистика (HSK 6)
 - 喜爱 (xǐ ài) — любить (HSK 5)
+
+Tropical favorites like mango, durian, mangosteen, and coconut now reach northern supermarkets in days via cold-chain logistics.
+
+- 物流 (wù liú) — logistics (HSK 6)
+- 喜爱 (xǐ ài) — to love (HSK 5)
 
 ---
 
@@ -332,6 +472,11 @@
 - 丰收 (fēng shōu) — богатый урожай (HSK 6)
 - 厚实 (hòu shi) — плотный, толстый (HSK 6)
 
+Timely snow foretells a bumper year—heavy snowfall right after winter begins promises thriving winter wheat next spring.
+
+- 丰收 (fēng shōu) — bumper harvest (HSK 6)
+- 厚实 (hòu shi) — thick, solid (HSK 6)
+
 ---
 
 除夕夜空中飘起纷纷扬扬的瑞雪，整座古城银装素裹，红灯笼映衬着白雪美得宛如童话世界。
@@ -340,6 +485,11 @@
 
 - 映衬 (yìng chèn) — оттенять, контрастировать (HSK 6)
 - 童话 (tóng huà) — сказка (HSK 5)
+
+Auspicious snow drifted down on New Year's Eve, dusting old roofs white against glowing red lanterns like a fairy tale.
+
+- 映衬 (yìng chèn) — to set off (HSK 6)
+- 童话 (tóng huà) — fairy tale (HSK 5)
 
 ---
 
@@ -352,6 +502,11 @@
 - 坚固 (jiān gù) — прочный, крепкий (HSK 6)
 - 洪水 (hóng shuǐ) — наводнение, паводок (HSK 5)
 
+Facing surging floods, rescue crews shouldered sandbags to raise sturdy levees guarding tens of thousands of mu of fields and homes.
+
+- 坚固 (jiān gù) — sturdy (HSK 6)
+- 洪水 (hóng shuǐ) — flood (HSK 5)
+
 ---
 
 面对全球新一轮人工智能浪潮汹涌而来，传统行业唯有主动拥抱变革才能赢得未来。
@@ -360,6 +515,11 @@
 
 - 浪潮 (làng cháo) — волна (перемен) (HSK 6)
 - 变革 (biàn gé) — перемены, реформа (HSK 6)
+
+With the global AI wave surging in, traditional industries win the future only by embracing change proactively.
+
+- 浪潮 (làng cháo) — wave (HSK 6)
+- 变革 (biàn gé) — transformation (HSK 6)
 
 ---
 
@@ -372,6 +532,11 @@
 - 见证 (jiàn zhèng) — стать свидетелем (HSK 6)
 - 羽绒服 (yǔ róng fú) — пуховик (HSK 4)
 
+Bundled in down jackets at 4 AM atop Mount Tai, we finally saw the golden morning sun leap above the sea of clouds.
+
+- 见证 (jiàn zhèng) — to witness (HSK 6)
+- 羽绒服 (yǔ róng fú) — down jacket (HSK 4)
+
 ---
 
 这座充满创新活力的新兴园区正如旭日东升，短短五年就孵化出了三十多家行业领军科技企业。
@@ -380,6 +545,11 @@
 
 - 新兴 (xīn xīng) — новый, развивающийся (HSK 6)
 - 活力 (huó lì) — жизненная сила (HSK 6)
+
+Vibrant with fresh energy, this rising tech park incubated over thirty leading startups in just five short years.
+
+- 新兴 (xīn xīng) — emerging (HSK 6)
+- 活力 (huó lì) — vitality (HSK 6)
 
 ---
 
@@ -392,6 +562,11 @@
 - 决定 (jué dìng) — определять, решать (HSK 3)
 - 职场 (zhí chǎng) — профессиональная среда, работа (HSK 6)
 
+A prestigious diploma only gets your foot in the door—once its halo fades, real skill decides how far you climb.
+
+- 决定 (jué dìng) — to determine (HSK 3)
+- 职场 (zhí chǎng) — workplace (HSK 6)
+
 ---
 
 天文学家通过太空望远镜拍到了土星周围由无数冰晶和岩石微粒组成的壮丽彩色光环。
@@ -400,6 +575,11 @@
 
 - 望远镜 (wàng yuǎn jìng) — телескоп (HSK 6)
 - 微粒 (wēi lì) — мельчайшая частица (HSK 6)
+
+Space telescopes photographed Saturn's breathtaking rings built from countless ice crystals and dust specks.
+
+- 望远镜 (wàng yuǎn jìng) — telescope (HSK 6)
+- 微粒 (wēi lì) — tiny particle (HSK 6)
 
 ---
 
@@ -412,6 +592,11 @@
 - 穿透 (chuān tòu) — пронзать, проникать сквозь (HSK 6)
 - 苏醒 (sū xǐng) — пробуждаться (HSK 6)
 
+At daybreak, golden sunbeams pierced heavy clouds to spill over sleeping earth as the city slowly stirred awake.
+
+- 穿透 (chuān tòu) — to pierce through (HSK 6)
+- 苏醒 (sū xǐng) — to awaken (HSK 6)
+
 ---
 
 真正热爱一件事的时候，一个人眼里会自然散发出耀眼的光芒，那种专注神态最能打动人心。
@@ -420,6 +605,11 @@
 
 - 散发 (sàn fā) — излучать, источать (HSK 6)
 - 专注 (zhuān zhù) — сосредоточенный (HSK 6)
+
+When someone truly loves their craft, bright light shines straight from their eyes—that focus moves everyone watching.
+
+- 散发 (sàn fā) — to radiate (HSK 6)
+- 专注 (zhuān zhù) — focused (HSK 6)
 
 ---
 
@@ -432,6 +622,11 @@
 - 坠落 (zhuì luò) — падать вниз, обрушиваться (HSK 6)
 - 碎片 (suì piàn) — осколок, фрагмент (HSK 6)
 
+After a rare fireball streaked across the night sky, stargazers scoured the Gobi along its path hunting fallen meteorite shards.
+
+- 坠落 (zhuì luò) — to plunge, to fall (HSK 6)
+- 碎片 (suì piàn) — fragment (HSK 6)
+
 ---
 
 自然博物馆珍藏着一块重达数吨的铁陨石，表面布满高温烧蚀后留下的奇特气印，十分珍贵。
@@ -440,6 +635,11 @@
 
 - 珍藏 (zhēn cáng) — бережно хранить (HSK 6)
 - 奇特 (qí tè) — причудливый, необычный (HSK 6)
+
+The natural history museum houses a multi-ton iron meteorite marked with eerie pits carved by searing atmospheric entry.
+
+- 珍藏 (zhēn cáng) — to treasure (HSK 6)
+- 奇特 (qí tè) — unusual (HSK 6)
 
 ---
 
@@ -452,6 +652,11 @@
 - 璀璨 (cuǐ càn) — сияющий, сверкающий (HSK 6)
 - 辨认 (biàn rèn) — различать, узнавать (HSK 6)
 
+Lying outside our grassland tent beneath the sparkling Milky Way, a friend pointed out Cygnus and the Big Dipper.
+
+- 璀璨 (cuǐ càn) — dazzling (HSK 6)
+- 辨认 (biàn rèn) — to identify (HSK 6)
+
 ---
 
 年轻人聚会时常常拿星座性格开玩笑破冰，不过大家都明白了解一个人最终还得看日常相处。
@@ -460,6 +665,11 @@
 
 - 相处 (xiāng chǔ) — общаться, ладить (HSK 5)
 - 性格 (xìng gé) — характер (HSK 4)
+
+People often joke about zodiac signs to break the ice at parties, though everyone knows true character shows over time.
+
+- 相处 (xiāng chǔ) — to get along (HSK 5)
+- 性格 (xìng gé) — personality (HSK 4)
 
 ---
 
@@ -472,6 +682,11 @@
 - 浩瀚 (hào hàn) — необъятный, безбрежный (HSK 6)
 - 释怀 (shì huái) — отпустить тревогу, успокоиться (HSK 6)
 
+Staring into the vast deep night sky reminds you humanity is a speck in the cosmos, letting petty daily worries dissolve.
+
+- 浩瀚 (hào hàn) — vast, boundless (HSK 6)
+- 释怀 (shì huái) — to let go (HSK 6)
+
 ---
 
 随着新一代深空探测器的成功发射，人类探索遥远宇宙起源与星系演化的视野正不断拓展。
@@ -480,6 +695,11 @@
 
 - 发射 (fā shè) — запускать (ракету/спутник) (HSK 5)
 - 视野 (shì yě) — кругозор, поле зрения (HSK 6)
+
+Next-generation deep-space probes keep pushing back our view of cosmic origins and evolving galaxies.
+
+- 发射 (fā shè) — to launch (HSK 5)
+- 视野 (shì yě) — horizon, field of view (HSK 6)
 
 ---
 
@@ -492,6 +712,11 @@
 - 席卷 (xí juǎn) — накрыть, пронестись (HSK 6)
 - 尽量 (jǐn liàng) — постараться, по возможности (HSK 5)
 
+Meteorologists flashed a blue alert as a fierce dust storm swept across the northwest, urging citizens to stay indoors.
+
+- 席卷 (xí juǎn) — to sweep across (HSK 6)
+- 尽量 (jǐn liàng) — as much as possible (HSK 5)
+
 ---
 
 这场突如其来的全球金融风暴让不少高杠杆企业一夜破产，但也促使幸存者更加注重风控体系。
@@ -500,6 +725,11 @@
 
 - 破产 (pò chǎn) — обанкротиться (HSK 6)
 - 促使 (cù shǐ) — побуждать, подталкивать (HSK 6)
+
+The sudden global financial storm toppled leveraged firms overnight yet pushed survivors to build stronger risk controls.
+
+- 破产 (pò chǎn) — to go bankrupt (HSK 6)
+- 促使 (cù shǐ) — to prompt (HSK 6)
 
 ---
 
@@ -512,6 +742,11 @@
 - 路径 (lù jìng) — траектория, маршрут (HSK 6)
 - 锁定 (suǒ dìng) — вычислить, зафиксировать (HSK 6)
 
+Backed by weather satellites and supercomputers, forecasts now pinpoint rain by the hour and track typhoon paths days out.
+
+- 路径 (lù jìng) — path, trajectory (HSK 6)
+- 锁定 (suǒ dìng) — to lock on (HSK 6)
+
 ---
 
 走进刚刚完成改造的百年历史街区，古色古香的老建筑与现代创意书店相得益彰，呈现出勃勃新气象。
@@ -520,6 +755,11 @@
 
 - 呈现 (chéng xiàn) — представать, проявляться (HSK 6)
 - 改造 (gǎi zào) — реконструировать (HSK 5)
+
+Freshly renovated, this century-old quarter pairs quaint heritage facades with sleek indie bookshops, brimming with fresh vitality.
+
+- 呈现 (chéng xiàn) — to display, to take on (HSK 6)
+- 改造 (gǎi zào) — to renovate (HSK 5)
 
 ---
 
@@ -532,6 +772,11 @@
 - 彻底 (chè dǐ) — полностью, до конца (HSK 5)
 - 启程 (qǐ chéng) — отправляться в путь (HSK 6)
 
+Before breaking camp outdoors, douse campfire embers thoroughly and confirm they are dead out before heading off.
+
+- 彻底 (chè dǐ) — thoroughly (HSK 5)
+- 启程 (qǐ chéng) — to set out (HSK 6)
+
 ---
 
 尽管经历过数次比赛失利和伤病打击，但他心中那团热爱短跑的梦想火焰从未真正熄灭过。
@@ -540,6 +785,11 @@
 
 - 失利 (shī lì) — потерпеть неудачу (HSK 6)
 - 打击 (dǎ jī) — удар (HSK 6)
+
+Despite repeated losses and injuries, the flame of passion for sprinting never once went out inside him.
+
+- 失利 (shī lì) — setback, loss (HSK 6)
+- 打击 (dǎ jī) — blow, hit (HSK 6)
 
 ---
 
@@ -552,6 +802,11 @@
 - 落叶 (luò yè) — опавшие листья (HSK 5)
 - 平静 (píng jìng) — спокойный (HSK 5)
 
+On a late-autumn morning, golden plane-tree leaves floated softly across the still lake, drifting slowly toward shore.
+
+- 落叶 (luò yè) — fallen leaves (HSK 5)
+- 平静 (píng jìng) — calm (HSK 5)
+
 ---
 
 做学术研究必须脚踏实地沉下心来，作风漂浮、只追求表面热闹的人很难拿出经得起推敲的成果。
@@ -560,6 +815,11 @@
 
 - 成果 (chéng guǒ) — результат, достижение (HSK 6)
 - 表面 (biǎo miàn) — поверхность, внешний (HSK 5)
+
+Research demands grounded focus—superficial flashy habits rarely yield results that hold up to scrutiny.
+
+- 成果 (chéng guǒ) — achievement, result (HSK 6)
+- 表面 (biǎo miàn) — surface, superficial (HSK 5)
 
 ---
 
@@ -572,6 +832,11 @@
 - 透过 (tòu guò) — сквозь, через (HSK 6)
 - 温暖 (wēn nuǎn) — тёплый (HSK 4)
 
+Warm winter afternoon sunlight streamed through floor-to-ceiling windows, gilding the whole desk in soft pale gold.
+
+- 透过 (tòu guò) — through (HSK 6)
+- 温暖 (wēn nuǎn) — warm (HSK 4)
+
 ---
 
 那位支教老师用爱与知识照耀了山村孩子们的前行之路，让他们看到了大山之外更广阔的世界。
@@ -580,6 +845,11 @@
 
 - 广阔 (guǎng kuò) — широкий, просторный (HSK 6)
 - 前行 (qián xíng) — идти вперёд (HSK 6)
+
+That volunteer teacher lit mountain children's path forward with love and knowledge, opening a wider world beyond the peaks.
+
+- 广阔 (guǎng kuò) — vast, wide (HSK 6)
+- 前行 (qián xíng) — to move forward (HSK 6)
 
 ---
 
@@ -592,6 +862,11 @@
 - 防护 (fáng hù) — защита, защитный (HSK 6)
 - 牢牢 (láo láo) — крепко, надёжно (HSK 6)
 
+Stretching thousands of kilometers, China's Three-North Shelterbelt forms a green shield halting creeping northern desert sands.
+
+- 防护 (fáng hù) — protective (HSK 6)
+- 牢牢 (láo láo) — firmly (HSK 6)
+
 ---
 
 筑牢城市公共卫生与食品安全屏障，才能让老百姓每天吃得放心、住得安心、生活无忧。
@@ -600,6 +875,11 @@
 
 - 安心 (ān xīn) — спокойный, без тревоги (HSK 5)
 - 安全 (ān quán) — безопасность (HSK 4)
+
+Reinforcing public-health and food-safety barriers lets everyday citizens eat safely and live without worry.
+
+- 安心 (ān xīn) — at ease (HSK 5)
+- 安全 (ān quán) — safe, safety (HSK 4)
 
 ---
 
@@ -612,6 +892,11 @@
 - 平衡 (píng héng) — равновесие (HSK 5)
 - 灵活 (líng huó) — ловкий, гибкий (HSK 5)
 
+Balancing deftly over emerald water, the surfer raced down curling white waves to cheers from the beach.
+
+- 平衡 (píng héng) — balance (HSK 5)
+- 灵活 (líng huó) — agile, nimble (HSK 5)
+
 ---
 
 清凉的微风吹过山坡上的金色麦田，一望无际的麦穗随风起伏，翻涌起层层叠叠的金色波浪。
@@ -620,6 +905,11 @@
 
 - 清凉 (qīng liáng) — прохладный (HSK 6)
 - 起伏 (qǐ fú) — вздыматься и опускаться (HSK 6)
+
+Cool breezes brushed golden hillside wheat, sending waves rolling endlessly across the horizon.
+
+- 清凉 (qīng liáng) — cool, refreshing (HSK 6)
+- 起伏 (qǐ fú) — to rise and fall (HSK 6)
 
 ---
 
@@ -632,6 +922,11 @@
 - 转眼间 (zhuǎn yǎn jiān) — в мгновение ока (HSK 6)
 - 厚重 (hòu zhòng) — плотный, тяжёлый (HSK 6)
 
+Clear blue sky vanished in a blink as heavy dark storm clouds rolled from the northwest, threatening a downpour.
+
+- 转眼间 (zhuǎn yǎn jiān) — in the blink of an eye (HSK 6)
+- 厚重 (hòu zhòng) — thick, heavy (HSK 6)
+
 ---
 
 随着持续三年的医疗纠纷最终圆满和解，笼罩在全家人心头许久的阴霾与乌云终于彻底散去了。
@@ -640,6 +935,11 @@
 
 - 和解 (hé jiě) — примириться (HSK 6)
 - 散去 (sàn qù) — рассеяться (HSK 6)
+
+Once the three-year medical dispute settled peacefully, dark clouds lingering over the family finally cleared away.
+
+- 和解 (hé jiě) — to reconcile (HSK 6)
+- 散去 (sàn qù) — to disperse (HSK 6)
 
 ---
 
@@ -652,6 +952,11 @@
 - 滞留 (zhì liú) — задерживаться, застрять (HSK 6)
 - 供应 (gōng yìng) — снабжение, поставки (HSK 5)
 
+Sudden dense fog halted port traffic—stranding container ships while rippling straight into downstream factory supply.
+
+- 滞留 (zhì liú) — stranded (HSK 6)
+- 供应 (gōng yìng) — supply (HSK 5)
+
 ---
 
 这场发生在大洋彼岸的银行倒闭风波很快波及全球股市，引发了投资者短期的避险抛售。
@@ -660,6 +965,11 @@
 
 - 倒闭 (dǎo bì) — обанкротиться, закрыться (HSK 6)
 - 引发 (yǐn fā) — вызвать, спровоцировать (HSK 6)
+
+A bank collapse across the ocean quickly rattled global stocks, sparking brief safe-haven sell-offs.
+
+- 倒闭 (dǎo bì) — to collapse, to go bust (HSK 6)
+- 引发 (yǐn fā) — to trigger (HSK 6)
 
 ---
 
@@ -672,6 +982,11 @@
 - 紧接着 (jǐn jiē zhe) — сразу вслед за тем (HSK 5)
 - 露天 (lù tiān) — под открытым небом (HSK 6)
 
+Thunder boomed suddenly in the afternoon, followed by ping-pong-sized hailstones pounding down and denting parked cars.
+
+- 紧接着 (jǐn jiē zhe) — right after (HSK 5)
+- 露天 (lù tiān) — open-air (HSK 6)
+
 ---
 
 果农们提前在葡萄园上方拉起了细密的防雹网，今年春天接连两场冰雹都没能伤到娇嫩的花芽。
@@ -680,6 +995,11 @@
 
 - 接连 (jiē lián) — подряд (HSK 6)
 - 娇嫩 (jiāo nèn) — нежный, хрупкий (HSK 6)
+
+Orchard growers strung fine anti-hail nets overhead early, sparing tender spring buds through two sudden hailstorms.
+
+- 接连 (jiē lián) — consecutive (HSK 6)
+- 娇嫩 (jiāo nèn) — delicate, tender (HSK 6)
 
 ---
 
@@ -692,6 +1012,11 @@
 - 欢呼 (huān hū) — ликовать (HSK 6)
 - 瞬间 (shùn jiān) — мгновенно (HSK 6)
 
+When Team China fired the last-second overtime winner, fifty thousand fans erupted in a deafening roar.
+
+- 欢呼 (huān hū) — to cheer (HSK 6)
+- 瞬间 (shùn jiān) — instantly (HSK 6)
+
 ---
 
 平时看似内敛文静的她，一旦站上街舞比赛舞台，身体里立刻迸发出惊人的节奏感与爆发力。
@@ -700,6 +1025,11 @@
 
 - 内敛 (nèi liǎn) — сдержанный (HSK 6)
 - 舞台 (wǔ tái) — сцена (HSK 5)
+
+Quiet and reserved offstage, she explodes with startling rhythm and power the second she hits the street-dance floor.
+
+- 内敛 (nèi liǎn) — reserved (HSK 6)
+- 舞台 (wǔ tái) — stage (HSK 5)
 
 ---
 
@@ -712,6 +1042,11 @@
 - 暗流 (àn liú) — подводное течение (HSK 6)
 - 严禁 (yán jìn) — строго запрещать (HSK 6)
 
+Hidden undercurrents and dangerous whirlpools churn through this gorge—bright signs strictly forbid swimming.
+
+- 暗流 (àn liú) — undercurrent (HSK 6)
+- 严禁 (yán jìn) — to strictly forbid (HSK 6)
+
 ---
 
 一旦卷入谣言与情绪对立的网络舆论旋涡，保持冷静克制、用事实说话才是最明智的脱身之道。
@@ -720,3 +1055,10 @@
 
 - 对立 (duì lì) — противостояние (HSK 6)
 - 明智 (míng zhì) — мудрый, разумный (HSK 6)
+
+Caught in a swirling online rumor storm, staying calm and sticking to facts is the wisest way out.
+
+- 对立 (duì lì) — opposing, polarized (HSK 6)
+- 明智 (míng zhì) — wise (HSK 6)
+
+---

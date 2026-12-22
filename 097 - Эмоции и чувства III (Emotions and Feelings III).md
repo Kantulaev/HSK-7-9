@@ -63,6 +63,12 @@
 - 坚守 (jiān shǒu) — стойко держаться (HSK 6)
 - 讲台 (jiǎng tái) — кафедра, трибуна (HSK 6)
 
+The documentary's ordinary story of a rural teacher standing at the chalkboard for forty years deeply touched every viewer watching on screen.
+
+- 平凡 (píng fán) — ordinary (HSK 6)
+- 坚守 (jiān shǒu) — to stand fast (HSK 6)
+- 讲台 (jiǎng tái) — podium, lectern (HSK 6)
+
 ---
 
 老朋友临别时随口说的一句关怀的话，却意外触动了她内心深处最柔软的地方。
@@ -72,6 +78,12 @@
 - 关怀 (guān huái) — забота, участие (HSK 6)
 - 深处 (shēn chù) — глубина (HSK 5)
 - 柔软 (róu ruǎn) — мягкий, нежный (HSK 5)
+
+A casual word of care from an old friend at parting unexpectedly touched the softest corner deep inside her heart.
+
+- 关怀 (guān huái) — care, concern (HSK 6)
+- 深处 (shēn chù) — depth (HSK 5)
+- 柔软 (róu ruǎn) — soft, tender (HSK 5)
 
 ---
 
@@ -85,6 +97,12 @@
 - 暴雨 (bào yǔ) — ливень (HSK 5)
 - 出差 (chū chāi) — командировка (HSK 4)
 
+Hearing heavy rains had lashed his southern hometown recently, he couldn't stop worrying about his parents living alone in the old house while away on business in Beijing.
+
+- 近日 (jìn rì) — recent days (HSK 6)
+- 暴雨 (bào yǔ) — rainstorm (HSK 5)
+- 出差 (chū chāi) — business trip (HSK 4)
+
 ---
 
 到了目的地后别忘了第一时间给家里报个平安，免得大家为你来回挂念。
@@ -94,6 +112,12 @@
 - 目的地 (mù dì dì) — пункт назначения (HSK 5)
 - 平安 (píng ān) — благополучие, безопасность (HSK 5)
 - 免得 (miǎn de) — чтобы не (HSK 6)
+
+Don't forget to message home as soon as you reach your destination so everyone doesn't keep fretting over you.
+
+- 目的地 (mù dì dì) — destination (HSK 5)
+- 平安 (píng ān) — safe and sound (HSK 5)
+- 免得 (miǎn de) — lest, so as not to (HSK 6)
 
 ---
 
@@ -107,6 +131,12 @@
 - 舒适 (shū shì) — комфортный, удобный (HSK 5)
 - 屏幕 (píng mù) — экран (HSK 5)
 
+Upgraded with a high-refresh-rate eye-care display, this new phone feels remarkably comfortable to look at whether streaming videos or reading e-books.
+
+- 视觉 (shì jué) — visual (HSK 6)
+- 舒适 (shū shì) — comfortable (HSK 5)
+- 屏幕 (píng mù) — screen (HSK 5)
+
 ---
 
 老城区街道改造后拆除了凌乱的空中电线，整条街的整体观感瞬间变得清爽明亮了许多。
@@ -116,6 +146,12 @@
 - 改造 (gǎi zào) — реконструировать, преобразовывать (HSK 6)
 - 拆除 (chāi chú) — демонтировать, сносить (HSK 6)
 - 凌乱 (líng luàn) — беспорядочный, хаотичный (HSK 6)
+
+After old-town street renovations cleared away the tangled overhead wires, the entire street immediately looked cleaner and brighter.
+
+- 改造 (gǎi zào) — to renovate (HSK 6)
+- 拆除 (chāi chú) — to dismantle (HSK 6)
+- 凌乱 (líng luàn) — messy, chaotic (HSK 6)
 
 ---
 
@@ -129,6 +165,12 @@
 - 权威 (quán wēi) — авторитетный (HSK 6)
 - 平息 (píng xī) — утихомирить, успокоить (HSK 6)
 
+Once rumors began spreading, authorities swiftly released authoritative test data, promptly calming public panic.
+
+- 谣言 (yáo yán) — rumor (HSK 6)
+- 权威 (quán wēi) — authoritative (HSK 6)
+- 平息 (píng xī) — to calm, quell (HSK 6)
+
 ---
 
 面对股市短期的剧烈波动，成熟理性的投资者从不会被市场的恐慌情绪牵着鼻子走。
@@ -138,6 +180,12 @@
 - 波动 (bō dòng) — колебание (HSK 6)
 - 剧烈 (jù liè) — резкий, сильный (HSK 6)
 - 理性 (lǐ xìng) — рациональный (HSK 6)
+
+Faced with sharp short-term swings in the stock market, mature, rational investors never let market panic lead them by the nose.
+
+- 波动 (bō dòng) — fluctuation (HSK 6)
+- 剧烈 (jù liè) — violent, sharp (HSK 6)
+- 理性 (lǐ xìng) — rational (HSK 6)
 
 ---
 
@@ -151,6 +199,12 @@
 - 广场 (guǎng chǎng) — площадь (HSK 4)
 - 圆圈 (yuán quān) — круг (HSK 5)
 
+To lively folk music across the plaza, villagers dressed in festive attire joined hands in a circle and danced.
+
+- 民族 (mín zú) — ethnic, folk (HSK 4)
+- 广场 (guǎng chǎng) — plaza (HSK 4)
+- 圆圈 (yuán quān) — circle (HSK 5)
+
 ---
 
 春雪融化后，山涧里解冻的溪水发出叮咚悦耳的声响，欢快地朝山脚下奔流而去。
@@ -160,6 +214,12 @@
 - 融化 (róng huà) — таять (HSK 6)
 - 溪水 (xī shuǐ) — ручей (HSK 6)
 - 悦耳 (yuè ěr) — приятный для слуха (HSK 6)
+
+After the spring snow melted, thawing mountain streams chimed cheerfully as they rushed toward the valley floor.
+
+- 融化 (róng huà) — to melt (HSK 6)
+- 溪水 (xī shuǐ) — stream (HSK 6)
+- 悦耳 (yuè ěr) — melodious (HSK 6)
 
 ---
 
@@ -173,6 +233,12 @@
 - 回荡 (huí dàng) — отзываться эхом, звучать (HSK 6)
 - 温馨 (wēn xīn) — тёплый, уютный (HSK 6)
 
+On New Year's Eve four generations gathered at Grandma's wrapping dumplings and watching the gala, filling the house with warm laughter.
+
+- 除夕 (chú xī) — New Year's Eve (HSK 5)
+- 回荡 (huí dàng) — to echo (HSK 6)
+- 温馨 (wēn xīn) — cozy, warm (HSK 6)
+
 ---
 
 周末的城郊公园草坪上搭满了色彩缤纷的帐篷，到处都能听见孩子们的欢声笑语。
@@ -182,6 +248,12 @@
 - 帐篷 (zhàng peng) — палатка (HSK 6)
 - 草坪 (cǎo píng) — лужайка, газон (HSK 6)
 - 色彩 (sè cǎi) — цвет, краски (HSK 5)
+
+Colorful tents dotted the suburban park lawn over the weekend, with children's laughter ringing out everywhere.
+
+- 帐篷 (zhàng peng) — tent (HSK 6)
+- 草坪 (cǎo píng) — lawn (HSK 6)
+- 色彩 (sè cǎi) — color (HSK 5)
 
 ---
 
@@ -195,6 +267,12 @@
 - 故障 (gù zhàng) — неисправность, поломка (HSK 6)
 - 乐队 (yuè duì) — музыкальная группа (HSK 5)
 
+Although the sound system suddenly glitched mid-show, the lead singer didn't miss a beat and switched straight to a cappella, carrying the whole crowd.
+
+- 音响 (yīn xiǎng) — sound system (HSK 6)
+- 故障 (gù zhàng) — malfunction (HSK 6)
+- 乐队 (yuè duì) — band (HSK 5)
+
 ---
 
 听到楼下传来刺耳的警笛声，他心里一阵慌乱，差点连钥匙都没拿就往门外冲。
@@ -204,6 +282,12 @@
 - 刺耳 (cì ěr) — резкий, режущий слух (HSK 6)
 - 钥匙 (yào shi) — ключ (HSK 4)
 - 冲 (chōng) — бросаться, выбегать (HSK 5)
+
+Hearing shrill sirens wailing downstairs rattled him so much he nearly bolted out the door without even grabbing his keys.
+
+- 刺耳 (cì ěr) — piercing, shrill (HSK 6)
+- 钥匙 (yào shi) — key (HSK 4)
+- 冲 (chōng) — to dash, bolt (HSK 5)
 
 ---
 
@@ -217,6 +301,12 @@
 - 建筑师 (jiàn zhù shī) — архитектор (HSK 5)
 - 速度 (sù dù) — скорость, темп (HSK 4)
 
+After touring this massive suspension bridge spanning a deep canyon, visiting foreign architects couldn't stop marveling at the speed of Chinese infrastructure.
+
+- 跨越 (kuà yuè) — to span (HSK 6)
+- 建筑师 (jiàn zhù shī) — architect (HSK 5)
+- 速度 (sù dù) — speed (HSK 4)
+
 ---
 
 大自然鬼斧神工雕琢出的丹霞地貌色彩斑斓，令每一位登上观景台的游客连连惊叹。
@@ -226,6 +316,12 @@
 - 地貌 (dì mào) — рельеф, ландшафт (HSK 6)
 - 雕琢 (diāo zhuó) — вырезать, оттачивать (HSK 6)
 - 连连 (lián lián) — беспрестанно, вновь и вновь (HSK 6)
+
+The vividly striped Danxia landforms carved by nature's hand left every visitor stepping onto the deck gasping in wonder.
+
+- 地貌 (dì mào) — landform (HSK 6)
+- 雕琢 (diāo zhuó) — to carve (HSK 6)
+- 连连 (lián lián) — repeatedly (HSK 6)
 
 ---
 
@@ -239,6 +335,12 @@
 - 一口气 (yī kǒu qì) — на одном дыхании (HSK 6)
 - 利用 (lì yòng) — использовать (HSK 5)
 
+The gripping, twisting plot of this anti-corruption novel had me hooked—I tore through it in one sitting over the weekend.
+
+- 情节 (qíng jié) — plot (HSK 6)
+- 一口气 (yī kǒu qì) — in one go (HSK 6)
+- 利用 (lì yòng) — to make use of (HSK 5)
+
 ---
 
 点球大战进入最后决定胜负的一轮，全场气氛紧张得扣人心弦，谁都不敢眨一下眼睛。
@@ -248,6 +350,12 @@
 - 胜负 (shèng fù) — победа или поражение (HSK 6)
 - 眨 (zhǎ) — моргать (HSK 6)
 - 紧张 (jǐn zhāng) — напряжённый (HSK 4)
+
+Entering the decisive final round of the penalty shootout, tension hung so thick across the stadium no one dared blink.
+
+- 胜负 (shèng fù) — victory or defeat (HSK 6)
+- 眨 (zhǎ) — to blink (HSK 6)
+- 紧张 (jǐn zhāng) — tense (HSK 4)
 
 ---
 
@@ -261,6 +369,12 @@
 - 大道 (dà dào) — проспект, аллея (HSK 5)
 - 典礼 (diǎn lǐ) — церемония (HSK 6)
 
+After the graduation ceremony, classmates in caps and gowns gathered along the ginkgo avenue outside the library to snap keepsake photos.
+
+- 合影 (hé yǐng) — group photo (HSK 5)
+- 大道 (dà dào) — avenue (HSK 5)
+- 典礼 (diǎn lǐ) — ceremony (HSK 6)
+
 ---
 
 临别前，老教授在自己最新出版的专著扉页上题字签名，郑重地送给我作个留念。
@@ -270,6 +384,12 @@
 - 出版 (chū bǎn) — издавать, публиковать (HSK 5)
 - 签名 (qiān míng) — ставить подпись, автограф (HSK 5)
 - 郑重 (zhèng zhòng) — торжественно, серьёзно (HSK 6)
+
+Before parting, the old professor inscribed and autographed the flyleaf of his newest monograph, solemnly gifting it to me as a memento.
+
+- 出版 (chū bǎn) — to publish (HSK 5)
+- 签名 (qiān míng) — signature (HSK 5)
+- 郑重 (zhèng zhòng) — solemnly (HSK 6)
 
 ---
 
@@ -283,6 +403,12 @@
 - 各自 (gè zì) — каждый по отдельности (HSK 5)
 - 幸福 (xìng fú) — счастливый (HSK 4)
 
+Through thirty years of marriage the couple has treated each other with deep mutual respect, their children are settled, and the whole family lives blissfully.
+
+- 夫妻 (fū qī) — couple, spouses (HSK 5)
+- 各自 (gè zì) — each one (HSK 5)
+- 幸福 (xìng fú) — happy, blissful (HSK 4)
+
 ---
 
 新春佳节之际，衷心祝愿各位亲朋好友身体健康、事业顺遂、家庭幸福美满。
@@ -292,6 +418,12 @@
 - 衷心 (zhōng xīn) — от всего сердца (HSK 6)
 - 祝愿 (zhù yuàn) — желать, пожелание (HSK 5)
 - 事业 (shì yè) — карьера, дело (HSK 5)
+
+As the New Year arrives, wishing all family and friends good health, smooth careers, and happy, fulfilling homes.
+
+- 衷心 (zhōng xīn) — heartfelt (HSK 6)
+- 祝愿 (zhù yuàn) — to wish (HSK 5)
+- 事业 (shì yè) — career (HSK 5)
 
 ---
 
@@ -305,6 +437,12 @@
 - 当众 (dāng zhòng) — при всех (HSK 6)
 - 表扬 (biǎo yáng) — хвалить (HSK 4)
 
+The normally shy Xiao Lin blushed with awkward embarrassment the first time the boss singled him out for praise before everyone.
+
+- 腼腆 (miǎn tiǎn) — shy (HSK 6)
+- 当众 (dāng zhòng) — in public (HSK 6)
+- 表扬 (biǎo yáng) — to praise (HSK 4)
+
 ---
 
 上次借你的工具书还没看完又想开口借新书，我实在觉得有点难为情。
@@ -314,6 +452,12 @@
 - 工具书 (gōng jù shū) — справочник (HSK 5)
 - 开口 (kāi kǒu) — заговорить, обратиться с просьбой (HSK 5)
 - 实在 (shí zài) — действительно (HSK 4)
+
+Not having finished the reference book I borrowed last time yet wanting to ask for another leaves me feeling genuinely embarrassed.
+
+- 工具书 (gōng jù shū) — reference book (HSK 5)
+- 开口 (kāi kǒu) — to speak up (HSK 5)
+- 实在 (shí zài) — really (HSK 4)
 
 ---
 
@@ -327,6 +471,12 @@
 - 冒充 (mào chōng) — выдавать за, подделывать (HSK 6)
 - 优质 (yōu zhì) — высококачественный (HSK 6)
 
+Hearing unscrupulous sellers passed off expired ingredients as premium milk powder filled consumers with outrage.
+
+- 过期 (guò qī) — expired (HSK 5)
+- 冒充 (mào chōng) — to pass off as (HSK 6)
+- 优质 (yōu zhì) — high quality (HSK 6)
+
 ---
 
 看到那位司机在斑马线前不但不礼让行人，还按喇叭催促老人，路人纷纷气愤地指责他。
@@ -336,6 +486,12 @@
 - 催促 (cuī cù) — подгонять, торопить (HSK 6)
 - 指责 (zhǐ zé) — упрекать, обвинять (HSK 6)
 - 行人 (xíng rén) — пешеход (HSK 5)
+
+Seeing the driver refuse to yield at the crosswalk and even honk at an elderly man left passersby furiously calling him out.
+
+- 催促 (cuī cù) — to rush, urge (HSK 6)
+- 指责 (zhǐ zé) — to rebuke (HSK 6)
+- 行人 (xíng rén) — pedestrian (HSK 5)
 
 ---
 
@@ -349,6 +505,12 @@
 - 空荡荡 (kōng dàng dàng) — совершенно пустой (HSK 6)
 - 淡淡 (dàn dàn) — лёгкий, едва заметный (HSK 5)
 
+Whenever autumn winds scatter fallen leaves across the empty old courtyard, a soft trace of melancholy stirs in her heart.
+
+- 落叶 (luò yè) — fallen leaves (HSK 5)
+- 空荡荡 (kōng dàng dàng) — empty (HSK 6)
+- 淡淡 (dàn dàn) — faint, gentle (HSK 5)
+
 ---
 
 搬离住了十年的老小区时，虽然满心期待新家生活，但回头看一眼熟悉的阳台仍难免伤感。
@@ -358,6 +520,12 @@
 - 期待 (qī dài) — ждать с надеждой (HSK 5)
 - 阳台 (yáng tái) — балкон (HSK 5)
 - 难免 (nán miǎn) — неизбежно (HSK 5)
+
+Leaving the complex we'd lived in for ten years—though excited for the new place—one last glance back at the familiar balcony still stung.
+
+- 期待 (qī dài) — to look forward to (HSK 5)
+- 阳台 (yáng tái) — balcony (HSK 5)
+- 难免 (nán miǎn) — inevitably (HSK 5)
 
 ---
 
@@ -371,6 +539,12 @@
 - 四散 (sì sàn) — разлетаться во все стороны (HSK 6)
 - 牵 (qiān) — вести (на поводке, за руку) (HSK 6)
 
+Sudden firecrackers exploding across the plaza scattered sparrows from the treetops and spooked even the leashed puppy backward.
+
+- 鞭炮 (biān pào) — firecrackers (HSK 5)
+- 四散 (sì sàn) — to scatter (HSK 6)
+- 牵 (qiān) — to lead (leash) (HSK 6)
+
 ---
 
 牧民发现马群因远处的雷声而受惊躁动，赶紧策马绕到前方高声呼喊着稳住了马群。
@@ -380,6 +554,12 @@
 - 雷声 (léi shēng) — раскат грома (HSK 5)
 - 呼喊 (hū hǎn) — кричать, звать (HSK 6)
 - 稳住 (wěn zhù) — удержать, успокоить (HSK 6)
+
+Noticing the horse herd getting spooked and restless from distant thunder, herders quickly rode ahead shouting to calm them down.
+
+- 雷声 (léi shēng) — thunder (HSK 5)
+- 呼喊 (hū hǎn) — to shout (HSK 6)
+- 稳住 (wěn zhù) — to steady (HSK 6)
 
 ---
 
@@ -393,6 +573,12 @@
 - 抵达 (dǐ dá) — прибыть (HSK 6)
 - 公路 (gōng lù) — шоссе, автодорога (HSK 5)
 
+With near-zero visibility on a fog-blanketed night, he drove white-knuckled along the winding mountain road for two hours before safely reaching town.
+
+- 视线 (shì xiàn) — visibility (HSK 6)
+- 抵达 (dǐ dá) — to arrive (HSK 6)
+- 公路 (gōng lù) — highway (HSK 5)
+
 ---
 
 为了赶在最后一刻提交标书，这几天整个团队都提心吊胆，生怕网络系统突然出故障。
@@ -402,6 +588,12 @@
 - 提交 (tí jiāo) — подавать, отправлять (HSK 5)
 - 生怕 (shēng pà) — боясь, как бы не (HSK 6)
 - 系统 (xì tǒng) — система (HSK 5)
+
+Racing to submit the tender at the last second kept the entire team on pins and needles all week, terrified the network might glitch.
+
+- 提交 (tí jiāo) — to submit (HSK 5)
+- 生怕 (shēng pà) — afraid that (HSK 6)
+- 系统 (xì tǒng) — system (HSK 5)
 
 ---
 
@@ -415,6 +607,12 @@
 - 狂风 (kuáng fēng) — ураганный ветер (HSK 6)
 - 计划 (jì huà) — план (HSK 4)
 
+Undaunted by minus-40-degree cold and howling winds, the polar expedition team completed its ice-core sampling mission right on schedule.
+
+- 严寒 (yán hán) — bitter cold (HSK 6)
+- 狂风 (kuáng fēng) — fierce wind (HSK 6)
+- 计划 (jì huà) — plan (HSK 4)
+
 ---
 
 小时候她非常畏惧站在众人面前发言，后来坚持参加辩论社团，如今已经能从容登台了。
@@ -424,6 +622,12 @@
 - 发言 (fā yán) — выступать с речью (HSK 5)
 - 社团 (shè tuán) — клуб, студенческое общество (HSK 6)
 - 从容 (cóng róng) — спокойно, уверенно (HSK 6)
+
+Terrified of speaking before crowds as a child, she pushed herself to join the debate club and can now take the stage with calm poise.
+
+- 发言 (fā yán) — to speak (HSK 5)
+- 社团 (shè tuán) — club, society (HSK 6)
+- 从容 (cóng róng) — poised (HSK 6)
 
 ---
 
@@ -437,6 +641,12 @@
 - 居民 (jū mín) — жители (HSK 5)
 - 市场 (shì chǎng) — рынок (HSK 4)
 
+Big red lanterns lined the Lunar New Year market on the 28th of the twelfth month, and shoppers hauling holiday goods beamed brightly.
+
+- 灯笼 (dēng long) — lantern (HSK 5)
+- 居民 (jū mín) — resident (HSK 5)
+- 市场 (shì chǎng) — market (HSK 4)
+
 ---
 
 听说家门口新修的地铁站下个月正式开通，小区里的上班族们都喜洋洋地奔走相告。
@@ -446,6 +656,12 @@
 - 开通 (kāi tōng) — открываться, запускаться (о маршруте) (HSK 6)
 - 上班族 (shàng bān zú) — офисные работники (HSK 5)
 - 正式 (zhèng shì) — официально (HSK 4)
+
+Hearing the new subway station outside their complex opens officially next month sent commuters spreading the cheerful news everywhere.
+
+- 开通 (kāi tōng) — to open (line) (HSK 6)
+- 上班族 (shàng bān zú) — commuters (HSK 5)
+- 正式 (zhèng shì) — officially (HSK 4)
 
 ---
 
@@ -459,6 +675,12 @@
 - 偏偏 (piān piān) — как назло (HSK 5)
 - 出租车 (chū zū chē) — такси (HSK 1)
 
+With takeoff just an hour away and his cab hopelessly stuck on the overpass, he sat burning with anxiety in the back seat.
+
+- 起飞 (qǐ fēi) — to take off (HSK 4)
+- 偏偏 (piān piān) — as luck would have it (HSK 5)
+- 出租车 (chū zū chē) — taxi (HSK 1)
+
 ---
 
 孩子放学超过两小时还没到家，电话也一直打不通，急得妈妈在客厅里来回踱步、心急如焚。
@@ -468,6 +690,12 @@
 - 放学 (fàng xué) — оканчивать уроки (HSK 3)
 - 客厅 (kè tīng) — гостиная (HSK 5)
 - 超过 (chāo guò) — превышать (HSK 4)
+
+Two hours past dismissal with her child still not home and phone unreachable, Mom paced the living room frantic with worry.
+
+- 放学 (fàng xué) — school dismissal (HSK 3)
+- 客厅 (kè tīng) — living room (HSK 5)
+- 超过 (chāo guò) — to exceed (HSK 4)
 
 ---
 
@@ -481,6 +709,12 @@
 - 零食 (líng shí) — закуски, сладости (HSK 5)
 - 背包 (bēi bāo) — рюкзак (HSK 5)
 
+Excited for tomorrow's school spring trip to the wildlife park, kids eagerly packed snacks and water bottles the night before.
+
+- 春游 (chūn yóu) — spring outing (HSK 5)
+- 零食 (líng shí) — snacks (HSK 5)
+- 背包 (bēi bāo) — backpack (HSK 5)
+
 ---
 
 听到自己设计的海报获得全市一等奖的消息，小赵兴高采烈地请全组同事喝了下午茶。
@@ -490,6 +724,12 @@
 - 海报 (hǎi bào) — плакат, афиша (HSK 5)
 - 获得 (huò dé) — получить, завоевать (HSK 4)
 - 同事 (tóng shì) — коллега (HSK 3)
+
+Hearing her poster won first prize citywide, Xiao Zhao jubilantly treated the whole team to afternoon tea.
+
+- 海报 (hǎi bào) — poster (HSK 5)
+- 获得 (huò dé) — to win (HSK 4)
+- 同事 (tóng shì) — colleague (HSK 3)
 
 ---
 
@@ -503,6 +743,12 @@
 - 沙漠 (shā mò) — пустыня (HSK 5)
 - 立志 (lì zhì) — поставить целью (HSK 6)
 
+Turning down several high-paying offers after graduation, she planted roots at the edge of the northwestern desert, determined to fight desertification with her training.
+
+- 谢绝 (xiè jué) — to decline (HSK 6)
+- 沙漠 (shā mò) — desert (HSK 5)
+- 立志 (lì zhì) — to resolve (HSK 6)
+
 ---
 
 只要全队上下团结一心、步调一致，再难啃的硬骨头我们也能按时攻克下来。
@@ -512,6 +758,12 @@
 - 团结 (tuán jié) — сплачиваться, единство (HSK 5)
 - 步调 (bù diào) — темп, слаженность (HSK 6)
 - 攻克 (gōng kè) — преодолеть, одолеть (HSK 6)
+
+As long as the whole squad pulls together in step, even the toughest nuts can be cracked on schedule.
+
+- 团结 (tuán jié) — to unite (HSK 5)
+- 步调 (bù diào) — pace, step (HSK 6)
+- 攻克 (gōng kè) — to overcome (HSK 6)
 
 ---
 
@@ -525,6 +777,12 @@
 - 雨衣 (yǔ yī) — дождевик (HSK 5)
 - 塞 (sāi) — засовывать, вкладывать (HSK 6)
 
+Spotting dark clouds hanging low on the horizon before stepping out, a hunch told her a downpour was coming, so she tucked a raincoat into her bag.
+
+- 乌云 (wū yún) — dark clouds (HSK 5)
+- 雨衣 (yǔ yī) — raincoat (HSK 5)
+- 塞 (sāi) — to stuff in (HSK 6)
+
 ---
 
 虽然双方谈判还没到最后阶段，但从对方积极的态度中，我强烈预感这次合作一定能谈成。
@@ -534,6 +792,12 @@
 - 谈判 (tán pàn) — переговоры (HSK 5)
 - 积极 (jī jí) — активный, позитивный (HSK 4)
 - 阶段 (jiē duàn) — этап (HSK 5)
+
+Though talks haven't hit the final stretch yet, judging by their positive attitude I strongly sense this deal will go through.
+
+- 谈判 (tán pàn) — negotiations (HSK 5)
+- 积极 (jī jí) — positive (HSK 4)
+- 阶段 (jiē duàn) — stage (HSK 5)
 
 ---
 
@@ -547,6 +811,12 @@
 - 教训 (jiào xun) — урок (HSK 5)
 - 出发 (chū fā) — отправляться в путь (HSK 4)
 
+A failed startup isn't the end of the world—what matters most is rallying your spirits quickly, learning the lessons, and setting off again.
+
+- 精神 (jīng shén) — spirit (HSK 4)
+- 教训 (jiào xun) — lesson (HSK 5)
+- 出发 (chū fā) — to set off (HSK 4)
+
 ---
 
 在朋友们的轮番鼓励和陪伴下，她终于慢慢走出低谷，重新振作起来投入了新项目。
@@ -556,6 +826,12 @@
 - 鼓励 (gǔ lì) — подбадривать (HSK 4)
 - 陪伴 (péi bàn) — быть рядом (HSK 5)
 - 投入 (tóu rù) — включиться, погрузиться (HSK 5)
+
+Supported by friends' steady encouragement and company, she slowly climbed out of her slump and threw herself into a fresh project.
+
+- 鼓励 (gǔ lì) — to encourage (HSK 4)
+- 陪伴 (péi bàn) — company (HSK 5)
+- 投入 (tóu rù) — to dive into (HSK 5)
 
 ---
 
@@ -569,6 +845,12 @@
 - 具备 (jù bèi) — обладать (свойствами) (HSK 5)
 - 性能 (xìng néng) — характеристики, свойства (HSK 6)
 
+After cross-checking data from three independent trials, researchers were finally convinced this new material possesses outstanding heat resistance.
+
+- 比对 (bǐ duì) — to cross-check (HSK 6)
+- 具备 (jù bèi) — to possess (HSK 5)
+- 性能 (xìng néng) — performance (HSK 6)
+
 ---
 
 我完全确信自己出门前锁好了防盗门，因为我还特意多拉了两下把手做确认。
@@ -578,6 +860,12 @@
 - 锁 (suǒ) — запирать на замок (HSK 4)
 - 确认 (què rèn) — убедиться, подтвердить (HSK 5)
 - 特意 (tè yì) — специально (HSK 6)
+
+I'm completely certain I locked the security door before leaving—I even gave the handle two extra tugs to double-check.
+
+- 锁 (suǒ) — to lock (HSK 4)
+- 确认 (què rèn) — to confirm (HSK 5)
+- 特意 (tè yì) — specifically (HSK 6)
 
 ---
 
@@ -591,6 +879,12 @@
 - 名额 (míng é) — квота, место (HSK 6)
 - 放弃 (fàng qì) — отказываться (HSK 4)
 
+Every time he recalls rashly passing up his guaranteed grad-school spot in a fit of pride back then, waves of bitter regret still wash over him.
+
+- 草率 (cǎo shuài) — hasty, rash (HSK 6)
+- 名额 (míng é) — quota, spot (HSK 6)
+- 放弃 (fàng qì) — to give up (HSK 4)
+
 ---
 
 在法庭上看到受害家庭悲痛欲绝的模样，肇事司机低下了头，流下了充满悔恨的泪水。
@@ -600,6 +894,12 @@
 - 法庭 (fǎ tíng) — зал суда (HSK 6)
 - 泪水 (lèi shuǐ) — слёзы (HSK 5)
 - 司机 (sī jī) — водитель (HSK 3)
+
+Seeing the grieving family in the courtroom, the hit-and-run driver hung his head and wept tears of bitter remorse.
+
+- 法庭 (fǎ tíng) — courtroom (HSK 6)
+- 泪水 (lèi shuǐ) — tears (HSK 5)
+- 司机 (sī jī) — driver (HSK 3)
 
 ---
 
@@ -613,6 +913,12 @@
 - 模型 (mó xíng) — модель, макет (HSK 6)
 - 居然 (jū rán) — вопреки ожиданиям (HSK 5)
 
+Unpacking the parcel only to find the 'premium coffee maker' I stayed up late buying was a palm-sized toy model left me not knowing whether to laugh or cry.
+
+- 快递 (kuài dì) — parcel (HSK 5)
+- 模型 (mó xíng) — model (HSK 6)
+- 居然 (jū rán) — unexpectedly (HSK 5)
+
 ---
 
 调皮的儿子把妈妈新买的口红拿去给白猫画了胡子，妈妈下班回家看到这一幕真是哭笑不得。
@@ -622,6 +928,12 @@
 - 调皮 (tiáo pí) — озорной, шаловливый (HSK 5)
 - 胡子 (hú zi) — усы, борода (HSK 5)
 - 口红 (kǒu hóng) — губная помада (HSK 5)
+
+Coming home from work to discover her mischievous son had used her brand-new lipstick to draw whiskers on the white cat left Mom torn between laughing and crying.
+
+- 调皮 (tiáo pí) — mischievous (HSK 5)
+- 胡子 (hú zi) — whiskers (HSK 5)
+- 口红 (kǒu hóng) — lipstick (HSK 5)
 
 ---
 
@@ -635,6 +947,12 @@
 - 利弊 (lì bì) — плюсы и минусы (HSK 6)
 - 即将 (jí jiāng) — вот-вот, скоро (HSK 6)
 
+Receiving offers from two major firms at once—each with clear pros and cons—has left the soon-to-be graduate genuinely torn.
+
+- 录用 (lù yòng) — to hire, admit (HSK 6)
+- 利弊 (lì bì) — pros and cons (HSK 6)
+- 即将 (jí jiāng) — about to (HSK 6)
+
 ---
 
 最近小区夜间停车位越来越紧张，每天下班绕着院子转三圈都找不到车位，真让人苦恼。
@@ -644,6 +962,12 @@
 - 夜间 (yè jiān) — в ночное время (HSK 6)
 - 绕 (rào) — кружить, объезжать (HSK 5)
 - 停车 (tíng chē) — парковаться (HSK 4)
+
+Overnight parking inside the complex has gotten so tight lately that circling three times after work with zero spots is genuinely maddening.
+
+- 夜间 (yè jiān) — nighttime (HSK 6)
+- 绕 (rào) — to circle (HSK 5)
+- 停车 (tíng chē) — to park (HSK 4)
 
 ---
 
@@ -657,6 +981,12 @@
 - 排放 (pái fàng) — выбрасывать, сбрасывать (HSK 6)
 - 屡次 (lǚ cì) — неоднократно (HSK 6)
 
+Lacking effective oversight, the factory grew utterly brazen, repeatedly dumping wastewater until environmental regulators hit it with heavy fines.
+
+- 监管 (jiān guǎn) — oversight (HSK 6)
+- 排放 (pái fàng) — to discharge (HSK 6)
+- 屡次 (lǚ cì) — repeatedly (HSK 6)
+
 ---
 
 他原本顾忌发言太直白会得罪前辈，但在导师的鼓励下还是坦诚说出了自己的学术见解。
@@ -666,6 +996,12 @@
 - 直白 (zhí bái) — прямолинейный, откровенный (HSK 6)
 - 导师 (dǎo shī) — научный руководитель (HSK 6)
 - 见解 (jiàn jiě) — взгляд, суждение (HSK 6)
+
+Initially worried speaking too bluntly might offend senior colleagues, his advisor's encouragement gave him nerve to share his scholarly views openly.
+
+- 直白 (zhí bái) — blunt (HSK 6)
+- 导师 (dǎo shī) — advisor (HSK 6)
+- 见解 (jiàn jiě) — insight, view (HSK 6)
 
 ---
 
@@ -679,6 +1015,12 @@
 - 创新 (chuàng xīn) — инновация, обновлять (HSK 5)
 - 迎来 (yíng lái) — встретить, дождаться (HSK 5)
 
+Even if thorns choke the road ahead, we firmly believe steady work and nonstop innovation will eventually bring brighter days.
+
+- 即便 (jí biàn) — even if (HSK 6)
+- 创新 (chuàng xīn) — innovation (HSK 5)
+- 迎来 (yíng lái) — to greet, reach (HSK 5)
+
 ---
 
 母亲始终坚信读书能改变命运，无论家庭多拮据，也坚持把三个孩子都送进了大学。
@@ -688,6 +1030,12 @@
 - 命运 (mìng yùn) — судьба (HSK 5)
 - 始终 (shǐ zhōng) — всегда, неизменно (HSK 5)
 - 坚持 (jiān chí) — упорно придерживаться (HSK 4)
+
+Mom always believed education changes destiny; no matter how tight money got, she insisted on putting all three kids through college.
+
+- 命运 (mìng yùn) — destiny (HSK 5)
+- 始终 (shǐ zhōng) — always (HSK 5)
+- 坚持 (jiān chí) — to persist (HSK 4)
 
 ---
 
@@ -701,6 +1049,12 @@
 - 神色 (shén sè) — выражение лица (HSK 6)
 - 约定 (yuē dìng) — договариваться (HSK 5)
 
+Half an hour past their meeting time with the other person's phone still switched off, she stood by the subway exit looking increasingly anxious.
+
+- 关机 (guān jī) — to power off (HSK 4)
+- 神色 (shén sè) — expression (HSK 6)
+- 约定 (yuē dìng) — to agree (HSK 5)
+
 ---
 
 看着窗外倾盆大雨下个不停，还没收到儿子安全到校消息的父亲焦急地连喝了几杯凉茶。
@@ -710,6 +1064,12 @@
 - 消息 (xiāo xi) — весть, сообщение (HSK 4)
 - 安全 (ān quán) — безопасный (HSK 4)
 - 不停 (bù tíng) — без остановки (HSK 4)
+
+Watching pouring rain lash the window with still no word his son made it to school safely, Dad anxiously downed several cups of cool tea.
+
+- 消息 (xiāo xi) — news, message (HSK 4)
+- 安全 (ān quán) — safe (HSK 4)
+- 不停 (bù tíng) — nonstop (HSK 4)
 
 ---
 
@@ -723,6 +1083,12 @@
 - 结果 (jié guǒ) — результат (HSK 4)
 - 坐立不安 (zuò lì bù ān) — не находить себе места (HSK 6)
 
+Waiting for college admission results those few days left him restless and agitated, unable to read a single page.
+
+- 录取 (lù qǔ) — to admit (HSK 5)
+- 结果 (jié guǒ) — result (HSK 4)
+- 坐立不安 (zuò lì bù ān) — restless (HSK 6)
+
 ---
 
 堵在高速收费站前足足一个小时，听着周围此起彼伏的喇叭声，不少司机的情绪开始变得焦躁。
@@ -732,6 +1098,12 @@
 - 收费 (shōu fèi) — взимать плату (HSK 5)
 - 喇叭 (lǎ ba) — гудок, клаксон (HSK 6)
 - 情绪 (qíng xù) — настроение, эмоции (HSK 5)
+
+Stuck before the highway toll booth for a full hour amid nonstop honking, plenty of drivers turned noticeably irritable.
+
+- 收费 (shōu fèi) — to collect tolls (HSK 5)
+- 喇叭 (lǎ ba) — car horn (HSK 6)
+- 情绪 (qíng xù) — mood (HSK 5)
 
 ---
 
@@ -745,6 +1117,12 @@
 - 拼搏 (pīn bó) — упорно бороться, выкладываться (HSK 6)
 - 由衷 (yóu zhōng) — искренний (HSK 6)
 
+Watching these newly hired graduates attack work with tireless drive filled the veteran engineer with genuine joy.
+
+- 疲倦 (pí juàn) — fatigue (HSK 6)
+- 拼搏 (pīn bó) — to strive hard (HSK 6)
+- 由衷 (yóu zhōng) — heartfelt (HSK 6)
+
 ---
 
 刚开始学吉他时他每天练两小时、劲头十足，可惜没过半个月就把琴扔在墙角吃灰了。
@@ -754,6 +1132,12 @@
 - 吉他 (jí tā) — гитара (HSK 5)
 - 十足 (shí zú) — полный, с избытком (HSK 6)
 - 可惜 (kě xī) — к сожалению (HSK 4)
+
+When first learning guitar he practiced two hours daily full of enthusiasm—sadly, half a month later it was gathering dust in the corner.
+
+- 吉他 (jí tā) — guitar (HSK 5)
+- 十足 (shí zú) — abundant (HSK 6)
+- 可惜 (kě xī) — pity (HSK 4)
 
 ---
 
@@ -767,6 +1151,12 @@
 - 画面 (huà miàn) — кадр, сцена (HSK 5)
 - 低声 (dī shēng) — тихо, вполголоса (HSK 5)
 
+Watching the tender film scene where mother and son reunited after ten years apart moved several moviegoers to quiet sobs.
+
+- 重逢 (chóng féng) — to reunite (HSK 6)
+- 画面 (huà miàn) — frame, scene (HSK 5)
+- 低声 (dī shēng) — quietly (HSK 5)
+
 ---
 
 路过走廊听见屋里传来压抑的哭泣声，她轻轻推开门，才发现是同桌正在为考试失利难过。
@@ -776,6 +1166,12 @@
 - 走廊 (zǒu láng) — коридор (HSK 5)
 - 失利 (shī lì) — неудача, проигрыш (HSK 6)
 - 难过 (nán guò) — огорчённый, грустный (HSK 3)
+
+Hearing stifled weeping down the hall, she pushed open the door softly and found her deskmate hurting over a failed exam.
+
+- 走廊 (zǒu láng) — corridor (HSK 5)
+- 失利 (shī lì) — setback, loss (HSK 6)
+- 难过 (nán guò) — upset (HSK 3)
 
 ---
 
@@ -789,6 +1185,12 @@
 - 保暖 (bǎo nuǎn) — сохранять тепло, тёплый (HSK 6)
 - 正式 (zhèng shì) — официальный (HSK 4)
 
+With his first full paycheck, he bought warm cashmere sweaters for both parents, glowing quietly with happiness.
+
+- 工资 (gōng zī) — salary (HSK 4)
+- 保暖 (bǎo nuǎn) — warm-keeping (HSK 6)
+- 正式 (zhèng shì) — official (HSK 4)
+
 ---
 
 种在阳台花盆里的番茄第一次结出了红彤彤的果实，奶奶端着盘子在院里炫耀，脸上美滋滋的。
@@ -798,6 +1200,12 @@
 - 花盆 (huā pén) — цветочный горшок (HSK 5)
 - 果实 (guǒ shí) — плод (HSK 5)
 - 炫耀 (xuàn yào) — хвастаться (HSK 6)
+
+The balcony potted tomato plant finally yielded bright red fruit—Grandma beamed proudly showing off the plate around the yard.
+
+- 花盆 (huā pén) — flowerpot (HSK 5)
+- 果实 (guǒ shí) — fruit (HSK 5)
+- 炫耀 (xuàn yào) — to show off (HSK 6)
 
 ---
 
@@ -811,6 +1219,12 @@
 - 当场 (dāng chǎng) — на месте, сразу же (HSK 6)
 - 摔 (shuāi) — хлопнуть, бросить (HSK 5)
 
+With his lie exposed on the spot by original chat logs, he lost all face and stormed out slamming the door in humiliated fury.
+
+- 原始 (yuán shǐ) — original (HSK 6)
+- 当场 (dāng chǎng) — on the spot (HSK 6)
+- 摔 (shuāi) — to slam (HSK 5)
+
 ---
 
 犯了错大大方方承认并改正就好，若是被人指出问题就恼羞成怒，反而显得格外心虚。
@@ -820,6 +1234,12 @@
 - 改正 (gǎi zhèng) — исправлять (HSK 4)
 - 心虚 (xīn xū) — чувствовать вину, трусить (HSK 6)
 - 指出 (zhǐ chū) — указывать на (HSK 5)
+
+Own up and fix mistakes gracefully—flying into defensive rage when called out only broadcasts a guilty conscience.
+
+- 改正 (gǎi zhèng) — to correct (HSK 4)
+- 心虚 (xīn xū) — guilty feeling (HSK 6)
+- 指出 (zhǐ chū) — to point out (HSK 5)
 
 ---
 
@@ -833,6 +1253,12 @@
 - 思念 (sī niàn) — скучать, тосковать (HSK 5)
 - 丝毫 (sī háo) — ничуть (HSK 6)
 
+Even after settling overseas for over twenty years, every full Mid-Autumn moon leaves deep homesickness burning undimmed.
+
+- 定居 (dìng jū) — to settle down (HSK 6)
+- 思念 (sī niàn) — to miss, long for (HSK 5)
+- 丝毫 (sī háo) — slightest (HSK 6)
+
 ---
 
 灾情发生后，代表团专程赶赴受灾乡镇，向当地群众转达了社会各界的深切关怀与问候。
@@ -842,6 +1268,12 @@
 - 代表团 (dài biǎo tuán) — делегация (HSK 5)
 - 群众 (qún zhòng) — население, массы (HSK 6)
 - 转达 (zhuǎn dá) — передавать (слова, привет) (HSK 6)
+
+Following the disaster, the delegation traveled straight to affected towns to convey society's deep concern and warm wishes to residents.
+
+- 代表团 (dài biǎo tuán) — delegation (HSK 5)
+- 群众 (qún zhòng) — the public (HSK 6)
+- 转达 (zhuǎn dá) — to convey (HSK 6)
 
 ---
 
@@ -855,6 +1287,12 @@
 - 优美 (yōu měi) — прекрасный, изящный (HSK 5)
 - 描绘 (miáo huì) — описывать, рисовать (HSK 6)
 
+With graceful, delicate prose, this classic lyrical essay captures the tender elegance of Jiangnan spring rain through vivid scenery.
+
+- 散文 (sǎn wén) — essay, prose (HSK 5)
+- 优美 (yōu měi) — graceful (HSK 5)
+- 描绘 (miáo huì) — to depict (HSK 6)
+
 ---
 
 相比节奏激烈的摇滚乐，下班后坐在安静的书房里，我更爱听几首舒缓的抒情钢琴曲。
@@ -864,6 +1302,12 @@
 - 相比 (xiāng bǐ) — по сравнению с (HSK 5)
 - 舒缓 (shū huǎn) — спокойный, плавный (HSK 6)
 - 钢琴 (gāng qín) — пианино, рояль (HSK 4)
+
+Compared to driving rock beats, after work in my quiet study I much prefer a few soothing lyrical piano pieces.
+
+- 相比 (xiāng bǐ) — compared with (HSK 5)
+- 舒缓 (shū huǎn) — soothing (HSK 6)
+- 钢琴 (gāng qín) — piano (HSK 4)
 
 ---
 
@@ -877,6 +1321,12 @@
 - 换乘 (huàn chéng) — делать пересадку (HSK 5)
 - 简直 (jiǎn zhí) — буквально, просто (HSK 5)
 
+Hearing you vent about packed rush-hour subway transfers hits right home—commuting feels like going to war every day.
+
+- 拥挤 (yōng jǐ) — crowded (HSK 5)
+- 换乘 (huàn chéng) — to transfer (HSK 5)
+- 简直 (jiǎn zhí) — literally (HSK 5)
+
 ---
 
 他提出的“数字时代更需要深度阅读”这一观点，引发了在场许多教育工作者的强烈同感。
@@ -886,6 +1336,12 @@
 - 深度 (shēn dù) — глубина, глубокий (HSK 6)
 - 观点 (guān diǎn) — точка зрения (HSK 5)
 - 时代 (shí dài) — эпоха (HSK 5)
+
+His point that 'the digital era needs deep reading more than ever' struck a strong chord with educators in the room.
+
+- 深度 (shēn dù) — depth (HSK 6)
+- 观点 (guān diǎn) — viewpoint (HSK 5)
+- 时代 (shí dài) — era (HSK 5)
 
 ---
 
@@ -899,6 +1355,12 @@
 - 破解 (pò jiě) — разгадать, решить (HSK 6)
 - 难题 (nán tí) — трудная задача (HSK 5)
 
+Confronted with unsolved research hurdles no one had cracked before, this young team never flinched for a second.
+
+- 科研 (kē yán) — research (HSK 6)
+- 破解 (pò jiě) — to crack, solve (HSK 6)
+- 难题 (nán tí) — tough problem (HSK 5)
+
 ---
 
 刚走上悬崖玻璃栈道，有恐高症的他双腿微微发软，不由自主地畏缩着停在了入口处。
@@ -908,6 +1370,12 @@
 - 悬崖 (xuán yá) — обрыв, утёс (HSK 6)
 - 入口 (rù kǒu) — вход (HSK 5)
 - 不由自主 (bù yóu zì zhǔ) — невольно, помимо воли (HSK 6)
+
+Stepping onto the cliffside glass skywalk, his acrophobia turned his knees weak and involuntarily sent him shrinking back to the entrance.
+
+- 悬崖 (xuán yá) — cliff (HSK 6)
+- 入口 (rù kǒu) — entrance (HSK 5)
+- 不由自主 (bù yóu zì zhǔ) — involuntarily (HSK 6)
 
 ---
 
@@ -921,6 +1389,12 @@
 - 丰收 (fēng shōu) — богатый урожай (HSK 6)
 - 忙碌 (máng lù) — занятой, хлопотливый (HSK 5)
 
+At harvest time, harvesters hummed across golden wheat fields while farmers' faces radiated the joy of an abundant crop.
+
+- 洋溢 (yáng yì) — to radiate, brim (HSK 6)
+- 丰收 (fēng shōu) — bumper harvest (HSK 6)
+- 忙碌 (máng lù) — busy (HSK 5)
+
 ---
 
 通过自己的辛勤付出攻克了卡壳半个月的技术难题后，那种由衷的喜悦是花钱买不到的。
@@ -930,6 +1404,12 @@
 - 辛勤 (xīn qín) — усердный, упорный (HSK 6)
 - 技术 (jì shù) — технология, техника (HSK 4)
 - 付出 (fù chū) — вкладывать (труд) (HSK 5)
+
+Cracking a technical bottleneck that had stumped us for two weeks through pure hard work brings a heartfelt joy money can't buy.
+
+- 辛勤 (xīn qín) — hardworking (HSK 6)
+- 技术 (jì shù) — technology (HSK 4)
+- 付出 (fù chū) — effort (HSK 5)
 
 ---
 
@@ -943,6 +1423,12 @@
 - 浓雾 (nóng wù) — густой туман (HSK 6)
 - 折返 (zhé fǎn) — повернуть назад (HSK 6)
 
+We set off excitedly to catch sunrise atop the peak, only for dense fog to shut the mountain down and send us turning back disappointed.
+
+- 日出 (rì chū) — sunrise (HSK 5)
+- 浓雾 (nóng wù) — dense fog (HSK 6)
+- 折返 (zhé fǎn) — to turn back (HSK 6)
+
 ---
 
 见老爷爷今天精神不错、很有兴致，孙子便赶紧摆开棋盘，陪他痛痛快快下了三盘象棋。
@@ -952,6 +1438,12 @@
 - 棋盘 (qí pán) — шахматная доска (HSK 6)
 - 象棋 (xiàng qí) — китайские шахматы (HSK 5)
 - 精神 (jīng shén) — бодрость, дух (HSK 4)
+
+Seeing Grandpa in high spirits and eager today, his grandson hurried to set up the board for three joyful rounds of Chinese chess.
+
+- 棋盘 (qí pán) — chessboard (HSK 6)
+- 象棋 (xiàng qí) — Chinese chess (HSK 5)
+- 精神 (jīng shén) — energy, spirit (HSK 4)
 
 ---
 
@@ -965,6 +1457,12 @@
 - 钻研 (zuān yán) — глубоко изучать (HSK 6)
 - 建树 (jiàn shù) — достижение, вклад (HSK 6)
 
+Any serious scholarship demands wholehearted, quiet dedication—dabbling halfway rarely yields real breakthroughs.
+
+- 学问 (xué wen) — learning (HSK 5)
+- 钻研 (zuān yán) — to delve into (HSK 6)
+- 建树 (jiàn shù) — achievement (HSK 6)
+
 ---
 
 退休后的这十年里，她关闭了所有无关应酬，一心一意在画室里创作自己钟爱的山水画。
@@ -974,6 +1472,12 @@
 - 应酬 (yìng chou) — светские встречи, общение по обязанности (HSK 6)
 - 创作 (chuàng zuò) — творить, создавать (HSK 5)
 - 退休 (tuì xiū) — выйти на пенсию (HSK 5)
+
+Over the ten years since retiring, she skipped every needless social obligation to pour herself solely into painting landscapes in her studio.
+
+- 应酬 (yìng chou) — socializing (HSK 6)
+- 创作 (chuàng zuò) — to create (HSK 5)
+- 退休 (tuì xiū) — to retire (HSK 5)
 
 ---
 
@@ -987,6 +1491,12 @@
 - 误会 (wù huì) — недоразумение (HSK 4)
 - 联系 (lián xì) — поддерживать связь (HSK 4)
 
+Because that old misunderstanding never got cleared up, resentment piled up over five full years with zero contact.
+
+- 积攒 (jī zǎn) — to accumulate (HSK 6)
+- 误会 (wù huì) — misunderstanding (HSK 4)
+- 联系 (lián xì) — to keep in touch (HSK 4)
+
 ---
 
 长期沉浸在对他人的怨恨里就像喝毒药，真正受折磨的到头来还是自己。
@@ -996,6 +1506,12 @@
 - 沉浸 (chén jìn) — погружаться (HSK 6)
 - 折磨 (zhé mo) — мучить, терзать (HSK 6)
 - 长期 (cháng qī) — длительный (HSK 5)
+
+Soaking in long-term resentment toward others is like swallowing poison—the one truly tortured in the end is yourself.
+
+- 沉浸 (chén jìn) — to immerse (HSK 6)
+- 折磨 (zhé mo) — to torment (HSK 6)
+- 长期 (cháng qī) — long-term (HSK 5)
 
 ---
 
@@ -1009,6 +1525,12 @@
 - 奔腾 (bēn téng) — бурлить, стремительно нестись (HSK 6)
 - 景象 (jǐng xiàng) — картина, зрелище (HSK 6)
 
+Standing beside the Yellow River's Hukou Waterfall watching roaring golden torrents plunge down is breathtaking beyond words.
+
+- 瀑布 (pù bù) — waterfall (HSK 6)
+- 奔腾 (bēn téng) — to surge, roar (HSK 6)
+- 景象 (jǐng xiàng) — scene (HSK 6)
+
 ---
 
 这部历时五年拍摄的生态纪录片以极其震撼的航拍镜头，展现了高原野生动物的迁徙奇迹。
@@ -1018,3 +1540,9 @@
 - 拍摄 (pāi shè) — снимать (кино, фото) (HSK 5)
 - 迁徙 (qiān xǐ) — мигрировать, переселяться (HSK 6)
 - 奇迹 (qí jì) — чудо (HSK 5)
+
+Filmed over five years, this nature documentary captures plateau wildlife migrations with jaw-dropping aerial footage.
+
+- 拍摄 (pāi shè) — to film (HSK 5)
+- 迁徙 (qiān xǐ) — to migrate (HSK 6)
+- 奇迹 (qí jì) — miracle (HSK 5)

@@ -34,6 +34,12 @@
 - 出人意料 (chū rén yì liào) — неожиданный (HSK 6)
 - 茶馆 (chá guǎn) — чайная (HSK 5)
 
+When the crosstalk performer dropped the surprise punchline, the packed teahouse erupted in roaring laughter.
+
+- 相声 (xiàng sheng) — crosstalk comedy (HSK 5)
+- 出人意料 (chū rén yì liào) — unexpected (HSK 6)
+- 茶馆 (chá guǎn) — teahouse (HSK 5)
+
 ---
 
 新来的实习生紧张得把“祝领导身体健康”口误说成了“祝领导生意兴隆”，引得全会议室哄堂大笑。
@@ -43,6 +49,12 @@
 - 口误 (kǒu wù) — оговорка (HSK 6)
 - 兴隆 (xīng lóng) — процветающий (HSK 6)
 - 引得 (yǐn de) — вызвать (реакцию) (HSK 5)
+
+So nervous he misspoke 'Wishing the boss good health' as 'Wishing the boss booming business,' the new intern had the whole conference room howling.
+
+- 口误 (kǒu wù) — slip of tongue (HSK 6)
+- 兴隆 (xīng lóng) — prosperous (HSK 6)
+- 引得 (yǐn de) — to provoke (HSK 5)
 
 ---
 
@@ -56,6 +68,12 @@
 - 台词 (tái cí) — реплики (в кино, театре) (HSK 6)
 - 密集 (mì jí) — плотный, насыщенный (HSK 6)
 
+Packed with punchy lines and hilarious setups, this holiday comedy had the whole family laughing nonstop from start to finish.
+
+- 喜剧 (xǐ jù) — comedy (HSK 5)
+- 台词 (tái cí) — lines, dialogue (HSK 6)
+- 密集 (mì jí) — dense, packed (HSK 6)
+
 ---
 
 小张平时在群里最爱分享各种搞笑的宠物短视频，总能把大家一天的疲惫一扫而空。
@@ -65,6 +83,12 @@
 - 分享 (fēn xiǎng) — делиться (HSK 5)
 - 宠物 (chǒng wù) — домашний питомец (HSK 5)
 - 疲惫 (pí bèi) — усталость, измождённый (HSK 6)
+
+Xiao Zhang loves dropping hilarious pet clips into the group chat, reliably wiping away everyone's workday exhaustion.
+
+- 分享 (fēn xiǎng) — to share (HSK 5)
+- 宠物 (chǒng wù) — pet (HSK 5)
+- 疲惫 (pí bèi) — fatigue (HSK 6)
 
 ---
 
@@ -78,6 +102,12 @@
 - 钻 (zuān) — пролезать, забираться (HSK 5)
 - 客厅 (kè tīng) — гостиная (HSK 5)
 
+Getting its head stuck in an empty cardboard box and bumbling blindly into everything across the living room made the puppy look hilarious.
+
+- 纸箱 (zhǐ xiāng) — cardboard box (HSK 5)
+- 钻 (zuān) — to squeeze into (HSK 5)
+- 客厅 (kè tīng) — living room (HSK 5)
+
 ---
 
 默片大师卓别林凭借夸张的肢体动作和滑稽的神情，不靠一句台词就逗乐了全世界观众。
@@ -87,6 +117,12 @@
 - 夸张 (kuā zhāng) — преувеличенный, гротескный (HSK 5)
 - 肢体 (zhī tǐ) — конечности, тело (HSK 6)
 - 逗 (dòu) — смешить, забавлять (HSK 5)
+
+Without uttering a single line, silent-film legend Charlie Chaplin charmed global audiences through exaggerated gestures and comic expressions.
+
+- 夸张 (kuā zhāng) — exaggerated (HSK 5)
+- 肢体 (zhī tǐ) — body, limbs (HSK 6)
+- 逗 (dòu) — to amuse (HSK 5)
 
 ---
 
@@ -100,6 +136,12 @@
 - 举动 (jǔ dòng) — поступок, поведение (HSK 6)
 - 显得 (xiǎn de) — выглядеть, казаться (HSK 5)
 
+Clueless yet insisting on lecturing experts looks utterly ridiculous.
+
+- 专家 (zhuān jiā) — expert (HSK 5)
+- 举动 (jǔ dòng) — action, behavior (HSK 6)
+- 显得 (xiǎn de) — to appear (HSK 5)
+
 ---
 
 翻出十年前自己写的中二日记，再看看当时那些天真的烦恼，如今读起来既怀念又觉得可笑。
@@ -109,6 +151,12 @@
 - 日记 (rì jì) — дневник (HSK 4)
 - 天真 (tiān zhēn) — наивный, простодушный (HSK 5)
 - 怀念 (huái niàn) — вспоминать с теплотой (HSK 5)
+
+Flipping through my cringey diary from ten years ago feels both nostalgic and laughably naive today.
+
+- 日记 (rì jì) — diary (HSK 4)
+- 天真 (tiān zhēn) — naive (HSK 5)
+- 怀念 (huái niàn) — to reminisce (HSK 5)
 
 ---
 
@@ -122,6 +170,12 @@
 - 清脆 (qīng cuì) — звонкий, чистый (о звуке) (HSK 6)
 - 傍晚 (bàng wǎn) — под вечер (HSK 5)
 
+In the warm summer shallows, barefoot kids splashed and giggled as crisp laughter drifted far on the evening breeze.
+
+- 泼 (pō) — to splash (HSK 6)
+- 清脆 (qīng cuì) — clear, crisp (HSK 6)
+- 傍晚 (bàng wǎn) — dusk (HSK 5)
+
 ---
 
 博物馆属于需要保持安静的公共文化场所，参观时切忌大声喧哗、追逐嬉笑。
@@ -131,6 +185,12 @@
 - 场所 (chǎng suǒ) — место, помещение (HSK 6)
 - 喧哗 (xuān huá) — шуметь, галдеть (HSK 6)
 - 追逐 (zhuī zhú) — гоняться друг за другом (HSK 6)
+
+Museums are quiet cultural spaces—avoid loud chatter or chasing each other laughing inside.
+
+- 场所 (chǎng suǒ) — venue (HSK 6)
+- 喧哗 (xuān huá) — to make noise (HSK 6)
+- 追逐 (zhuī zhú) — to chase (HSK 6)
 
 ---
 
@@ -144,6 +204,12 @@
 - 轻松 (qīng sōng) — лёгкий, непринуждённый (HSK 4)
 - 彼此 (bǐ cǐ) — друг друга (HSK 5)
 
+Old friends love ribbing each other over embarrassing college stories, instantly rewinding the mood back to age twenty.
+
+- 气氛 (qì fēn) — atmosphere (HSK 5)
+- 轻松 (qīng sōng) — relaxed (HSK 4)
+- 彼此 (bǐ cǐ) — each other (HSK 5)
+
 ---
 
 开玩笑和调侃要掌握好分寸，如果戳到别人的痛处，原本善意的幽默就容易变成伤害。
@@ -153,6 +219,12 @@
 - 分寸 (fēn cun) — чувство меры (HSK 6)
 - 善意 (shàn yì) — добрый умысел (HSK 6)
 - 伤害 (shāng hài) — ранить, причинять вред (HSK 5)
+
+Playful teasing takes tact—hit someone's sore spot and well-meant humor quickly turns hurtful.
+
+- 分寸 (fēn cun) — sense of measure (HSK 6)
+- 善意 (shàn yì) — good intent (HSK 6)
+- 伤害 (shāng hài) — harm (HSK 5)
 
 ---
 
@@ -166,6 +238,12 @@
 - 观众 (guān zhòng) — зрители (HSK 4)
 - 演出 (yǎn chū) — представление (HSK 4)
 
+During circus intermission, a red-nosed clown strolled into the stands twisting balloons into little dogs for kids.
+
+- 气球 (qì qiú) — balloon (HSK 5)
+- 观众 (guān zhòng) — audience (HSK 4)
+- 演出 (yǎn chū) — performance (HSK 4)
+
 ---
 
 他为了博取关注在网络上屡次做出违背公序良俗的荒唐举动，最终沦为了众人眼中的跳梁小丑。
@@ -175,6 +253,12 @@
 - 关注 (guān zhù) — внимание, следить (HSK 5)
 - 荒唐 (huāng tang) — нелепый, абсурдный (HSK 6)
 - 违背 (wéi bèi) — нарушать, противоречить (HSK 6)
+
+Repeatedly pulling absurd stunts online purely for clout reduced him to a laughingstock clown.
+
+- 关注 (guān zhù) — attention (HSK 5)
+- 荒唐 (huāng tang) — absurd (HSK 6)
+- 违背 (wéi bèi) — to violate (HSK 6)
 
 ---
 
@@ -188,6 +272,12 @@
 - 享乐 (xiǎng lè) — наслаждаться, предаваться удовольствиям (HSK 6)
 - 诚实 (chéng shí) — честный (HSK 4)
 
+Earning your living through honest labor is always honorable—only lazy pleasure-seekers deserve scorn.
+
+- 光荣 (guāng róng) — honorable (HSK 6)
+- 享乐 (xiǎng lè) — pleasure (HSK 6)
+- 诚实 (chéng shí) — honest (HSK 4)
+
 ---
 
 别因为怕被人耻笑就不敢开口说外语，每个流利交流的人都是从结结巴巴开始练起来的。
@@ -197,6 +287,12 @@
 - 流利 (liú lì) — беглый, свободный (HSK 4)
 - 交流 (jiāo liú) — общаться (HSK 4)
 - 敢 (gǎn) — осмеливаться (HSK 4)
+
+Never stay silent learning a foreign language for fear of being laughed at—every fluent speaker started stammering.
+
+- 流利 (liú lì) — fluent (HSK 4)
+- 交流 (jiāo liú) — to communicate (HSK 4)
+- 敢 (gǎn) — to dare (HSK 4)
 
 ---
 
@@ -210,6 +306,12 @@
 - 农场 (nóng chǎng) — ферма (HSK 5)
 - 蔬菜 (shū cài) — овощи (HSK 5)
 
+Plenty snickered privately calling him naive when he quit to grow organic veggies back home—now he runs a thriving farm.
+
+- 辞职 (cí zhí) — to resign (HSK 5)
+- 农场 (nóng chǎng) — farm (HSK 5)
+- 蔬菜 (shū cài) — vegetables (HSK 5)
+
 ---
 
 面对对手尖酸刻薄的当众讥笑，他始终保持冷静微笑，用最终的夺冠成绩做了最好的回击。
@@ -219,6 +321,12 @@
 - 刻薄 (kè bó) — едкий, язвительный (HSK 6)
 - 冷静 (lěng jìng) — спокойный (HSK 4)
 - 回击 (huí jī) — дать отпор (HSK 6)
+
+Answering his rival's cutting public mockery with a calm smile, he let the championship trophy speak loudest.
+
+- 刻薄 (kè bó) — caustic, sharp (HSK 6)
+- 冷静 (lěng jìng) — calm (HSK 4)
+- 回击 (huí jī) — to strike back (HSK 6)
 
 ---
 
@@ -232,6 +340,12 @@
 - 热点 (rè diǎn) — горячая тема, тренд (HSK 6)
 - 底线 (dǐ xiàn) — нижняя граница, принципы (HSK 6)
 
+With sharp satire, this cartoon skewers shameless influencers chasing trending drama with zero principles.
+
+- 漫画 (màn huà) — cartoon (HSK 5)
+- 热点 (rè diǎn) — hot topic (HSK 6)
+- 底线 (dǐ xiàn) — bottom line (HSK 6)
+
 ---
 
 拿别人的外貌缺陷或口音来肆意嘲弄，不仅毫无幽默感，更暴露了自己缺乏基本教养。
@@ -241,6 +355,12 @@
 - 外貌 (wài mào) — внешность (HSK 6)
 - 暴露 (bào lù) — выдавать, разоблачать (HSK 6)
 - 教养 (jiào yǎng) — воспитанность (HSK 6)
+
+Cruelly mocking someone's looks or accent shows zero humor—it just exposes a lack of basic decency.
+
+- 外貌 (wài mào) — appearance (HSK 6)
+- 暴露 (bào lù) — to expose (HSK 6)
+- 教养 (jiào yǎng) — upbringing (HSK 6)
 
 ---
 
@@ -254,6 +374,12 @@
 - 心意 (xīn yì) — вкус, желание (HSK 6)
 - 剪 (jiǎn) — стричь, резать (HSK 5)
 
+The second my brother walked in with a questionable new haircut, my sister teased him for looking like a fuzzy kiwi.
+
+- 发型 (fà xíng) — hairstyle (HSK 5)
+- 心意 (xīn yì) — taste, liking (HSK 6)
+- 剪 (jiǎn) — to trim, cut (HSK 5)
+
 ---
 
 每个人都有自己的短板，在集体里应该互相帮衬，绝不应该拿同学的失误当众取笑。
@@ -263,6 +389,12 @@
 - 集体 (jí tǐ) — коллектив (HSK 5)
 - 失误 (shī wù) — промах, ошибка (HSK 6)
 - 帮衬 (bāng chen) — поддерживать, выручать (HSK 6)
+
+Everyone has weak spots—teammates should back each other up, never mock someone's slip-up publicly.
+
+- 集体 (jí tǐ) — group, team (HSK 5)
+- 失误 (shī wù) — mistake (HSK 6)
+- 帮衬 (bāng chen) — to support (HSK 6)
 
 ---
 
@@ -276,6 +408,12 @@
 - 爬 (pá) — лазать, карабкаться (HSK 3)
 - 闲 (xián) — сидеть без дела (HSK 5)
 
+The five-year-old boy next door is a little whirlwind—climbing trees, chasing cats, never sitting still a second.
+
+- 隔壁 (gé bì) — next door (HSK 5)
+- 爬 (pá) — to climb (HSK 3)
+- 闲 (xián) — idle (HSK 5)
+
 ---
 
 这孩子小时候可淘了，常常把家里的闹钟拆得七零八落，没想到长大后竟成了出色的机械工程师。
@@ -285,6 +423,12 @@
 - 闹钟 (nào zhōng) — будильник (HSK 5)
 - 拆 (chāi) — разбирать (HSK 5)
 - 机械 (jī xiè) — механика, механический (HSK 6)
+
+Always taking alarm clocks apart into piles of pieces as a kid, he surprisingly grew up into a brilliant mechanical engineer.
+
+- 闹钟 (nào zhōng) — alarm clock (HSK 5)
+- 拆 (chāi) — to disassemble (HSK 5)
+- 机械 (jī xiè) — mechanical (HSK 6)
 
 ---
 
@@ -298,6 +442,12 @@
 - 无奈 (wú nài) — беспомощно (HSK 5)
 - 文档 (wén dàng) — файл, документ (HSK 5)
 
+Watching a week of late-night planning scrapped by one casual client remark, he gave a helpless wry smile and reopened the file.
+
+- 推翻 (tuī fān) — to scrap, overturn (HSK 6)
+- 无奈 (wú nài) — helpless (HSK 5)
+- 文档 (wén dàng) — document (HSK 5)
+
 ---
 
 谈起当年盲目跟风炒股赔掉积蓄的糊涂事，老周摇头苦笑，庆幸自己后来及时收了手。
@@ -307,6 +457,12 @@
 - 糊涂 (hú tu) — неразумный, бестолковый (HSK 5)
 - 庆幸 (qìng xìng) — радоваться (счастливому исходу) (HSK 6)
 - 积蓄 (jī xù) — сбережения (HSK 6)
+
+Recalling how foolishly he chased stocks and wiped out savings years back, Old Zhou smiled wryly, grateful he eventually pulled out.
+
+- 糊涂 (hú tu) — foolish (HSK 5)
+- 庆幸 (qìng xìng) — relieved (HSK 6)
+- 积蓄 (jī xù) — savings (HSK 6)
 
 ---
 
@@ -320,6 +476,12 @@
 - 排练 (pái liàn) — репетировать (HSK 6)
 - 严肃 (yán sù) — серьёзный (HSK 5)
 
+Exaggerating serious lines in a thick local dialect cracked up the whole rehearsal hall.
+
+- 方言 (fāng yán) — dialect (HSK 6)
+- 排练 (pái liàn) — to rehearse (HSK 6)
+- 严肃 (yán sù) — serious (HSK 5)
+
 ---
 
 眼看安保人员走过来维持秩序，刚才还在门口围观叫嚷的几个人立刻一哄而散。
@@ -329,6 +491,12 @@
 - 维持 (wéi chí) — поддерживать (порядок) (HSK 6)
 - 围观 (wéi guān) — собираться толпой и глазеть (HSK 6)
 - 秩序 (zhì xù) — порядок (HSK 5)
+
+Spotting security guards heading over to restore order, the noisy crowd lingering by the doorway scattered instantly.
+
+- 维持 (wéi chí) — to maintain (HSK 6)
+- 围观 (wéi guān) — to crowd around (HSK 6)
+- 秩序 (zhì xù) — order (HSK 5)
 
 ---
 
@@ -342,6 +510,12 @@
 - 舞台 (wǔ tái) — сцена (HSK 5)
 - 催 (cuī) — торопить, подгонять (HSK 5)
 
+As the groom opened his mouth to sing at the gala, coworkers started clapping and egging him on to dance too.
+
+- 鼓掌 (gǔ zhǎng) — to applaud (HSK 4)
+- 舞台 (wǔ tái) — stage (HSK 5)
+- 催 (cuī) — to urge (HSK 5)
+
 ---
 
 网上遇到尚未核实真相的热点事件时，应当保持理性观望，切勿跟着不明真相的网友盲目起哄。
@@ -351,3 +525,9 @@
 - 核实 (hé shí) — проверять факты (HSK 6)
 - 真相 (zhēn xiàng) — истина (HSK 6)
 - 理性 (lǐ xìng) — рассудительный, рациональный (HSK 6)
+
+When unverified viral stories pop up online, keep a level head instead of blindly piling onto the mob.
+
+- 核实 (hé shí) — to verify facts (HSK 6)
+- 真相 (zhēn xiàng) — truth (HSK 6)
+- 理性 (lǐ xìng) — rational (HSK 6)

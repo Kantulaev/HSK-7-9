@@ -46,6 +46,11 @@
 - 巡逻 (xún luó) — патрулировать (HSK 6)
 - 文物 (wén wù) — реликвии (HSK 5)
 
+Scenic area security stepped up night patrols to stop thieves from sneaking in after dark to steal priceless relics.
+
+- 巡逻 (xún luó) — to patrol (HSK 6)
+- 文物 (wén wù) — cultural relics (HSK 5)
+
 ---
 
 他提醒大家务必定期修改网银密码，避免个人信息被黑客窃盗。
@@ -54,6 +59,11 @@
 
 - 密码 (mì mǎ) — пароль (HSK 4)
 - 避免 (bì miǎn) — избегать (HSK 4)
+
+He reminded everyone to change online banking passwords regularly to avoid personal info being stolen by hackers.
+
+- 密码 (mì mǎ) — password (HSK 4)
+- 避免 (bì miǎn) — to avoid (HSK 4)
 
 ---
 
@@ -66,6 +76,11 @@
 - 渴望 (kě wàng) — жаждать, стремиться (HSK 5)
 - 倾听 (qīng tīng) — внимательно слушать (HSK 6)
 
+Teens entering puberty often come off a bit rebellious, when really they just long to be heard as equals.
+
+- 渴望 (kě wàng) — to yearn for (HSK 5)
+- 倾听 (qīng tīng) — to listen attentively (HSK 6)
+
 ---
 
 他小时候性格叛逆不服管教，没想到长大后反而变得格外沉稳可靠。
@@ -74,6 +89,11 @@
 
 - 沉稳 (chén wěn) — уравновешенный (HSK 6)
 - 可靠 (kě kào) — надёжный (HSK 5)
+
+He was rebellious and defied authority as a kid, yet surprisingly grew into someone remarkably composed and dependable.
+
+- 沉稳 (chén wěn) — steady, composed (HSK 6)
+- 可靠 (kě kào) — reliable (HSK 5)
 
 ---
 
@@ -86,6 +106,11 @@
 - 夸大 (kuā dà) — преувеличивать (HSK 5)
 - 迟早 (chí zǎo) — рано или поздно (HSK 5)
 
+Any company that relies on exaggerated claims to defraud consumers will lose the market's trust sooner or later.
+
+- 夸大 (kuā dà) — to exaggerate (HSK 5)
+- 迟早 (chí zǎo) — sooner or later (HSK 5)
+
 ---
 
 面对突如其来的高收益投资广告，大家务必保持清醒谨防商业欺诈。
@@ -94,6 +119,11 @@
 
 - 收益 (shōu yì) — доход, прибыль (HSK 6)
 - 清醒 (qīng xǐng) — трезвый, ясный (HSK 5)
+
+Facing sudden ads for high-return investments, stay clear-headed and guard against commercial fraud.
+
+- 收益 (shōu yì) — return, yield (HSK 6)
+- 清醒 (qīng xǐng) — clear-headed (HSK 5)
 
 ---
 
@@ -106,6 +136,11 @@
 - 偏僻 (piān pì) — глухой, отдалённый (HSK 6)
 - 现金 (xiàn jīn) — наличные (HSK 5)
 
+Stay alert when walking alone down secluded lanes late at night, and keep phones and cash out of sight to avoid robbery.
+
+- 偏僻 (piān pì) — secluded, remote (HSK 6)
+- 现金 (xiàn jīn) — cash (HSK 5)
+
 ---
 
 接到银行发生抢劫的报警后，巡警仅用五分钟就赶到现场控制了局面。
@@ -114,6 +149,11 @@
 
 - 现场 (xiàn chǎng) — место происшествия (HSK 5)
 - 控制 (kòng zhì) — контролировать (HSK 5)
+
+After receiving the bank robbery report, patrol officers reached the scene in just five minutes and secured the situation.
+
+- 现场 (xiàn chǎng) — scene (HSK 5)
+- 控制 (kòng zhì) — to control (HSK 5)
 
 ---
 
@@ -126,6 +166,11 @@
 - 随身 (suí shēn) — при себе (HSK 5)
 - 提防 (dī fang) — остерегаться (HSK 6)
 
+When squeezing onto crowded trains during Spring Festival, keep a close eye on your backpack and watch out for pickpockets and thieves.
+
+- 随身 (suí shēn) — on one's person (HSK 5)
+- 提防 (dī fang) — to guard against (HSK 6)
+
 ---
 
 小区大门换上智能门禁之后，再也没听说过有小贼溜进楼道偷自行车。
@@ -134,6 +179,11 @@
 
 - 智能 (zhì néng) — умный, смарт- (HSK 5)
 - 楼道 (lóu dào) — подъезд, лестничная клетка (HSK 5)
+
+Ever since smart access gates were installed at the complex entrance, nobody has heard of thieves slipping into hallways to steal bikes.
+
+- 智能 (zhì néng) — smart (HSK 5)
+- 楼道 (lóu dào) — hallway, stairwell (HSK 5)
 
 ---
 
@@ -146,6 +196,11 @@
 - 线索 (xiàn suǒ) — улика, зацепка (HSK 6)
 - 配合 (pèi hé) — содействовать (HSK 5)
 
+Police released the latest leads and urged citizens to actively cooperate to apprehend the criminal quickly.
+
+- 线索 (xiàn suǒ) — clue, lead (HSK 6)
+- 配合 (pèi hé) — to cooperate (HSK 5)
+
 ---
 
 法律不仅要严厉惩罚罪犯，也注重通过改造帮助他们重新融入社会。
@@ -154,6 +209,11 @@
 
 - 注重 (zhù zhòng) — придавать значение (HSK 5)
 - 融入 (róng rù) — влиться в (HSK 6)
+
+The law not only punishes criminals sternly, it also focuses on rehabilitation to help them reintegrate into society.
+
+- 注重 (zhù zhòng) — to emphasize (HSK 5)
+- 融入 (róng rù) — to integrate into (HSK 6)
 
 ---
 
@@ -166,6 +226,11 @@
 - 情节 (qíng jié) — сюжет (HSK 5)
 - 焦虑 (jiāo lǜ) — тревога (HSK 6)
 
+Though this sci-fi novel's plot is purely fictional, it deeply reflects humanity's anxiety over technology.
+
+- 情节 (qíng jié) — plot (HSK 5)
+- 焦虑 (jiāo lǜ) — anxiety (HSK 6)
+
 ---
 
 写新闻报道必须忠实于客观事实，绝不能为了博眼球而随意虚构细节。
@@ -174,6 +239,11 @@
 
 - 客观 (kè guān) — объективный (HSK 5)
 - 细节 (xì jié) — деталь (HSK 5)
+
+Journalism must stay faithful to objective fact—never fabricate details just to chase clicks.
+
+- 客观 (kè guān) — objective (HSK 5)
+- 细节 (xì jié) — detail (HSK 5)
 
 ---
 
@@ -186,6 +256,11 @@
 - 蒙混过关 (méng hùn guò guān) — проскочить обманом (HSK 6)
 - 资格 (zī gé) — право, допуск (HSK 5)
 
+He tried bribing the examiner to sneak through, and ended up disqualified before even entering the exam room.
+
+- 蒙混过关 (méng hùn guò guān) — to bluff one's way through (HSK 6)
+- 资格 (zī gé) — qualification (HSK 5)
+
 ---
 
 健全的监督体系能够最大限度地杜绝暗箱操作和商业贿赂行为。
@@ -194,6 +269,11 @@
 
 - 健全 (jiàn quán) — здоровый, полноценный (HSK 6)
 - 杜绝 (dù jué) — искоренить (HSK 6)
+
+A sound oversight system can eliminate backroom deals and commercial bribery to the greatest extent.
+
+- 健全 (jiàn quán) — sound, robust (HSK 6)
+- 杜绝 (dù jué) — to eradicate (HSK 6)
 
 ---
 
@@ -206,6 +286,11 @@
 - 脚踏实地 (jiǎo tà shí dì) — твёрдо стоять на земле (HSK 6)
 - 编造 (biān zào) — выдумывать (HSK 6)
 
+Scientific research requires staying grounded and respecting experimental data—never falsify or fabricate results.
+
+- 脚踏实地 (jiǎo tà shí dì) — down-to-earth (HSK 6)
+- 编造 (biān zào) — to fabricate (HSK 6)
+
 ---
 
 这家食品厂因为弄虚作假篡改生产日期，很快遭到了市场监管部门重罚。
@@ -214,6 +299,11 @@
 
 - 篡改 (cuàn gǎi) — фальсифицировать (HSK 6)
 - 监管 (jiān guǎn) — надзор (HSK 6)
+
+This food plant was heavily fined by market regulators after falsifying production dates.
+
+- 篡改 (cuàn gǎi) — to tamper with (HSK 6)
+- 监管 (jiān guǎn) — supervision, regulation (HSK 6)
 
 ---
 
@@ -226,6 +316,11 @@
 - 性别 (xìng bié) — пол (HSK 4)
 - 招聘 (zhāo pìn) — найм (HSK 4)
 
+When hiring, companies should judge purely on talent, free from any gender or age discrimination.
+
+- 性别 (xìng bié) — gender (HSK 4)
+- 招聘 (zhāo pìn) — hiring, recruitment (HSK 4)
+
 ---
 
 无论来自哪里、从事什么职业，每个普通人都值得尊重，不应遭到歧视。
@@ -234,6 +329,11 @@
 
 - 从事 (cóng shì) — заниматься (профессией) (HSK 5)
 - 尊重 (zūn zhòng) — уважение (HSK 4)
+
+Regardless of origin or occupation, every ordinary person deserves respect and should never face discrimination.
+
+- 从事 (cóng shì) — to be engaged in (HSK 5)
+- 尊重 (zūn zhòng) — respect (HSK 4)
 
 ---
 
@@ -246,6 +346,11 @@
 - 私密 (sī mì) — личный (HSK 6)
 - 连续 (lián xù) — подряд (HSK 5)
 
+The culprit secretly recorded a private video of him and used it to extort money from him three times in a row.
+
+- 私密 (sī mì) — private (HSK 6)
+- 连续 (lián xù) — consecutive (HSK 5)
+
 ---
 
 哪怕只是遭遇小额网络敲诈，也不能妥协给钱，以免让对方更加贪婪。
@@ -254,6 +359,11 @@
 
 - 妥协 (tuǒ xié) — идти на уступки (HSK 6)
 - 贪婪 (tān lán) — жадный (HSK 6)
+
+Even facing small-scale online blackmail, never cave in and pay—it only makes the extortionist greedier.
+
+- 妥协 (tuǒ xié) — to compromise (HSK 6)
+- 贪婪 (tān lán) — greedy (HSK 6)
 
 ---
 
@@ -266,6 +376,11 @@
 - 识别 (shí bié) — распознавать (HSK 6)
 - 骗局 (piàn jú) — мошенническая схема (HSK 6)
 
+The neighborhood recently hosted a seminar on preventing elder-care scams to help seniors spot common schemes.
+
+- 识别 (shí bié) — to identify (HSK 6)
+- 骗局 (piàn jú) — scam, scheme (HSK 6)
+
 ---
 
 接到陌生电话要求把钱转入所谓“安全账户”，十有八九都是电信诈骗。
@@ -274,6 +389,11 @@
 
 - 所谓 (suǒ wèi) — так называемый (HSK 5)
 - 十有八九 (shí yǒu bā jiǔ) — почти наверняка (HSK 6)
+
+If a stranger calls asking you to wire money to a so-called "safe account," nine times out of ten it's telecom fraud.
+
+- 所谓 (suǒ wèi) — so-called (HSK 5)
+- 十有八九 (shí yǒu bā jiǔ) — nine times out of ten (HSK 6)
 
 ---
 
@@ -286,6 +406,11 @@
 - 侦查 (zhēn chá) — расследование (HSK 6)
 - 周密 (zhōu mì) — тщательный (HSK 6)
 
+After three months of meticulous investigation, police finally tracked down the ringleader behind the massive fraud case.
+
+- 侦查 (zhēn chá) — investigation (HSK 6)
+- 周密 (zhōu mì) — thorough, meticulous (HSK 6)
+
 ---
 
 科学家指出，过度排放温室气体正是导致全球极端天气增多的罪魁祸首。
@@ -294,6 +419,11 @@
 
 - 排放 (pái fàng) — выбросы (HSK 6)
 - 极端 (jí duān) — экстремальный (HSK 6)
+
+Scientists point out that excessive greenhouse gas emissions are the main culprit behind rising extreme weather worldwide.
+
+- 排放 (pái fàng) — emissions (HSK 6)
+- 极端 (jí duān) — extreme (HSK 6)
 
 ---
 
@@ -306,6 +436,11 @@
 - 全力 (quán lì) — изо всех сил (HSK 5)
 - 维护 (wéi hù) — поддерживать, защищать (HSK 5)
 
+The platform is going all out to scrub ads carrying false information in order to preserve user trust.
+
+- 全力 (quán lì) — with full force (HSK 5)
+- 维护 (wéi hù) — to maintain, to protect (HSK 5)
+
 ---
 
 相比虚幻而虚假的赞美，坦诚指出不足的朋友反而更值得珍惜。
@@ -314,6 +449,11 @@
 
 - 坦诚 (tǎn chéng) — откровенно (HSK 6)
 - 珍惜 (zhēn xī) — дорожить (HSK 5)
+
+Compared with hollow, phony flattery, a friend who candidly points out your flaws is far worthier of cherishing.
+
+- 坦诚 (tǎn chéng) — candid, frank (HSK 6)
+- 珍惜 (zhēn xī) — to cherish (HSK 5)
 
 ---
 
@@ -326,6 +466,11 @@
 - 离奇 (lí qí) — странный, загадочный (HSK 6)
 - 合伙人 (hé huǒ rén) — партнёр (HSK 6)
 
+The bizarre case finally came to light: he had plotted to murder his partner for a massive insurance payout.
+
+- 离奇 (lí qí) — bizarre, mysterious (HSK 6)
+- 合伙人 (hé huǒ rén) — partner (HSK 6)
+
 ---
 
 历史剧里总免不了写到宫廷内部有人暗中勾结、谋害忠臣的情节。
@@ -334,6 +479,11 @@
 
 - 勾结 (gōu jié) — сговариваться (HSK 6)
 - 情节 (qíng jié) — сюжет (HSK 5)
+
+Historical dramas inevitably feature plots where court insiders secretly collude to murder loyal ministers.
+
+- 勾结 (gōu jié) — to collude (HSK 6)
+- 情节 (qíng jié) — plot (HSK 5)
 
 ---
 
@@ -346,6 +496,11 @@
 - 见状 (jiàn zhuàng) — увидев это (HSK 6)
 - 立刻 (lì kè) — сразу (HSK 4)
 
+Several drunk men started shoving and causing a scene outside the bar; seeing this, the clerk immediately called police.
+
+- 见状 (jiàn zhuàng) — seeing this (HSK 6)
+- 立刻 (lì kè) — immediately (HSK 4)
+
 ---
 
 遇到纠纷应当通过合理合法的途径沟通解决，绝不能聚众闹事。
@@ -354,6 +509,11 @@
 
 - 纠纷 (jiū fēn) — конфликт, спор (HSK 6)
 - 途径 (tú jìng) — путь, способ (HSK 6)
+
+Disputes should be resolved through fair, lawful channels—never by gathering a crowd to stir up trouble.
+
+- 纠纷 (jiū fēn) — dispute (HSK 6)
+- 途径 (tú jìng) — channel, avenue (HSK 6)
 
 ---
 
@@ -366,6 +526,11 @@
 - 真理 (zhēn lǐ) — истина (HSK 6)
 - 不公 (bù gōng) — несправедливый (HSK 6)
 
+History books recount many scientists who suffered unjust persecution for standing by the truth.
+
+- 真理 (zhēn lǐ) — truth (HSK 6)
+- 不公 (bù gōng) — unfair, unjust (HSK 6)
+
 ---
 
 国际公约明确指出，任何无辜平民都不应当因信仰或立场而受到迫害。
@@ -374,6 +539,11 @@
 
 - 无辜 (wú gū) — невинный (HSK 6)
 - 信仰 (xìn yǎng) — вера, убеждения (HSK 6)
+
+International conventions clearly state that no innocent civilian should suffer persecution over faith or beliefs.
+
+- 无辜 (wú gū) — innocent (HSK 6)
+- 信仰 (xìn yǎng) — faith, belief (HSK 6)
 
 ---
 
@@ -386,6 +556,11 @@
 - 发售 (fā shòu) — выпускать в продажу (HSK 6)
 - 热情 (rè qíng) — страстный, активный (HSK 4)
 
+Within ten seconds of the big sale starting, the limited-edition sneakers were snatched clean by eager shoppers.
+
+- 发售 (fā shòu) — to launch for sale (HSK 6)
+- 热情 (rè qíng) — enthusiastic (HSK 4)
+
 ---
 
 两名歹徒在银行门前企图抢夺女士手包，幸好路过的热心市民及时制止。
@@ -394,6 +569,11 @@
 
 - 幸好 (xìng hǎo) — к счастью (HSK 4)
 - 制止 (zhì zhǐ) — остановить (HSK 6)
+
+Two thugs tried to snatch a woman's handbag outside the bank; luckily a helpful passerby stepped in promptly to stop them.
+
+- 幸好 (xìng hǎo) — fortunately (HSK 4)
+- 制止 (zhì zhǐ) — to stop, to prevent (HSK 6)
 
 ---
 
@@ -406,6 +586,11 @@
 - 破获 (pò huò) — раскрыть (дело) (HSK 6)
 - 机密 (jī mì) — секретный (HSK 6)
 
+Police cracked a case involving phishing emails used to illegally steal confidential internal company data.
+
+- 破获 (pò huò) — to crack (a case) (HSK 6)
+- 机密 (jī mì) — confidential (HSK 6)
+
 ---
 
 你不能因为他在项目后期才加入，就让他窃取团队一整年的劳动成果。
@@ -414,6 +599,11 @@
 
 - 加入 (jiā rù) — присоединиться (HSK 4)
 - 成果 (chéng guǒ) — плод труда, результат (HSK 5)
+
+You can't let him claim credit for the team's entire year of work just because he joined late in the project.
+
+- 加入 (jiā rù) — to join (HSK 4)
+- 成果 (chéng guǒ) — fruit of labor, result (HSK 5)
 
 ---
 
@@ -426,6 +616,11 @@
 - 视线 (shì xiàn) — видимость (HSK 6)
 - 引发 (yǐn fā) — вызывать, провоцировать (HSK 6)
 
+On slick rainy nights with poor visibility, drunk driving easily causes serious crashes and injures people.
+
+- 视线 (shì xiàn) — visibility (HSK 6)
+- 引发 (yǐn fā) — to trigger, to cause (HSK 6)
+
 ---
 
 交警通过路面监控仅用三小时就锁定了那辆肇事逃逸的白色轿车。
@@ -434,6 +629,11 @@
 
 - 锁定 (suǒ dìng) — установить, вычислить (HSK 6)
 - 逃逸 (táo yì) — скрыться (с места ДТП) (HSK 6)
+
+Using traffic cameras, officers pinpointed the white hit-and-run sedan in just three hours.
+
+- 锁定 (suǒ dìng) — to lock onto, to identify (HSK 6)
+- 逃逸 (táo yì) — to flee (a scene) (HSK 6)
 
 ---
 
@@ -446,6 +646,11 @@
 - 识别 (shí bié) — распознавание (HSK 6)
 - 几乎 (jī hū) — почти (HSK 4)
 
+This online exam enables full facial-recognition monitoring, making it nearly impossible to cheat secretly.
+
+- 识别 (shí bié) — recognition (HSK 6)
+- 几乎 (jī hū) — almost (HSK 4)
+
 ---
 
 哪怕这次靠作弊拿到了高分，失去的诚信和自我信任也难以补回。
@@ -454,6 +659,11 @@
 
 - 诚信 (chéng xìn) — честность (HSK 6)
 - 难以 (nán yǐ) — трудно (HSK 5)
+
+Even if cheating earns a high score this time, lost integrity and self-trust are hard to win back.
+
+- 诚信 (chéng xìn) — integrity, honesty (HSK 6)
+- 难以 (nán yǐ) — difficult to (HSK 5)
 
 ---
 
@@ -466,6 +676,11 @@
 - 讨厌 (tǎo yàn) — не переносить (HSK 4)
 - 格外 (gé wài) — особенно (HSK 5)
 
+He can't stand two-faced people who spout sweet talk to your face while acting utterly hypocritical behind your back.
+
+- 讨厌 (tǎo yàn) — to dislike, to despise (HSK 4)
+- 格外 (gé wài) — especially (HSK 5)
+
 ---
 
 比起虚伪的客套，一句直白却发自内心的提醒反而更让人感动。
@@ -474,6 +689,11 @@
 
 - 客套 (kè tào) — формальная вежливость (HSK 6)
 - 感动 (gǎn dòng) — трогать (HSK 4)
+
+Compared with hollow pleasantries, a blunt yet heartfelt reminder is far more touching.
+
+- 客套 (kè tào) — polite formalities (HSK 6)
+- 感动 (gǎn dòng) — to move, to touch (HSK 4)
 
 ---
 
@@ -486,6 +706,11 @@
 - 协同 (xié tóng) — совместно (HSK 6)
 - 跨省 (kuà shěng) — межрегиональный (HSK 6)
 
+Police across multiple regions coordinated to wipe out the cross-province telecom fraud ring in one sweep.
+
+- 协同 (xié tóng) — jointly, in coordination (HSK 6)
+- 跨省 (kuà shěng) — cross-province (HSK 6)
+
 ---
 
 这个专门在地铁站扒窃财物的团伙分工明确，好在很快就被民警抓获。
@@ -494,6 +719,11 @@
 
 - 明确 (míng què) — чёткий (HSK 5)
 - 抓获 (zhuā huò) — задержать (HSK 6)
+
+This pickpocketing gang operating in subway stations had a clear division of labor, though fortunately officers caught them quickly.
+
+- 明确 (míng què) — clear (HSK 5)
+- 抓获 (zhuā huò) — to arrest, to capture (HSK 6)
 
 ---
 
@@ -506,6 +736,11 @@
 - 罚款 (fá kuǎn) — штраф (HSK 5)
 - 路口 (lù kǒu) — перекрёсток (HSK 4)
 
+Rushing to catch a train, he ran a red light at the intersection—earning both a fine and six license points.
+
+- 罚款 (fá kuǎn) — fine (HSK 5)
+- 路口 (lù kǒu) — intersection (HSK 4)
+
 ---
 
 小区周围装了高清抓拍设备之后，乱停乱放的违章车辆明显减少了。
@@ -514,6 +749,11 @@
 
 - 设备 (shè bèi) — оборудование (HSK 5)
 - 明显 (míng xiǎn) — заметно (HSK 5)
+
+After HD enforcement cameras went up around the neighborhood, illegally parked cars dropped noticeably.
+
+- 设备 (shè bèi) — equipment (HSK 5)
+- 明显 (míng xiǎn) — noticeably (HSK 5)
 
 ---
 
@@ -526,6 +766,11 @@
 - 一眼 (yì yǎn) — с первого взгляда (HSK 4)
 - 公证 (gōng zhèng) — нотариальный (HSK 6)
 
+The customs inspector spotted at a glance that the notarized degree certificate he handed over was forged.
+
+- 一眼 (yì yǎn) — at a glance (HSK 4)
+- 公证 (gōng zhèng) — notarization (HSK 6)
+
 ---
 
 他因为私自伪造公司公章签署合同，不得不承担严重的法律后果。
@@ -534,6 +779,11 @@
 
 - 签署 (qiān shǔ) — подписать (документ) (HSK 6)
 - 后果 (hòu guǒ) — последствие (HSK 5)
+
+Because he forged the company seal to sign a contract, he had to face serious legal consequences.
+
+- 签署 (qiān shǔ) — to sign (a document) (HSK 6)
+- 后果 (hòu guǒ) — consequence (HSK 5)
 
 ---
 
@@ -546,6 +796,11 @@
 - 公然 (gōng rán) — открыто, нагло (HSK 6)
 - 冒充 (mào chōng) — выдавать за (HSK 6)
 
+To cut costs, this rogue workshop blatantly committed fraud, using cheap ingredients to pass off as a famous milk-powder brand.
+
+- 公然 (gōng rán) — blatantly, openly (HSK 6)
+- 冒充 (mào chōng) — to pass off as (HSK 6)
+
 ---
 
 为了打击网络评价造假，平台专门上线了异常刷单自动识别系统。
@@ -554,6 +809,11 @@
 
 - 评价 (píng jià) — отзыв, оценка (HSK 5)
 - 异常 (yì cháng) — аномальный (HSK 6)
+
+To crack down on fake online reviews, the platform rolled out an automated system to spot suspicious brushing orders.
+
+- 评价 (píng jià) — review, rating (HSK 5)
+- 异常 (yì cháng) — abnormal (HSK 6)
 
 ---
 
@@ -566,6 +826,11 @@
 - 当初 (dāng chū) — изначально (HSK 6)
 - 有权 (yǒu quán) — иметь право (HSK 5)
 
+This move clearly violates the cooperation agreement both sides originally signed—we have the right to seek compensation.
+
+- 当初 (dāng chū) — originally, back then (HSK 6)
+- 有权 (yǒu quán) — to have the right (HSK 5)
+
 ---
 
 无论遇到多大诱惑，他始终坚持绝不违背自己的职业良心做假账。
@@ -574,6 +839,11 @@
 
 - 诱惑 (yòu huò) — соблазн (HSK 6)
 - 良心 (liáng xīn) — совесть (HSK 5)
+
+No matter how strong the temptation, he has always refused to go against his professional conscience and cook the books.
+
+- 诱惑 (yòu huò) — temptation (HSK 6)
+- 良心 (liáng xīn) — conscience (HSK 5)
 
 ---
 
@@ -586,6 +856,11 @@
 - 毫不畏惧 (háo bù wèi jù) — нисколько не боясь (HSK 6)
 - 搏斗 (bó dòu) — схватка, борьба (HSK 6)
 
+In that moment of crisis, the veteran fearlessly stepped forward to grapple with the knife-wielding assailant.
+
+- 毫不畏惧 (háo bù wèi jù) — fearlessly (HSK 6)
+- 搏斗 (bó dòu) — struggle, fight (HSK 6)
+
 ---
 
 警方提醒广大市民，夜里若不幸遭遇歹徒拦截，务必先保全自身安全。
@@ -594,3 +869,8 @@
 
 - 遭遇 (zāo yù) — столкнуться с (HSK 6)
 - 务必 (wù bì) — обязательно (HSK 5)
+
+Police remind citizens that if you're ever unfortunate enough to be cornered by an attacker at night, protect your own safety first.
+
+- 遭遇 (zāo yù) — to encounter (HSK 6)
+- 务必 (wù bì) — be sure to (HSK 5)

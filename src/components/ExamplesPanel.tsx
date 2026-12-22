@@ -69,6 +69,36 @@ export default function ExamplesPanel({ examples, targetHanzi }: ExamplesPanelPr
                 ))}
               </ul>
             )}
+
+            {example.en && (
+              <>
+                <p className="mt-3 text-sm leading-relaxed text-[#4B5563]">{example.en}</p>
+
+                {example.vocab.some((item) => item.en) && (
+                  <ul className="mt-2 space-y-1 text-xs text-[#374151]">
+                    {example.vocab.map((item) =>
+                      item.en ? (
+                        <li
+                          key={`en-${item.hanzi}-${item.pinyin}`}
+                          className="flex flex-wrap items-baseline gap-x-1.5"
+                        >
+                          <span className="text-[#9CA3AF]" aria-hidden="true">
+                            –
+                          </span>
+                          <span className="font-hanzi text-sm font-medium text-[#111827]">{item.hanzi}</span>
+                          <span className="text-[#6B7280]">({item.pinyin})</span>
+                          <span className="text-[#9CA3AF]" aria-hidden="true">
+                            —
+                          </span>
+                          <span>{item.en}</span>
+                          <span className="text-[#6B7280]">({item.level})</span>
+                        </li>
+                      ) : null
+                    )}
+                  </ul>
+                )}
+              </>
+            )}
           </div>
         </div>
       ))}

@@ -47,6 +47,13 @@
 - 清脆 (qīng cuì) — звонкий, чистый (о звуке) (HSK 6)
 - 家家户户 (jiā jiā hù hù) — каждая семья, каждый дом (HSK 6)
 
+On New Year's Eve, the crisp crackle of firecrackers rang out in the courtyard as every household welcomed the new year.
+
+- 除夕 (chú xī) — New Year's Eve (HSK 6)
+- 响起 (xiǎng qǐ) — to ring out, to sound (HSK 5)
+- 清脆 (qīng cuì) — crisp, clear (of sound) (HSK 6)
+- 家家户户 (jiā jiā hù hù) — every household, every family (HSK 6)
+
 ---
 
 为了减少空气污染，很多大城市现在都禁止在市区燃放爆竹。
@@ -57,6 +64,13 @@
 - 污染 (wū rǎn) — загрязнение (HSK 4)
 - 禁止 (jìn zhǐ) — запрещать (HSK 4)
 - 燃放 (rán fàng) — запускать, зажигать (фейерверки) (HSK 6)
+
+To reduce air pollution, many major cities now ban setting off firecrackers within urban areas.
+
+- 减少 (jiǎn shǎo) — to reduce, to lower (HSK 4)
+- 污染 (wū rǎn) — pollution (HSK 4)
+- 禁止 (jìn zhǐ) — to ban, to prohibit (HSK 4)
+- 燃放 (rán fàng) — to set off, to ignite (fireworks) (HSK 6)
 
 ---
 
@@ -70,6 +84,12 @@
 - 特意 (tè yì) — специально, нарочно (HSK 6)
 - 挂 (guà) — вешать (HSK 4)
 
+On the day the new shop opened, the owner specially hung a long string of red firecrackers by the doorway.
+
+- 开张 (kāi zhāng) — to open (of a shop or business) (HSK 6)
+- 特意 (tè yì) — specially, on purpose (HSK 6)
+- 挂 (guà) — to hang (HSK 4)
+
 ---
 
 小孩子既害怕鞭炮巨大的响声，又忍不住捂着耳朵探头去看。
@@ -79,6 +99,12 @@
 - 巨大 (jù dà) — огромный, сильный (HSK 5)
 - 忍不住 (rěn bu zhù) — не мочь удержаться (HSK 5)
 - 捂 (wǔ) — закрывать, зажимать (рукой) (HSK 6)
+
+The little child was both scared of the firecrackers' loud boom and couldn't help covering his ears while peeking out to watch.
+
+- 巨大 (jù dà) — huge, loud (HSK 5)
+- 忍不住 (rěn bu zhù) — cannot help doing (HSK 5)
+- 捂 (wǔ) — to cover (with one's hand) (HSK 6)
 
 ---
 
@@ -93,6 +119,13 @@
 - 贴 (tiē) — клеить, наклеивать (HSK 5)
 - 两侧 (liǎng cè) — обе стороны (HSK 6)
 
+Every year before Spring Festival, Grandpa writes couplets himself with a calligraphy brush and pastes them on both sides of the front gate.
+
+- 亲自 (qīn zì) — personally, in person (HSK 5)
+- 毛笔 (máo bǐ) — calligraphy brush (HSK 5)
+- 贴 (tiē) — to paste, to stick (HSK 5)
+- 两侧 (liǎng cè) — both sides (HSK 6)
+
 ---
 
 这对红底金字的对联写得非常工整，寄托了全家人美好的祝愿。
@@ -102,6 +135,12 @@
 - 工整 (gōng zhěng) — аккуратный, ровный (HSK 6)
 - 寄托 (jì tuō) — вкладывать (надежды, чувства) (HSK 6)
 - 祝愿 (zhù yuàn) — пожелание, желать (HSK 5)
+
+This pair of couplets in gold characters on red paper is written very neatly, carrying the whole family's warm wishes.
+
+- 工整 (gōng zhěng) — neat, orderly (HSK 6)
+- 寄托 (jì tuō) — to entrust, to place (hopes or feelings) (HSK 6)
+- 祝愿 (zhù yuàn) — good wish, to wish (HSK 5)
 
 ---
 
@@ -116,6 +155,13 @@
 - 代表团 (dài biǎo tuán) — делегация (HSK 5)
 - 立刻 (lì kè) — немедленно, сразу (HSK 4)
 
+After the athlete broke the world record, the delegation immediately received a congratulatory telegram from home.
+
+- 打破 (dǎ pò) — to break (a record or rule) (HSK 5)
+- 纪录 (jì lù) — record (HSK 5)
+- 代表团 (dài biǎo tuán) — delegation (HSK 5)
+- 立刻 (lì kè) — immediately, right away (HSK 4)
+
 ---
 
 大会开幕时，主持人当场宣读了多封由国外友好城市发来的贺电。
@@ -125,6 +171,12 @@
 - 开幕 (kāi mù) — открываться (о мероприятии) (HSK 5)
 - 当场 (dāng chǎng) — прямо на месте, сразу же (HSK 6)
 - 宣读 (xuān dú) — зачитывать вслух (HSK 6)
+
+At the opening of the conference, the host read aloud on the spot several congratulatory telegrams sent by friendly sister cities abroad.
+
+- 开幕 (kāi mù) — to open (of an event) (HSK 5)
+- 当场 (dāng chǎng) — on the spot, right then (HSK 6)
+- 宣读 (xuān dú) — to read aloud (HSK 6)
 
 ---
 
@@ -138,6 +190,12 @@
 - 校友 (xiào yǒu) — выпускник, однокашник (HSK 5)
 - 寄 (jì) — отправлять (по почте) (HSK 3)
 
+On the occasion of his alma mater's centennial anniversary, many alumni sent warm congratulatory letters from all over the world.
+
+- 周年 (zhōu nián) — anniversary (HSK 5)
+- 校友 (xiào yǒu) — alumnus, schoolmate (HSK 5)
+- 寄 (jì) — to send (by mail) (HSK 3)
+
 ---
 
 她把导师写的贺信仔细折好，当作最珍贵的礼物放进了抽屉。
@@ -148,6 +206,13 @@
 - 仔细 (zǐ xì) — внимательно, аккуратно (HSK 4)
 - 珍贵 (zhēn guì) — ценный, дорогой (HSK 5)
 - 抽屉 (chōu ti) — выдвижной ящик (HSK 5)
+
+She carefully folded the congratulatory letter written by her advisor and placed it in a drawer as her most precious gift.
+
+- 导师 (dǎo shī) — advisor, mentor (HSK 6)
+- 仔细 (zǐ xì) — carefully, attentively (HSK 4)
+- 珍贵 (zhēn guì) — precious, valuable (HSK 5)
+- 抽屉 (chōu ti) — drawer (HSK 5)
 
 ---
 
@@ -161,6 +226,12 @@
 - 简约 (jiǎn yuē) — лаконичный, минималистичный (HSK 6)
 - 优雅 (yōu yǎ) — элегантный, изящный (HSK 6)
 
+My older sister tried on three different wedding dresses and finally chose the simple yet elegant long gown.
+
+- 试穿 (shì chuān) — to try on (clothes) (HSK 5)
+- 简约 (jiǎn yuē) — minimalist, simple (HSK 6)
+- 优雅 (yōu yǎ) — elegant, graceful (HSK 6)
+
 ---
 
 新娘穿着洁白的婚纱走进大厅时，所有宾客都不约而同地鼓起掌来。
@@ -171,6 +242,13 @@
 - 宾客 (bīn kè) — гости (HSK 6)
 - 不约而同 (bù yuē ér tóng) — единодушно, не сговариваясь (HSK 6)
 - 鼓掌 (gǔ zhǎng) — аплодировать (HSK 5)
+
+When the bride walked into the hall in her pure white wedding dress, all the guests burst into applause as if on cue.
+
+- 洁白 (jié bái) — pure white, spotless (HSK 6)
+- 宾客 (bīn kè) — guests (HSK 6)
+- 不约而同 (bù yuē ér tóng) — with one accord, as if agreed upon (HSK 6)
+- 鼓掌 (gǔ zhǎng) — to applaud, to clap (HSK 5)
 
 ---
 
@@ -184,6 +262,12 @@
 - 千方百计 (qiān fāng bǎi jì) — всеми возможными способами (HSK 6)
 - 团聚 (tuán jù) — воссоединяться (с семьёй) (HSK 6)
 
+Whenever the Mid-Autumn Festival arrives, travelers away from home always try every possible way to hurry back and reunite with their parents.
+
+- 每逢 (měi féng) — whenever, every time (HSK 6)
+- 千方百计 (qiān fāng bǎi jì) — by every possible means (HSK 6)
+- 团聚 (tuán jù) — to reunite (with family) (HSK 6)
+
 ---
 
 值此新春佳节，我谨代表全家向您和您的家人致以最诚挚的问候。
@@ -194,6 +278,13 @@
 - 代表 (dài biǎo) — представлять, от имени (HSK 4)
 - 诚挚 (chéng zhì) — искренний, сердечный (HSK 6)
 - 问候 (wèn hòu) — приветствие, поклон (HSK 5)
+
+On this joyous New Year occasion, I respectfully offer my sincerest greetings to you and your family on behalf of my whole family.
+
+- 值此 (zhí cǐ) — on the occasion of (HSK 6)
+- 代表 (dài biǎo) — to represent, on behalf of (HSK 4)
+- 诚挚 (chéng zhì) — sincere, heartfelt (HSK 6)
+- 问候 (wèn hòu) — greetings, regards (HSK 5)
 
 ---
 
@@ -207,6 +298,12 @@
 - 举办 (jǔ bàn) — проводить, организовывать (HSK 4)
 - 吸引 (xī yǐn) — привлекать (HSK 4)
 
+Over the weekend, the downtown square hosted a music carnival that attracted tens of thousands of young people.
+
+- 广场 (guǎng chǎng) — square, plaza (HSK 4)
+- 举办 (jǔ bàn) — to hold, to organize (HSK 4)
+- 吸引 (xī yǐn) — to attract (HSK 4)
+
 ---
 
 游乐园的夏日嘉年华不仅有精彩的巡游表演，还有各种特色小吃。
@@ -216,6 +313,12 @@
 - 精彩 (jīng cǎi) — блестящий, захватывающий (HSK 4)
 - 巡游 (xún yóu) — шествие, парад (HSK 6)
 - 特色 (tè sè) — особенность, фирменная черта (HSK 5)
+
+The amusement park's summer carnival features not only exciting parade performances, but also a variety of local snacks.
+
+- 精彩 (jīng cǎi) — wonderful, exciting (HSK 4)
+- 巡游 (xún yóu) — parade, procession (HSK 6)
+- 特色 (tè sè) — distinctive feature, specialty (HSK 5)
 
 ---
 
@@ -230,6 +333,13 @@
 - 街头 (jiē tóu) — улица, уличный (HSK 5)
 - 通宵 (tōng xiāo) — всю ночь напролёт (HSK 6)
 
+The moment the home team won the final, fans across the entire city poured into the streets to celebrate wildly all night.
+
+- 赢得 (yíng dé) — to win (a victory) (HSK 5)
+- 决赛 (jué sài) — final (match) (HSK 5)
+- 街头 (jiē tóu) — street, on the streets (HSK 5)
+- 通宵 (tōng xiāo) — all night long (HSK 6)
+
 ---
 
 倒计时结束后，大家一边随着音乐跳舞，一边在篝火旁尽情狂欢。
@@ -239,6 +349,12 @@
 - 倒计时 (dào jì shí) — обратный отсчёт (HSK 6)
 - 随着 (suí zhe) — вместе с, под (музыку) (HSK 4)
 - 尽情 (jìn qíng) — от души, вволю (HSK 6)
+
+After the countdown ended, everyone danced to the music while reveling freely beside the bonfire.
+
+- 倒计时 (dào jì shí) — countdown (HSK 6)
+- 随着 (suí zhe) — along with, to (music) (HSK 4)
+- 尽情 (jìn qíng) — to one's heart's content (HSK 6)
 
 ---
 
@@ -253,6 +369,13 @@
 - 出席 (chū xí) — присутствовать (на мероприятии) (HSK 5)
 - 晚宴 (wǎn yàn) — торжественный ужин, банкет (HSK 6)
 
+The invitation specifically noted the dress code: all guests attending the banquet must wear formal attire.
+
+- 注明 (zhù míng) — to note, to specify (HSK 6)
+- 着装 (zhuó zhuāng) — attire, dress code (HSK 6)
+- 出席 (chū xí) — to attend (an event) (HSK 5)
+- 晚宴 (wǎn yàn) — banquet, formal dinner (HSK 6)
+
 ---
 
 他平时总爱穿运动装，没想到换上黑色礼服后显得这么精神。
@@ -262,6 +385,12 @@
 - 运动装 (yùn dòng zhuāng) — спортивный костюм (HSK 4)
 - 显得 (xiǎn de) — выглядеть, казаться (HSK 5)
 - 精神 (jīng shen) — бодрый, подтянутый (HSK 4)
+
+He usually loves wearing sportswear, so nobody expected him to look so sharp in a black formal suit.
+
+- 运动装 (yùn dòng zhuāng) — sportswear, tracksuit (HSK 4)
+- 显得 (xiǎn de) — to appear, to look (HSK 5)
+- 精神 (jīng shen) — energetic, sharp (HSK 4)
 
 ---
 
@@ -276,6 +405,13 @@
 - 助理 (zhù lǐ) — ассистент, помощник (HSK 5)
 - 精美 (jīng měi) — изящный, прекрасный (HSK 6)
 
+Before visiting an important client, the assistant prepared several exquisite gifts with local character in advance.
+
+- 拜访 (bài fǎng) — to visit, to pay a call (HSK 5)
+- 客户 (kè hù) — client, customer (HSK 5)
+- 助理 (zhù lǐ) — assistant (HSK 5)
+- 精美 (jīng měi) — exquisite, finely made (HSK 6)
+
 ---
 
 公司规定，员工在商务往来中不得私自接受超过一定金额的礼品。
@@ -286,6 +422,13 @@
 - 往来 (wǎng lái) — контакты, общение (HSK 6)
 - 私自 (sī zì) — самовольно, в частном порядке (HSK 6)
 - 金额 (jīn é) — денежная сумма (HSK 6)
+
+Company policy states that employees may not privately accept gifts exceeding a certain monetary value in business dealings.
+
+- 规定 (guī dìng) — rule, to stipulate (HSK 4)
+- 往来 (wǎng lái) — dealings, interactions (HSK 6)
+- 私自 (sī zì) — privately, without authorization (HSK 6)
+- 金额 (jīn é) — amount of money (HSK 6)
 
 ---
 
@@ -300,6 +443,13 @@
 - 举行 (jǔ xíng) — проводить (церемонию) (HSK 4)
 - 仪式 (yí shì) — церемония (HSK 5)
 
+To celebrate the completion of the new hall, the museum held a very grand ribbon-cutting ceremony this morning.
+
+- 庆祝 (qìng zhù) — to celebrate (HSK 5)
+- 落成 (luò chéng) — completion (of a building) (HSK 6)
+- 举行 (jǔ xíng) — to hold (a ceremony) (HSK 4)
+- 仪式 (yí shì) — ceremony (HSK 5)
+
 ---
 
 校长隆重地向全校师生介绍了今年获得国家奖学金的优秀学生。
@@ -309,6 +459,12 @@
 - 师生 (shī shēng) — учителя и ученики (HSK 5)
 - 获得 (huò dé) — получить, завоевать (HSK 4)
 - 奖学金 (jiǎng xué jīn) — стипендия (HSK 4)
+
+The principal solemnly introduced the outstanding students who won the national scholarship this year to all teachers and students.
+
+- 师生 (shī shēng) — teachers and students (HSK 5)
+- 获得 (huò dé) — to win, to obtain (HSK 4)
+- 奖学金 (jiǎng xué jīn) — scholarship (HSK 4)
 
 ---
 
@@ -322,6 +478,12 @@
 - 色彩 (sè cǎi) — цвет, краски (HSK 5)
 - 鲜艳 (xiān yàn) — яркий, красочный (HSK 5)
 
+In the past during New Year, ordinary people loved buying colorful New Year pictures to paste on their living room walls.
+
+- 老百姓 (lǎo bǎi xìng) — ordinary people, citizens (HSK 5)
+- 色彩 (sè cǎi) — color, hues (HSK 5)
+- 鲜艳 (xiān yàn) — bright, vivid (HSK 5)
+
 ---
 
 这幅木版年画刻画了一个抱着大鱼的胖娃娃，寓意着年年有余。
@@ -331,6 +493,12 @@
 - 刻画 (kè huà) — изображать, передавать образ (HSK 6)
 - 寓意 (yù yì) — скрытый смысл, символизировать (HSK 6)
 - 年年有余 (nián nián yǒu yú) — достаток каждый год (пожелание) (HSK 6)
+
+This woodblock New Year print depicts a chubby child hugging a big fish, symbolizing abundance year after year.
+
+- 刻画 (kè huà) — to depict, to portray (HSK 6)
+- 寓意 (yù yì) — implied meaning, to symbolize (HSK 6)
+- 年年有余 (nián nián yǒu yú) — abundance year after year (wish) (HSK 6)
 
 ---
 
@@ -344,6 +512,12 @@
 - 嘉宾 (jiā bīn) — почётный гость (HSK 5)
 - 发送 (fā sòng) — отправлять, рассылать (HSK 5)
 
+A week before the exhibition opened, the organizer emailed formal invitations to every honored guest.
+
+- 主办方 (zhǔ bàn fāng) — organizer, host (HSK 6)
+- 嘉宾 (jiā bīn) — distinguished guest (HSK 5)
+- 发送 (fā sòng) — to send, to dispatch (HSK 5)
+
 ---
 
 入场时请出示这张烫金请柬，工作人员会为您指引具体的座位。
@@ -353,6 +527,12 @@
 - 入场 (rù chǎng) — вход, входить в зал (HSK 5)
 - 出示 (chū shì) — предъявлять (документ, билет) (HSK 5)
 - 指引 (zhǐ yǐn) — указывать дорогу, направлять (HSK 6)
+
+Please present this gilt-edged invitation upon entering, and the staff will direct you to your seat.
+
+- 入场 (rù chǎng) — admission, to enter a venue (HSK 5)
+- 出示 (chū shì) — to show, to present (HSK 5)
+- 指引 (zhǐ yǐn) — to guide, to direct (HSK 6)
 
 ---
 
@@ -366,6 +546,12 @@
 - 桌 (zhuō) — стол (HSK 2)
 - 结婚 (jié hūn) — жениться, выходить замуж (HSK 3)
 
+As soon as I got back to the office, I saw a wedding invitation on my desk sent by an old classmate.
+
+- 老同学 (lǎo tóng xué) — old classmate (HSK 4)
+- 桌 (zhuō) — desk, table (HSK 2)
+- 结婚 (jié hūn) — to get married (HSK 3)
+
 ---
 
 既然你已经发了请帖，那天不管多忙，我都一定会抽空去捧场。
@@ -375,6 +561,12 @@
 - 既然 (jì rán) — раз уж, поскольку (HSK 4)
 - 抽空 (chōu kòng) — выкроить свободное время (HSK 5)
 - 捧场 (pěng chǎng) — поддерживать присутствием (HSK 6)
+
+Since you've already sent the invitation, no matter how busy I am that day, I will definitely make time to show my support.
+
+- 既然 (jì rán) — since, now that (HSK 4)
+- 抽空 (chōu kòng) — to spare time (HSK 5)
+- 捧场 (pěng chǎng) — to attend and show support (HSK 6)
 
 ---
 
@@ -388,6 +580,12 @@
 - 部门 (bù mén) — отдел, департамент (HSK 5)
 - 筹备 (chóu bèi) — готовить, подготавливать (HSK 6)
 
+To make the company's tenth anniversary celebration a success, the administrative department began preparations three months in advance.
+
+- 行政 (xíng zhèng) — administrative (HSK 6)
+- 部门 (bù mén) — department (HSK 5)
+- 筹备 (chóu bèi) — to prepare, to arrange (HSK 6)
+
 ---
 
 国庆庆典上，数千只和平鸽同时飞向蓝天，场面十分壮观。
@@ -397,6 +595,12 @@
 - 国庆 (guó qìng) — День образования КНР, национальный праздник (HSK 5)
 - 场面 (chǎng miàn) — зрелище, сцена (HSK 5)
 - 壮观 (zhuàng guān) — величественный, грандиозный (HSK 6)
+
+At the National Day celebration, thousands of doves of peace soared into the blue sky at once, creating a magnificent spectacle.
+
+- 国庆 (guó qìng) — National Day (HSK 5)
+- 场面 (chǎng miàn) — scene, spectacle (HSK 5)
+- 壮观 (zhuàng guān) — magnificent, grand (HSK 6)
 
 ---
 
@@ -410,6 +614,12 @@
 - 录取 (lù qǔ) — зачислять, принимать (на учёбу) (HSK 5)
 - 举杯 (jǔ bēi) — поднимать бокал (HSK 6)
 
+I heard you successfully received an admission letter from your dream university—we must all raise a glass tonight to celebrate!
+
+- 顺利 (shùn lì) — smoothly, successfully (HSK 4)
+- 录取 (lù qǔ) — to admit, to enroll (HSK 5)
+- 举杯 (jǔ bēi) — to raise a glass (HSK 6)
+
 ---
 
 两国领导人互致贺辞，共同庆贺双方建交五十周年。
@@ -419,6 +629,12 @@
 - 领导人 (lǐng dǎo rén) — руководитель, лидер (HSK 5)
 - 双方 (shuāng fāng) — обе стороны (HSK 5)
 - 建交 (jiàn jiāo) — установить дипотношения (HSK 6)
+
+The leaders of the two countries exchanged congratulatory messages to jointly celebrate the fiftieth anniversary of diplomatic ties.
+
+- 领导人 (lǐng dǎo rén) — leader (HSK 5)
+- 双方 (shuāng fāng) — both sides (HSK 5)
+- 建交 (jiàn jiāo) — to establish diplomatic relations (HSK 6)
 
 ---
 
@@ -432,6 +648,12 @@
 - 检查 (jiǎn chá) — проверять (HSK 3)
 - 落 (là) — забыть, оставить по рассеянности (HSK 5)
 
+Fortunately he checked his backpack one more time before leaving; we were all relieved we hadn't left our passports at home.
+
+- 幸亏 (xìng kuī) — fortunately, luckily (HSK 5)
+- 检查 (jiǎn chá) — to check, to inspect (HSK 3)
+- 落 (là) — to leave behind, to forget (HSK 5)
+
 ---
 
 比赛延期虽然让人有些意外，但我暗自庆幸自己多了几天练习时间。
@@ -441,6 +663,12 @@
 - 延期 (yán qī) — переносить срок, откладывать (HSK 5)
 - 意外 (yì wài) — неожиданный (HSK 5)
 - 暗自 (àn zì) — втайне, про себя (HSK 6)
+
+Although postponing the match was a bit unexpected, I was secretly glad to have a few extra days to practice.
+
+- 延期 (yán qī) — to postpone, to delay (HSK 5)
+- 意外 (yì wài) — unexpected (HSK 5)
+- 暗自 (àn zì) — secretly, to oneself (HSK 6)
 
 ---
 
@@ -454,6 +682,12 @@
 - 开幕 (kāi mù) — открываться (HSK 5)
 - 晚会 (wǎn huì) — вечер, праздничный концерт (HSK 4)
 
+To welcome the international film festival, the local government held a grand opening gala by the sea.
+
+- 迎接 (yíng jiē) — to welcome, to greet (HSK 5)
+- 开幕 (kāi mù) — to open (of an event) (HSK 5)
+- 晚会 (wǎn huì) — evening gala, party (HSK 4)
+
 ---
 
 尽管外面的雨下个不停，但他们仍然如期举行了那场盛大的婚礼。
@@ -463,6 +697,12 @@
 - 尽管 (jǐn guǎn) — несмотря на то что (HSK 4)
 - 仍然 (réng rán) — по-прежнему, всё равно (HSK 4)
 - 如期 (rú qī) — в установленный срок (HSK 6)
+
+Although it kept raining outside, they still held the grand wedding as scheduled.
+
+- 尽管 (jǐn guǎn) — even though, despite (HSK 4)
+- 仍然 (réng rán) — still, as before (HSK 4)
+- 如期 (rú qī) — as scheduled, on time (HSK 6)
 
 ---
 
@@ -476,6 +716,12 @@
 - 汇聚 (huì jù) — собираться вместе, стекаться (HSK 6)
 - 探讨 (tàn tǎo) — обсуждать, исследовать (HSK 6)
 
+This grand academic gathering brought together experts from over forty countries to discuss the future of artificial intelligence.
+
+- 学术 (xué shù) — academic, scholarly (HSK 5)
+- 汇聚 (huì jù) — to gather together, to converge (HSK 6)
+- 探讨 (tàn tǎo) — to discuss, to explore (HSK 6)
+
 ---
 
 能受邀参加这样一场行业盛会，对年轻创业者来说是一次难得的机会。
@@ -486,6 +732,13 @@
 - 行业 (háng yè) — отрасль, сфера деятельности (HSK 5)
 - 创业者 (chuàng yè zhě) — предприниматель (HSK 6)
 - 难得 (nán dé) — редкий, ценный (HSK 5)
+
+Being invited to attend such a major industry event is a rare opportunity for young entrepreneurs.
+
+- 受邀 (shòu yāo) — to be invited (HSK 6)
+- 行业 (háng yè) — industry, sector (HSK 5)
+- 创业者 (chuàng yè zhě) — entrepreneur (HSK 6)
+- 难得 (nán dé) — rare, hard to come by (HSK 5)
 
 ---
 
@@ -499,6 +752,12 @@
 - 摆 (bǎi) — накрывать (стол), устраивать (пир) (HSK 5)
 - 亲戚 (qīn qi) — родственники (HSK 4)
 
+Xiao Wang plans to host his wedding banquet in his hometown next month and invite all his relatives and friends to celebrate together.
+
+- 老家 (lǎo jiā) — hometown (HSK 5)
+- 摆 (bǎi) — to set up, to host (a banquet) (HSK 5)
+- 亲戚 (qīn qi) — relatives (HSK 4)
+
 ---
 
 什么时候能喝上你们俩的喜酒啊？大家可都等着沾沾喜气呢！
@@ -507,6 +766,11 @@
 
 - 沾 (zhān) — перенять, приобщиться (к удаче) (HSK 6)
 - 喜气 (xǐ qì) — радостная атмосфера, счастье (HSK 6)
+
+When will we get to attend your wedding banquet? Everyone is waiting to share in your good fortune!
+
+- 沾 (zhān) — to rub off on, to share in (luck) (HSK 6)
+- 喜气 (xǐ qì) — joyful atmosphere, good fortune (HSK 6)
 
 ---
 
@@ -520,6 +784,12 @@
 - 格外 (gé wài) — особенно, исключительно (HSK 5)
 - 活力 (huó lì) — жизненная энергия, бодрость (HSK 5)
 
+She specially wore a festive red sweater today, making her look extra lively.
+
+- 毛衣 (máo yī) — sweater (HSK 4)
+- 格外 (gé wài) — especially, extraordinarily (HSK 5)
+- 活力 (huó lì) — vitality, energy (HSK 5)
+
 ---
 
 大街小巷都播放着欢快的乐曲，处处洋溢着喜庆的节日氛围。
@@ -530,6 +800,13 @@
 - 播放 (bō fàng) — транслировать, проигрывать (HSK 5)
 - 洋溢 (yáng yì) — переполняться, царить (об атмосфере) (HSK 6)
 - 氛围 (fēn wéi) — атмосфера, обстановка (HSK 6)
+
+Cheerful music played through every street and alley, filling the air everywhere with a festive holiday atmosphere.
+
+- 大街小巷 (dà jiē xiǎo xiàng) — every street and alley (HSK 6)
+- 播放 (bō fàng) — to play, to broadcast (HSK 5)
+- 洋溢 (yáng yì) — to brim with, to permeate (HSK 6)
+- 氛围 (fēn wéi) — atmosphere, ambiance (HSK 6)
 
 ---
 
@@ -543,6 +820,12 @@
 - 同事 (tóng shì) — коллега (HSK 3)
 - 精致 (jīng zhì) — изящный, аккуратно сделанный (HSK 5)
 
+As soon as she returned to the office after her wedding leave, she smilingly handed each colleague a box of delicate wedding candies.
+
+- 婚假 (hūn jià) — wedding leave (HSK 6)
+- 同事 (tóng shì) — colleague (HSK 3)
+- 精致 (jīng zhì) — delicate, exquisite (HSK 5)
+
 ---
 
 孩子们拿着装着巧克力和花生的喜糖袋，高兴得在走廊里跑来跑去。
@@ -552,6 +835,12 @@
 - 花生 (huā shēng) — арахис (HSK 5)
 - 袋 (dài) — пакет, мешочек (HSK 4)
 - 走廊 (zǒu láng) — коридор (HSK 5)
+
+Carrying wedding candy bags filled with chocolates and peanuts, the children ran happily up and down the hallway.
+
+- 花生 (huā shēng) — peanut (HSK 5)
+- 袋 (dài) — bag, pouch (HSK 4)
+- 走廊 (zǒu láng) — corridor, hallway (HSK 5)
 
 ---
 
@@ -566,6 +855,13 @@
 - 欣赏 (xīn shǎng) — любоваться, ценить (HSK 4)
 - 璀璨 (cuǐ càn) — сверкающий, ослепительный (HSK 6)
 
+On the evening of the Lantern Festival, hundreds and thousands of residents gathered by the river to watch the dazzling fireworks display.
+
+- 市民 (shì mín) — city resident, citizen (HSK 5)
+- 聚集 (jù jí) — to gather, to crowd (HSK 5)
+- 欣赏 (xīn shǎng) — to admire, to enjoy (HSK 4)
+- 璀璨 (cuǐ càn) — dazzling, brilliant (HSK 6)
+
 ---
 
 五彩缤纷的烟火在夜空中绽放，把漆黑的湖面映照得格外明亮。
@@ -575,6 +871,12 @@
 - 五彩缤纷 (wǔ cǎi bīn fēn) — разноцветный, пёстрый (HSK 6)
 - 绽放 (zhàn fàng) — расцветать, раскрываться (HSK 6)
 - 映照 (yìng zhào) — освещать, отражать свет (HSK 6)
+
+Multicolored fireworks blossomed in the night sky, lighting up the pitch-black surface of the lake remarkably brightly.
+
+- 五彩缤纷 (wǔ cǎi bīn fēn) — colorful, multicolored (HSK 6)
+- 绽放 (zhàn fàng) — to blossom, to burst open (HSK 6)
+- 映照 (yìng zhào) — to illuminate, to cast light on (HSK 6)
 
 ---
 
@@ -588,6 +890,12 @@
 - 在场 (zài chǎng) — присутствовать на месте (HSK 5)
 - 安静 (ān jìng) — тихий, спокойный (HSK 3)
 
+The early morning flag-raising ceremony was very solemn, and everyone present silently watched the flag rise in tribute.
+
+- 升旗 (shēng qí) — to raise a flag (HSK 5)
+- 在场 (zài chǎng) — present, on site (HSK 5)
+- 安静 (ān jìng) — quiet, calm (HSK 3)
+
 ---
 
 面对庄严的法庭，证人神情严肃地讲述了自己当晚看到的一切。
@@ -598,6 +906,13 @@
 - 证人 (zhèng rén) — свидетель (HSK 6)
 - 神情 (shén qíng) — выражение лица (HSK 6)
 - 严肃 (yán sù) — серьёзный, строгий (HSK 5)
+
+Facing the solemn courtroom, the witness gravely recounted everything he had seen that night.
+
+- 法庭 (fǎ tíng) — courtroom, court (HSK 6)
+- 证人 (zhèng rén) — witness (HSK 6)
+- 神情 (shén qíng) — facial expression (HSK 6)
+- 严肃 (yán sù) — serious, stern (HSK 5)
 
 ---
 
@@ -611,6 +926,12 @@
 - 古镇 (gǔ zhèn) — старинный городок (HSK 5)
 - 年味 (nián wèi) — новогодний колорит (HSK 6)
 
+As Spring Festival approached, every old street in the ancient town was decked out with lanterns and streamers, brimming with a rich festive spirit.
+
+- 临近 (lín jìn) — to approach, to draw near (HSK 6)
+- 古镇 (gǔ zhèn) — ancient town (HSK 5)
+- 年味 (nián wèi) — New Year atmosphere (HSK 6)
+
 ---
 
 为了迎接远道而来的客人，村里家家户户提前几天就张灯结彩。
@@ -620,6 +941,12 @@
 - 远道而来 (yuǎn dào ér lái) — приехать издалека (HSK 6)
 - 提前 (tí qián) — заранее (HSK 4)
 - 村里 (cūn lǐ) — в деревне (HSK 4)
+
+To welcome guests coming from afar, every household in the village put up lanterns and decorations several days in advance.
+
+- 远道而来 (yuǎn dào ér lái) — to come from afar (HSK 6)
+- 提前 (tí qián) — in advance, ahead of time (HSK 4)
+- 村里 (cūn lǐ) — in the village (HSK 4)
 
 ---
 
@@ -633,6 +960,12 @@
 - 空地 (kòng dì) — пустырь, открытая площадка (HSK 5)
 - 兴奋 (xīng fèn) — взволнованный, воодушевлённый (HSK 4)
 
+On New Year's Eve, the children held small sparklers and excitedly drew circles in the open lot.
+
+- 跨年 (kuà nián) — to ring in the New Year (HSK 5)
+- 空地 (kòng dì) — open ground, clearing (HSK 5)
+- 兴奋 (xīng fèn) — excited, thrilled (HSK 4)
+
 ---
 
 夜空中的烟花虽然转瞬即逝，却给在场的每个人都留下了难忘的回忆。
@@ -643,3 +976,8 @@
 - 难忘 (nán wàng) — незабываемый (HSK 5)
 - 回忆 (huí yì) — воспоминание (HSK 5)
 
+Though fireworks in the night sky vanish in an instant, they left unforgettable memories for everyone present.
+
+- 转瞬即逝 (zhuǎn shùn jí shì) — to vanish in a flash, fleeting (HSK 6)
+- 难忘 (nán wàng) — unforgettable (HSK 5)
+- 回忆 (huí yì) — memory (HSK 5)

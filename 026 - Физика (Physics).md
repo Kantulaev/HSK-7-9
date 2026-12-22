@@ -60,6 +60,11 @@
 - 直观 (zhí guān) — наглядный (HSK 6)
 - 感受 (gǎn shòu) — почувствовать (HSK 4)
 
+In physics class, the teacher dropped an egg into concentrated saltwater so we could see buoyancy shift right before our eyes.
+
+- 直观 (zhí guān) — visual, intuitive (HSK 6)
+- 感受 (gǎn shòu) — to experience, to feel (HSK 4)
+
 ---
 
 这件充气救生衣浮力非常足，就算完全不会游泳的人穿在身上也能稳稳浮起来。
@@ -68,6 +73,11 @@
 
 - 救生衣 (jiù shēng yī) — спасательный жилет (HSK 5)
 - 稳稳 (wěn wěn) — устойчиво, уверенно (HSK 5)
+
+This inflatable life vest has plenty of buoyancy—even a total non-swimmer floats securely wearing it.
+
+- 救生衣 (jiù shēng yī) — life jacket (HSK 5)
+- 稳稳 (wěn wěn) — steadily (HSK 5)
 
 ---
 
@@ -80,6 +90,11 @@
 - 炖 (dùn) — тушить (HSK 5)
 - 普通 (pǔ tōng) — обычный (HSK 4)
 
+Pressure cookers raise water's boiling point, stewing ribs and beef in less than half the time of a regular pot.
+
+- 炖 (dùn) — to stew (HSK 5)
+- 普通 (pǔ tōng) — ordinary (HSK 4)
+
 ---
 
 野外放风筝时一定要远离高压电线，避免风筝线缠绕引发触电危险。
@@ -88,6 +103,11 @@
 
 - 风筝 (fēng zheng) — воздушный змей (HSK 4)
 - 远离 (yuǎn lí) — держаться подальше (HSK 5)
+
+When flying kites outdoors, stay far clear of high-voltage power lines so tangled string doesn't cause electric shock.
+
+- 风筝 (fēng zheng) — kite (HSK 4)
+- 远离 (yuǎn lí) — to stay away from (HSK 5)
 
 ---
 
@@ -100,6 +120,11 @@
 - 严禁 (yán jìn) — строго запрещено (HSK 6)
 - 电器 (diàn qì) — электроприбор (HSK 5)
 
+For electrical safety, student dorms strictly ban high-power appliances over 1,000 watts.
+
+- 严禁 (yán jìn) — strictly forbidden (HSK 6)
+- 电器 (diàn qì) — appliance (HSK 5)
+
 ---
 
 这台新款吹风机功率虽然大，但风声经过降噪处理，晚上吹头也不算太吵。
@@ -108,6 +133,11 @@
 
 - 吹风机 (chuī fēng jī) — фен (HSK 5)
 - 处理 (chǔ lǐ) — обработка (HSK 5)
+
+Though this new hair dryer packs plenty of power, noise-dampening keeps it quiet enough for nighttime use.
+
+- 吹风机 (chuī fēng jī) — hair dryer (HSK 5)
+- 处理 (chǔ lǐ) — treatment, processing (HSK 5)
 
 ---
 
@@ -120,6 +150,11 @@
 - 扶手 (fú shǒu) — поручень (HSK 5)
 - 急刹车 (jí shā chē) — резко затормозить (HSK 5)
 
+When a bus slams on the brakes, inertia pitches passengers forward—always grip a handrail while standing.
+
+- 扶手 (fú shǒu) — handrail (HSK 5)
+- 急刹车 (jí shā chē) — to brake suddenly (HSK 5)
+
 ---
 
 做事不能总是凭着惯性照搬老办法，偶尔跳出来反思才能找到更好思路。
@@ -128,6 +163,11 @@
 
 - 照搬 (zhào bān) — слепо копировать (HSK 6)
 - 反思 (fǎn sī) — переосмысливать (HSK 6)
+
+Don't always copy old habits out of sheer inertia; stepping back to reflect now and then unlocks better approaches.
+
+- 照搬 (zhào bān) — to copy blindly (HSK 6)
+- 反思 (fǎn sī) — to reflect (HSK 6)
 
 ---
 
@@ -140,6 +180,11 @@
 - 磁场 (cí chǎng) — магнитное поле (HSK 6)
 - 伤害 (shāng hài) — вред (HSK 4)
 
+The doctor explained that hospital MRI scans mainly rely on magnetic fields to form images without harmful ionizing radiation.
+
+- 磁场 (cí chǎng) — magnetic field (HSK 6)
+- 伤害 (shāng hài) — harm (HSK 4)
+
 ---
 
 沿海的核电站在选址和防护上都执行最严格标准，保障周边安全供电。
@@ -148,6 +193,11 @@
 
 - 选址 (xuǎn zhǐ) — выбор места (HSK 6)
 - 保障 (bǎo zhàng) — гарантировать (HSK 6)
+
+Coastal nuclear plants follow the strictest siting and shielding standards to supply nearby areas safely.
+
+- 选址 (xuǎn zhǐ) — site selection (HSK 6)
+- 保障 (bǎo zhàng) — to guarantee (HSK 6)
 
 ---
 
@@ -160,6 +210,11 @@
 - 低碳 (dī tàn) — низкоуглеродный (HSK 5)
 - 选择 (xuǎn zé) — выбор (HSK 3)
 
+As an efficient, low-carbon energy source, peaceful nuclear power has become a key emissions-cutting option for many nations.
+
+- 低碳 (dī tàn) — low-carbon (HSK 5)
+- 选择 (xuǎn zé) — choice (HSK 3)
+
 ---
 
 随着第三代核能发电技术日益成熟，其安全性和稳定供电能力都在不断提升。
@@ -168,6 +223,11 @@
 
 - 日益 (rì yì) — с каждым днём (HSK 6)
 - 成熟 (chéng shú) — зрелый, отработанный (HSK 5)
+
+As third-generation nuclear technology matures, both its safety and steady output continue rising.
+
+- 日益 (rì yì) — increasingly (HSK 6)
+- 成熟 (chéng shú) — mature (HSK 5)
 
 ---
 
@@ -180,6 +240,11 @@
 - 草莓 (cǎo méi) — клубника (HSK 4)
 - 娇嫩 (jiāo nèn) — нежный, хрупкий (HSK 6)
 
+Strawberries have thin, delicate skins—never pack them with heavier fruit lest they get crushed.
+
+- 草莓 (cǎo méi) — strawberry (HSK 4)
+- 娇嫩 (jiāo nèn) — delicate (HSK 6)
+
 ---
 
 早高峰地铁里人潮涌动，大家在车厢里互相挤压，连转身都挺费劲。
@@ -188,6 +253,11 @@
 
 - 车厢 (chē xiāng) — вагон (HSK 5)
 - 费劲 (fèi jìn) — требовать усилий (HSK 5)
+
+During morning rush hour, surging subway crowds press tightly together inside the cars—even turning around takes effort.
+
+- 车厢 (chē xiāng) — train car (HSK 5)
+- 费劲 (fèi jìn) — effortful (HSK 5)
 
 ---
 
@@ -200,6 +270,11 @@
 - 拱桥 (gǒng qiáo) — арочный мост (HSK 6)
 - 行人 (xíng rén) — пешеход (HSK 5)
 
+Though this ancient stone arch bridge has weathered centuries of storms, it still carries passing pedestrians steadily today.
+
+- 拱桥 (gǒng qiáo) — arch bridge (HSK 6)
+- 行人 (xíng rén) — pedestrian (HSK 5)
+
 ---
 
 这本发黄的旧相册里承载着我们一家三代人最珍贵的成长记忆。
@@ -208,6 +283,11 @@
 
 - 相册 (xiàng cè) — фотоальбом (HSK 5)
 - 珍贵 (zhēn guì) — драгоценный (HSK 5)
+
+This yellowed old photo album holds the most treasured childhood memories of three generations in our family.
+
+- 相册 (xiàng cè) — photo album (HSK 5)
+- 珍贵 (zhēn guì) — precious (HSK 5)
 
 ---
 
@@ -220,6 +300,11 @@
 - 筷子 (kuài zi) — палочки для еды (HSK 3)
 - 弯折 (wān zhé) — изгибаться (HSK 6)
 
+A chopstick dipped slantwise into a glass of clear water appears bent at the surface due to light refraction.
+
+- 筷子 (kuài zi) — chopsticks (HSK 3)
+- 弯折 (wān zhé) — to bend (HSK 6)
+
 ---
 
 从这部普通家庭的生活剧里，我们能清晰折射出近三十年社会的巨大变迁。
@@ -228,6 +313,11 @@
 
 - 清晰 (qīng xī) — чётко, ясно (HSK 5)
 - 变迁 (biàn qiān) — перемены, сдвиги (HSK 6)
+
+Through this drama about an ordinary family, we clearly see reflected the sweeping social changes of the past thirty years.
+
+- 清晰 (qīng xī) — clearly (HSK 5)
+- 变迁 (biàn qiān) — changes, evolution (HSK 6)
 
 ---
 
@@ -240,6 +330,11 @@
 - 理念 (lǐ niàn) — концепция, идея (HSK 6)
 - 过时 (guò shí) — устареть (HSK 5)
 
+The green design philosophy this architect championed thirty years ago was way ahead of its time—and still feels fresh today.
+
+- 理念 (lǐ niàn) — concept, philosophy (HSK 6)
+- 过时 (guò shí) — outdated (HSK 5)
+
 ---
 
 现在不少家长盲目给学龄前孩子报班搞超前学习，反而容易磨掉求知兴趣。
@@ -248,6 +343,11 @@
 
 - 盲目 (máng mù) — слепо (HSK 5)
 - 求知 (qiú zhī) — стремиться к знаниям (HSK 6)
+
+Many parents nowadays blindly enroll preschoolers in accelerated classes, which often wears down their curiosity instead.
+
+- 盲目 (máng mù) — blindly (HSK 5)
+- 求知 (qiú zhī) — to seek knowledge (HSK 6)
 
 ---
 
@@ -260,6 +360,11 @@
 - 瀑布 (pù bù) — водопад (HSK 5)
 - 清凉 (qīng liáng) — прохладный (HSK 5)
 
+This valley waterfall plunges eighty vertical meters—standing below, you feel the cool mist.
+
+- 瀑布 (pù bù) — waterfall (HSK 5)
+- 清凉 (qīng liáng) — cool, refreshing (HSK 5)
+
 ---
 
 理想预期定得太高时，一旦现实不如意，人就很容易产生巨大的心理落差。
@@ -268,6 +373,11 @@
 
 - 预期 (yù qī) — ожидание, прогноз (HSK 6)
 - 不如意 (bù rú yì) — не так, как хотелось бы (HSK 6)
+
+When expectations are set way too high, reality falling short easily sparks a sharp emotional letdown.
+
+- 预期 (yù qī) — expectation (HSK 6)
+- 不如意 (bù rú yì) — unsatisfactory (HSK 6)
 
 ---
 
@@ -280,6 +390,11 @@
 - 越野车 (yuè yě chē) — внедорожник (HSK 5)
 - 泥泞 (ní nìng) — грязный, размытый (HSK 6)
 
+This new SUV packs serious horsepower, climbing muddy, steep slopes effortlessly.
+
+- 越野车 (yuè yě chē) — off-road vehicle (HSK 5)
+- 泥泞 (ní nìng) — muddy (HSK 6)
+
 ---
 
 距离项目交付只剩最后一周，整个研发团队都开足马力进入了冲刺阶段。
@@ -288,6 +403,11 @@
 
 - 交付 (jiāo fù) — сдать, передать заказчику (HSK 6)
 - 冲刺 (chōng cì) — финишный рывок (HSK 6)
+
+With only one final week left before delivery, the entire R&D team kicked into full throttle for the final sprint.
+
+- 交付 (jiāo fù) — to deliver (HSK 6)
+- 冲刺 (chōng cì) — sprint (HSK 6)
 
 ---
 
@@ -300,6 +420,11 @@
 - 拆封 (chāi fēng) — вскрыть упаковку (HSK 6)
 - 保存 (bǎo cún) — хранить (HSK 5)
 
+Once opened, coffee beans and tea leaves must be kept in airtight jars, or their aroma fades fast.
+
+- 拆封 (chāi fēng) — to open a package (HSK 6)
+- 保存 (bǎo cún) — to store (HSK 5)
+
 ---
 
 冬天窗户密封条老化透风了，换上一圈新的后，屋里温度明显高了两三度。
@@ -308,6 +433,11 @@
 
 - 老化 (lǎo huà) — износиться, состариться (HSK 6)
 - 透风 (tòu fēng) — продуваться, сквозить (HSK 6)
+
+The window's aging rubber seal was letting drafts in—swapping in a fresh strip warmed the room by two or three degrees.
+
+- 老化 (lǎo huà) — to age, to wear out (HSK 6)
+- 透风 (tòu fēng) — drafty (HSK 6)
 
 ---
 
@@ -320,6 +450,11 @@
 - 留意 (liú yì) — обращать внимание (HSK 5)
 - 标签 (biāo qiān) — ярлык, наклейка (HSK 5)
 
+Check the energy-efficiency label when buying ACs or fridges—Grade 1 models use the least power and save the most.
+
+- 留意 (liú yì) — to pay attention to (HSK 5)
+- 标签 (biāo qiān) — label (HSK 5)
+
 ---
 
 这座新型数据中心采用自然风冷降温，一年下来把机房整体能耗降了三成。
@@ -328,6 +463,11 @@
 
 - 降温 (jiàng wēn) — снижать температуру (HSK 5)
 - 三成 (sān chéng) — тридцать процентов (HSK 5)
+
+This new data center uses natural air cooling, cutting overall energy consumption by 30 percent over the year.
+
+- 降温 (jiàng wēn) — to cool down (HSK 5)
+- 三成 (sān chéng) — 30 percent (HSK 5)
 
 ---
 
@@ -340,6 +480,11 @@
 - 灯泡 (dēng pào) — лампочка (HSK 5)
 - 电费 (diàn fèi) — плата за электричество (HSK 4)
 
+Replacing our old 60-watt bulbs with 9-watt LEDs kept the exact same brightness while slashing the electric bill.
+
+- 灯泡 (dēng pào) — light bulb (HSK 5)
+- 电费 (diàn fèi) — electricity bill (HSK 4)
+
 ---
 
 这台新款充电头支持六十五瓦快充，半小时就能把笔记本电充到一大半。
@@ -348,6 +493,11 @@
 
 - 支持 (zhī chí) — поддерживать (HSK 4)
 - 笔记本 (bǐ jì běn) — ноутбук (HSK 4)
+
+This new charger supports 65-watt fast charging—enough to top a laptop well past halfway in thirty minutes.
+
+- 支持 (zhī chí) — to support (HSK 4)
+- 笔记本 (bǐ jì běn) — laptop (HSK 4)
 
 ---
 
@@ -360,6 +510,11 @@
 - 传承 (chuán chéng) — передавать по наследству (HSK 6)
 - 不可或缺 (bù kě huò quē) — незаменимый (HSK 6)
 
+Writing, architecture, and folk ballads are all indispensable cultural vessels carrying millennia of memory.
+
+- 传承 (chuán chéng) — to pass down (HSK 6)
+- 不可或缺 (bù kě huò quē) — indispensable (HSK 6)
+
 ---
 
 在纸张发明之前，竹简、木牍和丝帛曾长期充当人们记录信息的主要载体。
@@ -368,6 +523,11 @@
 
 - 竹简 (zhú jiǎn) — бамбуковые дощечки (HSK 6)
 - 充当 (chōng dāng) — выступать в роли (HSK 6)
+
+Before paper was invented, bamboo slips, wooden tablets, and silk long served as the primary media for recording information.
+
+- 竹简 (zhú jiǎn) — bamboo slips (HSK 6)
+- 充当 (chōng dāng) — to serve as (HSK 6)
 
 ---
 
@@ -380,6 +540,11 @@
 - 羽绒服 (yǔ róng fú) — пуховик (HSK 5)
 - 腾出 (téng chū) — освободить (место/время) (HSK 6)
 
+Packing winter down coats and thick quilts into vacuum bags freed up half the closet instantly.
+
+- 羽绒服 (yǔ róng fú) — down jacket (HSK 5)
+- 腾出 (téng chū) — to free up (HSK 6)
+
 ---
 
 声音的传播需要空气等介质，因此在完全真空的太空环境里是听不见声音的。
@@ -388,6 +553,11 @@
 
 - 传播 (chuán bō) — распространяться (HSK 5)
 - 介质 (jiè zhì) — среда (физ.) (HSK 6)
+
+Sound needs a medium like air to travel, so you can't hear anything in the total vacuum of outer space.
+
+- 传播 (chuán bō) — to propagate (HSK 5)
+- 介质 (jiè zhì) — medium (HSK 6)
 
 ---
 
@@ -400,6 +570,11 @@
 - 流线型 (liú xiàn xíng) — обтекаемая форма (HSK 6)
 - 程度 (chéng dù) — степень (HSK 5)
 
+High-speed trains feature sleek, streamlined noses precisely to minimize air drag at top speed.
+
+- 流线型 (liú xiàn xíng) — streamlined (HSK 6)
+- 程度 (chéng dù) — degree, extent (HSK 5)
+
 ---
 
 任何一项触及旧习惯的改革初期难免遇到阻力，只要方向正确就要坚持推进。
@@ -408,6 +583,11 @@
 
 - 改革 (gǎi gé) — реформа (HSK 5)
 - 难免 (nán miǎn) — неизбежно (HSK 5)
+
+Any reform touching old habits meets resistance at first—if the direction is right, keep pushing forward.
+
+- 改革 (gǎi gé) — reform (HSK 5)
+- 难免 (nán miǎn) — inevitably (HSK 5)
 
 ---
 
@@ -420,6 +600,11 @@
 - 近视 (jìn shì) — близорукость (HSK 5)
 - 招牌 (zhāo pai) — вывеска (HSK 5)
 
+He rested a week after laser eye surgery—now he reads distant signs crystal clearly without glasses.
+
+- 近视 (jìn shì) — nearsightedness (HSK 5)
+- 招牌 (zhāo pai) — signboard (HSK 5)
+
 ---
 
 老师上课时常拿一支小红点激光笔，方便在投影大屏幕上指出重点内容。
@@ -428,6 +613,11 @@
 
 - 投影 (tóu yǐng) — проекция (HSK 5)
 - 重点 (zhòng diǎn) — главный пункт (HSK 4)
+
+Teachers often use a tiny red laser pointer in class to highlight key points on the projection screen.
+
+- 投影 (tóu yǐng) — projection (HSK 5)
+- 重点 (zhòng diǎn) — key point (HSK 4)
 
 ---
 
@@ -440,6 +630,11 @@
 - 叶片 (yè piàn) — лист (растения) (HSK 5)
 - 耀眼 (yào yǎn) — ослепительный, яркий (HSK 6)
 
+Red blossoms are lovely, yet without lush green leaves beside them, their brilliance wouldn't shine nearly as brightly.
+
+- 叶片 (yè piàn) — leaf blade (HSK 5)
+- 耀眼 (yào yǎn) — dazzling (HSK 6)
+
 ---
 
 她选了一条素雅的米白色丝巾，很好地衬托出了整个人温柔知性的气质。
@@ -448,6 +643,11 @@
 
 - 素雅 (sù yǎ) — скромно-изящный (HSK 6)
 - 气质 (qì zhì) — манера держаться, шарм (HSK 5)
+
+She picked an understated cream silk scarf that beautifully complemented her gentle, poised aura.
+
+- 素雅 (sù yǎ) — plain and elegant (HSK 6)
+- 气质 (qì zhì) — poise, aura (HSK 5)
 
 ---
 
@@ -460,6 +660,11 @@
 - 小径 (xiǎo jìng) — тропинка (HSK 6)
 - 金色 (jīn sè) — золотой, золотистый (HSK 5)
 
+Morning sunlight slipped through gaps in the trees, casting golden beams across the leaf-strewn path.
+
+- 小径 (xiǎo jìng) — footpath (HSK 6)
+- 金色 (jīn sè) — golden (HSK 5)
+
 ---
 
 有时我们过度挑剔别人的小缺点，其实是把自己内心的焦虑投射到了对方身上。
@@ -468,6 +673,11 @@
 
 - 挑剔 (tiāo ti) — придирчивый (HSK 6)
 - 焦虑 (jiāo lǜ) — тревога (HSK 6)
+
+Sometimes nitpicking someone else's small flaws is really just projecting our own inner anxiety onto them.
+
+- 挑剔 (tiāo ti) — nitpicky (HSK 6)
+- 焦虑 (jiāo lǜ) — anxiety (HSK 6)
 
 ---
 
@@ -480,6 +690,11 @@
 - 绝境 (jué jìng) — тупик, безвыходная ситуация (HSK 6)
 - 轻言 (qīng yán) — легкомысленно говорить (HSK 6)
 
+Even trapped in the bleakest corner, as long as a single ray of hope remains, never talk lightly of quitting.
+
+- 绝境 (jué jìng) — desperate straits (HSK 6)
+- 轻言 (qīng yán) — to speak lightly (HSK 6)
+
 ---
 
 雨云散开前，天边透出一线耀眼的橘红光芒，很快整片天空就放晴了。
@@ -488,6 +703,11 @@
 
 - 光芒 (guāng máng) — лучи, сияние (HSK 6)
 - 放晴 (fàng qíng) — проясниться (о погоде) (HSK 5)
+
+Before the rain clouds parted, a blazing orange streak broke across the horizon, and soon the whole sky cleared.
+
+- 光芒 (guāng máng) — radiance, beams (HSK 6)
+- 放晴 (fàng qíng) — to clear up (weather) (HSK 5)
 
 ---
 
@@ -500,6 +720,11 @@
 - 醒目 (xǐng mù) — бросающийся в глаза (HSK 6)
 - 保障 (bǎo zhàng) — обеспечивать (HSK 6)
 
+For night-running safety, lots of sportswear adds bright fluorescent reflective strips along cuffs and backs.
+
+- 醒目 (xǐng mù) — eye-catching (HSK 6)
+- 保障 (bǎo zhàng) — to ensure (HSK 6)
+
 ---
 
 看书划重点时，我习惯用淡黄色的荧光笔标出关键词，复习时一目了然。
@@ -508,6 +733,11 @@
 
 - 关键词 (guān jiàn cí) — ключевое слово (HSK 5)
 - 一目了然 (yī mù liǎo rán) — ясно с первого взгляда (HSK 6)
+
+When marking key passages, I like using a pale yellow highlighter on keywords so review is clear at a glance.
+
+- 关键词 (guān jiàn cí) — keyword (HSK 5)
+- 一目了然 (yī mù liǎo rán) — clear at a glance (HSK 6)
 
 ---
 
@@ -520,6 +750,11 @@
 - 创意 (chuàng yì) — креативный (HSK 5)
 - 生机 (shēng jī) — жизненная сила (HSK 6)
 
+Converted into a creative arts district, this century-old factory burst back to life with fresh energy.
+
+- 创意 (chuàng yì) — creative (HSK 5)
+- 生机 (shēng jī) — vitality (HSK 6)
+
 ---
 
 每当谈起自己热爱的天文摄影，平时内向的他眼里立刻焕发出迷人的神采。
@@ -528,6 +763,11 @@
 
 - 内向 (nèi xiàng) — замкнутый, интровертный (HSK 5)
 - 神采 (shén cǎi) — блеск, воодушевление (HSK 6)
+
+Whenever the normally introverted guy talks about astrophotography, his eyes instantly light up with charm.
+
+- 内向 (nèi xiàng) — introverted (HSK 5)
+- 神采 (shén cǎi) — radiance, spirit (HSK 6)
 
 ---
 
@@ -540,6 +780,11 @@
 - 强烈 (qiáng liè) — сильный, резкий (HSK 5)
 - 墨镜 (mò jìng) — солнцезащитные очки (HSK 5)
 
+Midday glare off the lake is so fierce you can barely keep your eyes open—throw your sunglasses on.
+
+- 强烈 (qiáng liè) — intense, strong (HSK 5)
+- 墨镜 (mò jìng) — sunglasses (HSK 5)
+
 ---
 
 对面来车一直开着远光灯，强光直接晃得我差点没看清前面的斑马线。
@@ -548,6 +793,11 @@
 
 - 斑马线 (bān mǎ xiàn) — пешеходный переход («зебра») (HSK 5)
 - 差点 (chà diǎn) — чуть не (HSK 4)
+
+An oncoming car kept its high beams on, dazzling me so badly I almost missed the crosswalk ahead.
+
+- 斑马线 (bān mǎ xiàn) — crosswalk (HSK 5)
+- 差点 (chà diǎn) — almost (HSK 4)
 
 ---
 
@@ -560,6 +810,11 @@
 - 戏曲 (xì qǔ) — традиционная китайская опера (HSK 5)
 - 片段 (piàn duàn) — фрагмент, отрывок (HSK 5)
 
+Though she retired years ago, the classic opera scenes where she shone onstage remain unforgettable.
+
+- 戏曲 (xì qǔ) — traditional opera (HSK 5)
+- 片段 (piàn duàn) — clip, excerpt (HSK 5)
+
 ---
 
 经过专业工匠耐心清洗修复，这件出土金器重新露出了耀眼动人的光彩。
@@ -568,6 +823,11 @@
 
 - 工匠 (gōng jiàng) — мастер, ремесленник (HSK 6)
 - 清洗 (qīng xǐ) — очищать, промывать (HSK 5)
+
+After patient cleaning and restoration by skilled artisans, this unearthed gold artifact gleams brilliantly again.
+
+- 工匠 (gōng jiàng) — artisan (HSK 6)
+- 清洗 (qīng xǐ) — to clean, to wash (HSK 5)
 
 ---
 
@@ -580,6 +840,11 @@
 - 均匀 (jūn yún) — равномерно (HSK 5)
 - 青菜 (qīng cài) — зелень, листовые овощи (HSK 4)
 
+Mom says greens stir-fried in a traditional cast-iron wok heat evenly and pack incredible smoky flavor.
+
+- 均匀 (jūn yún) — evenly (HSK 5)
+- 青菜 (qīng cài) — leafy greens (HSK 4)
+
 ---
 
 趁热打铁这句话告诉我们，遇到好时机一定要果断行动，不要拖延观望。
@@ -588,6 +853,11 @@
 
 - 果断 (guǒ duàn) — решительный (HSK 6)
 - 拖延 (tuō yán) — затягивать, откладывать (HSK 6)
+
+The proverb "Strike while the iron is hot" reminds us to act decisively when good timing arrives rather than stalling.
+
+- 果断 (guǒ duàn) — decisive (HSK 6)
+- 拖延 (tuō yán) — to procrastinate (HSK 6)
 
 ---
 
@@ -600,6 +870,11 @@
 - 气象 (qì xiàng) — метеорология, погода (HSK 5)
 - 升空 (shēng kōng) — подняться в небо (HSK 6)
 
+As the countdown hit zero, the new weather satellite roared skyward amid thunderous noise.
+
+- 气象 (qì xiàng) — meteorology (HSK 5)
+- 升空 (shēng kōng) — to lift off (HSK 6)
+
 ---
 
 山顶上的信号发射塔修好以后，这几个偏远山村终于都能顺畅打视频电话了。
@@ -608,6 +883,11 @@
 
 - 信号 (xìn hào) — сигнал (HSK 5)
 - 偏远 (piān yuǎn) — отдалённый (HSK 6)
+
+Once the hilltop signal tower was repaired, these remote mountain villages could finally make smooth video calls.
+
+- 信号 (xìn hào) — signal (HSK 5)
+- 偏远 (piān yuǎn) — remote (HSK 6)
 
 ---
 
@@ -620,6 +900,11 @@
 - 直播 (zhí bō) — прямой эфир (HSK 5)
 - 屏住呼吸 (bǐng zhù hū xī) — затаить дыхание (HSK 6)
 
+TV broadcast the breathtaking liftoff of the carrier rocket live while the whole family held its breath watching the screen.
+
+- 直播 (zhí bō) — livestream, live broadcast (HSK 5)
+- 屏住呼吸 (bǐng zhù hū xī) — to hold one's breath (HSK 6)
+
 ---
 
 他学新软件的速度快得像坐火箭一样，才上手三天就做得比老员工还熟。
@@ -628,6 +913,11 @@
 
 - 上手 (shàng shǒu) — освоиться, приступить (HSK 5)
 - 软件 (ruǎn jiàn) — программное обеспечение (HSK 5)
+
+He picked up the new software at rocket speed—after just three days, he was faster than veteran staff.
+
+- 上手 (shàng shǒu) — to get the hang of (HSK 5)
+- 软件 (ruǎn jiàn) — software (HSK 5)
 
 ---
 
@@ -640,6 +930,11 @@
 - 依赖 (yī lài) — полагаться, зависеть (HSK 5)
 - 导航 (dǎo háng) — навигация (HSK 5)
 
+The pinpoint navigation we rely on while driving today depends on dozens of BeiDou satellites overhead.
+
+- 依赖 (yī lài) — to rely on (HSK 5)
+- 导航 (dǎo háng) — navigation (HSK 5)
+
 ---
 
 天文学课上我们用望远镜清楚看到了木星旁边绕着它旋转的几颗明亮卫星。
@@ -648,6 +943,11 @@
 
 - 望远镜 (wàng yuǎn jìng) — телескоп, бинокль (HSK 5)
 - 旋转 (xuán zhuǎn) — вращаться (HSK 6)
+
+In astronomy class, we peered through a telescope and clearly spotted several bright moons orbiting Jupiter.
+
+- 望远镜 (wàng yuǎn jìng) — telescope (HSK 5)
+- 旋转 (xuán zhuǎn) — to rotate, to revolve (HSK 6)
 
 ---
 
@@ -660,6 +960,11 @@
 - 实时 (shí shí) — в реальном времени (HSK 5)
 - 监控 (jiān kòng) — мониторить, контролировать (HSK 6)
 
+Air traffic controllers rely on high-precision radar to track every plane's heading and altitude in real time.
+
+- 实时 (shí shí) — in real time (HSK 5)
+- 监控 (jiān kòng) — to monitor (HSK 6)
+
 ---
 
 这辆新车配备了倒车雷达，离后面墙面太近时就会发出清晰的提示音。
@@ -668,6 +973,11 @@
 
 - 配备 (pèi bèi) — оснащать (HSK 6)
 - 倒车 (dào chē) — сдавать назад (HSK 5)
+
+This new car comes with backup radar that emits a crisp beep when you get too close to a rear wall.
+
+- 配备 (pèi bèi) — to equip (HSK 6)
+- 倒车 (dào chē) — to reverse a car (HSK 5)
 
 ---
 
@@ -680,6 +990,11 @@
 - 隧道 (suì dào) — тоннель (HSK 6)
 - 岩石 (yán shí) — горная порода, скала (HSK 6)
 
+While tunneling through mountains, crews must blast rock under tight security using specialized explosives.
+
+- 隧道 (suì dào) — tunnel (HSK 6)
+- 岩石 (yán shí) — rock (HSK 6)
+
 ---
 
 历史上火药和炸药的发明，在采矿和开山修路中极大减轻了人力负担。
@@ -688,6 +1003,11 @@
 
 - 火药 (huǒ yào) — порох (HSK 5)
 - 负担 (fù dān) — нагрузка, бремя (HSK 5)
+
+Historically, gunpowder and explosives massively lightened human labor in mining and carving mountain roads.
+
+- 火药 (huǒ yào) — gunpowder (HSK 5)
+- 负担 (fù dān) — burden (HSK 5)
 
 ---
 
@@ -700,6 +1020,11 @@
 - 警示 (jǐng shì) — предупреждение (HSK 6)
 - 孕妇 (yùn fù) — беременная женщина (HSK 5)
 
+A bold warning sign outside the radiology department reminds expectant mothers and bystanders to keep clear.
+
+- 警示 (jǐng shì) — warning (HSK 6)
+- 孕妇 (yùn fù) — pregnant woman (HSK 5)
+
 ---
 
 清晨的太阳跃出东边海面，向四面八方放射出万道耀眼的金色晨光。
@@ -708,6 +1033,11 @@
 
 - 跃出 (yuè chū) — выпрыгнуть, появиться (HSK 6)
 - 四面八方 (sì miàn bā fāng) — во все стороны (HSK 5)
+
+The morning sun leaped above the eastern sea, radiating countless dazzling golden beams in every direction.
+
+- 跃出 (yuè chū) — to leap out (HSK 6)
+- 四面八方 (sì miàn bā fāng) — in all directions (HSK 5)
 
 ---
 
@@ -720,6 +1050,11 @@
 - 微波炉 (wēi bō lú) — микроволновка (HSK 5)
 - 陶瓷 (táo cí) — керамика (HSK 6)
 
+When microwaving food, always use heat-safe glass or ceramic containers—never regular plastic boxes.
+
+- 微波炉 (wēi bō lú) — microwave (HSK 5)
+- 陶瓷 (táo cí) — ceramics (HSK 6)
+
 ---
 
 实验室里用来存放酸碱溶液的容器，瓶身外都必须清晰贴上名称和日期。
@@ -728,6 +1063,11 @@
 
 - 存放 (cún fàng) — хранить (HSK 5)
 - 溶液 (róng yè) — раствор (HSK 6)
+
+Lab containers holding acid or alkali solutions must display clear labels stating the name and date.
+
+- 存放 (cún fàng) — to store (HSK 5)
+- 溶液 (róng yè) — solution (HSK 6)
 
 ---
 
@@ -740,6 +1080,11 @@
 - 滚烫 (gǔn tàng) — обжигающе горячий (HSK 6)
 - 瞬间 (shùn jiān) — мгновенно (HSK 5)
 
+Accidentally touching a scalding kettle lid makes your body pull back instantly by reflex to protect itself.
+
+- 滚烫 (gǔn tàng) — scalding hot (HSK 6)
+- 瞬间 (shùn jiān) — in an instant (HSK 5)
+
 ---
 
 平静的湖面像一面大镜子，把岸边秋日的红叶和蓝天清晰地反射出来。
@@ -748,6 +1093,11 @@
 
 - 平静 (píng jìng) — спокойный, гладкий (HSK 5)
 - 镜子 (jìng zi) — зеркало (HSK 3)
+
+Like a giant mirror, the calm lake cleanly reflected the autumn red leaves and blue sky along its shore.
+
+- 平静 (píng jìng) — calm (HSK 5)
+- 镜子 (jìng zi) — mirror (HSK 3)
 
 ---
 
@@ -760,6 +1110,11 @@
 - 果酱 (guǒ jiàng) — варенье, джем (HSK 5)
 - 室温 (shì wēn) — комнатная температура (HSK 5)
 
+Freshly simmered jam is boiling hot—let it cool naturally to room temperature before tightening the lid and refrigerating.
+
+- 果酱 (guǒ jiàng) — jam (HSK 5)
+- 室温 (shì wēn) — room temperature (HSK 5)
+
 ---
 
 发生激烈争吵时，双方最好先各自冷却十分钟，等情绪平静后再好好沟通。
@@ -768,6 +1123,11 @@
 
 - 争吵 (zhēng chǎo) — ссориться (HSK 5)
 - 情绪 (qíng xù) — эмоции, настроение (HSK 5)
+
+During a heated argument, both sides should step back to cool off for ten minutes before talking calmly.
+
+- 争吵 (zhēng chǎo) — to quarrel (HSK 5)
+- 情绪 (qíng xù) — emotion, mood (HSK 5)
 
 ---
 
@@ -780,6 +1140,11 @@
 - 积水 (jī shuǐ) — лужа, скопившаяся вода (HSK 5)
 - 急雨 (jí yǔ) — сильный короткий дождь (HSK 6)
 
+After a brief summer shower on the asphalt, the puddles vanished completely once the sun came out.
+
+- 积水 (jī shuǐ) — standing water, puddle (HSK 5)
+- 急雨 (jí yǔ) — sudden downpour (HSK 6)
+
 ---
 
 晾衣架上的湿衣服放在向阳通风的阳台，水分蒸发得特别快，半天就能干透。
@@ -788,6 +1153,11 @@
 
 - 向阳 (xiàng yáng) — солнечная сторона (HSK 6)
 - 干透 (gān tòu) — высохнуть насквозь (HSK 5)
+
+Wet clothes hung on a sunny, breezy balcony lose moisture fast and dry thoroughly in half a day.
+
+- 向阳 (xiàng yáng) — sunny side (HSK 6)
+- 干透 (gān tòu) — completely dry (HSK 5)
 
 ---
 
@@ -800,6 +1170,11 @@
 - 火星 (huǒ xīng) — искра (HSK 5)
 - 火灾 (huǒ zāi) — пожар (HSK 5)
 
+Lighting campfires carelessly while camping in forests is strictly forbidden—a single spark can trigger a major wildfire.
+
+- 火星 (huǒ xīng) — spark (HSK 5)
+- 火灾 (huǒ zāi) — fire disaster (HSK 5)
+
 ---
 
 刚才厨房燃气灶连续打了几次才顺利点火，估计是底下的电池快没电了。
@@ -808,6 +1183,11 @@
 
 - 燃气灶 (rán qì zào) — газовая плита (HSK 6)
 - 估计 (gū jì) — вероятно, полагать (HSK 4)
+
+The gas stove took several tries to ignite just now—the battery underneath is probably almost dead.
+
+- 燃气灶 (rán qì zào) — gas stove (HSK 6)
+- 估计 (gū jì) — to guess, probably (HSK 4)
 
 ---
 
@@ -820,6 +1200,11 @@
 - 静音 (jìng yīn) — беззвучный режим (HSK 5)
 - 打扰 (dǎ rǎo) — беспокоить (HSK 4)
 
+Switch your phone to silent vibrate before meetings or movies so rings don't disturb people around you.
+
+- 静音 (jìng yīn) — silent mode (HSK 5)
+- 打扰 (dǎ rǎo) — to disturb (HSK 4)
+
 ---
 
 每当重型卡车从楼下老路驶过时，连窗户玻璃都会跟着发出轻微的振动。
@@ -828,6 +1213,11 @@
 
 - 轻微 (qīng wēi) — лёгкий, незначительный (HSK 6)
 - 驶过 (shǐ guò) — проехать мимо (HSK 6)
+
+Whenever heavy trucks rumble down the old street below, even the windowpanes vibrate slightly.
+
+- 轻微 (qīng wēi) — slight, mild (HSK 6)
+- 驶过 (shǐ guò) — to drive past (HSK 6)
 
 ---
 
@@ -840,6 +1230,11 @@
 - 海拔 (hǎi bá) — высота над уровнем моря (HSK 6)
 - 稀薄 (xī bó) — разреженный (HSK 6)
 
+Climbing onto a plateau four thousand meters up, thin air and low pressure mean you should slow your walking pace.
+
+- 海拔 (hǎi bá) — elevation, altitude (HSK 6)
+- 稀薄 (xī bó) — thin, rarefied (HSK 6)
+
 ---
 
 暴风雨来临之前气压很低，屋里又闷又潮，连小狗都懒洋洋地趴在地上不动。
@@ -848,6 +1243,11 @@
 
 - 懒洋洋 (lǎn yāng yāng) — вяло, лениво (HSK 6)
 - 趴 (pā) — лежать ничком (HSK 5)
+
+Air pressure drops right before a storm, leaving the room muggy and damp—even the dog sprawls lazily on the floor.
+
+- 懒洋洋 (lǎn yāng yāng) — lazily (HSK 6)
+- 趴 (pā) — to lie flat (HSK 5)
 
 ---
 
@@ -860,6 +1260,11 @@
 - 支点 (zhī diǎn) — точка опоры (HSK 6)
 - 撬 (qiào) — поддеть рычагом (HSK 6)
 
+Archimedes once famously said, "Give me a fulcrum and a lever long enough, and I shall move the world."
+
+- 支点 (zhī diǎn) — fulcrum (HSK 6)
+- 撬 (qiào) — to pry (HSK 6)
+
 ---
 
 在金融投资中盲目使用高倍杠杆风险极大，一旦市场反转就可能血本无归。
@@ -868,6 +1273,11 @@
 
 - 投资 (tóu zī) — инвестировать (HSK 5)
 - 反转 (fǎn zhuǎn) — разворот, поворот вспять (HSK 6)
+
+Using heavy leverage blindly in investing is hugely risky—one market reversal can wipe you out.
+
+- 投资 (tóu zī) — to invest (HSK 5)
+- 反转 (fǎn zhuǎn) — reversal (HSK 6)
 
 ---
 
@@ -880,6 +1290,11 @@
 - 浴室 (yù shì) — ванная комната (HSK 5)
 - 泡澡 (pào zǎo) — принимать ванну (HSK 5)
 
+Wanting a relaxing hot bath on a summer night, the first thing he does home is turn on the bathroom tap to run water.
+
+- 浴室 (yù shì) — bathroom (HSK 5)
+- 泡澡 (pào zǎo) — to take a bath (HSK 5)
+
 ---
 
 这场友谊赛老将面对刚入门的新手明显有意放水，好让对方多体验几个回合。
@@ -888,3 +1303,8 @@
 
 - 友谊赛 (yǒu yì sài) — товарищеский матч (HSK 5)
 - 回合 (huí hé) — раунд, розыгрыш (HSK 6)
+
+In that friendly match, the veteran clearly went easy on the beginner to let him enjoy a few extra rallies.
+
+- 友谊赛 (yǒu yì sài) — friendly match (HSK 5)
+- 回合 (huí hé) — round, rally (HSK 6)

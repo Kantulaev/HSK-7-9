@@ -71,12 +71,14 @@ export interface ExampleVocabItem {
   hanzi: string;
   pinyin: string;
   ru: string;
+  en?: string;
   level: string;
 }
 
 export interface WordExample {
   zh: string;
   ru: string;
+  en?: string;
   vocab: ExampleVocabItem[];
 }
 

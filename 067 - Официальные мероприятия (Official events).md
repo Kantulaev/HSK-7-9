@@ -50,6 +50,11 @@
 - 开幕 (kāi mù) — открываться (о форуме) (HSK 5)
 - 学者 (xué zhě) — учёный (HSK 5)
 
+Half an hour before the annual academic conference opened, the main hall was already packed with experts and scholars from worldwide.
+
+- 开幕 (kāi mù) — open (a conference) (HSK 5)
+- 学者 (xué zhě) — scholar (HSK 5)
+
 ---
 
 工作人员反复测试了会场音响、投影幕布和同声传译设备，确保万无一失。
@@ -58,6 +63,11 @@
 
 - 测试 (cè shì) — тестировать (HSK 6)
 - 万无一失 (wàn wú yī shī) — гарантированно без промахов (HSK 6)
+
+Staff repeatedly tested the venue sound system, projector screens, and simultaneous-interpretation gear to ensure nothing went wrong.
+
+- 测试 (cè shì) — test (HSK 6)
+- 万无一失 (wàn wú yī shī) — foolproof (HSK 6)
 
 ---
 
@@ -70,6 +80,11 @@
 - 骨干 (gǔ gàn) — ключевые специалисты (HSK 6)
 - 召开 (zhào kāi) — созвать, провести (собрание) (HSK 5)
 
+After spotting a sudden system anomaly, the tech director immediately rallied core engineers for an emergency troubleshooting meeting.
+
+- 骨干 (gǔ gàn) — core/backbone staff (HSK 6)
+- 召开 (zhào kāi) — convene (a meeting) (HSK 5)
+
 ---
 
 班长在群里发消息，召集周末留校的同学们一起去公园参加义务环保捡垃圾活动。
@@ -78,6 +93,11 @@
 
 - 义务 (yì wù) — добровольный, безвозмездный (HSK 5)
 - 留校 (liú xiào) — оставаться в кампусе (HSK 5)
+
+The class monitor messaged the group chat to round up students staying on campus over the weekend for a volunteer park cleanup.
+
+- 义务 (yì wù) — volunteer, unpaid (HSK 5)
+- 留校 (liú xiào) — stay on campus (HSK 5)
 
 ---
 
@@ -90,6 +110,11 @@
 - 坦诚 (tǎn chéng) — откровенный (HSK 6)
 - 共识 (gòng shí) — консенсус (HSK 6)
 
+The two leaders held two hours of candid talks during the international summit, reaching multiple areas of consensus.
+
+- 坦诚 (tǎn chéng) — candid, frank (HSK 6)
+- 共识 (gòng shí) — consensus (HSK 6)
+
 ---
 
 在两国经贸代表团正式会晤之前，工作组已经就关税减免清单完成了前期磋商。
@@ -98,6 +123,11 @@
 
 - 清单 (qīng dān) — список, перечень (HSK 6)
 - 前期 (qián qī) — предварительный этап (HSK 6)
+
+Before the two trade delegations formally met, working groups wrapped up preliminary talks on a tariff-reduction list.
+
+- 清单 (qīng dān) — list, inventory (HSK 6)
+- 前期 (qián qī) — preliminary phase (HSK 6)
 
 ---
 
@@ -110,6 +140,11 @@
 - 罕见 (hǎn jiàn) — редкий (HSK 6)
 - 联合 (lián hé) — совместный (HSK 5)
 
+Faced with an extraordinarily complex rare-disease case, the hospital immediately called a joint consultation across cardiology, neurology, and other departments.
+
+- 罕见 (hǎn jiàn) — rare (HSK 6)
+- 联合 (lián hé) — joint (HSK 5)
+
 ---
 
 借助高速网络，偏远县医院的医生如今也能随时连线北京三甲医院专家进行远程会诊。
@@ -118,6 +153,11 @@
 
 - 偏远 (piān yuǎn) — отдалённый (HSK 6)
 - 远程 (yuǎn chéng) — удалённый, дистанционный (HSK 6)
+
+Thanks to high-speed networks, doctors at remote county hospitals can now link up anytime with Beijing specialists for remote consultations.
+
+- 偏远 (piān yuǎn) — remote, outlying (HSK 6)
+- 远程 (yuǎn chéng) — remote, long-distance (HSK 6)
 
 ---
 
@@ -130,6 +170,11 @@
 - 庄严 (zhuāng yán) — торжественный (HSK 6)
 - 师生 (shī shēng) — учителя и ученики (HSK 5)
 
+Every Monday morning, teachers and students gather on the field for a solemn flag-raising assembly to welcome the new week.
+
+- 庄严 (zhuāng yán) — solemn (HSK 6)
+- 师生 (shī shēng) — teachers and students (HSK 5)
+
 ---
 
 上千名市民自发在广场举行和平纪念集会，点亮烛光共同祈愿世界安宁。
@@ -138,6 +183,11 @@
 
 - 点亮 (diǎn liàng) — зажечь (HSK 5)
 - 安宁 (ān níng) — спокойствие, мир (HSK 6)
+
+Over a thousand residents gathered spontaneously in the square for a peace vigil, lighting candles together to wish for calm worldwide.
+
+- 点亮 (diǎn liàng) — light up (HSK 5)
+- 安宁 (ān níng) — peace, tranquility (HSK 6)
 
 ---
 
@@ -150,6 +200,11 @@
 - 检票 (jiǎn piào) — проверять билеты (HSK 5)
 - 有序 (yǒu xù) — организованно (HSK 6)
 
+The concert starts promptly at 7:30—ticket holders, please arrive twenty minutes early to queue up and scan in smoothly.
+
+- 检票 (jiǎn piào) — check tickets (HSK 5)
+- 有序 (yǒu xù) — in an orderly manner (HSK 6)
+
 ---
 
 开幕式运动员入场环节，当东道主代表团微笑着步入体育场时，全场瞬间沸腾。
@@ -158,6 +213,11 @@
 
 - 环节 (huán jié) — этап, часть программы (HSK 6)
 - 沸腾 (fèi téng) — вскипеть, зашуметь от восторга (HSK 6)
+
+During the opening parade of athletes, the stadium erupted the moment the host delegation walked in smiling.
+
+- 环节 (huán jié) — segment, stage (HSK 6)
+- 沸腾 (fèi téng) — erupt, boil over (HSK 6)
 
 ---
 
@@ -170,6 +230,11 @@
 - 拼劲 (pīn jìn) — боевой задор, азарт (HSK 6)
 - 助攻 (zhù gōng) — голевая передача (HSK 6)
 
+Subbed in right after halftime, the young player brought fierce hustle and delivered a pinpoint assist within ten minutes.
+
+- 拼劲 (pīn jìn) — grit, drive (HSK 6)
+- 助攻 (zhù gōng) — assist (HSK 6)
+
 ---
 
 第一次在这么大的音乐厅登台独奏，她上场前紧张得手心直冒汗，一摸到琴键便镇定了下来。
@@ -178,6 +243,11 @@
 
 - 镇定 (zhèn dìng) — спокойный, хладнокровный (HSK 6)
 - 登台 (dēng tái) — выходить на сцену (HSK 6)
+
+Taking the stage solo in such a huge concert hall for the first time, her palms sweated beforehand—yet touching the keys instantly steadied her.
+
+- 镇定 (zhèn dìng) — calm, composed (HSK 6)
+- 登台 (dēng tái) — take the stage (HSK 6)
 
 ---
 
@@ -190,6 +260,11 @@
 - 主持人 (zhǔ chí rén) — ведущий (HSK 5)
 - 拉近 (lā jìn) — сблизить (HSK 6)
 
+With a witty opening remark, the host quickly bridged the gap with the audience, sparking constant laughter.
+
+- 主持人 (zhǔ chí rén) — host, emcee (HSK 5)
+- 拉近 (lā jìn) — bring closer (HSK 6)
+
 ---
 
 一场成功的演讲往往取决于前三十秒的开场白能不能牢牢抓住听众的好奇心。
@@ -198,6 +273,11 @@
 
 - 取决于 (qǔ jué yú) — зависеть от (HSK 6)
 - 好奇心 (hào qí xīn) — любопытство (HSK 5)
+
+A great speech often hinges on whether its first thirty seconds hook the audience's curiosity.
+
+- 取决于 (qǔ jué yú) — depend on (HSK 6)
+- 好奇心 (hào qí xīn) — curiosity (HSK 5)
 
 ---
 
@@ -210,6 +290,11 @@
 - 周到 (zhōu dao) — внимательный, заботливый (HSK 5)
 - 赞誉 (zàn yù) — похвала, признание (HSK 6)
 
+Hosting the Asian Games, this city won praise from guests worldwide for its thoughtful, warm hospitality.
+
+- 周到 (zhōu dao) — thoughtful, attentive (HSK 5)
+- 赞誉 (zàn yù) — praise, acclaim (HSK 6)
+
 ---
 
 老同学难得来我所在的城市出差，我作为东道主理应尽地主之谊请他品尝本地美食。
@@ -218,6 +303,11 @@
 
 - 理应 (lǐ yīng) — по праву следует (HSK 6)
 - 美食 (měi shí) — вкусная еда, деликатесы (HSK 5)
+
+When an old classmate makes a rare work trip to your city, playing host and treating them to local delicacies is only right.
+
+- 理应 (lǐ yīng) — rightly ought to (HSK 6)
+- 美食 (měi shí) — fine food, delicacies (HSK 5)
 
 ---
 
@@ -230,6 +320,11 @@
 - 包饺子 (bāo jiǎo zi) — лепить пельмени (HSK 4)
 - 热闹 (rè nao) — оживлённый, весёлый (HSK 4)
 
+On New Year's Eve, the whole family crowded around the living room wrapping dumplings while watching the gala—pure festive cheer.
+
+- 包饺子 (bāo jiǎo zi) — make dumplings (HSK 4)
+- 热闹 (rè nao) — lively, bustling (HSK 4)
+
 ---
 
 元旦前夕，社区组织居民和留学生举办了一场别开生面的中外文化迎新联欢会。
@@ -238,6 +333,11 @@
 
 - 前夕 (qián xī) — канун (HSK 6)
 - 别开生面 (bié kāi shēng miàn) — оригинальный, свежий (HSK 6)
+
+On the eve of New Year's Day, the community brought locals and international students together for a refreshingly creative cultural party.
+
+- 前夕 (qián xī) — eve, beforehand (HSK 6)
+- 别开生面 (bié kāi shēng miàn) — fresh, novel (HSK 6)
 
 ---
 
@@ -250,6 +350,11 @@
 - 口碑 (kǒu bēi) — репутация, сарафанное радио (HSK 6)
 - 奇迹 (qí jì) — чудо (HSK 5)
 
+Powered by stellar word-of-mouth, this low-budget realistic drama staged a surprise run and scored a box-office miracle.
+
+- 口碑 (kǒu bēi) — word of mouth, reputation (HSK 6)
+- 奇迹 (qí jì) — miracle (HSK 5)
+
 ---
 
 虽然明星阵容很强大，但因为剧本质量欠佳，该片上映后票房表现远不如预期。
@@ -258,6 +363,11 @@
 
 - 欠佳 (qiàn jiā) — недостаточно хороший (HSK 6)
 - 预期 (yù qī) — ожидания (HSK 6)
+
+Despite a star-studded cast, weak writing kept box-office returns far below expectations.
+
+- 欠佳 (qiàn jiā) — subpar, lacking (HSK 6)
+- 预期 (yù qī) — expectations (HSK 6)
 
 ---
 
@@ -270,6 +380,11 @@
 - 依据 (yī jù) — на основании (HSK 6)
 - 公正 (gōng zhèng) — справедливый, беспристрастный (HSK 6)
 
+Gymnastics scores are strictly and fairly judged by a panel of specialists based on difficulty and execution.
+
+- 依据 (yī jù) — based on (HSK 6)
+- 公正 (gōng zhèng) — fair, impartial (HSK 6)
+
 ---
 
 衡量一座城市是否宜居，不能仅靠高楼数量评判，更要看普通居民的生活幸福感。
@@ -278,6 +393,11 @@
 
 - 衡量 (héng liáng) — измерять, оценивать (HSK 6)
 - 宜居 (yí jū) — комфортный для жизни (HSK 6)
+
+Whether a city is truly livable can't be judged by skyscraper counts alone—it comes down to ordinary residents' happiness.
+
+- 衡量 (héng liáng) — measure, weigh (HSK 6)
+- 宜居 (yí jū) — livable (HSK 6)
 
 ---
 
@@ -290,6 +410,11 @@
 - 逻辑 (luó ji) — логика (HSK 5)
 - 点评 (diǎn píng) — комментировать, оценивать (HSK 6)
 
+After the debate final wrapped up, five judges delivered sharp commentary on each side's logic and poise under pressure.
+
+- 逻辑 (luó ji) — logic (HSK 5)
+- 点评 (diǎn píng) — commentary, critique (HSK 6)
+
 ---
 
 为了保证建筑设计大赛结果绝对客观，所有参赛图纸在提交评委审核前均隐去了作者姓名。
@@ -298,6 +423,11 @@
 
 - 客观 (kè guān) — объективный (HSK 5)
 - 提交 (tí jiāo) — подавать, представлять (HSK 6)
+
+To guarantee absolute objectivity in the architecture contest, all entries had authors' names removed before going to the jury.
+
+- 客观 (kè guān) — objective (HSK 5)
+- 提交 (tí jiāo) — submit (HSK 6)
 
 ---
 
@@ -310,6 +440,11 @@
 - 当选 (dāng xuǎn) — быть избранным (HSK 6)
 - 尽责 (jìn zé) — добросовестно выполнять долг (HSK 6)
 
+Newly elected study representative Xiao Lin takes her role seriously, compiling key review notes to share with classmates every week.
+
+- 当选 (dāng xuǎn) — be elected (HSK 6)
+- 尽责 (jìn zé) — conscientious (HSK 6)
+
 ---
 
 多位政协委员在两会期间联名提交了关于进一步完善老年人居家养老服务的提案。
@@ -318,6 +453,11 @@
 
 - 完善 (wán shàn) — совершенствовать (HSK 5)
 - 居家 (jū jiā) — домашний, на дому (HSK 6)
+
+Several CPPCC members jointly submitted a proposal during the annual sessions calling to improve in-home eldercare services.
+
+- 完善 (wán shàn) — refine, improve (HSK 5)
+- 居家 (jū jiā) — at home, in-home (HSK 6)
 
 ---
 
@@ -330,6 +470,11 @@
 - 协商 (xié shāng) — совещаться, согласовывать (HSK 6)
 - 透明 (tòu míng) — прозрачный (HSK 5)
 
+After multiple rounds of talks between the homeowners' committee and property management, a transparent new parking-fee plan finally took effect.
+
+- 协商 (xié shāng) — consult, negotiate (HSK 6)
+- 透明 (tòu míng) — transparent (HSK 5)
+
 ---
 
 国际奥林匹克委员会今天正式宣布了下一届冬季奥运会的主办城市名单。
@@ -338,6 +483,11 @@
 
 - 宣布 (xuān bù) — объявлять (HSK 5)
 - 主办 (zhǔ bàn) — организовывать, принимать у себя (HSK 6)
+
+The International Olympic Committee officially announced today the list of host cities for the next Winter Games.
+
+- 宣布 (xuān bù) — announce (HSK 5)
+- 主办 (zhǔ bàn) — host, organize (HSK 6)
 
 ---
 
@@ -350,6 +500,11 @@
 - 款待 (kuǎn dài) — радушно угощать (HSK 6)
 - 亲友 (qīn yǒu) — родные и друзья (HSK 5)
 
+Following local wedding customs, the groom's family laid out twenty banquet tables in the courtyard to feast friends and neighbors from all around.
+
+- 款待 (kuǎn dài) — entertain lavishly (HSK 6)
+- 亲友 (qīn yǒu) — relatives and friends (HSK 5)
+
 ---
 
 今天这场关于前沿人工智能的圆桌论坛大咖云集，刚开放预约三分钟就已满席。
@@ -358,6 +513,11 @@
 
 - 预约 (yù yuē) — записаться, забронировать (HSK 5)
 - 云集 (yún jí) — собраться во множестве (HSK 6)
+
+Today's roundtable on cutting-edge AI drew a powerhouse lineup and booked out within three minutes of opening reservations.
+
+- 预约 (yù yuē) — reserve, sign up (HSK 5)
+- 云集 (yún jí) — gather in force (HSK 6)
 
 ---
 
@@ -370,6 +530,11 @@
 - 鼓掌 (gǔ zhǎng) — аплодировать (HSK 5)
 - 神勇 (shén yǒng) — героический, великолепный (HSK 6)
 
+Subbed off five minutes before the whistle after a heroic shift, the captain soaked in a standing ovation from the entire crowd.
+
+- 鼓掌 (gǔ zhǎng) — applaud (HSK 5)
+- 神勇 (shén yǒng) — valiant, heroic (HSK 6)
+
 ---
 
 这部警世电影用真实案例提醒观众，心存侥幸触碰法律底线绝不会有好下场。
@@ -378,6 +543,11 @@
 
 - 案例 (àn lì) — пример, кейс (HSK 6)
 - 触碰 (chù pèng) — коснуться, переступить (черту) (HSK 6)
+
+Using real cases, this cautionary film reminds viewers that testing the law on a gamble never ends well.
+
+- 案例 (àn lì) — case study (HSK 6)
+- 触碰 (chù pèng) — touch, cross (a line) (HSK 6)
 
 ---
 
@@ -390,6 +560,11 @@
 - 率领 (shuài lǐng) — возглавлять, вести за собой (HSK 6)
 - 售罄 (shòu qìng) — распродано полностью (HSK 6)
 
+Invited to lead his orchestra on a China tour, the celebrated conductor sold out nearly every hall well in advance.
+
+- 率领 (shuài lǐng) — lead, head (HSK 6)
+- 售罄 (shòu qìng) — sold out (HSK 6)
+
 ---
 
 作为优秀校友代表，她今天上午应邀回到母校，与学弟学妹们分享求职经验。
@@ -398,6 +573,11 @@
 
 - 母校 (mǔ xiào) — родная школа/вуз (HSK 6)
 - 求职 (qiú zhí) — искать работу (HSK 6)
+
+Representing outstanding alumni, she returned to her alma mater this morning to share job-hunting tips with younger students.
+
+- 母校 (mǔ xiào) — alma mater (HSK 6)
+- 求职 (qiú zhí) — job-hunt (HSK 6)
 
 ---
 
@@ -410,6 +590,11 @@
 - 落成 (luò chéng) — быть построенным, завершённым (HSK 6)
 - 仪式 (yí shì) — церемония (HSK 5)
 
+At the opening of the newly completed city art museum, the veteran director gave a brief, heartfelt welcome address.
+
+- 落成 (luò chéng) — be completed (HSK 6)
+- 仪式 (yí shì) — ceremony (HSK 5)
+
 ---
 
 婚礼现场，新娘的父亲走上舞台致辞时几度哽咽，祝福一对新人白头偕老。
@@ -418,6 +603,11 @@
 
 - 婚礼 (hūn lǐ) — свадьба (HSK 5)
 - 祝福 (zhù fú) — благословлять, желать счастья (HSK 5)
+
+Stepping onstage to toast at the wedding, the bride's father choked up several times while wishing the couple a lifetime together.
+
+- 婚礼 (hūn lǐ) — wedding (HSK 5)
+- 祝福 (zhù fú) — bless, wish well (HSK 5)
 
 ---
 
@@ -430,6 +620,11 @@
 - 凯旋 (kǎi xuán) — вернуться с победой (HSK 6)
 - 获奖 (huò jiǎng) — получить награду (HSK 5)
 
+Following the team's triumphant return, national leaders warmly received all medal-winning athletes and coaches at the Great Hall of the People.
+
+- 凯旋 (kǎi xuán) — return in triumph (HSK 6)
+- 获奖 (huò jiǎng) — win an award (HSK 5)
+
 ---
 
 市长在市政厅热情接见了远道而来的友好城市经贸访问团，并互赠纪念礼品。
@@ -438,6 +633,11 @@
 
 - 访问团 (fǎng wèn tuán) — делегация с визитом (HSK 6)
 - 礼品 (lǐ pǐn) — подарок, сувенир (HSK 5)
+
+The mayor warmly welcomed the visiting sister-city trade delegation at city hall, exchanging commemorative gifts.
+
+- 访问团 (fǎng wèn tuán) — visiting delegation (HSK 6)
+- 礼品 (lǐ pǐn) — gift, keepsake (HSK 5)
 
 ---
 
@@ -450,6 +650,11 @@
 - 陪伴 (péi bàn) — сопровождать, быть рядом (HSK 5)
 - 不舍 (bù shě) — не хотеть расставаться (HSK 6)
 
+The classic rock band that soundtracked a generation's youth announced it will disband at year-end, breaking longtime fans' hearts.
+
+- 陪伴 (péi bàn) — accompany (HSK 5)
+- 不舍 (bù shě) — reluctant to part (HSK 6)
+
 ---
 
 军训最后一天总结大会一结束，教官吹响哨子宣布就地解散，操场上顿时一片欢呼。
@@ -458,6 +663,11 @@
 
 - 教官 (jiào guān) — инструктор (HSK 6)
 - 顿时 (dùn shí) — тотчас (HSK 6)
+
+As soon as the final-day military-training wrap-up ended, the instructor blew the whistle to dismiss the squad, triggering instant cheers across the field.
+
+- 教官 (jiào guān) — instructor (HSK 6)
+- 顿时 (dùn shí) — immediately (HSK 6)
 
 ---
 
@@ -470,6 +680,11 @@
 - 盔甲 (kuī jiǎ) — доспехи (HSK 6)
 - 行礼 (xíng lǐ) — отдать поклон/честь (HSK 6)
 
+In the historical drama, the victorious general shed his armor and stepped into the hall to respectfully pay court to the emperor.
+
+- 盔甲 (kuī jiǎ) — armor (HSK 6)
+- 行礼 (xíng lǐ) — salute, bow (HSK 6)
+
 ---
 
 关于这项实验的具体操作参数，读者可以直接参见附录三中的详细数据表格。
@@ -478,6 +693,11 @@
 
 - 参数 (cān shù) — параметр (HSK 6)
 - 附录 (fù lù) — приложение (в книге) (HSK 6)
+
+For exact operating parameters of this experiment, readers may refer straight to the detailed table in Appendix 3.
+
+- 参数 (cān shù) — parameter (HSK 6)
+- 附录 (fù lù) — appendix (HSK 6)
 
 ---
 
@@ -490,6 +710,11 @@
 - 外交 (wài jiāo) — дипломатия (HSK 5)
 - 礼节 (lǐ jié) — этикет, вежливость (HSK 6)
 
+On the afternoon he arrived in the host country, the foreign minister paid a courtesy call on local officials at the foreign ministry.
+
+- 外交 (wài jiāo) — diplomacy (HSK 5)
+- 礼节 (lǐ jié) — etiquette, courtesy (HSK 6)
+
 ---
 
 此次赴日考察期间，代表团专门拜会了多家在精密制造领域享有盛誉的百年企业。
@@ -498,6 +723,11 @@
 
 - 享有 (xiǎng yǒu) — пользоваться (славой, правом) (HSK 6)
 - 盛誉 (shèng yù) — высокая репутация (HSK 6)
+
+During its study trip to Japan, the delegation called specifically on several century-old firms famed for precision manufacturing.
+
+- 享有 (xiǎng yǒu) — enjoy (prestige/rights) (HSK 6)
+- 盛誉 (shèng yù) — high prestige (HSK 6)
 
 ---
 
@@ -510,6 +740,11 @@
 - 取票 (qǔ piào) — забрать билеты (HSK 5)
 - 座位 (zuò wèi) — место, сиденье (HSK 4)
 
+The movie starts in five minutes—let's grab our tickets at the kiosk and find our seats inside.
+
+- 取票 (qǔ piào) — pick up tickets (HSK 5)
+- 座位 (zuò wèi) — seat (HSK 4)
+
 ---
 
 篮球决赛刚一开场，双方就展开了高强度全场紧逼，攻防转换快得让人目不暇接。
@@ -518,6 +753,11 @@
 
 - 攻防 (gōng fáng) — атака и защита (HSK 6)
 - 目不暇接 (mù bù xiá jiē) — глаза разбегаются (HSK 6)
+
+Right from tip-off, both sides unleashed full-court pressure, trading offense and defense at a dizzying pace.
+
+- 攻防 (gōng fáng) — offense and defense (HSK 6)
+- 目不暇接 (mù bù xiá jiē) — too fast to take in (HSK 6)
 
 ---
 
@@ -530,6 +770,11 @@
 - 决胜 (jué shèng) — решающий (раунд) (HSK 6)
 - 挥舞 (huī wǔ) — размахивать (HSK 6)
 
+As the match hit the deciding game, tens of thousands of fans in the stands waved thundersticks, raising a deafening roar.
+
+- 决胜 (jué shèng) — deciding (set/game) (HSK 6)
+- 挥舞 (huī wǔ) — wave (HSK 6)
+
 ---
 
 球场东侧看台虽然离场地稍远，但视野开阔，非常适合纵览全场战术布局。
@@ -538,6 +783,11 @@
 
 - 开阔 (kāi kuò) — широкий, просторный (HSK 6)
 - 纵览 (zòng lǎn) — охватывать взглядом (HSK 6)
+
+Though slightly farther from the pitch, the east stand offers an open view ideal for taking in the whole tactical picture.
+
+- 开阔 (kāi kuò) — open, wide (HSK 6)
+- 纵览 (zòng lǎn) — survey completely (HSK 6)
 
 ---
 
@@ -550,6 +800,11 @@
 - 实名 (shí míng) — именной, по паспорту (HSK 6)
 - 领取 (lǐng qǔ) — получать (HSK 5)
 
+Though this charity concert is free to the public, you'll need to book an electronic entry pass online under your real name ahead of time.
+
+- 实名 (shí míng) — real-name (HSK 6)
+- 领取 (lǐng qǔ) — claim, collect (HSK 5)
+
 ---
 
 经过三轮激烈淘汰赛，这支年轻战队终于如愿拿到了通往世界总决赛的入场券。
@@ -558,6 +813,11 @@
 
 - 淘汰赛 (táo tài sài) — матчи на выбывание (HSK 6)
 - 如愿 (rú yuàn) — как мечталось, по желанию (HSK 6)
+
+Surviving three fierce knockout rounds, the young squad finally punched its ticket to the world finals.
+
+- 淘汰赛 (táo tài sài) — knockout round (HSK 6)
+- 如愿 (rú yuàn) — as hoped (HSK 6)
 
 ---
 
@@ -570,6 +830,11 @@
 - 排练 (pái liàn) — репетировать (HSK 6)
 - 风雨无阻 (fēng yǔ wú zǔ) — несмотря ни на какую погоду (HSK 6)
 
+As a core member of the school choir, she makes Wednesday and Friday night rehearsals on time, rain or shine.
+
+- 排练 (pái liàn) — rehearse (HSK 6)
+- 风雨无阻 (fēng yǔ wú zǔ) — rain or shine (HSK 6)
+
 ---
 
 旅游大巴刚停稳在景区门口，导游便拿着小旗清点所有团员人数，防止有人掉队。
@@ -578,6 +843,11 @@
 
 - 清点 (qīng diǎn) — пересчитать (HSK 6)
 - 掉队 (diào duì) — отстать от группы (HSK 6)
+
+As soon as the tour bus pulled up outside the scenic gate, the guide raised a little flag and counted heads so nobody got left behind.
+
+- 清点 (qīng diǎn) — take a headcount (HSK 6)
+- 掉队 (diào duì) — fall behind (HSK 6)
 
 ---
 
@@ -590,6 +860,11 @@
 - 呼吁 (hū yù) — призывать (HSK 6)
 - 步伐 (bù fá) — шаг, темп (HSK 6)
 
+In her compelling UN climate address, she backed up her call for faster emissions cuts with solid data.
+
+- 呼吁 (hū yù) — call on, appeal (HSK 6)
+- 步伐 (bù fá) — pace, stride (HSK 6)
+
 ---
 
 为了在全校英语演说比赛中脱颖而出，他反复打磨讲稿并每天对着镜子练习表情。
@@ -598,6 +873,11 @@
 
 - 脱颖而出 (tuō yǐng ér chū) — выделиться среди других (HSK 6)
 - 讲稿 (jiǎng gǎo) — текст речи (HSK 6)
+
+Aiming to stand out in the campus English speech contest, he polished his script endlessly and practiced facial expressions in the mirror every day.
+
+- 脱颖而出 (tuō yǐng ér chū) — stand out (HSK 6)
+- 讲稿 (jiǎng gǎo) — speech script (HSK 6)
 
 ---
 
@@ -610,6 +890,11 @@
 - 进展 (jìn zhǎn) — прогресс, ход дел (HSK 6)
 - 预算 (yù suàn) — бюджет (HSK 6)
 
+Per the meeting agenda, each department reports annual progress this morning, followed by a focused afternoon discussion on next year's budget.
+
+- 进展 (jìn zhǎn) — progress (HSK 6)
+- 预算 (yù suàn) — budget (HSK 6)
+
 ---
 
 随着社区老龄化趋势凸显，加装老旧住宅电梯已被正式提上街道办的重点工作议程。
@@ -618,6 +903,11 @@
 
 - 凸显 (tū xiǎn) — ярко проявляться (HSK 6)
 - 老龄化 (lǎo líng huà) — старение населения (HSK 6)
+
+With the neighborhood aging quickly, retrofitting older apartment blocks with elevators has officially climbed onto the subdistrict's priority agenda.
+
+- 凸显 (tū xiǎn) — stand out prominently (HSK 6)
+- 老龄化 (lǎo líng huà) — aging population (HSK 6)
 
 ---
 
@@ -630,6 +920,11 @@
 - 探讨 (tàn tǎo) — исследовать, обсуждать (HSK 6)
 - 跨境 (kuà jìng) — трансграничный (HSK 6)
 
+This global digital-economy summit drew political and business delegates from over forty countries to explore cross-border data cooperation.
+
+- 探讨 (tàn tǎo) — explore, discuss (HSK 6)
+- 跨境 (kuà jìng) — cross-border (HSK 6)
+
 ---
 
 为了保障国际峰会顺利召开，主办城市全面升级了周边道路绿化与多语种交通指引。
@@ -638,6 +933,11 @@
 
 - 指引 (zhǐ yǐn) — указатель, направлять (HSK 6)
 - 绿化 (lǜ huà) — озеленение (HSK 5)
+
+To ensure the international summit ran smoothly, the host city upgraded surrounding greenery and multilingual traffic signage.
+
+- 指引 (zhǐ yǐn) — guide, signage (HSK 6)
+- 绿化 (lǜ huà) — greenery, landscaping (HSK 5)
 
 ---
 
@@ -650,6 +950,11 @@
 - 策划 (cè huà) — планировать, разрабатывать (HSK 6)
 - 默契 (mò qì) — взаимопонимание без слов (HSK 6)
 
+Staging a centennial campus gala for everyone demands both tight planning and effortless coordination across every team.
+
+- 策划 (cè huà) — plan, organize (HSK 6)
+- 默契 (mò qì) — tacit teamwork (HSK 6)
+
 ---
 
 经过半年多紧张筹办，首届长三角原创动漫博览会终于将于本周末盛大启幕。
@@ -658,6 +963,11 @@
 
 - 盛大 (shèng dà) — грандиозный, торжественный (HSK 6)
 - 紧张 (jǐn zhāng) — напряжённый (HSK 4)
+
+After more than six months of intense prep, the inaugural Yangtze River Delta Original Animation Expo opens grandly this weekend.
+
+- 盛大 (shèng dà) — grand, magnificent (HSK 6)
+- 紧张 (jǐn zhāng) — intense, hectic (HSK 4)
 
 ---
 
@@ -670,6 +980,11 @@
 - 开业 (kāi yè) — открываться (HSK 5)
 - 代表 (dài biǎo) — представитель (HSK 4)
 
+On opening day for the new community hospital, several revered senior doctors joined resident representatives onstage to cut the ribbon.
+
+- 开业 (kāi yè) — open for business (HSK 5)
+- 代表 (dài biǎo) — representative (HSK 4)
+
 ---
 
 随着红绸在掌声中被整齐剪断，剪彩仪式宣告这座现代化科创园区正式投入运营。
@@ -678,3 +993,10 @@
 
 - 宣告 (xuān gào) — провозглашать, объявлять (HSK 6)
 - 运营 (yùn yíng) — эксплуатация, работа (HSK 6)
+
+As the red ribbon parted neatly to applause, the ceremony officially launched the modern sci-tech park into operation.
+
+- 宣告 (xuān gào) — proclaim, declare (HSK 6)
+- 运营 (yùn yíng) — operation (HSK 6)
+
+---

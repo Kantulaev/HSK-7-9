@@ -38,6 +38,12 @@
 - 移植 (yí zhí) — пересаживать, трансплантировать (HSK 6)
 - 免疫 (miǎn yì) — иммунный (HSK 6)
 
+Following an organ transplant, patients must take specialized medications on schedule long-term to stop their immune system from rejecting the new organ.
+
+- 器官 (qì guān) — organ (HSK 6)
+- 移植 (yí zhí) — transplant (HSK 6)
+- 免疫 (miǎn yì) — immune (HSK 6)
+
 ---
 
 面对行业内层出不穷的新技术，我们应当保持开放学习的心态，而不是本能地抗拒和排斥变革。
@@ -47,6 +53,12 @@
 - 层出不穷 (céng chū bù qióng) — появляться один за другим (HSK 6)
 - 本能 (běn néng) — инстинкт, инстинктивно (HSK 6)
 - 抗拒 (kàng jù) — сопротивляться (HSK 6)
+
+Facing an endless wave of new industry tech, stay open to learning instead of instinctively resisting and rejecting change.
+
+- 层出不穷 (céng chū bù qióng) — emerge endlessly (HSK 6)
+- 本能 (běn néng) — instinct (HSK 6)
+- 抗拒 (kàng jù) — resist (HSK 6)
 
 ---
 
@@ -60,6 +72,12 @@
 - 深思熟虑 (shēn sī shú lǜ) — тщательно обдумать (HSK 6)
 - 狠心 (hěn xīn) — жестокосердный (HSK 6)
 
+Think carefully before adopting a puppy—never tire of the hassle after a few months and heartlessly abandon it on the street.
+
+- 领养 (lǐng yǎng) — adopt (HSK 6)
+- 深思熟虑 (shēn sī shú lǜ) — think carefully (HSK 6)
+- 狠心 (hěn xīn) — heartless (HSK 6)
+
 ---
 
 在丝绸之路沿线的荒漠深处，考古队发现了一座早已被风沙掩埋、遗弃了一千多年的古代驿站遗址。
@@ -69,6 +87,12 @@
 - 荒漠 (huāng mò) — пустыня, безлюдная пустошь (HSK 6)
 - 考古 (kǎo gǔ) — археология (HSK 6)
 - 掩埋 (yǎn mái) — засыпать, погребать (HSK 6)
+
+Deep in desert wastes along the Silk Road, archaeologists uncovered an ancient relay station buried under sand and abandoned over a millennium ago.
+
+- 荒漠 (huāng mò) — desert (HSK 6)
+- 考古 (kǎo gǔ) — archaeology (HSK 6)
+- 掩埋 (yǎn mái) — bury (HSK 6)
 
 ---
 
@@ -82,6 +106,12 @@
 - 完整 (wán zhěng) — полный, целостный (HSK 5)
 - 无效 (wú xiào) — недействительный (HSK 6)
 
+Before analyzing survey statistics, researchers first stripped out incomplete forms and sloppy invalid responses.
+
+- 问卷 (wèn juàn) — questionnaire (HSK 5)
+- 完整 (wán zhěng) — complete (HSK 5)
+- 无效 (wú xiào) — invalid (HSK 6)
+
 ---
 
 熬制清甜的梨汤前，先把雪梨削皮切块，再用小刀仔细剔除中间发涩的果核与籽。
@@ -91,6 +121,12 @@
 - 削皮 (xiāo pí) — чистить кожуру (HSK 5)
 - 果核 (guǒ hé) — косточка, сердцевина плода (HSK 6)
 - 仔细 (zǐ xì) — внимательно, тщательно (HSK 4)
+
+Before simmering sweet pear soup, peel and dice the pears, then carefully core out the astringent centers and seeds with a paring knife.
+
+- 削皮 (xiāo pí) — peel (HSK 5)
+- 果核 (guǒ hé) — core, pit (HSK 6)
+- 仔细 (zǐ xì) — carefully (HSK 4)
 
 ---
 
@@ -104,6 +140,12 @@
 - 壁画 (bì huà) — фреска, настенная роспись (HSK 6)
 - 褪色 (tuì sè) — выцветать, линять (HSK 6)
 
+To protect fragile ancient murals from fading, rules posted inside the cave gallery strictly forbid flash photography or casual snapshots.
+
+- 脆弱 (cuì ruò) — fragile (HSK 6)
+- 壁画 (bì huà) — mural, fresco (HSK 6)
+- 褪色 (tuì sè) — fade (HSK 6)
+
 ---
 
 妈妈把刚烤好的蔓越莓饼干端上桌，笑着叮嘱弟弟：“吃饭前不准偷吃零食，等吃完晚饭再当甜点！”
@@ -113,6 +155,12 @@
 - 零食 (líng shí) — закуски, сладости (HSK 5)
 - 甜点 (tián diǎn) — десерт (HSK 5)
 - 端 (duān) — приносить (посуду, блюда) (HSK 5)
+
+Setting fresh cranberry cookies onto the table, Mom laughed and warned my brother: 'No sneaking snacks before dinner—dessert comes after!'
+
+- 零食 (líng shí) — snacks (HSK 5)
+- 甜点 (tián diǎn) — dessert (HSK 5)
+- 端 (duān) — carry, serve (HSK 5)
 
 ---
 
@@ -126,6 +174,12 @@
 - 条例 (tiáo lì) — положение, правила (HSK 6)
 - 放行 (fàng xíng) — пропускать (через границу/контроль) (HSK 6)
 
+Under customs entry regulations, any prohibited item not truthfully declared will automatically be denied clearance upon discovery.
+
+- 海关 (hǎi guān) — customs (HSK 5)
+- 条例 (tiáo lì) — regulation (HSK 6)
+- 放行 (fàng xíng) — clear, release (HSK 6)
+
 ---
 
 这份报销申请缺少正规增值税发票原件，财务部审核后决定暂时不予报销，待补齐凭证后再办理。
@@ -135,6 +189,12 @@
 - 报销 (bào xiāo) — возмещать расходы по чекам (HSK 6)
 - 原件 (yuán jiàn) — оригинал документа (HSK 6)
 - 凭证 (píng zhèng) — подтверждающий документ, квитанция (HSK 6)
+
+Missing the original VAT invoice, Finance reviewed the expense claim and held off reimbursing until supporting receipts are added.
+
+- 报销 (bào xiāo) — reimburse (HSK 6)
+- 原件 (yuán jiàn) — original copy (HSK 6)
+- 凭证 (píng zhèng) — voucher, receipt (HSK 6)
 
 ---
 
@@ -148,6 +208,12 @@
 - 隐患 (yǐn huàn) — скрытая угроза (HSK 6)
 - 黑客 (hēi kè) — хакер (HSK 6)
 
+When coworkers initially warned him the new system risked data breaches, he brushed them off—only regretting it deeply after hackers struck.
+
+- 起初 (qǐ chū) — at first (HSK 6)
+- 隐患 (yǐn huàn) — hidden danger (HSK 6)
+- 黑客 (hēi kè) — hacker (HSK 6)
+
 ---
 
 对于网上流传的“靠吃单一食物就能七天暴瘦”的所谓偏方，专业营养师对此均表示不以为然。
@@ -157,6 +223,12 @@
 - 流传 (liú chuán) — распространяться, ходить (о слухах) (HSK 5)
 - 单一 (dān yī) — однообразный, единственный (HSK 6)
 - 所谓 (suǒ wèi) — так называемый (HSK 5)
+
+Registered dietitians dismiss those viral 'lose tons in seven days eating one food' fad diets as complete nonsense.
+
+- 流传 (liú chuán) — circulate, spread (HSK 5)
+- 单一 (dān yī) — single, uniform (HSK 6)
+- 所谓 (suǒ wèi) — so-called (HSK 5)
 
 ---
 
@@ -170,6 +242,12 @@
 - 外派 (wài pài) — направлять работать в филиал / за рубеж (HSK 6)
 - 照顾 (zhào gu) — заботиться (HSK 3)
 
+Weighing the company's generous overseas posting for a week, he politely declined because his aging parents needed his care back home.
+
+- 优厚 (yōu hòu) — generous (HSK 6)
+- 外派 (wài pài) — post abroad (HSK 6)
+- 照顾 (zhào gu) — care for (HSK 3)
+
 ---
 
 这位年轻科学家在领奖时谦虚地说，这份荣誉是整个团队共同拼搏的结果，自己实在愧不敢当、难辞其盛情。
@@ -179,6 +257,12 @@
 - 荣誉 (róng yù) — честь, почётная награда (HSK 6)
 - 拼搏 (pīn bó) — упорно бороться (HSK 6)
 - 盛情 (shèng qíng) — горячее радушие (HSK 6)
+
+Accepting the prize humbly, the young scientist said the honor belonged to the whole team, insisting he couldn't take such generous praise alone.
+
+- 荣誉 (róng yù) — honor (HSK 6)
+- 拼搏 (pīn bó) — fight hard (HSK 6)
+- 盛情 (shèng qíng) — hospitality, warmth (HSK 6)
 
 ---
 
@@ -192,6 +276,12 @@
 - 据理力争 (jù lǐ lì zhēng) — отстаивать свою правоту доводами (HSK 6)
 - 强烈 (qiáng liè) — сильный, резкий (HSK 5)
 
+The referee's late penalty whistle drew furious protest from the away squad; the captain immediately stepped up arguing for a video review.
+
+- 回放 (huí fàng) — replay (HSK 6)
+- 据理力争 (jù lǐ lì zhēng) — argue with reason (HSK 6)
+- 强烈 (qiáng liè) — intense, strong (HSK 5)
+
 ---
 
 七十岁的王爷爷一向不服老，每天清晨坚持去江边冬泳、打太极，精气神比很多小伙子还要足。
@@ -201,6 +291,12 @@
 - 冬泳 (dōng yǒng) — зимнее плавание, моржевание (HSK 6)
 - 太极 (tài jí) — тайцзицюань (HSK 5)
 - 小伙子 (xiǎo huǒ zi) — парень, юноша (HSK 5)
+
+Seventy-year-old Grandpa Wang refuses to bow to age—winter swimming in the river and doing tai chi every dawn with more energy than kids half his age.
+
+- 冬泳 (dōng yǒng) — winter swimming (HSK 6)
+- 太极 (tài jí) — tai chi (HSK 5)
+- 小伙子 (xiǎo huǒ zi) — young man (HSK 5)
 
 ---
 
@@ -214,6 +310,12 @@
 - 客气 (kè qi) — церемониться, быть вежливым (HSK 4)
 - 聚 (jù) — собираться вместе (HSK 5)
 
+With everyone rarely gathered from across the country today, stop politely refusing—stay for this welcome feast and catch up properly.
+
+- 难得 (nán dé) — rare (HSK 5)
+- 客气 (kè qi) — stand on ceremony (HSK 4)
+- 聚 (jù) — gather (HSK 5)
+
 ---
 
 既然大家一致推举你担任本次公益活动的负责人，你又具备丰富经验，就不要推辞、勇敢挑起担子吧。
@@ -223,6 +325,12 @@
 - 一致 (yī zhì) — единогласно (HSK 5)
 - 担任 (dān rèn) — занимать пост, исполнять роль (HSK 5)
 - 担子 (dàn zi) — ноша, ответственность (HSK 6)
+
+Since everyone unanimously picked you to lead this charity drive and you've got the experience, don't decline—bravely take the reins.
+
+- 一致 (yī zhì) — unanimously (HSK 5)
+- 担任 (dān rèn) — serve as (HSK 5)
+- 担子 (dàn zi) — responsibility, load (HSK 6)
 
 ---
 
@@ -236,6 +344,12 @@
 - 含有 (hán yǒu) — содержать (HSK 6)
 - 回收 (huí shōu) — перерабатывать, собирать утиль (HSK 6)
 
+Dead dry-cell batteries contain heavy metals—never toss them into ordinary trash bins; drop them in dedicated hazardous-waste recycling boxes.
+
+- 电池 (diàn chí) — battery (HSK 5)
+- 含有 (hán yǒu) — contain (HSK 6)
+- 回收 (huí shōu) — recycle (HSK 6)
+
 ---
 
 在大步迈向现代化的进程中，我们既要积极拥抱前沿科技，也绝不能将珍贵的传统手工技艺轻易丢弃。
@@ -245,6 +359,12 @@
 - 进程 (jìn chéng) — ход, процесс (HSK 6)
 - 前沿 (qián yán) — передовой край (HSK 6)
 - 技艺 (jì yì) — мастерство, ремесло (HSK 6)
+
+Marching boldly into modernization, embrace cutting-edge tech while never lightly discarding treasured traditional handcrafts.
+
+- 进程 (jìn chéng) — process, march (HSK 6)
+- 前沿 (qián yán) — frontier (HSK 6)
+- 技艺 (jì yì) — craftsmanship (HSK 6)
 
 ---
 
@@ -258,6 +378,12 @@
 - 陈旧 (chén jiù) — устаревший, ветхий (HSK 6)
 - 寻求 (xún qiú) — искать (HSK 6)
 
+To survive the fierce digital wave, companies must bravely cast off outdated, clunky management models and actively pursue renewal.
+
+- 浪潮 (làng cháo) — wave, tide (HSK 6)
+- 陈旧 (chén jiù) — outdated (HSK 6)
+- 寻求 (xún qiú) — seek (HSK 6)
+
 ---
 
 无论事业发展到多高的位置，一个有情有义的人都绝不会在飞黄腾达之后抛弃曾经陪自己共患难的老朋友。
@@ -267,6 +393,12 @@
 - 患难 (huàn nàn) — беды, невзгоды (HSK 6)
 - 陪伴 (péi bàn) — быть рядом, сопровождать (HSK 5)
 - 位置 (wèi zhi) — положение, статус (HSK 5)
+
+No matter how high career success takes you, a loyal person never abandons old friends who stood by them through hard times.
+
+- 患难 (huàn nàn) — hardship (HSK 6)
+- 陪伴 (péi bàn) — accompany (HSK 5)
+- 位置 (wèi zhi) — status, position (HSK 5)
 
 ---
 
@@ -280,6 +412,12 @@
 - 自动 (zì dòng) — автоматически (HSK 5)
 - 密码 (mì mǎ) — пароль (HSK 4)
 
+After five straight wrong passcodes, the phone automatically locked its screen to protect privacy—wait fifteen minutes before retrying.
+
+- 隐私 (yǐn sī) — privacy (HSK 6)
+- 自动 (zì dòng) — automatically (HSK 5)
+- 密码 (mì mǎ) — password (HSK 4)
+
 ---
 
 经过整整两周的缜密排查与大数据比对，警方终于成功锁定了这起连环盗窃案的主要犯罪嫌疑人。
@@ -289,6 +427,12 @@
 - 排查 (pái chá) — выявлять, проверять по списку (HSK 6)
 - 盗窃 (dào qiè) — кража, воровство (HSK 6)
 - 嫌疑人 (xián yí rén) — подозреваемый (HSK 6)
+
+After two solid weeks of careful sweeps and big-data cross-checks, police finally locked onto the prime suspect behind the serial thefts.
+
+- 排查 (pái chá) — screen, inspect (HSK 6)
+- 盗窃 (dào qiè) — theft (HSK 6)
+- 嫌疑人 (xián yí rén) — suspect (HSK 6)
 
 ---
 
@@ -302,6 +446,12 @@
 - 尴尬 (gān gà) — неловкий, конфузный (HSK 6)
 - 避免 (bì miǎn) — избегать (HSK 5)
 
+Learning local religious beliefs and cultural taboos before studying or doing business abroad saves heaps of needless awkwardness.
+
+- 信仰 (xìn yǎng) — faith, belief (HSK 6)
+- 尴尬 (gān gà) — awkward (HSK 6)
+- 避免 (bì miǎn) — avoid (HSK 5)
+
 ---
 
 过年走亲访友给长辈送礼时，很多地方传统上都忌讳送钟表或雨伞，因为它们的谐音不太吉利。
@@ -311,6 +461,12 @@
 - 走亲访友 (zǒu qīn fǎng yǒu) — навещать родных и друзей (HSK 6)
 - 谐音 (xié yīn) — омофон, созвучие (HSK 6)
 - 传统 (chuán tǒng) — традиция (HSK 5)
+
+When visiting elders with New Year gifts, many places traditionally avoid giving clocks or umbrellas because their homophones sound unlucky.
+
+- 走亲访友 (zǒu qīn fǎng yǒu) — visit relatives/friends (HSK 6)
+- 谐音 (xié yīn) — homophone (HSK 6)
+- 传统 (chuán tǒng) — tradition (HSK 5)
 
 ---
 
@@ -324,6 +480,12 @@
 - 油腻 (yóu nì) — жирный (о пище) (HSK 6)
 - 海鲜 (hǎi xiān) — морепродукты (HSK 5)
 
+After writing my herbal prescription, the doctor reminded me repeatedly to watch my diet strictly—steer clear of spicy, greasy dishes and raw cold seafood for now.
+
+- 嘱咐 (zhǔ fù) — instruct, warn (HSK 6)
+- 油腻 (yóu nì) — greasy (HSK 6)
+- 海鲜 (hǎi xiān) — seafood (HSK 5)
+
 ---
 
 谈判桌上最犯大忌的就是在还没摸清对方真实底牌之前，就急不可耐地暴露了自己的全部底线。
@@ -333,6 +495,12 @@
 - 底牌 (dǐ pái) — козырь, скрытая карта (HSK 6)
 - 急不可耐 (jí bù kě nài) — нетерпеливо, не в силах ждать (HSK 6)
 - 暴露 (bào lù) — выдать, обнажить (HSK 6)
+
+The biggest taboo at the negotiating table is impatiently showing your entire bottom line before even reading the other side's hand.
+
+- 底牌 (dǐ pái) — trump card, hand (HSK 6)
+- 急不可耐 (jí bù kě nài) — impatiently (HSK 6)
+- 暴露 (bào lù) — expose, reveal (HSK 6)
 
 ---
 
@@ -346,6 +514,12 @@
 - 习俗 (xí sú) — обычаи, нравы (HSK 6)
 - 交往 (jiāo wǎng) — общение, контакты (HSK 5)
 
+Every culture keeps its own food customs and everyday taboos—respecting them is the bare minimum courtesy across cultures.
+
+- 独特 (dú tè) — unique (HSK 5)
+- 习俗 (xí sú) — customs (HSK 6)
+- 交往 (jiāo wǎng) — interaction (HSK 5)
+
 ---
 
 服药说明书上清楚地列出了适用症状与用药禁忌，孕妇和儿童使用前一定要先咨询执业医师。
@@ -355,6 +529,12 @@
 - 症状 (zhèng zhuàng) — симптом (HSK 6)
 - 咨询 (zī xún) — консультироваться (HSK 5)
 - 列出 (liè chū) — перечислить (HSK 5)
+
+The drug leaflet clearly lists indications and contraindications; pregnant women and children must consult a licensed doctor before use.
+
+- 症状 (zhèng zhuàng) — symptom (HSK 6)
+- 咨询 (zī xún) — consult (HSK 5)
+- 列出 (liè chū) — list out (HSK 5)
 
 ---
 
@@ -368,6 +548,12 @@
 - 迷信 (mí xìn) — суеверие (HSK 6)
 - 观念 (guān niàn) — представление, взгляд (HSK 5)
 
+Community clinics regularly host accessible science talks to help older residents ditch superstitions and health rumors for grounded habits.
+
+- 通俗 (tōng sú) — plain, accessible (HSK 6)
+- 迷信 (mí xìn) — superstition (HSK 6)
+- 观念 (guān niàn) — mindset, view (HSK 5)
+
 ---
 
 深化教育评价改革的关键在于破除“唯分数论”的单一标准，让每个孩子都能发现并施展自身所长。
@@ -377,6 +563,12 @@
 - 深化 (shēn huà) — углублять (HSK 6)
 - 评价 (píng jià) — оценка (HSK 5)
 - 施展 (shī zhǎn) — проявлять (талант, способности) (HSK 6)
+
+Deepening education-evaluation reform hinges on breaking the single-track 'scores are everything' mindset so every kid discovers their unique strengths.
+
+- 深化 (shēn huà) — deepen (HSK 6)
+- 评价 (píng jià) — evaluation (HSK 5)
+- 施展 (shī zhǎn) — display (talent) (HSK 6)
 
 ---
 
@@ -390,6 +582,12 @@
 - 无烟 (wú yān) — свободный от табачного дыма (HSK 6)
 - 决心 (jué xīn) — решимость (HSK 5)
 
+To welcome the coming baby into a smoke-free home, Dad—a ten-year smoker—resolved to quit cigarettes for good.
+
+- 即将 (jí jiāng) — soon, about to (HSK 6)
+- 无烟 (wú yān) — smoke-free (HSK 6)
+- 决心 (jué xīn) — determination (HSK 5)
+
 ---
 
 自从体检发现血糖偏高后，爱吃甜食的她不仅开始戒掉含糖奶茶，还养成了晚饭后快走的好习惯。
@@ -399,6 +597,12 @@
 - 甜食 (tián shí) — сладости (HSK 5)
 - 含糖 (hán táng) — содержащий сахар (HSK 6)
 - 体检 (tǐ jiǎn) — медосмотр (HSK 5)
+
+After a checkup flagged slightly high blood sugar, my sweet-toothed friend ditched sugary milk tea and took up brisk post-dinner walks.
+
+- 甜食 (tián shí) — sweets (HSK 5)
+- 含糖 (hán táng) — sugary (HSK 6)
+- 体检 (tǐ jiǎn) — checkup (HSK 5)
 
 ---
 
@@ -412,6 +616,12 @@
 - 预警 (yù jǐng) — предупреждение о ЧС (HSK 6)
 - 正式 (zhèng shì) — официально (HSK 4)
 
+As the typhoon center pulled away and winds eased markedly, the weather bureau officially lifted the citywide red storm and gale warnings at noon.
+
+- 减弱 (jiǎn ruò) — weaken (HSK 6)
+- 预警 (yù jǐng) — alert, warning (HSK 6)
+- 正式 (zhèng shì) — officially (HSK 4)
+
 ---
 
 由于房东计划提前收回房屋自住，双方经过友好协商，按照合同约定正式解除了剩余半年的租房协议。
@@ -421,6 +631,12 @@
 - 房东 (fáng dōng) — арендодатель, хозяин квартиры (HSK 5)
 - 协商 (xié shāng) — согласовывать, вести переговоры (HSK 6)
 - 剩余 (shèng yú) — оставшийся (HSK 6)
+
+With the landlord planning to reclaim the unit for personal use, both sides amicably terminated the remaining six months of the lease under its terms.
+
+- 房东 (fáng dōng) — landlord (HSK 5)
+- 协商 (xié shāng) — negotiate (HSK 6)
+- 剩余 (shèng yú) — remaining (HSK 6)
 
 ---
 
@@ -434,6 +650,12 @@
 - 喧哗 (xuān huá) — шуметь, галдеть (HSK 6)
 - 拍摄 (pāi shè) — снимать (фото/видео) (HSK 5)
 
+A refined wooden plaque outside this private reading room spells out clearly: 'Quiet reading only—no clamor or commercial shoots.'
+
+- 木牌 (mù pái) — wooden plaque (HSK 6)
+- 喧哗 (xuān huá) — noise, clamor (HSK 6)
+- 拍摄 (pāi shè) — filming, shooting (HSK 5)
+
 ---
 
 为了把全部精力投入下一部话剧的剧本打磨，这位著名演员近期婉言谢绝了所有综艺节目的录制邀请。
@@ -443,3 +665,9 @@
 - 话剧 (huà jù) — драматический спектакль (HSK 5)
 - 剧本 (jù běn) — сценарий, пьеса (HSK 6)
 - 精力 (jīng lì) — силы, энергия (HSK 5)
+
+To pour every ounce of energy into polishing her next stage script, the famous actress politely turned down all recent variety-show invitations.
+
+- 话剧 (huà jù) — stage play (HSK 5)
+- 剧本 (jù běn) — script (HSK 6)
+- 精力 (jīng lì) — energy (HSK 5)

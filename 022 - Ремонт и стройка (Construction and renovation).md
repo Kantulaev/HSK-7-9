@@ -50,6 +50,11 @@
 - 翻新 (fān xīn) — обновлять, реставрировать (HSK 6)
 - 工程 (gōng chéng) — строительный проект (HSK 5)
 
+This experienced veteran foreman took the contract for the exterior wall renovation of the entire classroom building.
+
+- 翻新 (fān xīn) — to renovate (HSK 6)
+- 工程 (gōng chéng) — engineering project (HSK 5)
+
 ---
 
 村里几户人家合伙承包了山脚下的果园，打算明年种苹果。
@@ -58,6 +63,11 @@
 
 - 合伙 (hé huǒ) — объединиться в партнёрство (HSK 6)
 - 果园 (guǒ yuán) — фруктовый сад (HSK 5)
+
+Several village families teamed up to lease the orchard at the foot of the hill, planning to grow apples next year.
+
+- 合伙 (hé huǒ) — to partner up (HSK 6)
+- 果园 (guǒ yuán) — orchard (HSK 5)
 
 ---
 
@@ -70,6 +80,11 @@
 - 敲 (qiāo) — стучать, вбивать (HSK 4)
 - 弯 (wān) — согнуться, кривой (HSK 5)
 
+This wall is way too hard—the nail bent after hammering forever. Better switch to an electric drill.
+
+- 敲 (qiāo) — to hammer, to knock (HSK 4)
+- 弯 (wān) — bent (HSK 5)
+
 ---
 
 装修地上散落着几颗生锈的小钉子，你走过去的时候千万当心脚下。
@@ -78,6 +93,11 @@
 
 - 散落 (sàn luò) — быть разбросанным (HSK 6)
 - 生锈 (shēng xiù) — заржаветь (HSK 6)
+
+A few rusty nails are scattered across the renovation floor—watch your step walking past.
+
+- 散落 (sàn luò) — scattered (HSK 6)
+- 生锈 (shēng xiù) — to rust (HSK 6)
 
 ---
 
@@ -90,6 +110,11 @@
 - 水管 (shuǐ guǎn) — водопроводная труба (HSK 5)
 - 顺手 (shùn shǒu) — заодно, попутно (HSK 6)
 
+Before leaving on a multi-day trip, remember to shut off the kitchen water and gas valves tightly.
+
+- 水管 (shuǐ guǎn) — water pipe (HSK 5)
+- 顺手 (shùn shǒu) — while you're at it (HSK 6)
+
 ---
 
 暖气片一直不热，维修师傅检查后说是进水阀门卡住没完全拧开。
@@ -98,6 +123,11 @@
 
 - 维修 (wéi xiū) — ремонтировать (HSK 5)
 - 拧开 (nǐng kāi) — открутить (HSK 6)
+
+The radiator never warmed up; after checking, the technician said the inlet valve was stuck half-closed.
+
+- 维修 (wéi xiū) — to repair (HSK 5)
+- 拧开 (nǐng kāi) — to unscrew, to turn open (HSK 6)
 
 ---
 
@@ -110,6 +140,11 @@
 - 拆除 (chāi chú) — сносить, демонтировать (HSK 6)
 - 回收 (huí shōu) — перерабатывать (HSK 5)
 
+Concrete chunks left after tearing down the old wall are crushed completely by machines and recycled for paving roads.
+
+- 拆除 (chāi chú) — to demolish (HSK 6)
+- 回收 (huí shōu) — to recycle (HSK 5)
+
 ---
 
 这一突如其来的意外消息，彻底粉碎了他们原本完美的旅行计划。
@@ -118,6 +153,11 @@
 
 - 意外 (yì wài) — неожиданный (HSK 4)
 - 彻底 (chè dǐ) — полностью, до конца (HSK 5)
+
+This sudden unexpected news completely shattered their otherwise perfect travel plans.
+
+- 意外 (yì wài) — unexpected (HSK 4)
+- 彻底 (chè dǐ) — completely (HSK 5)
 
 ---
 
@@ -130,6 +170,11 @@
 - 顺利 (shùn lì) — благополучно (HSK 4)
 - 主楼 (zhǔ lóu) — главный корпус (HSK 5)
 
+After a year and a half of round-the-clock construction, the main building of the new downtown library topped out smoothly today.
+
+- 顺利 (shùn lì) — smoothly (HSK 4)
+- 主楼 (zhǔ lóu) — main building (HSK 5)
+
 ---
 
 这栋公寓楼封顶之后，接下来还要花半年时间做水电和内部装修。
@@ -138,6 +183,11 @@
 
 - 公寓 (gōng yù) — жилой дом, апартаменты (HSK 5)
 - 装修 (zhuāng xiū) — ремонт, отделка (HSK 5)
+
+Once this apartment tower tops out, plumbing, wiring, and interior finishing will take another six months.
+
+- 公寓 (gōng yù) — apartment (HSK 5)
+- 装修 (zhuāng xiū) — renovation, finishing (HSK 5)
 
 ---
 
@@ -150,6 +200,11 @@
 - 劈 (pī) — колоть, рубить (HSK 6)
 - 干柴 (gān chái) — сухие дрова (HSK 6)
 
+Staying at our rural courtyard in winter, Grandpa swings his axe every morning to split a bundle of dry firewood.
+
+- 劈 (pī) — to chop, to split (HSK 6)
+- 干柴 (gān chái) — dry firewood (HSK 6)
+
 ---
 
 这把斧子的木柄有点松动了，用之前得先拿楔子敲紧以免伤人。
@@ -158,6 +213,11 @@
 
 - 松动 (sōng dòng) — расшататься (HSK 6)
 - 以免 (yǐ miǎn) — чтобы не (HSK 5)
+
+The wooden handle on this axe feels a bit loose—wedge it tight before using so nobody gets hurt.
+
+- 松动 (sōng dòng) — loose (HSK 6)
+- 以免 (yǐ miǎn) — so as not to (HSK 5)
 
 ---
 
@@ -170,6 +230,11 @@
 - 墙壁 (qiáng bì) — стена (HSK 5)
 - 亲手 (qīn shǒu) — своими руками (HSK 5)
 
+Dad brought home a bucket of pale blue latex paint, planning to repaint the kids' bedroom walls himself this weekend.
+
+- 墙壁 (qiáng bì) — wall (HSK 5)
+- 亲手 (qīn shǒu) — with one's own hands (HSK 5)
+
 ---
 
 冬天天气特别干燥，洗完澡后最好在皮肤上薄薄涂一层润肤露。
@@ -178,6 +243,11 @@
 
 - 干燥 (gān zào) — сухой (HSK 5)
 - 皮肤 (pí fū) — кожа (HSK 4)
+
+Winter air is super dry—after showering, apply a thin coat of body lotion to your skin.
+
+- 干燥 (gān zào) — dry (HSK 5)
+- 皮肤 (pí fū) — skin (HSK 4)
 
 ---
 
@@ -190,6 +260,11 @@
 - 核查 (hé chá) — проверять (HSK 6)
 - 口碑 (kǒu bēi) — репутация (HSK 6)
 
+Before buying an off-plan apartment, thoroughly check the developer's credentials and track record on past projects.
+
+- 核查 (hé chá) — to verify, to audit (HSK 6)
+- 口碑 (kǒu bēi) — word-of-mouth reputation (HSK 6)
+
 ---
 
 开发商承诺小区建成后会同步配套一所公立幼儿园和地下车库。
@@ -198,6 +273,11 @@
 
 - 承诺 (chéng nuò) — обещать (HSK 5)
 - 车库 (chē kù) — гараж, паркинг (HSK 5)
+
+The developer promised that once built, the complex will come with a public preschool and underground garage.
+
+- 承诺 (chéng nuò) — to promise (HSK 5)
+- 车库 (chē kù) — garage (HSK 5)
 
 ---
 
@@ -210,6 +290,11 @@
 - 抗震 (kàng zhèn) — сейсмостойкий (HSK 6)
 - 开阔 (kāi kuò) — просторный (HSK 6)
 
+This newly built stadium uses an all-steel structural frame—both earthquake-resistant and remarkably spacious.
+
+- 抗震 (kàng zhèn) — earthquake-resistant (HSK 6)
+- 开阔 (kāi kuò) — spacious (HSK 6)
+
 ---
 
 写长篇论文之前，先搭好清晰的逻辑框架，动笔时才不会跑偏。
@@ -218,6 +303,11 @@
 
 - 逻辑 (luó ji) — логика (HSK 5)
 - 清晰 (qīng xī) — чёткий, ясный (HSK 5)
+
+Before writing a long thesis, build a clear logical framework first so you don't drift off topic.
+
+- 逻辑 (luó ji) — logic (HSK 5)
+- 清晰 (qīng xī) — clear (HSK 5)
 
 ---
 
@@ -230,6 +320,11 @@
 - 缓解 (huǎn jiě) — смягчать, облегчать (HSK 5)
 - 拥堵 (yōng dǔ) — затор, пробка (HSK 6)
 
+To ease rush-hour congestion, the city government is expanding that old train station on the east side this year.
+
+- 缓解 (huǎn jiě) — to ease, to alleviate (HSK 5)
+- 拥堵 (yōng dǔ) — congestion (HSK 6)
+
 ---
 
 生意越来越红火，店主租下了隔壁的铺面，准备下个月扩建餐厅。
@@ -238,6 +333,11 @@
 
 - 红火 (hóng huo) — процветающий (HSK 6)
 - 隔壁 (gé bì) — соседний (HSK 5)
+
+Business is booming so fast that the owner rented the storefront next door to expand the restaurant next month.
+
+- 红火 (hóng huo) — booming, prosperous (HSK 6)
+- 隔壁 (gé bì) — next door (HSK 5)
 
 ---
 
@@ -250,6 +350,11 @@
 - 晃动 (huàng dòng) — шататься (HSK 6)
 - 拧紧 (nǐng jǐn) — закрутить покрепче (HSK 6)
 
+One leg of the desk was wobbling—tightening a few screws underneath with a screwdriver fixed it right up.
+
+- 晃动 (huàng dòng) — to wobble (HSK 6)
+- 拧紧 (nǐng jǐn) — to tighten (HSK 6)
+
 ---
 
 拆家具的时候记得把卸下来的小螺丝放进盒子里，免得安装时找不到。
@@ -258,6 +363,11 @@
 
 - 家具 (jiā jù) — мебель (HSK 4)
 - 安装 (ān zhuāng) — устанавливать, собирать (HSK 5)
+
+When disassembling furniture, drop the small screws into a box so you don't lose them during reassembly.
+
+- 家具 (jiā jù) — furniture (HSK 4)
+- 安装 (ān zhuāng) — to install, to assemble (HSK 5)
 
 ---
 
@@ -270,6 +380,11 @@
 - 竖 (shù) — поставить вертикально (HSK 5)
 - 牌子 (pái zi) — табличка, вывеска (HSK 5)
 
+The park bench just got a fresh coat of green paint, with a "Wet Paint" sign set right beside it.
+
+- 竖 (shù) — to stand upright (HSK 5)
+- 牌子 (pái zi) — sign (HSK 5)
+
 ---
 
 这只木箱子用了二十年，表面的漆虽然掉了不少，但木头依然结实。
@@ -278,6 +393,11 @@
 
 - 表面 (biǎo miàn) — поверхность (HSK 5)
 - 结实 (jiē shi) — прочный, крепкий (HSK 5)
+
+After twenty years of use, much of the paint has chipped off this wooden chest, yet the wood remains rock-solid.
+
+- 表面 (biǎo miàn) — surface (HSK 5)
+- 结实 (jiē shi) — sturdy (HSK 5)
 
 ---
 
@@ -290,6 +410,11 @@
 - 路段 (lù duàn) — участок дороги (HSK 5)
 - 绕行 (rào xíng) — ехать в объезд (HSK 6)
 
+Subway construction is underway ahead—passing vehicles should follow detour signs early.
+
+- 路段 (lù duàn) — road section (HSK 5)
+- 绕行 (rào xíng) — to detour (HSK 6)
+
 ---
 
 为了不影响附近居民休息，施工队严格遵守规定，晚上十点准时停工。
@@ -298,6 +423,11 @@
 
 - 遵守 (zūn shǒu) — соблюдать (HSK 4)
 - 准时 (zhǔn shí) — точно по времени (HSK 4)
+
+So as not to disturb nearby residents' sleep, the construction crew follows rules strictly and stops promptly at 10 p.m.
+
+- 遵守 (zūn shǒu) — to obey, to observe (HSK 4)
+- 准时 (zhǔn shí) — on time (HSK 4)
 
 ---
 
@@ -310,6 +440,11 @@
 - 巧妙 (qiǎo miào) — искусный, остроумный (HSK 5)
 - 温馨 (wēn xīn) — уютный, душевный (HSK 5)
 
+A ring of warm LED strip lighting is cleverly inlaid into this living room feature wall, looking super cozy at night.
+
+- 巧妙 (qiǎo miào) — clever, ingenious (HSK 5)
+- 温馨 (wēn xīn) — cozy, warm (HSK 5)
+
 ---
 
 爷爷珍藏的红木盒子盖子上镶嵌着几片贝壳，拼出了一幅山水图案。
@@ -318,6 +453,11 @@
 
 - 贝壳 (bèi ké) — ракушка, перламутр (HSK 5)
 - 图案 (tú àn) — узор, орнамент (HSK 5)
+
+Mother-of-pearl shells are inlaid into the lid of Grandpa's treasured rosewood box, forming a landscape motif.
+
+- 贝壳 (bèi ké) — shell (HSK 5)
+- 图案 (tú àn) — pattern (HSK 5)
 
 ---
 
@@ -330,6 +470,11 @@
 - 需求 (xū qiú) — потребность (HSK 5)
 - 综合 (zōng hé) — комплексный (HSK 5)
 
+To meet residents' grocery and fitness needs, the community built a convenient multi-use center last year.
+
+- 需求 (xū qiú) — need, demand (HSK 5)
+- 综合 (zōng hé) — comprehensive, multi-use (HSK 5)
+
 ---
 
 上世纪八十年代这里兴建了大批水利设施，让农田不再害怕干旱。
@@ -338,6 +483,11 @@
 
 - 设施 (shè shī) — сооружения, инфраструктура (HSK 5)
 - 干旱 (gān hàn) — засуха (HSK 6)
+
+In the 1980s, large-scale water infrastructure was built here so farmland no longer feared drought.
+
+- 设施 (shè shī) — facilities (HSK 5)
+- 干旱 (gān hàn) — drought (HSK 6)
 
 ---
 
@@ -350,6 +500,11 @@
 - 雨季 (yǔ jì) — сезон дождей (HSK 5)
 - 漏水 (lòu shuǐ) — протекать (HSK 5)
 
+Before the rainy season started, property management quickly had workers thoroughly patch the roof leaks.
+
+- 雨季 (yǔ jì) — rainy season (HSK 5)
+- 漏水 (lòu shuǐ) — to leak water (HSK 5)
+
 ---
 
 老城墙经过工匠的精心修补，既保留了历史原貌又消除了安全隐患。
@@ -358,6 +513,11 @@
 
 - 原貌 (yuán mào) — первоначальный вид (HSK 6)
 - 隐患 (yǐn huàn) — скрытая опасность (HSK 6)
+
+After careful restoration by artisans, the old city wall preserved its historic look while removing safety hazards.
+
+- 原貌 (yuán mào) — original appearance (HSK 6)
+- 隐患 (yǐn huàn) — hidden hazard (HSK 6)
 
 ---
 
@@ -370,6 +530,11 @@
 - 氛围 (fēn wéi) — атмосфера (HSK 5)
 - 舒适 (shū shì) — комфортный (HSK 5)
 
+With natural wood shelves and soft lighting, this bookstore creates a wonderfully quiet, comfortable vibe for readers.
+
+- 氛围 (fēn wéi) — atmosphere (HSK 5)
+- 舒适 (shū shì) — comfortable (HSK 5)
+
 ---
 
 建筑师希望在繁华的闹市中营造出一处能让人们慢下来喝茶的院落。
@@ -378,6 +543,11 @@
 
 - 闹市 (nào shì) — оживлённый центр (HSK 6)
 - 院落 (yuàn luò) — дворик, усадьба (HSK 6)
+
+The architect hoped to carve out a quiet courtyard amid the bustling city where people could slow down for tea.
+
+- 闹市 (nào shì) — bustling downtown (HSK 6)
+- 院落 (yuàn luò) — courtyard (HSK 6)
 
 ---
 
@@ -390,6 +560,11 @@
 - 山泉 (shān quán) — горный родник (HSK 6)
 - 水渠 (shuǐ qú) — водный канал (HSK 6)
 
+To channel mountain spring water into their village, ancient craftsmen chiseled a water canal straight through sheer rock by hand.
+
+- 山泉 (shān quán) — mountain spring (HSK 6)
+- 水渠 (shuǐ qú) — water canal (HSK 6)
+
 ---
 
 装修工人正在墙上凿槽准备埋电线，屋里灰尘很大，你先别进去。
@@ -398,6 +573,11 @@
 
 - 灰尘 (huī chén) — пыль (HSK 5)
 - 埋 (mái) — прокладывать, закапывать (HSK 5)
+
+Workers are chiseling channels in the wall to lay electrical conduits—it's really dusty in there, so wait outside.
+
+- 灰尘 (huī chén) — dust (HSK 5)
+- 埋 (mái) — to bury, to embed (HSK 5)
 
 ---
 
@@ -410,6 +590,11 @@
 - 地质 (dì zhì) — геология, грунт (HSK 6)
 - 预算 (yù suàn) — бюджет, смета (HSK 5)
 
+Because the geology beneath this cross-sea bridge is complex, overall construction costs ran far over the initial budget.
+
+- 地质 (dì zhì) — geology (HSK 6)
+- 预算 (yù suàn) — budget (HSK 5)
+
 ---
 
 选择环保又耐用的装修材料，虽然前期造价高一点，但长远看更省心。
@@ -418,6 +603,11 @@
 
 - 耐用 (nài yòng) — долговечный (HSK 5)
 - 省心 (shěng xīn) — без лишних хлопот (HSK 5)
+
+Eco-friendly, durable renovation materials cost a bit more upfront, yet save lots of headaches in the long run.
+
+- 耐用 (nài yòng) — durable (HSK 5)
+- 省心 (shěng xīn) — hassle-free (HSK 5)
 
 ---
 
@@ -430,6 +620,11 @@
 - 洪水 (hóng shuǐ) — наводнение, паводок (HSK 5)
 - 防止 (fáng zhǐ) — предотвращать (HSK 5)
 
+To stop summer floods from backing up, villagers built a tall flood levee along the riverbank.
+
+- 洪水 (hóng shuǐ) — flood (HSK 5)
+- 防止 (fáng zhǐ) — to prevent (HSK 5)
+
 ---
 
 春天来了，两只勤劳的小燕子又飞回我们家屋檐下衔泥筑巢了。
@@ -438,6 +633,11 @@
 
 - 燕子 (yàn zi) — ласточка (HSK 5)
 - 屋檐 (wū yán) — карниз крыши (HSK 6)
+
+Spring is here—two hardworking little swallows have flown back beneath our eaves to build a mud nest again.
+
+- 燕子 (yàn zi) — swallow (HSK 5)
+- 屋檐 (wū yán) — eaves (HSK 6)
 
 ---
 
@@ -450,6 +650,11 @@
 - 松软 (sōng ruǎn) — рыхлый, мягкий (HSK 6)
 - 地基 (dì jī) — фундамент (HSK 6)
 
+To build a bridge on soft river flats, crews must first drive concrete piles dozens of meters deep to stabilize the foundation.
+
+- 松软 (sōng ruǎn) — soft, loose (HSK 6)
+- 地基 (dì jī) — foundation (HSK 6)
+
 ---
 
 公园湖边沿着栈道钉了一排木桩，既美观又能防止游人滑进水里。
@@ -458,6 +663,11 @@
 
 - 美观 (měi guān) — эстетичный, красивый (HSK 5)
 - 滑 (huá) — поскользнуться (HSK 4)
+
+A row of wooden posts runs along the lakeside boardwalk—both attractive and protective against slipping into the water.
+
+- 美观 (měi guān) — pleasing to the eye (HSK 5)
+- 滑 (huá) — to slip (HSK 4)
 
 ---
 
@@ -470,6 +680,11 @@
 - 院墙 (yuàn qiáng) — стена двора (HSK 5)
 - 砌 (qì) — класть (кирпич) (HSK 6)
 
+Strong winds knocked down a stretch of the old courtyard wall, leaving a big gap that needs bricking up right away.
+
+- 院墙 (yuàn qiáng) — courtyard wall (HSK 5)
+- 砌 (qì) — to lay bricks (HSK 6)
+
 ---
 
 公司目前在高端技术人才方面还有不小缺口，今年计划扩大校园招聘。
@@ -478,6 +693,11 @@
 
 - 人才 (rén cái) — талантливые кадры (HSK 5)
 - 招聘 (zhāo pìn) — набор персонала (HSK 4)
+
+The company still faces a noticeable gap in senior tech talent and plans to expand campus recruiting this year.
+
+- 人才 (rén cái) — talent (HSK 5)
+- 招聘 (zhāo pìn) — recruitment (HSK 4)
 
 ---
 
@@ -490,6 +710,11 @@
 - 展厅 (zhǎn tīng) — выставочный зал (HSK 5)
 - 标注 (biāo zhù) — отмечать, подписывать (HSK 6)
 
+A blueprint mapping the new district's next decade hangs in the hall, clearly marking every subway line and park.
+
+- 展厅 (zhǎn tīng) — exhibition hall (HSK 5)
+- 标注 (biāo zhù) — to label, to mark (HSK 6)
+
 ---
 
 光在纸上画好美好的蓝图远远不够，关键还要靠一步一个脚印去落实。
@@ -498,6 +723,11 @@
 
 - 脚印 (jiǎo yìn) — след (ноги) (HSK 5)
 - 落实 (luò shí) — реализовать, воплотить (HSK 6)
+
+Drawing a glowing blueprint on paper isn't nearly enough—you have to execute it step by step.
+
+- 脚印 (jiǎo yìn) — footprint (HSK 5)
+- 落实 (luò shí) — to implement (HSK 6)
 
 ---
 
@@ -510,6 +740,11 @@
 - 古镇 (gǔ zhèn) — старинный городок (HSK 5)
 - 雨滴 (yǔ dī) — капля дождя (HSK 5)
 
+Layers of slate-gray tiles line the old roofs in Jiangnan water towns—raindrops drumming on them sound lovely.
+
+- 古镇 (gǔ zhèn) — ancient town (HSK 5)
+- 雨滴 (yǔ dī) — raindrop (HSK 5)
+
 ---
 
 昨晚风太大，把屋檐边两块松动的瓦片吹落下来摔碎在院子里了。
@@ -518,6 +753,11 @@
 
 - 吹落 (chuī luò) — сдуть вниз (HSK 5)
 - 摔碎 (shuāi suì) — разбиться вдребезги (HSK 5)
+
+Last night's wind blew two loose roof tiles off the eaves, shattering them in the courtyard.
+
+- 吹落 (chuī luò) — to blow down (HSK 5)
+- 摔碎 (shuāi suì) — to shatter (HSK 5)
 
 ---
 
@@ -530,6 +770,11 @@
 - 磨 (mó) — протирать (HSK 5)
 - 绣 (xiù) — вышивать (HSK 6)
 
+After three years, this sweater wore a tiny hole at the elbow—Grandma embroidered a little flower over it for me.
+
+- 磨 (mó) — to wear thin (HSK 5)
+- 绣 (xiù) — to embroider (HSK 6)
+
 ---
 
 院子角落的墙根被老鼠挖了个窟窿，爸爸找来水泥把它牢牢堵死了。
@@ -538,6 +783,11 @@
 
 - 水泥 (shuǐ ní) — цемент (HSK 5)
 - 堵 (dǔ) — затыкать, заделывать (HSK 4)
+
+A mouse dug a hole at the base of the yard wall, so Dad mixed cement and plugged it tight.
+
+- 水泥 (shuǐ ní) — cement (HSK 5)
+- 堵 (dǔ) — to block, to plug (HSK 4)
 
 ---
 
@@ -550,6 +800,11 @@
 - 二手 (èr shǒu) — подержанный (HSK 5)
 - 房车 (fáng chē) — автодом (HSK 5)
 
+He bought a used van and spent two months converting it himself into a cozy little camper.
+
+- 二手 (èr shǒu) — secondhand (HSK 5)
+- 房车 (fáng chē) — camper van, RV (HSK 5)
+
 ---
 
 交警提醒车主，私自改装汽车排气管和大灯不仅危险还违反交通法规。
@@ -558,6 +813,11 @@
 
 - 私自 (sī zì) — самовольно (HSK 6)
 - 违反 (wéi fǎn) — нарушать (HSK 5)
+
+Traffic police remind drivers that unauthorized mods to exhausts or headlights aren't just dangerous—they're illegal.
+
+- 私自 (sī zì) — without authorization (HSK 6)
+- 违反 (wéi fǎn) — to violate (HSK 5)
 
 ---
 
@@ -570,6 +830,11 @@
 - 挂钩 (guà gōu) — крючок (HSK 5)
 - 猛 (měng) — сильно, резко (HSK 5)
 
+Use a small hammer to gently tap the hook into the wall when hanging artwork—don't swing too hard.
+
+- 挂钩 (guà gōu) — hook (HSK 5)
+- 猛 (měng) — forceful, hard (HSK 5)
+
 ---
 
 这位老铁匠挥舞大锤锻打铁器几十年，打出来的菜刀结实又锋利。
@@ -578,6 +843,11 @@
 
 - 挥舞 (huī wǔ) — размахивать (HSK 6)
 - 锋利 (fēng lì) — острый (HSK 6)
+
+This veteran blacksmith has swung his sledgehammer for decades, forging kitchen knives that are both tough and razor-sharp.
+
+- 挥舞 (huī wǔ) — to swing (HSK 6)
+- 锋利 (fēng lì) — sharp (HSK 6)
 
 ---
 
@@ -590,6 +860,11 @@
 - 刺鼻 (cì bí) — резкий, едкий (HSK 6)
 - 通风 (tōng fēng) — проветривать (HSK 5)
 
+Freshly painted rooms smell sharp and pungent—air them out with open windows daily for at least two weeks before moving in.
+
+- 刺鼻 (cì bí) — pungent, sharp (HSK 6)
+- 通风 (tōng fēng) — to ventilate (HSK 5)
+
 ---
 
 门口那扇铁门日晒雨淋油漆脱落了不少，周末买罐防锈油漆刷一刷吧。
@@ -598,6 +873,11 @@
 
 - 脱落 (tuō luò) — отслаиваться, отпадать (HSK 6)
 - 防锈 (fáng xiù) — антикоррозийный (HSK 6)
+
+Sun and rain have peeled much of the paint off the iron gate—let's buy a can of anti-rust paint this weekend.
+
+- 脱落 (tuō luò) — to peel off (HSK 6)
+- 防锈 (fáng xiù) — anti-rust (HSK 6)
 
 ---
 
@@ -610,6 +890,11 @@
 - 陪伴 (péi bàn) — быть рядом, сопровождать (HSK 5)
 - 形成 (xíng chéng) — формироваться (HSK 5)
 
+Strong parent-child bonds aren't built overnight—they're shaped patiently day by day through presence.
+
+- 陪伴 (péi bàn) — companionship (HSK 5)
+- 形成 (xíng chéng) — to form (HSK 5)
+
 ---
 
 这所大学正在努力构建更开放的科研平台，鼓励不同学科之间加强合作。
@@ -618,6 +903,11 @@
 
 - 平台 (píng tái) — платформа (HSK 5)
 - 学科 (xué kē) — учебная дисциплина (HSK 5)
+
+This university is working to build a more open research platform, encouraging closer ties across disciplines.
+
+- 平台 (píng tái) — platform (HSK 5)
+- 学科 (xué kē) — academic discipline (HSK 5)
 
 ---
 
@@ -630,6 +920,11 @@
 - 平房 (píng fáng) — одноэтажный дом (HSK 5)
 - 范围 (fàn wéi) — пределы, зона (HSK 4)
 
+That old block of single-story houses on the west side is slated for redevelopment this year—residents will soon move into elevator apartments.
+
+- 平房 (píng fáng) — single-story house (HSK 5)
+- 范围 (fàn wéi) — scope, zone (HSK 4)
+
 ---
 
 听说小时候住过的老院子即将拆迁，爷爷特地回去拍了不少照片留念。
@@ -638,6 +933,11 @@
 
 - 即将 (jí jiāng) — вскоре, вот-вот (HSK 5)
 - 留念 (liú niàn) — на память (HSK 5)
+
+Hearing his childhood courtyard was soon coming down, Grandpa made a special trip back to snap keepsake photos.
+
+- 即将 (jí jiāng) — about to, soon (HSK 5)
+- 留念 (liú niàn) — as a keepsake (HSK 5)
 
 ---
 
@@ -650,6 +950,11 @@
 - 露营 (lù yíng) — кемпинг, ночёвка в палатке (HSK 5)
 - 帐篷 (zhàng peng) — палатка (HSK 5)
 
+During weekend camping, the whole family pitched in and had the tent up on the grass in under twenty minutes.
+
+- 露营 (lù yíng) — camping (HSK 5)
+- 帐篷 (zhàng peng) — tent (HSK 5)
+
 ---
 
 这场创业交流会为年轻团队和投资人之间搭建起了一座沟通的桥梁。
@@ -658,6 +963,11 @@
 
 - 投资人 (tóu zī rén) — инвестор (HSK 5)
 - 桥梁 (qiáo liáng) — мост (в т.ч. перен.) (HSK 6)
+
+This startup mixer built a bridge of communication between young founding teams and investors.
+
+- 投资人 (tóu zī rén) — investor (HSK 5)
+- 桥梁 (qiáo liáng) — bridge (HSK 6)
 
 ---
 
@@ -670,6 +980,11 @@
 - 历时 (lì shí) — продолжаться (о сроке) (HSK 6)
 - 公众 (gōng zhòng) — общественность (HSK 5)
 
+The civic art museum, three years in the making, is officially complete and opens free to the public next Saturday.
+
+- 历时 (lì shí) — to span (a period) (HSK 6)
+- 公众 (gōng zhòng) — the public (HSK 5)
+
 ---
 
 这座横跨大江的新大桥落成通车后，两岸居民通勤时间缩短了一大半。
@@ -678,3 +993,8 @@
 
 - 横跨 (héng kuà) — перекинуться через (HSK 6)
 - 通勤 (tōng qín) — ездить на работу (HSK 6)
+
+Once this new bridge spanning the river opened to traffic, commute times for residents on both banks dropped by more than half.
+
+- 横跨 (héng kuà) — to span across (HSK 6)
+- 通勤 (tōng qín) — to commute (HSK 6)

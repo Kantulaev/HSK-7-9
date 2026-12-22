@@ -61,6 +61,12 @@
 - 成本 (chéng běn) — себестоимость, затраты (HSK 5)
 - 提升 (tí shēng) — повышать (HSK 5)
 
+Bringing in automated lines cut labor costs and lifted overall economic return by nearly thirty percent.
+
+- 引入 (yǐn rù) — introduce (HSK 6)
+- 成本 (chéng běn) — cost (HSK 5)
+- 提升 (tí shēng) — boost (HSK 5)
+
 ---
 
 企业发展不能只盯着眼前的利润，更应该兼顾环境保护和长远的社会效益。
@@ -70,6 +76,12 @@
 - 利润 (lì rùn) — прибыль (HSK 5)
 - 兼顾 (jiān gù) — учитывать одновременно (HSK 6)
 - 长远 (cháng yuǎn) — долгосрочный (HSK 6)
+
+Growth can't stare solely at short-term profit—it has to weigh environmental care and lasting social payoff.
+
+- 利润 (lì rùn) — profit (HSK 5)
+- 兼顾 (jiān gù) — balance both (HSK 6)
+- 长远 (cháng yuǎn) — long-term (HSK 6)
 
 ---
 
@@ -82,6 +94,11 @@
 - 成绩 (chéng jì) — успеваемость, результаты (HSK 3)
 - 名额 (míng é) — квота, место (HSK 6)
 
+Ranking near the top of his department, Xiao Chen earned a state-funded slot for graduate study abroad.
+
+- 成绩 (chéng jì) — grades, results (HSK 3)
+- 名额 (míng é) — quota, slot (HSK 6)
+
 ---
 
 过去许多单位实行公费医疗制度，如今则普遍由更加完善的社会医保体系取代了。
@@ -91,6 +108,12 @@
 - 制度 (zhì dù) — система, порядок (HSK 5)
 - 普遍 (pǔ biàn) — повсеместно (HSK 5)
 - 取代 (qǔ dài) — заменять (HSK 6)
+
+Publicly funded workplace healthcare has largely given way to a broader social medical insurance system.
+
+- 制度 (zhì dù) — system (HSK 5)
+- 普遍 (pǔ biàn) — widely (HSK 5)
+- 取代 (qǔ dài) — replace (HSK 6)
 
 ---
 
@@ -103,6 +126,11 @@
 - 私自 (sī zì) — самовольно, втайне (HSK 6)
 - 案件 (àn jiàn) — судебное дело (HSK 6)
 
+Auditors uncovered he quietly diverted public funds to trade stocks and referred the case straight to prosecutors.
+
+- 私自 (sī zì) — without permission (HSK 6)
+- 案件 (àn jiàn) — case (HSK 6)
+
 ---
 
 新规定出台后，各单位严禁以任何名义用公款组织旅游或高档宴请。
@@ -112,6 +140,12 @@
 - 严禁 (yán jìn) — строго запрещать (HSK 6)
 - 名义 (míng yì) — предлог, имя (HSK 6)
 - 高档 (gāo dàng) — элитный, дорогой (HSK 6)
+
+New rules flatly forbid using public funds under any guise for trips or lavish banquets.
+
+- 严禁 (yán jìn) — strictly ban (HSK 6)
+- 名义 (míng yì) — pretext, name (HSK 6)
+- 高档 (gāo dàng) — upscale (HSK 6)
 
 ---
 
@@ -124,6 +158,11 @@
 - 骨干 (gǔ gàn) — костяк, ведущий специалист (HSK 6)
 - 激励 (jī lì) — стимулировать, мотивировать (HSK 6)
 
+To retain core engineers, the startup set aside ten percent of equity as employee option grants.
+
+- 骨干 (gǔ gàn) — core talent (HSK 6)
+- 激励 (jī lì) — motivate (HSK 6)
+
 ---
 
 他退休前把手头持有的公司股份全部转让给了合伙人，彻底退出了日常经营管理。
@@ -132,6 +171,11 @@
 
 - 转让 (zhuǎn ràng) — уступать, передавать права (HSK 6)
 - 彻底 (chè dǐ) — полностью (HSK 5)
+
+Before retiring, he transferred all his company shares to his partner and stepped completely out of operations.
+
+- 转让 (zhuǎn ràng) — transfer (HSK 6)
+- 彻底 (chè dǐ) — completely (HSK 5)
 
 ---
 
@@ -144,6 +188,11 @@
 - 强劲 (qiáng jìng) — мощный, сильный (HSK 6)
 - 气氛 (qì fēn) — атмосфера (HSK 4)
 
+With the market surging today, veteran retail traders lit up the group chat with green profit screenshots.
+
+- 强劲 (qiáng jìng) — strong, robust (HSK 6)
+- 气氛 (qì fēn) — atmosphere (HSK 4)
+
 ---
 
 财经专家提醒广大股民，投资股市切忌盲目跟风，一定要做好风险控制。
@@ -153,6 +202,12 @@
 - 提醒 (tí xǐng) — напоминать (HSK 4)
 - 盲目 (máng mù) — слепо (HSK 6)
 - 风险 (fēng xiǎn) — риск (HSK 5)
+
+Analysts remind individual investors never to chase stocks blindly—risk control comes first.
+
+- 提醒 (tí xǐng) — remind (HSK 4)
+- 盲目 (máng mù) — blindly (HSK 6)
+- 风险 (fēng xiǎn) — risk (HSK 5)
 
 ---
 
@@ -165,6 +220,11 @@
 - 签署 (qiān shǔ) — подписывать (HSK 6)
 - 降低 (jiàng dī) — снижать (HSK 4)
 
+After the free-trade pact slashed import tariffs, imported fruit and dairy got noticeably cheaper.
+
+- 签署 (qiān shǔ) — sign (HSK 6)
+- 降低 (jiàng dī) — lower (HSK 4)
+
 ---
 
 海外代购的商品如果超过免税额度，入境时必须按照海关规定如实申报并缴纳关税。
@@ -174,6 +234,12 @@
 - 超过 (chāo guò) — превышать (HSK 4)
 - 海关 (hǎi guān) — таможня (HSK 5)
 - 申报 (shēn bào) — декларировать (HSK 6)
+
+Overseas purchases above the duty-free limit must be declared honestly at customs with tariffs paid.
+
+- 超过 (chāo guò) — exceed (HSK 4)
+- 海关 (hǎi guān) — customs (HSK 5)
+- 申报 (shēn bào) — declare (HSK 6)
 
 ---
 
@@ -186,6 +252,11 @@
 - 约定 (yuē dìng) — договорённость (HSK 6)
 - 按时 (àn shí) — вовремя (HSK 4)
 
+Under the lease, rent is due on time before the fifth of every month.
+
+- 约定 (yuē dìng) — agreement (HSK 6)
+- 按时 (àn shí) — on time (HSK 4)
+
 ---
 
 报完名后别忘了在规定截止时间前网上交纳考试费用，否则报名资格将被取消。
@@ -194,6 +265,11 @@
 
 - 截止 (jié zhǐ) — заканчиваться (о сроке) (HSK 6)
 - 资格 (zī gé) — право, квалификация (HSK 5)
+
+Pay the exam fee online before the deadline or your registration gets canceled.
+
+- 截止 (jié zhǐ) — deadline, cut off (HSK 6)
+- 资格 (zī gé) — eligibility (HSK 5)
 
 ---
 
@@ -207,6 +283,12 @@
 - 当面 (dāng miàn) — лично, в глаза (HSK 6)
 - 保障 (bǎo zhàng) — гарантия (HSK 6)
 
+Even between best friends, put big loans down on a signed IOU—it protects both sides.
+
+- 哪怕 (nǎ pà) — even if (HSK 5)
+- 当面 (dāng miàn) — in person (HSK 6)
+- 保障 (bǎo zhàng) — protection (HSK 6)
+
 ---
 
 律师仔细核对了借条上的借款金额、还款日期和亲笔签名，确认这份凭证完全有效。
@@ -215,6 +297,11 @@
 
 - 律师 (lǜ shī) — адвокат, юрист (HSK 4)
 - 确认 (què rèn) — подтверждать (HSK 5)
+
+The lawyer checked amount, due date, and signature, confirming the IOU holds up legally.
+
+- 律师 (lǜ shī) — lawyer (HSK 4)
+- 确认 (què rèn) — confirm (HSK 5)
 
 ---
 
@@ -227,6 +314,11 @@
 - 攻克 (gōng kè) — преодолевать, осваивать (HSK 6)
 - 研发 (yán fā) — исследования и разработки (HSK 6)
 
+Chasing next-gen chip breakthroughs, this tech firm poured massive R&D capital in five years straight.
+
+- 攻克 (gōng kè) — conquer, crack (HSK 6)
+- 研发 (yán fā) — R&D (HSK 6)
+
 ---
 
 那家造假企业最终被法院判处巨额罚款，负责人也为自己的违法行为付出了沉重代价。
@@ -235,6 +327,11 @@
 
 - 罚款 (fá kuǎn) — штраф (HSK 5)
 - 代价 (dài jià) — цена, расплата (HSK 6)
+
+Hit with a massive court fine, the counterfeiter paid a steep price for breaking the law.
+
+- 罚款 (fá kuǎn) — fine (HSK 5)
+- 代价 (dài jià) — cost, price (HSK 6)
 
 ---
 
@@ -247,6 +344,11 @@
 - 仔细 (zǐ xì) — внимательно (HSK 4)
 - 实际 (shí jì) — фактический (HSK 4)
 
+Checking my pay stub after social insurance, housing fund, and tax deductions, take-home hit over 8,000 yuan.
+
+- 仔细 (zǐ xì) — carefully (HSK 4)
+- 实际 (shí jì) — actual (HSK 4)
+
 ---
 
 因为临时改签机票，航空公司按照规定从退回的票款中扣除了百分之二十的手续费。
@@ -255,6 +357,11 @@
 
 - 临时 (lín shí) — внезапно, в последний момент (HSK 5)
 - 手续费 (shǒu xù fèi) — комиссия за оформление (HSK 5)
+
+Changing flights last minute, the airline deducted a twenty-percent handling fee from the refund.
+
+- 临时 (lín shí) — last-minute (HSK 5)
+- 手续费 (shǒu xù fèi) — handling fee (HSK 5)
 
 ---
 
@@ -267,6 +374,11 @@
 - 统计 (tǒng jì) — статистика (HSK 5)
 - 出口 (chū kǒu) — экспорт (HSK 5)
 
+Customs data shows brisk machinery exports in the first half, keeping a wide trade surplus.
+
+- 统计 (tǒng jì) — statistics (HSK 5)
+- 出口 (chū kǒu) — export (HSK 5)
+
 ---
 
 持续扩大的贸易顺差虽然增加了外汇储备，但也容易在国际经贸谈判中引发摩擦。
@@ -275,6 +387,11 @@
 
 - 持续 (chí xù) — постоянно, непрерывно (HSK 5)
 - 摩擦 (mó cā) — трения, разногласия (HSK 6)
+
+A persistent surplus pads FX reserves, yet can also stir friction in trade talks.
+
+- 持续 (chí xù) — sustained (HSK 5)
+- 摩擦 (mó cā) — friction (HSK 6)
 
 ---
 
@@ -287,6 +404,11 @@
 - 信用卡 (xìn yòng kǎ) — кредитная карта (HSK 4)
 - 收入 (shōu rù) — доход (HSK 4)
 
+Spend within your means on credit cards—never borrow against future pay just to keep up appearances.
+
+- 信用卡 (xìn yòng kǎ) — credit card (HSK 4)
+- 收入 (shōu rù) — income (HSK 4)
+
 ---
 
 他为了赶项目连续熬了半个月夜，医生严肃告诫他不能再这样透支自己的健康了。
@@ -295,6 +417,11 @@
 
 - 严肃 (yán sù) — серьёзный, строгий (HSK 5)
 - 健康 (jiàn kāng) — здоровье (HSK 3)
+
+Pulling half a month of late nights to ship the project earned a stern warning from his doctor to stop overdrawing his health.
+
+- 严肃 (yán sù) — stern (HSK 5)
+- 健康 (jiàn kāng) — health (HSK 3)
 
 ---
 
@@ -307,6 +434,11 @@
 - 沉重 (chén zhòng) — тяжёлый (HSK 6)
 - 经营 (jīng yíng) — вести дела (HSK 5)
 
+Working dawn to dusk running the shop, the couple refused to slack off until early startup debts cleared.
+
+- 沉重 (chén zhòng) — heavy (HSK 6)
+- 经营 (jīng yíng) — manage, run (HSK 5)
+
 ---
 
 经过重组方案谈判，这家陷入困境的地产企业终于与债权人就债务展期达成了协议。
@@ -315,6 +447,11 @@
 
 - 困境 (kùn jìng) — затруднительное положение (HSK 6)
 - 协议 (xié yì) — соглашение (HSK 6)
+
+Following restructuring talks, the struggling developer reached a debt-extension deal with creditors.
+
+- 困境 (kùn jìng) — distress, predicament (HSK 6)
+- 协议 (xié yì) — agreement (HSK 6)
 
 ---
 
@@ -327,6 +464,11 @@
 - 滥用 (làn yòng) — злоупотреблять (HSK 6)
 - 公平 (gōng píng) — справедливый (HSK 5)
 
+Regulators opened antitrust probes into internet giants abusing market dominance to guard fair competition.
+
+- 滥用 (làn yòng) — abuse (HSK 6)
+- 公平 (gōng píng) — fair (HSK 5)
+
 ---
 
 随着国产替代技术不断取得突破，国外厂商垄断该高端材料市场的局面已经被彻底打破。
@@ -335,6 +477,11 @@
 
 - 突破 (tū pò) — прорыв (HSK 6)
 - 局面 (jú miàn) — ситуация, положение дел (HSK 6)
+
+Breakthroughs in domestic alternatives completely broke foreign makers' monopoly on that advanced material.
+
+- 突破 (tū pò) — breakthrough (HSK 6)
+- 局面 (jú miàn) — situation (HSK 6)
 
 ---
 
@@ -347,6 +494,11 @@
 - 诚信 (chéng xìn) — честность и доверие (HSK 6)
 - 责任 (zé rèn) — ответственность (HSK 4)
 
+Paying taxes honestly on time is a core duty—tax revenue cycles right back into public infrastructure.
+
+- 诚信 (chéng xìn) — integrity (HSK 6)
+- 责任 (zé rèn) — duty (HSK 4)
+
 ---
 
 税务局近年来推出了便捷的手机申报软件，让个人办理年度纳税汇算清缴省心了不少。
@@ -355,6 +507,11 @@
 
 - 便捷 (biàn jié) — удобный, быстрый (HSK 6)
 - 软件 (ruǎn jiàn) — программа, приложение (HSK 5)
+
+The tax bureau's handy mobile app took much of the headache out of annual tax reconciliation.
+
+- 便捷 (biàn jié) — convenient (HSK 6)
+- 软件 (ruǎn jiàn) — app, software (HSK 5)
 
 ---
 
@@ -367,6 +524,11 @@
 - 减轻 (jiǎn qīng) — облегчать (HSK 5)
 - 支出 (zhī chū) — расходы (HSK 6)
 
+To lighten household burdens, the updated tax code lets taxpayers deduct kids' schooling and eldercare.
+
+- 减轻 (jiǎn qīng) — lighten, ease (HSK 5)
+- 支出 (zhī chū) — spending (HSK 6)
+
 ---
 
 公共财政的每一笔预算都来自广大纳税人的辛勤劳动，必须做到公开透明、精打细算。
@@ -375,6 +537,11 @@
 
 - 辛勤 (xīn qín) — упорный, трудолюбивый (HSK 6)
 - 透明 (tòu míng) — прозрачный (HSK 5)
+
+Every yuan in public budgets comes from taxpayers' hard work—spending must stay transparent and tight.
+
+- 辛勤 (xīn qín) — hardworking (HSK 6)
+- 透明 (tòu míng) — transparent (HSK 5)
 
 ---
 
@@ -387,6 +554,11 @@
 - 刺激 (cì jī) — стимулировать (HSK 5)
 - 推动 (tuī dòng) — двигать вперёд (HSK 5)
 
+With global exports uncertain, spurring consumption and domestic demand drives growth.
+
+- 刺激 (cì jī) — stimulate (HSK 5)
+- 推动 (tuī dòng) — drive forward (HSK 5)
+
 ---
 
 只有稳步提高城乡居民的实际收入并完善社会保障，才能从根本上释放内需潜力。
@@ -395,6 +567,11 @@
 
 - 稳步 (wěn bù) — устойчивыми шагами (HSK 6)
 - 潜力 (qián lì) — потенциал (HSK 6)
+
+Raising real incomes steadily alongside stronger social safety nets truly unlocks domestic demand.
+
+- 稳步 (wěn bù) — steadily (HSK 6)
+- 潜力 (qián lì) — potential (HSK 6)
 
 ---
 
@@ -407,6 +584,11 @@
 - 蔬菜 (shū cài) — овощи (HSK 4)
 - 采购 (cǎi gòu) — закупать (HSK 6)
 
+Whenever pre-holiday veggie prices wobble, the city opens low-price farm-direct stalls across neighborhoods.
+
+- 蔬菜 (shū cài) — vegetables (HSK 4)
+- 采购 (cǎi gòu) — purchase (HSK 6)
+
 ---
 
 这家新开的国货护肤品牌主打成分安全、平价好用，刚上市就深受大学生群体的喜爱。
@@ -415,6 +597,11 @@
 
 - 成分 (chéng fèn) — состав, ингредиенты (HSK 6)
 - 群体 (qún tǐ) — группа людей, аудитория (HSK 6)
+
+Safe ingredients at wallet-friendly prices quickly made this domestic skincare line a college favorite.
+
+- 成分 (chéng fèn) — ingredient (HSK 6)
+- 群体 (qún tǐ) — group, audience (HSK 6)
 
 ---
 
@@ -427,6 +614,11 @@
 - 资助 (zī zhù) — оказывать материальную помощь (HSK 6)
 - 慷慨 (kāng kǎi) — щедрый (HSK 6)
 
+Indifferent to fame or money all his life, the elder gave generously to village kids heading to college.
+
+- 资助 (zī zhù) — sponsor, fund (HSK 6)
+- 慷慨 (kāng kǎi) — generous (HSK 6)
+
 ---
 
 君子爱财，取之有道，任何时候都不能为了贪图不义之钱财而触碰法律红线。
@@ -435,6 +627,11 @@
 
 - 法律 (fǎ lǜ) — закон (HSK 4)
 - 触碰 (chù pèng) — прикасаться, переступать (HSK 6)
+
+Earn wealth honorably—never cross the law chasing dirty money.
+
+- 法律 (fǎ lǜ) — law (HSK 4)
+- 触碰 (chù pèng) — touch, cross (HSK 6)
 
 ---
 
@@ -447,6 +644,11 @@
 - 特意 (tè yì) — специально (HSK 5)
 - 期限 (qī xiàn) — срок (HSK 6)
 
+With payment over six months overdue, Boss Wang asked for an IOU stating a clear repayment date.
+
+- 特意 (tè yì) — specially (HSK 5)
+- 期限 (qī xiàn) — term, deadline (HSK 6)
+
 ---
 
 等他把最后一笔欠款转到我账户上之后，我当着他的面把那张保存了两年的欠条撕掉了。
@@ -455,6 +657,11 @@
 
 - 账户 (zhàng hù) — банковский счёт (HSK 5)
 - 保存 (bǎo cún) — хранить (HSK 5)
+
+The moment the final balance hit my account, I tore up the two-year-old IOU right in front of him.
+
+- 账户 (zhàng hù) — account (HSK 5)
+- 保存 (bǎo cún) — keep (HSK 5)
 
 ---
 
@@ -467,6 +674,11 @@
 - 抢占 (qiǎng zhàn) — захватывать (HSK 6)
 - 抗议 (kàng yì) — протестовать (HSK 6)
 
+Dumping steel below cost to grab market share ignited fierce backlash from local mills.
+
+- 抢占 (qiǎng zhàn) — seize, capture (HSK 6)
+- 抗议 (kàng yì) — protest (HSK 6)
+
 ---
 
 商务部针对进口化工产品发起反倾销调查，旨在维护国内相关产业的合法权益。
@@ -475,6 +687,11 @@
 
 - 针对 (zhēn duì) — в отношении, направленный на (HSK 5)
 - 维护 (wéi hù) — защищать, отстаивать (HSK 6)
+
+The commerce ministry launched an anti-dumping probe into chemical imports to shield domestic producers.
+
+- 针对 (zhēn duì) — targeting (HSK 5)
+- 维护 (wéi hù) — protect (HSK 6)
 
 ---
 
@@ -487,6 +704,11 @@
 - 零售 (líng shòu) — розничная продажа (HSK 6)
 - 上涨 (shàng zhǎng) — расти (о цене) (HSK 6)
 
+Lifted by climbing crude prices, domestic retail fuel caps tick slightly higher at midnight.
+
+- 零售 (líng shòu) — retail (HSK 6)
+- 上涨 (shàng zhǎng) — rise (HSK 6)
+
 ---
 
 考虑到今年前三个季度业绩表现远超预期，公司董事会决定将全年营收目标上调百分之十五。
@@ -495,6 +717,11 @@
 
 - 业绩 (yè jì) — деловые показатели (HSK 6)
 - 预期 (yù qī) — ожидание, прогноз (HSK 6)
+
+With three strong quarters beating forecasts, the board raised full-year revenue targets fifteen percent.
+
+- 业绩 (yè jì) — performance (HSK 6)
+- 预期 (yù qī) — expectation (HSK 6)
 
 ---
 
@@ -507,6 +734,11 @@
 - 体制 (tǐ zhì) — система, строй (HSK 6)
 - 效率 (xiào lǜ) — эффективность (HSK 5)
 
+In a modern market economy, price signals guide capital, tech, and talent toward their sharpest uses.
+
+- 体制 (tǐ zhì) — system (HSK 6)
+- 效率 (xiào lǜ) — efficiency (HSK 5)
+
 ---
 
 健全的法治环境和诚信体系，是保障市场经济长期健康稳定运行的基石。
@@ -515,6 +747,11 @@
 
 - 健全 (jiàn quán) — здоровый, развитый (HSK 6)
 - 运行 (yùn xíng) — функционировать (HSK 6)
+
+Sound rule of law and credit frameworks anchor steady, healthy market growth.
+
+- 健全 (jiàn quán) — sound, healthy (HSK 6)
+- 运行 (yùn xíng) — operate (HSK 6)
 
 ---
 
@@ -527,6 +764,11 @@
 - 押金 (yā jīn) — залог, депозит (HSK 5)
 - 房东 (fáng dōng) — домовладелец (HSK 5)
 
+Handing over the 2,000-yuan apartment deposit, Xiao Li asked the landlord for a signed, thumb-printed receipt.
+
+- 押金 (yā jīn) — deposit (HSK 5)
+- 房东 (fáng dōng) — landlord (HSK 5)
+
 ---
 
 请您妥善保管好这张缴费收据，以后办理退费或报销手续时都需要出示原件。
@@ -535,6 +777,11 @@
 
 - 保管 (bǎo guǎn) — хранить, беречь (HSK 5)
 - 出示 (chū shì) — предъявлять (HSK 5)
+
+Hold onto this payment receipt—refunds and reimbursements require the original.
+
+- 保管 (bǎo guǎn) — keep safely (HSK 5)
+- 出示 (chū shì) — present, show (HSK 5)
 
 ---
 
@@ -547,6 +794,11 @@
 - 贡献 (gòng xiàn) — вносить вклад (HSK 5)
 - 可观 (kě guān) — внушительный, значительный (HSK 6)
 
+Landing a cluster of flagship firms brought substantial tax revenue into the local treasury.
+
+- 贡献 (gòng xiàn) — contribute (HSK 5)
+- 可观 (kě guān) — substantial (HSK 6)
+
 ---
 
 为了帮扶受疫情冲击的中小商户，财政部门去年出台了多项减免税收的优惠政策。
@@ -555,6 +807,11 @@
 
 - 冲击 (chōng jī) — удар, потрясение (HSK 6)
 - 优惠 (yōu huì) — льготный (HSK 5)
+
+To steady small merchants hit by downturns, finance authorities rolled out broad tax relief last year.
+
+- 冲击 (chōng jī) — shock, blow (HSK 6)
+- 优惠 (yōu huì) — preferential (HSK 5)
 
 ---
 
@@ -567,6 +824,11 @@
 - 热心 (rè xīn) — отзывчивый, горячий (HSK 5)
 - 主动 (zhǔ dòng) — по собственной инициативе (HSK 4)
 
+On World Blood Donor Day, generous citizens line up at street bloodmobiles to donate free.
+
+- 热心 (rè xīn) — warmhearted (HSK 5)
+- 主动 (zhǔ dòng) — proactively (HSK 4)
+
 ---
 
 这位退休老教授不仅把毕生藏书无偿捐赠给了母校图书馆，还义务辅导学生做科研。
@@ -575,6 +837,11 @@
 
 - 捐赠 (juān zèng) — жертвовать, дарить (HSK 6)
 - 义务 (yì wù) — добровольно, безвозмездно (HSK 5)
+
+This retired professor didn't just donate his entire library—he also volunteers mentoring students in research.
+
+- 捐赠 (juān zèng) — donate (HSK 6)
+- 义务 (yì wù) — voluntarily (HSK 5)
 
 ---
 
@@ -587,6 +854,11 @@
 - 带动 (dài dòng) — стимулировать, вести за собой (HSK 6)
 - 稳定 (wěn dìng) — стабильный (HSK 5)
 
+Livestreaming high-mountain organic tea nationwide lifted incomes steadily for over three hundred farming families.
+
+- 带动 (dài dòng) — spur, drive (HSK 6)
+- 稳定 (wěn dìng) — stable (HSK 5)
+
 ---
 
 推行农文旅融合发展模式以后，当地乡村旅游越来越红火，老百姓的增收渠道更宽了。
@@ -595,6 +867,11 @@
 
 - 融合 (róng hé) — слияние, интеграция (HSK 6)
 - 渠道 (qú dào) — канал, путь (HSK 6)
+
+Blending farming, culture, and tourism broadened income streams across the countryside.
+
+- 融合 (róng hé) — integration (HSK 6)
+- 渠道 (qú dào) — channel (HSK 6)
 
 ---
 
@@ -607,6 +884,11 @@
 - 汇率 (huì lǜ) — обменный курс (HSK 6)
 - 大约 (dà yuē) — примерно (HSK 4)
 
+Our Europe trip cost 1,500 euros total—about 12,000 yuan at the time's exchange rate.
+
+- 汇率 (huì lǜ) — exchange rate (HSK 6)
+- 大约 (dà yuē) — roughly (HSK 4)
+
 ---
 
 这批出口商品标价两万美元，折合成欧元结算的话，刚好符合欧洲买家的预算。
@@ -615,6 +897,11 @@
 
 - 符合 (fú hé) — соответствовать (HSK 4)
 - 预算 (yù suàn) — бюджет (HSK 6)
+
+Converting the $20,000 export quote into euros fits the European buyer's budget right on target.
+
+- 符合 (fú hé) — match, fit (HSK 4)
+- 预算 (yù suàn) — budget (HSK 6)
 
 ---
 
@@ -627,6 +914,11 @@
 - 鼓励 (gǔ lì) — поощрять (HSK 4)
 - 拥堵 (yōng dǔ) — пробка, затор (HSK 6)
 
+To push green transit and ease jams, the city imposed congestion charges on peak-hour downtown cars.
+
+- 鼓励 (gǔ lì) — encourage (HSK 4)
+- 拥堵 (yōng dǔ) — congestion (HSK 6)
+
 ---
 
 修建高速铁路需要征收沿线部分农田，相关部门已严格按照市场标准落实了拆迁补偿。
@@ -635,6 +927,11 @@
 
 - 落实 (luò shí) — выполнять на деле (HSK 6)
 - 补偿 (bǔ cháng) — компенсация (HSK 6)
+
+Acquiring farmland along the rail line, officials delivered market-rate relocation payouts strictly by the book.
+
+- 落实 (luò shí) — carry out (HSK 6)
+- 补偿 (bǔ cháng) — compensation (HSK 6)
 
 ---
 
@@ -647,6 +944,11 @@
 - 奖学金 (jiǎng xué jīn) — стипендия (HSK 4)
 - 兼职 (jiān zhí) — подработка (HSK 5)
 
+Missing out on a full scholarship didn't stop him—part-time jobs funded his entire master's abroad.
+
+- 奖学金 (jiǎng xué jīn) — scholarship (HSK 4)
+- 兼职 (jiān zhí) — part-time job (HSK 5)
+
 ---
 
 这种新型靶向抗癌药被纳入国家医保目录后，患者需要自费承担的比例大幅下降了。
@@ -655,6 +957,11 @@
 
 - 患者 (huàn zhě) — пациент (HSK 6)
 - 承担 (chéng dān) — нести (расходы, ответственность) (HSK 5)
+
+Adding this targeted cancer drug to national insurance sharply slashed out-of-pocket costs for patients.
+
+- 患者 (huàn zhě) — patient (HSK 6)
+- 承担 (chéng dān) — shoulder, bear (HSK 5)
 
 ---
 
@@ -667,6 +974,11 @@
 - 促销 (cù xiāo) — распродажа, акция (HSK 6)
 - 品牌 (pǐn pái) — бренд (HSK 5)
 
+Just two hours into Singles' Day promos, this domestic sportswear label topped 100 million yuan online.
+
+- 促销 (cù xiāo) — sales promo (HSK 6)
+- 品牌 (pǐn pái) — brand (HSK 5)
+
 ---
 
 会计仔细核算了本季度所有的采购发票，确认各项支出总额没有超出年初制定的预算。
@@ -675,6 +987,11 @@
 
 - 会计 (kuài jì) — бухгалтер (HSK 5)
 - 超出 (chāo chū) — превышать (HSK 5)
+
+Accounting tallied every quarterly invoice and confirmed total outlays stayed inside budget.
+
+- 会计 (kuài jì) — accountant (HSK 5)
+- 超出 (chāo chū) — exceed (HSK 5)
 
 ---
 
@@ -687,6 +1004,11 @@
 - 共享 (gòng xiǎng) — совместный, общий (HSK 5)
 - 办公室 (bàn gōng shì) — офис (HSK 3)
 
+Short on cash, the startup leased a 50-square-meter shared office inside the software park.
+
+- 共享 (gòng xiǎng) — shared (HSK 5)
+- 办公室 (bàn gōng shì) — office (HSK 3)
+
 ---
 
 去海南自驾游时，我们在机场的汽车租赁门店租了一辆七座商务车，全家人坐着很宽敞。
@@ -695,6 +1017,11 @@
 
 - 自驾游 (zì jià yóu) — автопутешествие (HSK 5)
 - 宽敞 (kuān chang) — просторный (HSK 6)
+
+Road-tripping Hainan, we rented a roomy seven-seat minivan straight from the airport counter.
+
+- 自驾游 (zì jià yóu) — road trip (HSK 5)
+- 宽敞 (kuān chang) — spacious (HSK 6)
 
 ---
 
@@ -707,6 +1034,11 @@
 - 核对 (hé duì) — сверять (HSK 6)
 - 无误 (wú wù) — без ошибок (HSK 6)
 
+Finance received the client's check this morning, verified the figure, and deposited it immediately.
+
+- 核对 (hé duì) — verify (HSK 6)
+- 无误 (wú wù) — error-free (HSK 6)
+
 ---
 
 管理者对员工许下的承诺必须说到做到，切忌总是开空头支票，否则很快会失去团队信任。
@@ -715,6 +1047,11 @@
 
 - 承诺 (chéng nuò) — обещание (HSK 6)
 - 信任 (xìn rèn) — доверие (HSK 5)
+
+Leaders must honor promises—keep issuing empty IOUs and team trust evaporates fast.
+
+- 承诺 (chéng nuò) — promise (HSK 6)
+- 信任 (xìn rèn) — trust (HSK 5)
 
 ---
 
@@ -727,6 +1064,11 @@
 - 货架 (huò jià) — полка, стеллаж (HSK 5)
 - 消费者 (xiāo fèi zhě) — потребитель (HSK 5)
 
+Every item on the shelf needs a clear price tag so shoppers know costs upfront.
+
+- 货架 (huò jià) — shelf (HSK 5)
+- 消费者 (xiāo fèi zhě) — consumer (HSK 5)
+
 ---
 
 买衣服时我习惯先翻看领口的内标，了解一下衣物的面料成分和正确洗涤方式。
@@ -735,6 +1077,11 @@
 
 - 习惯 (xí guàn) — привычка (HSK 4)
 - 面料 (miàn liào) — ткань, материал (HSK 6)
+
+Shopping for clothes, I always flip the collar tag to check fabric content and care notes.
+
+- 习惯 (xí guàn) — habit (HSK 4)
+- 面料 (miàn liào) — fabric (HSK 6)
 
 ---
 
@@ -747,6 +1094,11 @@
 - 调料 (tiáo liào) — приправы, специи (HSK 5)
 - 分类 (fēn lèi) — классификация (HSK 5)
 
+To grab spices fast, Mom stuck handwritten category labels onto every glass kitchen jar.
+
+- 调料 (tiáo liào) — seasonings (HSK 5)
+- 分类 (fēn lèi) — category (HSK 5)
+
 ---
 
 每个人都是立体而复杂的，我们不应该单凭第一印象就随随便便给别人贴标签。
@@ -755,6 +1107,11 @@
 
 - 印象 (yìn xiàng) — впечатление (HSK 4)
 - 复杂 (fù zá) — сложный (HSK 4)
+
+People are layered and complex—don't slap lazy labels on someone off one first impression.
+
+- 印象 (yìn xiàng) — impression (HSK 4)
+- 复杂 (fù zá) — complex (HSK 4)
 
 ---
 
@@ -767,6 +1124,11 @@
 - 淡季 (dàn jì) — низкий сезон (HSK 6)
 - 推出 (tuī chū) — запускать, предлагать (HSK 5)
 
+Winning repeat patrons during the slow season, the new bakery pours a free fresh coffee on orders over 50 yuan.
+
+- 淡季 (dàn jì) — off-season (HSK 6)
+- 推出 (tuī chū) — launch (HSK 5)
+
 ---
 
 景点门口有不少商贩大声吆喝着招揽路过的游客，希望他们进店品尝当地特色小吃。
@@ -775,6 +1137,11 @@
 
 - 特色 (tè sè) — особенность, фирменный (HSK 5)
 - 品尝 (pǐn cháng) — пробовать на вкус (HSK 5)
+
+Hawkers outside the scenic gate called warmly to draw passersby in for local snacks.
+
+- 特色 (tè sè) — specialty (HSK 5)
+- 品尝 (pǐn cháng) — taste (HSK 5)
 
 ---
 
@@ -787,6 +1154,11 @@
 - 门票 (mén piào) — входной билет (HSK 4)
 - 实在 (shí zài) — действительно (HSK 4)
 
+Doing the math, this official annual pass runs half the price of single tickets—a steal if you visit often.
+
+- 门票 (mén piào) — ticket (HSK 4)
+- 实在 (shí zài) — truly (HSK 4)
+
 ---
 
 为了省几十块钱打车费却在寒风里多绕两个小时公交，怎么算都觉得不太划算。
@@ -795,6 +1167,11 @@
 
 - 省 (shěng) — экономить (HSK 4)
 - 绕 (rào) — делать крюк, объезжать (HSK 5)
+
+Freezing through a two-hour bus detour just to dodge a modest cab fare barely pays off.
+
+- 省 (shěng) — save (HSK 4)
+- 绕 (rào) — detour (HSK 5)
 
 ---
 
@@ -807,6 +1184,11 @@
 - 发达 (fā dá) — развитый (HSK 5)
 - 采摘 (cǎi zhāi) — срывать, собирать (урожай, цветы) (HSK 6)
 
+Thanks to sharp cold-chain logistics, flowers picked at dawn in Yunnan reach Beijing homes the next morning.
+
+- 发达 (fā dá) — advanced (HSK 5)
+- 采摘 (cǎi zhāi) — pick (HSK 6)
+
 ---
 
 你在手机订单页面点开物流详情，就能实时看到包裹目前已经运到哪个中转站了。
@@ -815,6 +1197,11 @@
 
 - 订单 (dìng dān) — заказ (HSK 5)
 - 包裹 (bāo guǒ) — посылка (HSK 5)
+
+Tap tracking details on your order page to see in real time which sorting hub holds your parcel.
+
+- 订单 (dìng dān) — order (HSK 5)
+- 包裹 (bāo guǒ) — parcel (HSK 5)
 
 ---
 
@@ -827,6 +1214,11 @@
 - 施工 (shī gōng) — строительные работы (HSK 6)
 - 公正 (gōng zhèng) — справедливый, беспристрастный (HSK 6)
 
+Construction of the new civic stadium goes out for open nationwide bidding to keep selection fair.
+
+- 施工 (shī gōng) — construction (HSK 6)
+- 公正 (gōng zhèng) — fair, impartial (HSK 6)
+
 ---
 
 为了准备下周的市政绿化项目招标，投标团队已经连续熬了三个晚上反复打磨标书。
@@ -835,6 +1227,11 @@
 
 - 项目 (xiàng mù) — проект (HSK 5)
 - 反复 (fǎn fù) — неоднократно (HSK 5)
+
+Prepping for next week's city-greenery tender, the bid team pulled three late nights polishing the proposal.
+
+- 项目 (xiàng mù) — project (HSK 5)
+- 反复 (fǎn fù) — repeatedly (HSK 5)
 
 ---
 
@@ -847,6 +1244,11 @@
 - 细致 (xì zhì) — внимательный, тщательный (HSK 5)
 - 人才 (rén cái) — ценный специалист, кадры (HSK 5)
 
+As the population ages, skilled, patient caregivers trained in basic medicine rank among the scarcest talent.
+
+- 细致 (xì zhì) — attentive (HSK 5)
+- 人才 (rén cái) — talent (HSK 5)
+
 ---
 
 流感高发季节，药店里几种常用退烧药一度供应紧缺，好在厂家迅速加急补上了货。
@@ -855,6 +1257,11 @@
 
 - 供应 (gōng yìng) — снабжение, поставки (HSK 6)
 - 迅速 (xùn sù) — быстро, оперативно (HSK 5)
+
+During flu peak, fever meds ran briefly tight at pharmacies until factories rushed fresh stock out.
+
+- 供应 (gōng yìng) — supply (HSK 6)
+- 迅速 (xùn sù) — rapidly (HSK 5)
 
 ---
 
@@ -867,6 +1274,11 @@
 - 导致 (dǎo zhì) — приводить к (HSK 5)
 - 恶性 (è xìng) — злокачественный, разрушительный (HSK 6)
 
+Blindly copying factory expansions breeds overcapacity, triggering brutal price wars nobody wins.
+
+- 导致 (dǎo zhì) — lead to (HSK 5)
+- 恶性 (è xìng) — vicious (HSK 6)
+
 ---
 
 如今物质生活极大丰富，很多人反倒因为营养过剩、缺乏运动而患上了高血脂等慢性病。
@@ -875,6 +1287,11 @@
 
 - 营养 (yíng yǎng) — питание, питательные вещества (HSK 5)
 - 缺乏 (quē fá) — не хватать, недостаток (HSK 5)
+
+Abundant food plus sedentary days leave many battling chronic issues tied to over-nutrition.
+
+- 营养 (yíng yǎng) — nutrition (HSK 5)
+- 缺乏 (quē fá) — lack (HSK 5)
 
 ---
 
@@ -887,6 +1304,11 @@
 - 充裕 (chōng yù) — обильный, достаточный (HSK 6)
 - 应对 (yìng duì) — справляться, реагировать (HSK 6)
 
+Ample strategic grain and energy reserves give a nation steady footing against sudden global shocks.
+
+- 充裕 (chōng yù) — ample (HSK 6)
+- 应对 (yìng duì) — handle, respond (HSK 6)
+
 ---
 
 要想在激烈的职场竞争中脱颖而出，平时就得多读书、多实践，不断扩充自己的知识储备。
@@ -895,3 +1317,8 @@
 
 - 激烈 (jī liè) — ожесточённый, острый (HSK 5)
 - 实践 (shí jiàn) — практика (HSK 5)
+
+Standing out in fierce competition comes from reading widely, practicing daily, and deepening your knowledge reserves.
+
+- 激烈 (jī liè) — fierce (HSK 5)
+- 实践 (shí jiàn) — practice (HSK 5)

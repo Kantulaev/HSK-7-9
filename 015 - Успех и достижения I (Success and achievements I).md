@@ -55,6 +55,11 @@
 - 典礼 (diǎn lǐ) — церемония (HSK 6)
 - 证书 (zhèng shū) — сертификат, грамота (HSK 5)
 
+The school held a grand year-end awards ceremony where the principal personally handed certificates to the winners.
+
+- 典礼 (diǎn lǐ) — ceremony (HSK 6)
+- 证书 (zhèng shū) — certificate (HSK 5)
+
 ---
 
 站在舞台上接受颁奖的那一刻，他激动得话都说不利索了。
@@ -63,6 +68,11 @@
 
 - 舞台 (wǔ tái) — сцена (HSK 5)
 - 激动 (jī dòng) — взволнованный (HSK 4)
+
+The moment he stood on stage receiving the award, he was so thrilled he could barely speak smoothly.
+
+- 舞台 (wǔ tái) — stage (HSK 5)
+- 激动 (jī dòng) — excited, thrilled (HSK 4)
 
 ---
 
@@ -75,6 +85,11 @@
 - 拾金不昧 (shí jīn bù mèi) — вернуть найденное, быть честным (HSK 6)
 - 鼓励 (gǔ lì) — поощрять, ободрять (HSK 4)
 
+The driver returned lost money untouched and received public commendation and encouragement from company leadership.
+
+- 拾金不昧 (shí jīn bù mèi) — to return lost valuables honestly (HSK 6)
+- 鼓励 (gǔ lì) — to encourage (HSK 4)
+
 ---
 
 为了表彰志愿者们的无私奉献，社区特意印制了感谢信。
@@ -83,6 +98,11 @@
 
 - 志愿者 (zhì yuàn zhě) — волонтёр (HSK 5)
 - 奉献 (fèng xiàn) — преданно отдавать, вклад (HSK 6)
+
+To honor the volunteers' selfless dedication, the community printed special thank-you letters.
+
+- 志愿者 (zhì yuàn zhě) — volunteer (HSK 5)
+- 奉献 (fèng xiàn) — dedication (HSK 6)
 
 ---
 
@@ -95,6 +115,11 @@
 - 放松 (fàng sōng) — расслабиться (HSK 4)
 - 创意 (chuàng yì) — креативная идея (HSK 5)
 
+While everyone was relaxed during the lunch break, Xiao Chen seized the moment to pitch his new idea.
+
+- 放松 (fàng sōng) — to relax (HSK 4)
+- 创意 (chuàng yì) — creative idea (HSK 5)
+
 ---
 
 对方防守出现了一个小漏洞，前锋立刻趁机冲进去射门得分。
@@ -103,6 +128,11 @@
 
 - 漏洞 (lòu dòng) — пробел, брешь (HSK 6)
 - 射门 (shè mén) — бить по воротам (HSK 5)
+
+A small gap opened in the opposing defense, and the striker immediately capitalized on it to charge in and score.
+
+- 漏洞 (lòu dòng) — gap, loophole (HSK 6)
+- 射门 (shè mén) — to shoot (on goal) (HSK 5)
 
 ---
 
@@ -115,6 +145,11 @@
 - 天赋 (tiān fù) — талант, дар (HSK 6)
 - 适合 (shì hé) — подходить (HSK 4)
 
+Our teacher often says everyone has different gifts—find the right direction and you'll blossom into talent.
+
+- 天赋 (tiān fù) — talent, natural gift (HSK 6)
+- 适合 (shì hé) — to suit (HSK 4)
+
 ---
 
 家长们都希望孩子将来能顺利成才，但也别给了太大压力。
@@ -123,6 +158,11 @@
 
 - 顺利 (shùn lì) — благополучно, успешно (HSK 4)
 - 压力 (yā lì) — давление, стресс (HSK 4)
+
+All parents hope their kids grow into capable adults, just don't pile too much pressure on them.
+
+- 顺利 (shùn lì) — smoothly (HSK 4)
+- 压力 (yā lì) — pressure (HSK 4)
 
 ---
 
@@ -135,6 +175,11 @@
 - 感叹 (gǎn tàn) — вздыхать с чувством, восхищаться (HSK 6)
 - 宝贵 (bǎo guì) — драгоценный, ценный (HSK 5)
 
+Grandma often remarks that sunshine, fresh air, and health are the most precious gifts bestowed upon us.
+
+- 感叹 (gǎn tàn) — to marvel, to sigh with feeling (HSK 6)
+- 宝贵 (bǎo guì) — precious (HSK 5)
+
 ---
 
 这幅珍贵的书法作品是大师生前亲手赐给这位年轻学生的。
@@ -143,6 +188,11 @@
 
 - 书法 (shū fǎ) — каллиграфия (HSK 5)
 - 珍贵 (zhēn guì) — ценный, редкий (HSK 5)
+
+This treasured piece of calligraphy was gifted directly by the master himself to the young student during his lifetime.
+
+- 书法 (shū fǎ) — calligraphy (HSK 5)
+- 珍贵 (zhēn guì) — valuable, rare (HSK 5)
 
 ---
 
@@ -155,6 +205,11 @@
 - 打发 (dǎ fā) — взбивать (HSK 5)
 - 成功 (chéng gōng) — успех, удаться (HSK 4)
 
+My cakes always used to collapse until Mom taught me the trick to whipping egg whites—then it finally worked.
+
+- 打发 (dǎ fā) — to whip, to beat (HSK 5)
+- 成功 (chéng gōng) — success, to succeed (HSK 4)
+
 ---
 
 记忆生词其实有诀窍，把词放到真实的例句里去背会牢得多。
@@ -163,6 +218,11 @@
 
 - 记忆 (jì yì) — память, запоминать (HSK 5)
 - 例句 (lì jù) — пример (предложение) (HSK 5)
+
+There's actually a knack to memorizing new vocabulary: learning words inside real example sentences makes them stick far better.
+
+- 记忆 (jì yì) — memory, to memorize (HSK 5)
+- 例句 (lì jù) — example sentence (HSK 5)
 
 ---
 
@@ -175,6 +235,11 @@
 - 记载 (jì zǎi) — записывать, фиксировать (HSK 6)
 - 才华 (cái huá) — талант, одарённость (HSK 6)
 
+History books record countless brilliant figures whose talent reshaped the eras they lived in.
+
+- 记载 (jì zǎi) — to record (HSK 6)
+- 才华 (cái huá) — talent, brilliance (HSK 6)
+
 ---
 
 这位老诗人的诗句既豪迈又风流，几百年来一直被人们传诵。
@@ -183,6 +248,11 @@
 
 - 豪迈 (háo mài) — мужественный, широкий душой (HSK 6)
 - 传诵 (chuán sòng) — передаваться из поколения в поколение (HSK 6)
+
+This veteran poet's verses are both bold and gracefully charismatic, recited across generations for centuries.
+
+- 豪迈 (háo mài) — heroic, bold (HSK 6)
+- 传诵 (chuán sòng) — to be passed down and recited (HSK 6)
 
 ---
 
@@ -195,6 +265,11 @@
 - 夺得 (duó dé) — завоевать (HSK 6)
 - 事业 (shì yè) — карьера, дело (HSK 5)
 
+At twenty-eight, she won gold at an international piano competition, reaching the pinnacle of her career.
+
+- 夺得 (duó dé) — to win, to capture (HSK 6)
+- 事业 (shì yè) — career (HSK 5)
+
 ---
 
 就算站在了行业的巅峰，他依然保持着谦虚好学的工作态度。
@@ -203,6 +278,11 @@
 
 - 行业 (háng yè) — отрасль, сфера (HSK 5)
 - 谦虚 (qiān xū) — скромный (HSK 5)
+
+Even standing at the very top of his field, he keeps a humble, eager-to-learn attitude.
+
+- 行业 (háng yè) — industry, sector (HSK 5)
+- 谦虚 (qiān xū) — humble, modest (HSK 5)
 
 ---
 
@@ -215,6 +295,11 @@
 - 京剧 (jīng jù) — пекинская опера (HSK 5)
 - 忍不住 (rěn bu zhù) — не удержаться (HSK 5)
 
+The moment the Peking Opera performer hit that soaring note, veteran fans in the audience couldn't help shouting bravo.
+
+- 京剧 (jīng jù) — Peking Opera (HSK 5)
+- 忍不住 (rěn bu zhù) — cannot help doing (HSK 5)
+
 ---
 
 他的演讲幽默又真诚，讲完后全场观众都热烈鼓掌叫好。
@@ -223,6 +308,11 @@
 
 - 幽默 (yōu mò) — юмор, остроумный (HSK 4)
 - 热烈 (rè liè) — горячий, бурный (HSK 5)
+
+His speech was witty and sincere—when he wrapped up, the entire audience erupted in cheers and applause.
+
+- 幽默 (yōu mò) — humorous (HSK 4)
+- 热烈 (rè liè) — warm, enthusiastic (HSK 5)
 
 ---
 
@@ -235,6 +325,11 @@
 - 聚集 (jù jí) — собираться, концентрироваться (HSK 6)
 - 科研 (kē yán) — научные исследования (HSK 5)
 
+This lab brings together top researchers from around the world dedicated to solving tough new-materials challenges.
+
+- 聚集 (jù jí) — to gather together (HSK 6)
+- 科研 (kē yán) — scientific research (HSK 5)
+
 ---
 
 想要在竞争激烈的市场里立足，产品必须拥有顶尖的技术品质。
@@ -243,6 +338,11 @@
 
 - 竞争 (jìng zhēng) — конкуренция (HSK 4)
 - 品质 (pǐn zhì) — качество (HSK 5)
+
+To stand firm in a fiercely competitive market, a product must boast top-tier technical quality.
+
+- 竞争 (jìng zhēng) — competition (HSK 4)
+- 品质 (pǐn zhì) — quality (HSK 5)
 
 ---
 
@@ -255,6 +355,11 @@
 - 激烈 (jī liè) — ожесточённый, напряжённый (HSK 5)
 - 决赛 (jué sài) — финал (HSK 5)
 
+After five intense hours of play, the young competitor cleanly captured the title in the final.
+
+- 激烈 (jī liè) — fierce, intense (HSK 5)
+- 决赛 (jué sài) — final (HSK 5)
+
 ---
 
 大家原本没抱太大希望，没想到校篮球队居然一路赢球成功夺冠。
@@ -263,6 +368,11 @@
 
 - 居然 (jū rán) — неожиданно, как ни странно (HSK 5)
 - 选手 (xuǎn shǒu) — участник, спортсмен (HSK 5)
+
+Nobody held high expectations at first, yet the school basketball team surprisingly won straight through to take the championship.
+
+- 居然 (jū rán) — unexpectedly (HSK 5)
+- 选手 (xuǎn shǒu) — athlete, player (HSK 5)
 
 ---
 
@@ -275,6 +385,11 @@
 - 入职 (rù zhí) — устроиться на работу (HSK 5)
 - 独立 (dú lì) — самостоятельно, независимый (HSK 5)
 
+Her foreign-language skills are exceptional—just six months after joining, she was independently managing overseas clients.
+
+- 入职 (rù zhí) — to join a job (HSK 5)
+- 独立 (dú lì) — independently (HSK 5)
+
 ---
 
 这几位年轻设计师审美出众，推出的作品很快受到了年轻人的追捧。
@@ -283,6 +398,11 @@
 
 - 审美 (shěn měi) — эстетический вкус (HSK 6)
 - 追捧 (zhuī pěng) — превозносить, восторженно встречать (HSK 6)
+
+These young designers have standout aesthetic taste; their releases quickly caught fire among young buyers.
+
+- 审美 (shěn měi) — aesthetic sense (HSK 6)
+- 追捧 (zhuī pěng) — to adore, to fawn over (HSK 6)
 
 ---
 
@@ -295,6 +415,11 @@
 - 环保 (huán bǎo) — охрана окружающей среды (HSK 5)
 - 领域 (lǐng yù) — сфера, область (HSK 5)
 
+With the green industry booming, young engineers have tremendous room to thrive in this field.
+
+- 环保 (huán bǎo) — environmental protection (HSK 5)
+- 领域 (lǐng yù) — field, domain (HSK 5)
+
 ---
 
 只要肯踏实学习新技术，无论在哪个城市都一样大有可为。
@@ -303,6 +428,11 @@
 
 - 踏实 (tā shi) — основательный, добросовестный (HSK 5)
 - 无论 (wú lùn) — независимо от того (HSK 4)
+
+As long as you're willing to learn new technologies steadily, you can go far in any city.
+
+- 踏实 (tā shi) — grounded, diligent (HSK 5)
+- 无论 (wú lùn) — no matter (HSK 4)
 
 ---
 
@@ -315,6 +445,11 @@
 - 朴素 (pǔ sù) — простой, скромный (HSK 5)
 - 成就 (chéng jiù) — достижение (HSK 5)
 
+Though this elderly man lives simply, he has made extraordinary achievements in architectural design.
+
+- 朴素 (pǔ sù) — simple, modest (HSK 5)
+- 成就 (chéng jiù) — achievement (HSK 5)
+
 ---
 
 今年的艺术展规模非凡，吸引了世界各地的游客前来参观。
@@ -323,6 +458,11 @@
 
 - 规模 (guī mó) — масштаб (HSK 5)
 - 吸引 (xī yǐn) — привлекать (HSK 4)
+
+This year's art exhibition is extraordinary in scale, drawing visitors from every corner of the globe.
+
+- 规模 (guī mó) — scale (HSK 5)
+- 吸引 (xī yǐn) — to attract (HSK 4)
 
 ---
 
@@ -335,6 +475,11 @@
 - 辛勤 (xīn qín) — упорный, трудолюбивый (HSK 6)
 - 成果 (chéng guǒ) — результат, плоды труда (HSK 5)
 
+After a full year of dedicated teamwork, the project finally yielded bountiful results.
+
+- 辛勤 (xīn qín) — hardworking, diligent (HSK 6)
+- 成果 (chéng guǒ) — result, fruit (HSK 5)
+
 ---
 
 这次学术交流会收获丰硕，两边学校还签下了长期合作协议。
@@ -343,6 +488,11 @@
 
 - 学术 (xué shù) — академический, научный (HSK 5)
 - 收获 (shōu huò) — результат, урожай (HSK 5)
+
+This academic symposium proved richly rewarding, with both universities signing a long-term cooperation deal.
+
+- 学术 (xué shù) — academic (HSK 5)
+- 收获 (shōu huò) — harvest, takeaway (HSK 5)
 
 ---
 
@@ -355,6 +505,11 @@
 - 本分 (běn fèn) — свой долг, обязанность (HSK 6)
 - 不过 (bù guò) — всего лишь (HSK 4)
 
+You flatter me—I was only doing my duty, and there's still so much I need to learn from everyone.
+
+- 本分 (běn fèn) — one's proper duty (HSK 6)
+- 不过 (bù guò) — merely, only (HSK 4)
+
 ---
 
 他每次听到别人夸奖自己厨艺好，都会不好意思地笑着说“过奖过奖”。
@@ -363,6 +518,11 @@
 
 - 夸奖 (kuā jiǎng) — хвалить (HSK 5)
 - 厨艺 (chú yì) — кулинарное мастерство (HSK 6)
+
+Whenever anyone compliments his cooking, he smiles shyly and says, "You're too kind!"
+
+- 夸奖 (kuā jiǎng) — to praise (HSK 5)
+- 厨艺 (chú yì) — culinary skill (HSK 6)
 
 ---
 
@@ -375,6 +535,11 @@
 - 持续 (chí xù) — постоянный, непрерывный (HSK 5)
 - 进步 (jìn bù) — прогресс, продвижение (HSK 4)
 
+A nation wishing to grow truly prosperous and strong cannot do so without steady advances in education and technology.
+
+- 持续 (chí xù) — continuous (HSK 5)
+- 进步 (jìn bù) — progress (HSK 4)
+
 ---
 
 看到家乡越来越富强，常年在外工作的游子们都感到无比自豪。
@@ -383,6 +548,11 @@
 
 - 无比 (wú bǐ) — необычайно, безмерно (HSK 6)
 - 自豪 (zì háo) — гордиться (HSK 5)
+
+Seeing their hometown grow ever stronger and wealthier fills people working far away with immense pride.
+
+- 无比 (wú bǐ) — incomparably (HSK 6)
+- 自豪 (zì háo) — proud (HSK 5)
 
 ---
 
@@ -395,6 +565,11 @@
 - 俗话 (sú huà) — поговорка (HSK 5)
 - 精彩 (jīng cǎi) — блестящий, яркий (HSK 4)
 
+As the saying goes, "One minute on stage takes ten years of practice offstage"—a dazzling performance demands hard work.
+
+- 俗话 (sú huà) — old saying, proverb (HSK 5)
+- 精彩 (jīng cǎi) — brilliant, wonderful (HSK 4)
+
 ---
 
 这次项目顺利上线，虽然他从不炫耀，但论功行赏他排第一。
@@ -403,6 +578,11 @@
 
 - 炫耀 (xuàn yào) — хвастаться (HSK 6)
 - 上线 (shàng xiàn) — запуститься (о сервисе) (HSK 5)
+
+Even though he never boasts about this smooth project launch, by merit he deserves top credit.
+
+- 炫耀 (xuàn yào) — to boast, to show off (HSK 6)
+- 上线 (shàng xiàn) — to go live (HSK 5)
 
 ---
 
@@ -415,6 +595,11 @@
 - 关键 (guān jiàn) — ключевой, решающий (HSK 4)
 - 连续 (lián xù) — подряд, непрерывно (HSK 5)
 
+The goalkeeper deserves the biggest credit for winning that crucial match after pulling off three consecutive diving saves.
+
+- 关键 (guān jiàn) — critical, key (HSK 4)
+- 连续 (lián xù) — consecutive (HSK 5)
+
 ---
 
 不要把整个团队的功劳都揽在自己一个人身上，大家才愿意合作。
@@ -423,6 +608,11 @@
 
 - 合作 (hé zuò) — сотрудничать (HSK 4)
 - 愿意 (yuàn yì) — хотеть, быть готовым (HSK 3)
+
+Don't hog credit for the whole team's success yourself—that's how you keep everyone willing to collaborate.
+
+- 合作 (hé zuò) — to cooperate (HSK 4)
+- 愿意 (yuàn yì) — willing (HSK 3)
 
 ---
 
@@ -435,6 +625,11 @@
 - 按期 (àn qī) — в срок (HSK 6)
 - 研发 (yán fā) — исследования и разработки (HSK 5)
 
+To finish chip R&D on schedule, dozens of engineers formed a dedicated task force.
+
+- 按期 (àn qī) — on schedule (HSK 6)
+- 研发 (yán fā) — research and development (HSK 5)
+
 ---
 
 面对这个困扰行业多年的技术瓶颈，大家正在日夜不停地联合攻关。
@@ -443,6 +638,11 @@
 
 - 瓶颈 (píng jǐng) — узкое место, тупик (HSK 6)
 - 联合 (lián hé) — объединённый, совместный (HSK 5)
+
+Confronting this technical bottleneck that has plagued the industry for years, everyone is tackling it together day and night.
+
+- 瓶颈 (píng jǐng) — bottleneck (HSK 6)
+- 联合 (lián hé) — joint, combined (HSK 5)
 
 ---
 
@@ -455,6 +655,11 @@
 - 杂技 (zá jì) — акробатика, цирковое искусство (HSK 6)
 - 瞬间 (shùn jiān) — мгновенно (HSK 5)
 
+The acrobat nailed a high-difficulty midair flip, and the entire crowd instantly rose to cheer.
+
+- 杂技 (zá jì) — acrobatics (HSK 6)
+- 瞬间 (shùn jiān) — in an instant (HSK 5)
+
 ---
 
 他勇敢救人的事迹传开后，网上无数网友纷纷为他的义举喝彩。
@@ -463,6 +668,11 @@
 
 - 事迹 (shì jì) — подвиг, деяние (HSK 6)
 - 纷纷 (fēn fēn) — один за другим, дружно (HSK 5)
+
+Once word of his brave rescue spread, countless netizens applauded his heroic act.
+
+- 事迹 (shì jì) — deed, exploit (HSK 6)
+- 纷纷 (fēn fēn) — one after another (HSK 5)
 
 ---
 
@@ -475,6 +685,11 @@
 - 组建 (zǔ jiàn) — сформировать, создать (HSK 6)
 - 过关斩将 (guò guān zhǎn jiàng) — уверенно побеждать всех подряд (HSK 6)
 
+This freshly formed young squad fought its way past every contender to become this year's biggest dark horse.
+
+- 组建 (zǔ jiàn) — to form, to assemble (HSK 6)
+- 过关斩将 (guò guān zhǎn jiàng) — to sweep past every obstacle (HSK 6)
+
 ---
 
 小王平时在班里不爱说话，没想到这次作文比赛竟杀出成了黑马。
@@ -483,6 +698,11 @@
 
 - 作文 (zuò wén) — сочинение (HSK 4)
 - 没想到 (méi xiǎng dào) — не ожидал (HSK 4)
+
+Xiao Wang barely speaks in class, yet surprisingly emerged as the dark horse of this essay contest.
+
+- 作文 (zuò wén) — essay, composition (HSK 4)
+- 没想到 (méi xiǎng dào) — unexpectedly (HSK 4)
 
 ---
 
@@ -495,6 +715,11 @@
 - 纪录片 (jì lù piàn) — документальный фильм (HSK 5)
 - 动人 (dòng rén) — трогательный (HSK 5)
 
+This documentary is not only visually moving—it also took home three major awards at this year's film festival.
+
+- 纪录片 (jì lù piàn) — documentary (HSK 5)
+- 动人 (dòng rén) — moving, touching (HSK 5)
+
 ---
 
 参加比赛更重要的是锻炼自己，至于最后能不能拿到奖项倒是其次。
@@ -503,6 +728,11 @@
 
 - 锻炼 (duàn liàn) — тренировать, закалять (HSK 3)
 - 其次 (qí cì) — во-вторых, второстепенно (HSK 5)
+
+What matters more in competing is testing yourself; whether you ultimately win an award is secondary.
+
+- 锻炼 (duàn liàn) — to train, to temper (HSK 3)
+- 其次 (qí cì) — secondary (HSK 5)
 
 ---
 
@@ -515,6 +745,11 @@
 - 消防员 (xiāo fáng yuán) — пожарный (HSK 5)
 - 扑灭 (pū miè) — потушить (HSK 6)
 
+To thank the firefighters for swiftly extinguishing the blaze, neighborhood residents presented a commemorative banner.
+
+- 消防员 (xiāo fáng yuán) — firefighter (HSK 5)
+- 扑灭 (pū miè) — to extinguish (HSK 6)
+
 ---
 
 医院走廊的墙上挂着好几面红色的锦旗，上面写着病人家属的感激。
@@ -523,6 +758,11 @@
 
 - 走廊 (zǒu láng) — коридор (HSK 5)
 - 感激 (gǎn jī) — благодарность (HSK 5)
+
+Several red gratitude banners hang along the hospital corridor, inscribed with patients' families' heartfelt thanks.
+
+- 走廊 (zǒu láng) — corridor (HSK 5)
+- 感激 (gǎn jī) — gratitude (HSK 5)
 
 ---
 
@@ -535,6 +775,11 @@
 - 浓缩 (nóng suō) — концентрировать, сжимать (HSK 6)
 - 经验 (jīng yàn) — опыт (HSK 4)
 
+This slim volume distills thirty years of the author's management experience—every page is pure essence.
+
+- 浓缩 (nóng suō) — to condense (HSK 6)
+- 经验 (jīng yàn) — experience (HSK 4)
+
 ---
 
 学习传统文化时，我们要善于吸收其中的精华，去掉不合时宜的部分。
@@ -543,6 +788,11 @@
 
 - 吸收 (xī shōu) — впитывать, усваивать (HSK 5)
 - 不合时宜 (bù hé shí yí) — устаревший, несоответствующий времени (HSK 6)
+
+When studying traditional culture, absorb its finest essence while setting aside what no longer fits the times.
+
+- 吸收 (xī shōu) — to absorb (HSK 5)
+- 不合时宜 (bù hé shí yí) — outdated, behind the times (HSK 6)
 
 ---
 
@@ -555,6 +805,11 @@
 - 雕刻 (diāo kè) — резать, гравировать (HSK 6)
 - 瑕疵 (xiá cī) — изъян, дефект (HSK 6)
 
+The master woodworker chases perfection in every single piece, refusing to tolerate even the tiniest flaw.
+
+- 雕刻 (diāo kè) — to carve (HSK 6)
+- 瑕疵 (xiá cī) — flaw, blemish (HSK 6)
+
 ---
 
 正是靠着这种精益求精的态度，这家小厂的产品才赢得了国际口碑。
@@ -563,6 +818,11 @@
 
 - 赢得 (yíng dé) — завоевать, заслужить (HSK 5)
 - 口碑 (kǒu bēi) — репутация, молва (HSK 6)
+
+It is precisely this relentless pursuit of excellence that earned the small factory's products international acclaim.
+
+- 赢得 (yíng dé) — to win, to earn (HSK 5)
+- 口碑 (kǒu bēi) — word-of-mouth reputation (HSK 6)
 
 ---
 
@@ -575,6 +835,11 @@
 - 代表 (dài biǎo) — представлять (HSK 4)
 - 决赛 (jué sài) — финал (HSK 5)
 
+Being able to represent our school at the national finals is an incomparable honor for every student.
+
+- 代表 (dài biǎo) — to represent (HSK 4)
+- 决赛 (jué sài) — final (HSK 5)
+
 ---
 
 不管是科学家还是环卫工人，只要靠自己双手劳动都是光荣的。
@@ -583,6 +848,11 @@
 
 - 环卫 (huán wèi) — городская санитария (HSK 6)
 - 劳动 (láo dòng) — труд, трудиться (HSK 5)
+
+Whether a scientist or a sanitation worker, anyone earning a living by their own hands is honorable.
+
+- 环卫 (huán wèi) — sanitation (HSK 6)
+- 劳动 (láo dòng) — labor, work (HSK 5)
 
 ---
 
@@ -595,6 +865,11 @@
 - 讲台 (jiǎng tái) — кафедра, преподавательский стол (HSK 5)
 - 闪耀 (shǎn yào) — сиять, блестеть (HSK 6)
 
+Though she left the lectern years ago, the story of her devotion to her students still shines brightly.
+
+- 讲台 (jiǎng tái) — lectern, podium (HSK 5)
+- 闪耀 (shǎn yào) — to shine, to gleam (HSK 6)
+
 ---
 
 这本书记录了人类探索太空的光辉历程，读完令人心潮澎湃。
@@ -603,6 +878,11 @@
 
 - 探索 (tàn suǒ) — исследовать, осваивать (HSK 5)
 - 历程 (lì chéng) — путь, история развития (HSK 6)
+
+This book chronicles humanity's glorious journey into space—an exhilarating read from cover to cover.
+
+- 探索 (tàn suǒ) — to explore (HSK 5)
+- 历程 (lì chéng) — journey, course (HSK 6)
 
 ---
 
@@ -615,6 +895,11 @@
 - 治愈 (zhì yù) — вылечить, исцелить (HSK 6)
 - 传染病 (chuán rǎn bìng) — инфекционная болезнь (HSK 5)
 
+After decades of medical effort, humanity finally conquered this once-incurable infectious disease.
+
+- 治愈 (zhì yù) — to cure (HSK 6)
+- 传染病 (chuán rǎn bìng) — infectious disease (HSK 5)
+
 ---
 
 备考时千万别回避错题，只有把薄弱点逐个攻克才能真正提分。
@@ -623,6 +908,11 @@
 
 - 回避 (huí bì) — избегать, уклоняться (HSK 6)
 - 薄弱 (bó ruò) — слабый, уязвимый (HSK 6)
+
+Never dodge your mistakes when preparing for exams—only by tackling weak spots one by one will your score truly rise.
+
+- 回避 (huí bì) — to avoid, to evade (HSK 6)
+- 薄弱 (bó ruò) — weak, vulnerable (HSK 6)
 
 ---
 
@@ -635,6 +925,11 @@
 - 值得 (zhí de) — заслуживать, стоить (HSK 4)
 - 在意 (zài yì) — придавать значение (HSK 5)
 
+As long as you've improved over last time, that's worth celebrating—no need to obsess over exact rankings.
+
+- 值得 (zhí de) — worth (HSK 4)
+- 在意 (zài yì) — to care about (HSK 5)
+
 ---
 
 比赛结束后，大屏幕上立刻按得分高低排列出了前十名的名次。
@@ -643,6 +938,11 @@
 
 - 排列 (pái liè) — располагать, выстраивать (HSK 5)
 - 得分 (dé fēn) — набрать очки (HSK 4)
+
+As soon as the match ended, the big screen ranked the top ten finishers by score.
+
+- 排列 (pái liè) — to arrange, to rank (HSK 5)
+- 得分 (dé fēn) — to score points (HSK 4)
 
 ---
 
@@ -655,6 +955,11 @@
 - 照顾 (zhào gù) — заботиться (HSK 4)
 - 年度 (nián dù) — ежегодный, год (HSK 5)
 
+After caring for left-behind children steadily for ten years, she truly deserves the title of Teacher of the Year.
+
+- 照顾 (zhào gù) — to care for (HSK 4)
+- 年度 (nián dù) — annual (HSK 5)
+
 ---
 
 这家餐厅不管菜品还是服务都无可挑剔，说是本地第一当之无愧。
@@ -663,6 +968,11 @@
 
 - 无可挑剔 (wú kě tiāo tì) — безупречный (HSK 6)
 - 本地 (běn dì) — местный (HSK 5)
+
+From food to service, this restaurant is spotless—calling it number one locally is well deserved.
+
+- 无可挑剔 (wú kě tiāo tì) — impeccable, beyond reproach (HSK 6)
+- 本地 (běn dì) — local (HSK 5)
 
 ---
 
@@ -675,6 +985,11 @@
 - 兑现 (duì xiàn) — выполнить (обещание) (HSK 6)
 - 承诺 (chéng nuò) — обещание (HSK 5)
 
+Since he finished the task on time, the boss kept his promise and rewarded him with a week of paid leave.
+
+- 兑现 (duì xiàn) — to honor (a promise) (HSK 6)
+- 承诺 (chéng nuò) — promise (HSK 5)
+
 ---
 
 对于认真完成家庭作业的孩子，适度的精神奖赏往往比买玩具更有效。
@@ -683,6 +998,11 @@
 
 - 适度 (shì dù) — умеренный (HSK 6)
 - 有效 (yǒu xiào) — эффективный (HSK 5)
+
+For kids who diligently finish their homework, modest praise and emotional rewards often work better than buying toys.
+
+- 适度 (shì dù) — moderate (HSK 6)
+- 有效 (yǒu xiào) — effective (HSK 5)
 
 ---
 
@@ -695,6 +1015,11 @@
 - 取得 (qǔ dé) — достичь, получить (HSK 4)
 - 骄傲 (jiāo ào) — горделивый, заносчивый (HSK 4)
 
+Though you scored well on this exam, don't get cocky—keep pushing yourself even harder.
+
+- 取得 (qǔ dé) — to achieve (HSK 4)
+- 骄傲 (jiāo ào) — arrogant, proud (HSK 4)
+
 ---
 
 经理肯定了我们第一季度的销售额，并希望大家下半年再接再厉。
@@ -703,6 +1028,11 @@
 
 - 季度 (jì dù) — квартал (HSK 5)
 - 销售额 (xiāo shòu é) — объём продаж (HSK 5)
+
+The manager praised our first-quarter sales and encouraged everyone to keep up the momentum in the second half.
+
+- 季度 (jì dù) — quarter (HSK 5)
+- 销售额 (xiāo shòu é) — sales volume (HSK 5)
 
 ---
 
@@ -715,6 +1045,11 @@
 - 节省 (jié shěng) — экономить (HSK 4)
 - 开支 (kāi zhī) — расходы (HSK 5)
 
+To save up tuition for their child, the parents scrimped on expenses for years with tireless devotion.
+
+- 节省 (jié shěng) — to save (HSK 4)
+- 开支 (kāi zhī) — expenses (HSK 5)
+
 ---
 
 长大后我才真正理解，老师当年对我严格要求全是一片苦心。
@@ -723,6 +1058,11 @@
 
 - 严格 (yán gé) — строгий (HSK 4)
 - 理解 (lǐ jiě) — понимать (HSK 4)
+
+Only after growing up did I truly grasp that my teacher's strict demands back then came purely from caring intent.
+
+- 严格 (yán gé) — strict (HSK 4)
+- 理解 (lǐ jiě) — to understand (HSK 4)
 
 ---
 
@@ -735,6 +1075,11 @@
 - 省钱 (shěng qián) — экономить деньги (HSK 4)
 - 锻炼 (duàn liàn) — тренироваться (HSK 3)
 
+Cycling to work saves money and keeps you fit—truly killing two birds with one stone.
+
+- 省钱 (shěng qián) — to save money (HSK 4)
+- 锻炼 (duàn liàn) — to exercise (HSK 3)
+
 ---
 
 看原版电影既能放松心情，又能顺便练习听力，可谓一举两得。
@@ -743,6 +1088,11 @@
 
 - 顺便 (shùn biàn) — заодно, попутно (HSK 4)
 - 听力 (tīng lì) — аудирование, слух (HSK 4)
+
+Watching films in their original language relaxes your mind while practicing listening—a neat two-for-one.
+
+- 顺便 (shùn biàn) — along the way, incidentally (HSK 4)
+- 听力 (tīng lì) — listening (HSK 4)
 
 ---
 
@@ -755,6 +1105,11 @@
 - 浮躁 (fú zào) — суетливый, поверхностный (HSK 6)
 - 潜心 (qián xīn) — углублённо, сосредоточенно (HSK 6)
 
+In such a restless climate, staying calm and diving deeply into research is genuinely rare and admirable.
+
+- 浮躁 (fú zào) — restless, shallow (HSK 6)
+- 潜心 (qián xīn) — devotedly, deeply (HSK 6)
+
 ---
 
 朋友在你风光时锦上添花容易，在你低谷时雪中送炭才难能可贵。
@@ -763,6 +1118,11 @@
 
 - 低谷 (dī gǔ) — спад, чёрная полоса (HSK 6)
 - 雪中送炭 (xuě zhōng sòng tàn) — помочь в трудную минуту (HSK 6)
+
+It's easy for friends to pile on applause when you're soaring; offering warmth when you're at rock bottom is what's truly precious.
+
+- 低谷 (dī gǔ) — low point, trough (HSK 6)
+- 雪中送炭 (xuě zhōng sòng tàn) — timely help in hardship (HSK 6)
 
 ---
 
@@ -775,6 +1135,11 @@
 - 凭借 (píng jiè) — благодаря, опираясь на (HSK 5)
 - 一举 (yī jǔ) — сразу, одним махом (HSK 6)
 
+At this national robotics design competition, our university team rode a clever concept straight to first place.
+
+- 凭借 (píng jiè) — thanks to (HSK 5)
+- 一举 (yī jǔ) — in one stroke (HSK 6)
+
 ---
 
 虽然之前受伤休养了半年，但复出后的她依然在公开赛上成功夺魁。
@@ -783,3 +1148,8 @@
 
 - 休养 (xiū yǎng) — восстанавливаться, отдыхать (HSK 6)
 - 复出 (fù chū) — вернуться (в спорт/на сцену) (HSK 6)
+
+Though sidelined by injury for half a year, she still claimed the open championship upon her comeback.
+
+- 休养 (xiū yǎng) — to recuperate (HSK 6)
+- 复出 (fù chū) — to make a comeback (HSK 6)

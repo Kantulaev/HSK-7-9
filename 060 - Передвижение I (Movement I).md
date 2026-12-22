@@ -65,6 +65,11 @@
 - 邮轮 (yóu lún) — круизный лайнер (HSK 6)
 - 视野 (shì yě) — обзор, вид (HSK 6)
 
+The top-deck cabin on this ocean cruise liner has a magnificent view—open the balcony door and you can see the deep blue sea.
+
+- 邮轮 (yóu lún) — cruise liner (HSK 6)
+- 视野 (shì yě) — view, horizon (HSK 6)
+
 ---
 
 空间站核心舱顺利完成对接后，地面控制中心响起了热烈的掌声。
@@ -73,6 +78,11 @@
 
 - 对接 (duì jiē) — стыковка (HSK 6)
 - 顺利 (shùn lì) — благополучно (HSK 4)
+
+Once the space station's core module completed docking smoothly, warm applause broke out at ground control.
+
+- 对接 (duì jiē) — docking (HSK 6)
+- 顺利 (shùn lì) — smoothly (HSK 4)
 
 ---
 
@@ -85,6 +95,11 @@
 - 行李架 (xíng li jià) — багажная полка (HSK 5)
 - 系 (jì) — пристёгивать, завязывать (HSK 4)
 
+Before takeoff, the flight attendant carefully checked the overhead bins and reminded passengers to fasten their seatbelts.
+
+- 行李架 (xíng li jià) — overhead luggage rack (HSK 5)
+- 系 (jì) — fasten, tie (HSK 4)
+
 ---
 
 长途飞行时机舱内空气较为干燥，记得多喝温水并涂抹润唇膏。
@@ -93,6 +108,11 @@
 
 - 干燥 (gān zào) — сухой (HSK 5)
 - 长途 (cháng tú) — дальний, длительный (HSK 5)
+
+The cabin air gets fairly dry on long-haul flights, so remember to drink plenty of warm water and use lip balm.
+
+- 干燥 (gān zào) — dry (HSK 5)
+- 长途 (cháng tú) — long-haul, long-distance (HSK 5)
 
 ---
 
@@ -105,6 +125,11 @@
 - 严厉 (yán lì) — строгий (HSK 6)
 - 毛病 (máo bìng) — недостаток, плохая привычка (HSK 5)
 
+The teacher criticized you strictly, but her intention was purely to help you shake off the habit of carelessness.
+
+- 严厉 (yán lì) — strict, stern (HSK 6)
+- 毛病 (máo bìng) — bad habit, flaw (HSK 5)
+
 ---
 
 制定公共政策时，必须把保障大多数群众的切身利益作为根本出发点。
@@ -113,6 +138,11 @@
 
 - 保障 (bǎo zhàng) — обеспечивать, гарантировать (HSK 6)
 - 根本 (gēn běn) — коренной, основной (HSK 5)
+
+When drafting public policy, safeguarding the vital interests of the majority must be the fundamental starting point.
+
+- 保障 (bǎo zhàng) — safeguard, guarantee (HSK 6)
+- 根本 (gēn běn) — fundamental (HSK 5)
 
 ---
 
@@ -125,6 +155,11 @@
 - 繁忙 (fán máng) — оживлённый, занятой (HSK 5)
 - 满载 (mǎn zài) — полностью гружёный (HSK 6)
 
+The port bustles with activity at dawn, as huge ships loaded with containers move in and out of the channel in orderly fashion.
+
+- 繁忙 (fán máng) — busy, bustling (HSK 5)
+- 满载 (mǎn zài) — fully loaded (HSK 6)
+
 ---
 
 受海上大雾天气影响，海事部门临时暂停了所有小型船舶的出港航行。
@@ -133,6 +168,11 @@
 
 - 暂停 (zàn tíng) — приостановить (HSK 5)
 - 航行 (háng xíng) — плавание, судоходство (HSK 6)
+
+Due to heavy fog at sea, the maritime authority temporarily suspended all small vessels from leaving port.
+
+- 暂停 (zàn tíng) — suspend, pause (HSK 5)
+- 航行 (háng xíng) — sail, navigate (HSK 6)
 
 ---
 
@@ -145,6 +185,11 @@
 - 高铁 (gāo tiě) — скоростной поезд (HSK 4)
 - 论坛 (lùn tán) — форум (HSK 6)
 
+He plans to take the first high-speed train to Shanghai tomorrow morning for an industry forum at ten.
+
+- 高铁 (gāo tiě) — high-speed train (HSK 4)
+- 论坛 (lùn tán) — forum (HSK 6)
+
 ---
 
 徒步途中下起倾盆大雨，幸好一位热心司机停下车让他们免费搭乘了一程。
@@ -153,6 +198,11 @@
 
 - 热心 (rè xīn) — отзывчивый (HSK 4)
 - 一程 (yī chéng) — отрезок пути (HSK 6)
+
+A pouring rain caught them mid-hike, and luckily a kind driver pulled over to give them a free ride part of the way.
+
+- 热心 (rè xīn) — warmhearted, helpful (HSK 4)
+- 一程 (yī chéng) — a leg of the journey (HSK 6)
 
 ---
 
@@ -165,6 +215,11 @@
 - 纵横交错 (zòng héng jiāo cuò) — переплетаться крест-накрест (HSK 6)
 - 迷路 (mí lù) — заблудиться (HSK 4)
 
+The alleyways in the old town crisscross in every direction; without a local who knows the layout to lead the way, it's easy to get lost.
+
+- 纵横交错 (zòng héng jiāo cuò) — crisscross (HSK 6)
+- 迷路 (mí lù) — get lost (HSK 4)
+
 ---
 
 热心的保安大叔见我提着大箱子找不到报到处，便主动在前面带路。
@@ -173,6 +228,11 @@
 
 - 保安 (bǎo'ān) — охранник (HSK 5)
 - 主动 (zhǔ dòng) — по своей инициативе (HSK 5)
+
+Seeing me struggling with a big suitcase trying to find registration, the friendly security guard offered to lead me there.
+
+- 保安 (bǎo'ān) — security guard (HSK 5)
+- 主动 (zhǔ dòng) — on one's own initiative (HSK 5)
 
 ---
 
@@ -185,6 +245,11 @@
 - 规划 (guī huà) — планировать (HSK 6)
 - 实时 (shí shí) — в реальном времени (HSK 6)
 
+Today's phone navigation doesn't just map the fastest route—it also announces congestion ahead and traffic light countdowns in real time.
+
+- 规划 (guī huà) — plan, map out (HSK 6)
+- 实时 (shí shí) — real-time (HSK 6)
+
 ---
 
 中国自主研发的北斗卫星导航系统，已经广泛应用于交通、农业和救援领域。
@@ -193,6 +258,11 @@
 
 - 自主 (zì zhǔ) — самостоятельный (HSK 6)
 - 广泛 (guǎng fàn) — широко (HSK 5)
+
+China's independently developed BeiDou satellite navigation system is now widely used in transport, agriculture, and rescue operations.
+
+- 自主 (zì zhǔ) — independent, self-reliant (HSK 6)
+- 广泛 (guǎng fàn) — widely (HSK 5)
 
 ---
 
@@ -205,6 +275,11 @@
 - 波光粼粼 (bō guāng lín lín) — сверкающий на волнах свет (HSK 6)
 - 起伏 (qǐ fú) — вздыматься и опускаться (HSK 6)
 
+Sunlight shimmers across the rippling sea while a few white sails rise and fall gently in the distance, just like an oil painting.
+
+- 波光粼粼 (bō guāng lín lín) — glistening on the waves (HSK 6)
+- 起伏 (qǐ fú) — rise and fall (HSK 6)
+
 ---
 
 尽管毕业后走向了不同城市，但他依然祝愿老同学在人生新征程上一帆风顺。
@@ -213,6 +288,11 @@
 
 - 祝愿 (zhù yuàn) — желать (HSK 5)
 - 一帆风顺 (yī fān fēng shùn) — попутного ветра, всё гладко (HSK 6)
+
+Even though graduation carried them to different cities, he still wished his old classmate smooth sailing on the new journey ahead.
+
+- 祝愿 (zhù yuàn) — wish (HSK 5)
+- 一帆风顺 (yī fān fēng shùn) — smooth sailing (HSK 6)
 
 ---
 
@@ -225,6 +305,11 @@
 - 爱好者 (ài hào zhě) — любитель, энтузиаст (HSK 5)
 - 海滨 (hǎi bīn) — морское побережье (HSK 6)
 
+Every autumn, this coastal city hosts an international regatta that draws sailing enthusiasts from around the world.
+
+- 爱好者 (ài hào zhě) — enthusiast, lover (HSK 5)
+- 海滨 (hǎi bīn) — seaside, coastal (HSK 6)
+
 ---
 
 驾驶帆船出海不仅需要过硬的体能，更要懂得根据风向灵活调整帆面角度。
@@ -233,6 +318,11 @@
 
 - 体能 (tǐ néng) — физическая форма (HSK 6)
 - 角度 (jiǎo dù) — угол (HSK 5)
+
+Sailing out to sea demands not only strong physical conditioning, but also the skill to trim the sails flexibly as the wind shifts.
+
+- 体能 (tǐ néng) — physical fitness (HSK 6)
+- 角度 (jiǎo dù) — angle (HSK 5)
 
 ---
 
@@ -245,6 +335,11 @@
 - 叮嘱 (dīng zhǔ) — наказывать, настойчиво напоминать (HSK 6)
 - 握 (wò) — держать в руке (HSK 5)
 
+The driving instructor repeatedly reminded students to keep both hands steady on the steering wheel when turning and never panic.
+
+- 叮嘱 (dīng zhǔ) — urge repeatedly, remind (HSK 6)
+- 握 (wò) — grip, hold (HSK 5)
+
 ---
 
 遇到雨雪路面打滑时，千万不要猛打方向盘，而应先轻点刹车减速。
@@ -253,6 +348,11 @@
 
 - 打滑 (dǎ huá) — скользить, буксовать (HSK 6)
 - 减速 (jiǎn sù) — сбрасывать скорость (HSK 5)
+
+If the road turns slick from rain or snow and you skid, never jerk the steering wheel—tap the brake gently to slow down first.
+
+- 打滑 (dǎ huá) — skid, slip (HSK 6)
+- 减速 (jiǎn sù) — slow down (HSK 5)
 
 ---
 
@@ -265,6 +365,11 @@
 - 指纹 (zhǐ wén) — отпечаток пальца (HSK 6)
 - 钥匙 (yào shi) — ключ (HSK 4)
 
+Many families now install smart locks with both fingerprint and passcode access on their security doors, so they never worry about forgetting keys.
+
+- 指纹 (zhǐ wén) — fingerprint (HSK 6)
+- 钥匙 (yào shi) — key (HSK 4)
+
 ---
 
 春节人流密集，警方在火车站大厅挂起横幅，提醒旅客提高防盗意识。
@@ -273,6 +378,11 @@
 
 - 密集 (mì jí) — плотный, скученный (HSK 6)
 - 意识 (yì shí) — сознание, бдительность (HSK 5)
+
+With dense crowds during the Spring Festival, police hung banners in the station hall urging travelers to stay alert against theft.
+
+- 密集 (mì jí) — dense, crowded (HSK 6)
+- 意识 (yì shí) — awareness, vigilance (HSK 5)
 
 ---
 
@@ -285,6 +395,11 @@
 - 融资 (róng zī) — привлечение инвестиций (HSK 6)
 - 无望 (wú wàng) — безнадёжный (HSK 6)
 
+Just when everyone thought project financing was completely hopeless, a well-known investment firm reached out and things suddenly turned around.
+
+- 融资 (róng zī) — financing, raising capital (HSK 6)
+- 无望 (wú wàng) — hopeless (HSK 6)
+
 ---
 
 沿着盘山公路一路前行，峰回路转之后，一片豁然开朗的高山草甸映入眼帘。
@@ -293,6 +408,11 @@
 
 - 前行 (qián xíng) — двигаться вперёд (HSK 6)
 - 草甸 (cǎo diàn) — луг (HSK 6)
+
+Following the winding mountain road, we rounded a bend and suddenly an expansive alpine meadow opened up before our eyes.
+
+- 前行 (qián xíng) — move forward (HSK 6)
+- 草甸 (cǎo diàn) — meadow (HSK 6)
 
 ---
 
@@ -305,6 +425,11 @@
 - 前台 (qián tái) — ресепшн, стойка регистрации (HSK 5)
 - 毛巾 (máo jīn) — полотенце (HSK 4)
 
+This hotel's service is truly on point—before the guest even asked, the front desk handed over a warm towel.
+
+- 前台 (qián tái) — front desk, reception (HSK 5)
+- 毛巾 (máo jīn) — towel (HSK 4)
+
 ---
 
 专项维修资金已经全部到位，老旧小区的电梯加装工程将于下周一正式动工。
@@ -313,6 +438,11 @@
 
 - 资金 (zī jīn) — средства, капитал (HSK 5)
 - 动工 (dòng gōng) — начать строительство (HSK 6)
+
+With dedicated maintenance funds now fully in place, the elevator retrofit for the older residential block will break ground next Monday.
+
+- 资金 (zī jīn) — funds, capital (HSK 5)
+- 动工 (dòng gōng) — start construction (HSK 6)
 
 ---
 
@@ -325,6 +455,11 @@
 - 乘坐 (chéng zuò) — ехать на (транспорте) (HSK 4)
 - 起身 (qǐ shēn) — встать с места (HSK 6)
 
+I usually prefer an aisle seat on flights so it's easier to get up and stretch my legs along the way.
+
+- 乘坐 (chéng zuò) — ride, take (transport) (HSK 4)
+- 起身 (qǐ shēn) — get up (HSK 6)
+
 ---
 
 为了保障消防安全，居民楼的公共过道里严禁堆放纸箱和废旧自行车。
@@ -333,6 +468,11 @@
 
 - 严禁 (yán jìn) — строго запрещено (HSK 6)
 - 堆放 (duī fàng) — складывать в кучу (HSK 6)
+
+For fire safety, stacking cardboard boxes or old bicycles in shared hallways is strictly prohibited.
+
+- 严禁 (yán jìn) — strictly prohibit (HSK 6)
+- 堆放 (duī fàng) — pile up, stack (HSK 6)
 
 ---
 
@@ -345,6 +485,11 @@
 - 耗时 (hào shí) — требовать времени (HSK 6)
 - 低廉 (dī lián) — низкий, дешёвый (HSK 6)
 
+Sea freight takes much longer than air freight, but its low cost makes it ideal for shipping bulky machinery.
+
+- 耗时 (hào shí) — time-consuming (HSK 6)
+- 低廉 (dī lián) — cheap, inexpensive (HSK 6)
+
 ---
 
 这批出口到欧洲的家电已装船完毕，预计通过海运大约一个月后抵达鹿特丹港。
@@ -353,6 +498,11 @@
 
 - 出口 (chū kǒu) — экспорт (HSK 5)
 - 完毕 (wán bì) — завершённый (HSK 6)
+
+This batch of home appliances bound for Europe is loaded on board and expected to reach the port of Rotterdam by sea in about a month.
+
+- 出口 (chū kǒu) — export (HSK 5)
+- 完毕 (wán bì) — completed, finished (HSK 6)
 
 ---
 
@@ -365,6 +515,11 @@
 - 壮举 (zhuàng jǔ) — великий подвиг, свершение (HSK 6)
 - 辉煌 (huī huáng) — блестящий, величественный (HSK 6)
 
+Zheng He's seven monumental voyages to the Western Seas in the early 15th century wrote a glorious chapter in world maritime history.
+
+- 壮举 (zhuàng jǔ) — grand feat (HSK 6)
+- 辉煌 (huī huáng) — glorious, splendid (HSK 6)
+
 ---
 
 海洋博物馆里展出了指南针、六分仪等古代航海仪器，令参观者大开眼界。
@@ -373,6 +528,11 @@
 
 - 仪器 (yí qì) — прибор, инструмент (HSK 6)
 - 大开眼界 (dà kāi yǎn jiè) — расширить кругозор (HSK 6)
+
+The maritime museum displays ancient navigational instruments like compasses and sextants, opening visitors' eyes to the past.
+
+- 仪器 (yí qì) — instrument, apparatus (HSK 6)
+- 大开眼界 (dà kāi yǎn jiè) — broaden one's horizons (HSK 6)
 
 ---
 
@@ -385,6 +545,11 @@
 - 便捷 (biàn jié) — удобный, быстрый (HSK 6)
 - 间隙 (jiàn xì) — промежуток, пауза (HSK 6)
 
+Thanks to convenient visa-free transit policies, more foreign travelers are heading into city centers for quick sightseeing between flights.
+
+- 便捷 (biàn jié) — convenient (HSK 6)
+- 间隙 (jiàn xì) — gap, interval (HSK 6)
+
 ---
 
 强台风昨晚过境本市后，环卫工人天没亮就上街清理被大风吹倒的树枝。
@@ -393,6 +558,11 @@
 
 - 树枝 (shù zhī) — ветка дерева (HSK 5)
 - 清理 (qīng lǐ) — убирать, расчищать (HSK 6)
+
+After a fierce typhoon swept through the city last night, sanitation workers were out before dawn clearing downed branches from the streets.
+
+- 树枝 (shù zhī) — tree branch (HSK 5)
+- 清理 (qīng lǐ) — clean up, clear (HSK 6)
 
 ---
 
@@ -405,6 +575,11 @@
 - 配备 (pèi bèi) — оснащать (HSK 6)
 - 码头 (mǎ tóu) — причал, терминал (HSK 6)
 
+This modern deep-water port features a fully automated unmanned terminal and has ranked among the world's top ports in container volume for years.
+
+- 配备 (pèi bèi) — equip (HSK 6)
+- 码头 (mǎ tóu) — pier, terminal (HSK 6)
+
 ---
 
 傍晚时分，外出捕鱼的渔船陆续归港，码头边立刻热闹起来。
@@ -413,6 +588,11 @@
 
 - 陆续 (lù xù) — один за другим, постепенно (HSK 5)
 - 捕鱼 (bǔ yú) — ловить рыбу (HSK 6)
+
+At dusk, fishing boats return to harbor one after another, and the dockside instantly comes alive.
+
+- 陆续 (lù xù) — one after another (HSK 5)
+- 捕鱼 (bǔ yú) — catch fish (HSK 6)
 
 ---
 
@@ -425,6 +605,11 @@
 - 断裂 (duàn liè) — разрываться, прерываться (HSK 6)
 - 宏大 (hóng dà) — масштабный, грандиозный (HSK 6)
 
+When the funding chain suddenly snapped, this once-ambitious commercial real estate project had to be shelved midway.
+
+- 断裂 (duàn liè) — break, snap (HSK 6)
+- 宏大 (hóng dà) — grand, ambitious (HSK 6)
+
 ---
 
 一头年轻鲸鱼在退潮时意外搁浅在沙滩上，热心村民和消防员合力将它送回大海。
@@ -433,6 +618,11 @@
 
 - 鲸鱼 (jīng yú) — кит (HSK 6)
 - 合力 (hé lì) — общими усилиями (HSK 6)
+
+A young whale accidentally stranded on the beach at low tide, and kind villagers joined firefighters to guide it back out to sea.
+
+- 鲸鱼 (jīng yú) — whale (HSK 6)
+- 合力 (hé lì) — join forces (HSK 6)
 
 ---
 
@@ -445,6 +635,11 @@
 - 缓解 (huǎn jiě) — смягчать, облегчать (HSK 5)
 - 实行 (shí xíng) — вводить в действие (HSK 5)
 
+To ease traffic congestion, major cities typically allocate license plates for new fuel-powered passenger cars through a lottery system.
+
+- 缓解 (huǎn jiě) — ease, alleviate (HSK 5)
+- 实行 (shí xíng) — implement, put into effect (HSK 5)
+
 ---
 
 这家金融科技平台经过严格审核，终于正式获得了官方颁发的支付业务牌照。
@@ -453,6 +648,11 @@
 
 - 审核 (shěn hé) — проверять, рассматривать (HSK 6)
 - 颁发 (bān fā) — выдавать, вручать (HSK 6)
+
+After rigorous review, this fintech platform finally received an official payment-services license from the authorities.
+
+- 审核 (shěn hé) — review, audit (HSK 6)
+- 颁发 (bān fā) — issue, grant (HSK 6)
 
 ---
 
@@ -465,6 +665,11 @@
 - 节俭 (jié jiǎn) — бережливый, экономный (HSK 6)
 - 创造 (chuàng zào) — создавать (HSK 5)
 
+Parents would rather live frugally themselves so they can create better learning conditions and pave the way for their child's future.
+
+- 节俭 (jié jiǎn) — frugal, thrifty (HSK 6)
+- 创造 (chuàng zào) — create (HSK 5)
+
 ---
 
 修桥铺路在传统文化里向来被视为造福乡邻、泽被后世的大善举。
@@ -473,6 +678,11 @@
 
 - 视为 (shì wéi) — считать, рассматривать как (HSK 6)
 - 造福 (zào fú) — приносить благо (HSK 6)
+
+In traditional culture, building bridges and paving roads has always been regarded as a noble charity benefiting both neighbors and future generations.
+
+- 视为 (shì wéi) — regard as (HSK 6)
+- 造福 (zào fú) — benefit, bring fortune to (HSK 6)
 
 ---
 
@@ -485,6 +695,11 @@
 - 艰难 (jiān nán) — трудный, тяжёлый (HSK 6)
 - 开辟 (kāi pì) — прокладывать, открывать (HSK 6)
 
+The icebreaker pushed laboriously through thick drift ice to open a safe channel for the research fleet behind it.
+
+- 艰难 (jiān nán) — arduous, difficult (HSK 6)
+- 开辟 (kāi pì) — open up, carve out (HSK 6)
+
 ---
 
 游船在宁静的漓江上缓缓航行，两岸奇峰倒映在碧水中，美得让人陶醉。
@@ -493,6 +708,11 @@
 
 - 缓缓 (huǎn huǎn) — медленно, плавно (HSK 6)
 - 陶醉 (táo zuì) — упоительно наслаждаться (HSK 6)
+
+The tour boat drifted slowly along the tranquil Li River, its jade waters reflecting strange peaks on both banks—a scene so lovely it left everyone enchanted.
+
+- 缓缓 (huǎn huǎn) — slowly, gently (HSK 6)
+- 陶醉 (táo zuì) — be intoxicated, enchanted (HSK 6)
 
 ---
 
@@ -505,6 +725,11 @@
 - 回暖 (huí nuǎn) — оживляться, идти на поправку (HSK 6)
 - 上涨 (shàng zhǎng) — расти (о ценах) (HSK 5)
 
+With international trade picking back up, freight rates on major global container shipping routes have climbed noticeably.
+
+- 回暖 (huí nuǎn) — warm up, rebound (HSK 6)
+- 上涨 (shàng zhǎng) — rise (in price) (HSK 5)
+
 ---
 
 长江黄金水道贯通东西，每年承担着极其庞大的内河航运货运量。
@@ -513,6 +738,11 @@
 
 - 贯通 (guàn tōng) — соединять насквозь (HSK 6)
 - 承担 (chéng dān) — брать на себя, нести (HSK 5)
+
+The golden waterway of the Yangtze spans east to west, carrying an enormous volume of inland river freight every year.
+
+- 贯通 (guàn tōng) — run straight through (HSK 6)
+- 承担 (chéng dān) — shoulder, bear (HSK 5)
 
 ---
 
@@ -525,6 +755,11 @@
 - 返程 (fǎn chéng) — обратный путь (HSK 6)
 - 塞满 (sāi mǎn) — набить битком (HSK 6)
 
+Whenever we head back to the city, my parents always pack our car trunk to the brim with homegrown fruits and vegetables.
+
+- 返程 (fǎn chéng) — return trip (HSK 6)
+- 塞满 (sāi mǎn) — stuff full (HSK 6)
+
 ---
 
 他打开后备箱，取出折叠桌椅和天幕，准备和家人在草坪上野餐。
@@ -533,6 +768,11 @@
 
 - 折叠 (zhé dié) — складной, складывать (HSK 6)
 - 野餐 (yě cān) — пикник (HSK 5)
+
+He popped open the trunk and pulled out a folding table, chairs, and a tarp for a family picnic on the lawn.
+
+- 折叠 (zhé dié) — folding, fold (HSK 6)
+- 野餐 (yě cān) — picnic (HSK 5)
 
 ---
 
@@ -545,6 +785,11 @@
 - 缩短 (suō duǎn) — сокращать (HSK 5)
 - 大陆 (dà lù) — континент, материк (HSK 5)
 
+Since the China-Europe freight train began regular service, it has sharply shortened rail transit times across Eurasia.
+
+- 缩短 (suō duǎn) — shorten (HSK 5)
+- 大陆 (dà lù) — continent, mainland (HSK 5)
+
 ---
 
 这座新机场不仅服务旅客出行，还建有大型冷链物流和航空货运中心。
@@ -553,6 +798,11 @@
 
 - 物流 (wù liú) — логистика (HSK 6)
 - 出行 (chū xíng) — поездки, передвижение (HSK 5)
+
+In addition to passenger service, this new airport houses a large cold-chain logistics and air-cargo hub.
+
+- 物流 (wù liú) — logistics (HSK 6)
+- 出行 (chū xíng) — travel, getting around (HSK 5)
 
 ---
 
@@ -565,6 +815,11 @@
 - 批发 (pī fā) — оптовый (HSK 6)
 - 卸货 (xiè huò) — разгружать товар (HSK 6)
 
+At 4 a.m. the wholesale produce market blazes with lights as big trucks loaded with fresh vegetables roll in to unload.
+
+- 批发 (pī fā) — wholesale (HSK 6)
+- 卸货 (xiè huò) — unload cargo (HSK 6)
+
 ---
 
 高速路上行驶时，小型车辆应尽量避免长时间跟在大型重型卡车后面。
@@ -573,6 +828,11 @@
 
 - 行驶 (xíng shǐ) — ехать, двигаться (о транспорте) (HSK 6)
 - 避免 (bì miǎn) — избегать (HSK 4)
+
+On the highway, smaller cars should avoid trailing right behind heavy trucks for long stretches.
+
+- 行驶 (xíng shǐ) — drive, travel (of vehicles) (HSK 6)
+- 避免 (bì miǎn) — avoid (HSK 4)
 
 ---
 
@@ -585,6 +845,11 @@
 - 成熟 (chéng shú) — зрелый, отработанный (HSK 5)
 - 家庭 (jiā tíng) — семья (HSK 4)
 
+As new-energy technology matures, more and more young families are choosing pure electric sedans for their first car.
+
+- 成熟 (chéng shú) — mature (HSK 5)
+- 家庭 (jiā tíng) — family, household (HSK 4)
+
 ---
 
 这辆白色轿车虽然已经开了八年，但车主保养得极其细心，漆面依旧光亮如新。
@@ -593,6 +858,11 @@
 
 - 保养 (bǎo yǎng) — ухаживать, обслуживать (HSK 5)
 - 依旧 (yī jiù) — по-прежнему (HSK 6)
+
+Although this white sedan is eight years old, its owner has maintained it so meticulously that the paint still gleams like new.
+
+- 保养 (bǎo yǎng) — maintain, care for (HSK 5)
+- 依旧 (yī jiù) — still, as before (HSK 6)
 
 ---
 
@@ -605,6 +875,11 @@
 - 运营 (yùn yíng) — эксплуатация, управление (HSK 6)
 - 购票 (gòu piào) — покупать билет (HSK 5)
 
+After China's homegrown large commercial airliner entered service, many travelers bought tickets specifically to experience it firsthand.
+
+- 运营 (yùn yíng) — operate, run (HSK 6)
+- 购票 (gòu piào) — buy tickets (HSK 5)
+
 ---
 
 一架银白色客机在跑道上缓缓加速，随后昂首冲入万里无云的蓝天。
@@ -613,6 +888,11 @@
 
 - 跑道 (pǎo dào) — взлётная полоса, беговая дорожка (HSK 5)
 - 加速 (jiā sù) — ускоряться (HSK 5)
+
+A silvery-white airliner slowly picked up speed down the runway before lifting its nose into a cloudless blue sky.
+
+- 跑道 (pǎo dào) — runway, track (HSK 5)
+- 加速 (jiā sù) — accelerate (HSK 5)
 
 ---
 
@@ -625,6 +905,11 @@
 - 高峰 (gāo fēng) — пик, вершина (HSK 5)
 - 临时 (lín shí) — временный, дополнительный (HSK 5)
 
+On the first day of the May Day holiday, national railways saw a surge in passenger traffic, with major stations adding extra trains.
+
+- 高峰 (gāo fēng) — peak (HSK 5)
+- 临时 (lín shí) — temporary, extra (HSK 5)
+
 ---
 
 地铁一号线延长线开通后，周边几家大型商场的周末客流增长了近三成。
@@ -633,6 +918,11 @@
 
 - 开通 (kāi tōng) — открыть (маршрут, линию) (HSK 5)
 - 延长 (yán cháng) — продлевать (HSK 5)
+
+Since the Metro Line 1 extension opened, weekend foot traffic at several nearby malls has climbed nearly thirty percent.
+
+- 开通 (kāi tōng) — open (a route/line) (HSK 5)
+- 延长 (yán cháng) — extend (HSK 5)
 
 ---
 
@@ -645,6 +935,11 @@
 - 就医 (jiù yī) — обратиться к врачу (HSK 6)
 - 发车 (fā chē) — отправляться (о транспорте) (HSK 5)
 
+To make it easier for remote villagers to visit city clinics, the county launched punctual morning and evening rural-urban buses.
+
+- 就医 (jiù yī) — see a doctor (HSK 6)
+- 发车 (fā chē) — depart (of transit) (HSK 5)
+
 ---
 
 春运期间，公路、铁路和民航客运部门通力协作，全力保障旅客平安返乡。
@@ -653,6 +948,11 @@
 
 - 协作 (xié zuò) — взаимодействовать (HSK 6)
 - 返乡 (fǎn xiāng) — возвращаться на родину (HSK 6)
+
+During the Spring Festival travel rush, highway, rail, and aviation teams work closely together to get passengers home safely.
+
+- 协作 (xié zuò) — collaborate (HSK 6)
+- 返乡 (fǎn xiāng) — return to one's hometown (HSK 6)
 
 ---
 
@@ -665,6 +965,11 @@
 - 落叶 (luò yè) — опавшие листья (HSK 5)
 - 低洼 (dī wā) — низинный (HSK 6)
 
+A sudden downpour clogged the storm drains with fallen leaves, quickly flooding several low-lying stretches of road.
+
+- 落叶 (luò yè) — fallen leaves (HSK 5)
+- 低洼 (dī wā) — low-lying (HSK 6)
+
 ---
 
 前方隧道内发生轻微剐蹭事故，导致早高峰出城方向交通严重堵塞。
@@ -673,6 +978,11 @@
 
 - 事故 (shì gù) — авария, инцидент (HSK 5)
 - 导致 (dǎo zhì) — приводить к (HSK 5)
+
+A minor fender-bender inside the tunnel ahead caused severe outbound traffic congestion during the morning rush.
+
+- 事故 (shì gù) — accident (HSK 5)
+- 导致 (dǎo zhì) — lead to, cause (HSK 5)
 
 ---
 
@@ -685,6 +995,11 @@
 - 节省 (jié shěng) — экономить (HSK 4)
 - 体力 (tǐ lì) — физические силы (HSK 5)
 
+If you're visiting Huangshan with elderly relatives or young kids, taking the cable car up saves a great deal of energy.
+
+- 节省 (jié shěng) — save, conserve (HSK 4)
+- 体力 (tǐ lì) — physical stamina (HSK 5)
+
 ---
 
 坐在缓缓攀升的透明缆车里，脚下连绵的松林和云海景色一览无余。
@@ -693,6 +1008,11 @@
 
 - 攀升 (pān shēng) — подниматься вверх (HSK 6)
 - 一览无余 (yī lǎn wú yú) — видно как на ладони (HSK 6)
+
+Inside the glass cable car gliding upward, rolling pine forests and a sea of clouds spread out completely below.
+
+- 攀升 (pān shēng) — ascend, climb (HSK 6)
+- 一览无余 (yī lǎn wú yú) — take in at a glance (HSK 6)
 
 ---
 
@@ -705,6 +1025,11 @@
 - 主干道 (zhǔ gàn dào) — главная магистраль (HSK 6)
 - 效率 (xiào lǜ) — эффективность (HSK 5)
 
+Shaped like a coiled dragon, this multi-level overpass dramatically boosted traffic efficiency along the eastern main arterial road.
+
+- 主干道 (zhǔ gàn dào) — main road, arterial road (HSK 6)
+- 效率 (xiào lǜ) — efficiency (HSK 5)
+
 ---
 
 初来这座山城自驾的司机，面对错综复杂的立体立交桥常常不敢关掉语音导航。
@@ -713,6 +1038,11 @@
 
 - 错综复杂 (cuò zōng fù zá) — крайне запутанный (HSK 6)
 - 语音 (yǔ yīn) — голосовой (HSK 5)
+
+Drivers visiting this mountain city for the first time are often afraid to turn off voice navigation when facing its labyrinthine interchanges.
+
+- 错综复杂 (cuò zōng fù zá) — intricate, labyrinthine (HSK 6)
+- 语音 (yǔ yīn) — voice (HSK 5)
 
 ---
 
@@ -725,6 +1055,11 @@
 - 防滑 (fáng huá) — противоскользящий (HSK 6)
 - 结冰 (jié bīng) — покрываться льдом (HSK 5)
 
+Swapping to non-slip snow tires before winter sets in makes driving on icy roads far safer.
+
+- 防滑 (fáng huá) — non-slip, anti-skid (HSK 6)
+- 结冰 (jié bīng) — freeze over, ice up (HSK 5)
+
 ---
 
 开到半路突然听见车尾发出异响，下车一看才发现左后轮轮胎被钉子扎破了。
@@ -733,6 +1068,11 @@
 
 - 钉子 (dīng zi) — гвоздь (HSK 5)
 - 扎破 (zhā pò) — проколоть (HSK 6)
+
+Halfway there we heard an odd noise from the rear; pulling over, we discovered a nail had punctured the left back tire.
+
+- 钉子 (dīng zi) — nail (HSK 5)
+- 扎破 (zhā pò) — puncture (HSK 6)
 
 ---
 
@@ -745,6 +1085,11 @@
 - 务必 (wù bì) — обязательно, непременно (HSK 5)
 - 弯 (wān) — поворот, изгиб (HSK 4)
 
+This mountain road has sharp bends and steep grades—at night, be sure to slow down and use your headlights wisely.
+
+- 务必 (wù bì) — be sure to, must (HSK 5)
+- 弯 (wān) — bend, turn (HSK 4)
+
 ---
 
 因地铁施工需要，市中心这条商业街的北段将在未来两周作为临时禁行路段。
@@ -753,6 +1098,11 @@
 
 - 施工 (shī gōng) — вести строительные работы (HSK 6)
 - 禁行 (jìn xíng) — запрет на проезд (HSK 6)
+
+Due to subway construction, the north section of this downtown shopping street will be temporarily closed to traffic for the next two weeks.
+
+- 施工 (shī gōng) — carry out construction (HSK 6)
+- 禁行 (jìn xíng) — traffic ban, closed to vehicles (HSK 6)
 
 ---
 
@@ -765,6 +1115,11 @@
 - 发射 (fā shè) — запускать (ракету/спутник) (HSK 5)
 - 非凡 (fēi fán) — выдающийся, необыкновенный (HSK 6)
 
+From launching its first artificial satellite to completing an independent space station, China's space program has traced an extraordinary journey.
+
+- 发射 (fā shè) — launch (HSK 5)
+- 非凡 (fēi fán) — extraordinary (HSK 6)
+
 ---
 
 科技馆新设的航天互动展区，让孩子们可以亲手操作火箭发射模拟装置。
@@ -773,6 +1128,11 @@
 
 - 互动 (hù dòng) — интерактивный (HSK 6)
 - 装置 (zhuāng zhì) — устройство, установка (HSK 6)
+
+The science museum's new interactive space zone lets kids operate a hands-on rocket launch simulator.
+
+- 互动 (hù dòng) — interactive (HSK 6)
+- 装置 (zhuāng zhì) — device, apparatus (HSK 6)
 
 ---
 
@@ -785,6 +1145,11 @@
 - 返回 (fǎn huí) — возвращаться (HSK 5)
 - 直播 (zhí bō) — прямой эфир (HSK 5)
 
+After six months aboard the space station, the three astronauts returned safely to Earth today as the nation watched live.
+
+- 返回 (fǎn huí) — return (HSK 5)
+- 直播 (zhí bō) — livestream, live broadcast (HSK 5)
+
 ---
 
 为了适应失重环境下的出舱任务，航天员们平时都要接受极其严苛的水下训练。
@@ -793,6 +1158,11 @@
 
 - 适应 (shì yìng) — адаптироваться (HSK 4)
 - 严苛 (yán kē) — суровый, жёсткий (HSK 6)
+
+To prepare for spacewalks in zero gravity, astronauts regularly undergo grueling underwater training.
+
+- 适应 (shì yìng) — adapt (HSK 4)
+- 严苛 (yán kē) — harsh, demanding (HSK 6)
 
 ---
 
@@ -805,6 +1175,11 @@
 - 海湾 (hǎi wān) — залив, бухта (HSK 6)
 - 车程 (chē chéng) — время в пути на машине (HSK 5)
 
+Once this bridge spanning the bay opened to traffic, the drive between the two cities dropped from three hours to forty minutes.
+
+- 海湾 (hǎi wān) — bay, gulf (HSK 6)
+- 车程 (chē chéng) — driving time (HSK 5)
+
 ---
 
 他背着双肩包大步跨过门槛，满怀期待地开启了自己的大学新生活。
@@ -813,6 +1188,11 @@
 
 - 门槛 (mén kǎn) — порог (HSK 6)
 - 满怀 (mǎn huái) — быть преисполненным (HSK 6)
+
+Backpack slung over his shoulders, he strode across the threshold, brimming with excitement for his new life at university.
+
+- 门槛 (mén kǎn) — threshold (HSK 6)
+- 满怀 (mǎn huái) — filled with (HSK 6)
 
 ---
 
@@ -825,6 +1205,11 @@
 - 泥石流 (ní shí liú) — сель, оползень (HSK 6)
 - 药品 (yào pǐn) — лекарства (HSK 5)
 
+After a mudslide severed the mountain highway, rescue helicopters swiftly airdropped drinking water, medicine, and tents.
+
+- 泥石流 (ní shí liú) — mudslide (HSK 6)
+- 药品 (yào pǐn) — medicine, drugs (HSK 5)
+
 ---
 
 在海岛度假时，我们体验了一次低空观光直升机，从空中俯瞰整片珊瑚礁。
@@ -833,6 +1218,11 @@
 
 - 度假 (dù jià) — проводить отпуск (HSK 5)
 - 俯瞰 (fǔ kàn) — смотреть сверху вниз (HSK 6)
+
+On our island vacation, we took a low-altitude helicopter tour and looked down over the entire coral reef.
+
+- 度假 (dù jià) — go on vacation (HSK 5)
+- 俯瞰 (fǔ kàn) — overlook, look down on (HSK 6)
 
 ---
 
@@ -845,6 +1235,11 @@
 - 营地 (yíng dì) — лагерь (HSK 6)
 - 山脚 (shān jiǎo) — подножие горы (HSK 5)
 
+To reach the summit before sunrise, the photography group decided to set out from base camp at 3:30 a.m. sharp.
+
+- 营地 (yíng dì) — campsite, camp (HSK 6)
+- 山脚 (shān jiǎo) — foot of the mountain (HSK 5)
+
 ---
 
 明天一早你就要启程去国外留学了，今晚全家人好好吃顿团圆饭送送你。
@@ -853,6 +1248,11 @@
 
 - 留学 (liú xué) — учиться за границей (HSK 4)
 - 团圆 (tuán yuán) — воссоединение семьи (HSK 5)
+
+You leave tomorrow morning to study abroad—let's all sit down tonight for a proper family farewell dinner.
+
+- 留学 (liú xué) — study abroad (HSK 4)
+- 团圆 (tuán yuán) — family reunion (HSK 5)
 
 ---
 
@@ -865,6 +1265,11 @@
 - 地势 (dì shì) — рельеф местности (HSK 6)
 - 决定 (jué dìng) — определять, решать (HSK 3)
 
+China's higher western terrain and lower east dictate that most major rivers flow west to east into the sea.
+
+- 地势 (dì shì) — terrain, topography (HSK 6)
+- 决定 (jué dìng) — determine, decide (HSK 3)
+
 ---
 
 公益基金会在官网定期公布每一笔善款的详细流向，主动接受社会监督。
@@ -873,6 +1278,11 @@
 
 - 定期 (dìng qī) — регулярно (HSK 5)
 - 监督 (jiān dū) — контролировать, надзирать (HSK 6)
+
+The charity foundation regularly publishes where every donation goes on its website, inviting public oversight.
+
+- 定期 (dìng qī) — regularly (HSK 5)
+- 监督 (jiān dū) — supervise, oversee (HSK 6)
 
 ---
 
@@ -885,6 +1295,11 @@
 - 石阶 (shí jiē) — каменные ступени (HSK 6)
 - 值得 (zhí de) — стоить (усилий) (HSK 4)
 
+Climbing step by step up the steep stone stairs left me drenched in sweat, yet the view from the summit was worth every bit of it.
+
+- 石阶 (shí jiē) — stone steps (HSK 6)
+- 值得 (zhí de) — worth (the effort) (HSK 4)
+
 ---
 
 科学研究就像攀登高峰，只有不畏艰难、脚踏实地的人才能领略山巅的风光。
@@ -893,6 +1308,11 @@
 
 - 脚踏实地 (jiǎo tà shí dì) — твёрдо стоять на земле, работать основательно (HSK 6)
 - 领略 (lǐng lüè) — ощутить, насладиться (HSK 6)
+
+Scientific research is like scaling a peak—only those who brave hardship and stay grounded ever take in the view from the top.
+
+- 脚踏实地 (jiǎo tà shí dì) — down-to-earth, grounded (HSK 6)
+- 领略 (lǐng lüè) — appreciate, take in (HSK 6)
 
 ---
 
@@ -905,6 +1325,11 @@
 - 冲毁 (chōng huǐ) — размыть, снести водой (HSK 6)
 - 剧烈 (jù liè) — сильный, резкий (HSK 6)
 
+Days of heavy rain had washed out the pavement, so the coach bounced violently once it entered the mountain dirt road.
+
+- 冲毁 (chōng huǐ) — wash away (HSK 6)
+- 剧烈 (jù liè) — violent, severe (HSK 6)
+
 ---
 
 飞机穿过强气流层时发生了短暂颠簸，广播立刻提醒大家回到座位系好安全带。
@@ -913,6 +1338,11 @@
 
 - 气流 (qì liú) — воздушный поток (HSK 6)
 - 短暂 (duǎn zàn) — кратковременный (HSK 6)
+
+When the plane hit brief turbulence, the intercom immediately asked everyone to return to their seats and buckle up.
+
+- 气流 (qì liú) — air current, turbulence (HSK 6)
+- 短暂 (duǎn zàn) — brief (HSK 6)
 
 ---
 
@@ -925,6 +1355,11 @@
 - 清香 (qīng xiāng) — тонкий аромат (HSK 6)
 - 夹杂 (jiā zá) — смешиваться, содержать примесь (HSK 6)
 
+Stepping out of the subway exit, an autumn breeze laced with the delicate scent of osmanthus greeted me head-on and instantly refreshed my mind.
+
+- 清香 (qīng xiāng) — delicate fragrance (HSK 6)
+- 夹杂 (jiā zá) — mix with, be laced with (HSK 6)
+
 ---
 
 转过教学楼拐角，我恰好迎面碰上了多年未见的初中班主任。
@@ -933,6 +1368,11 @@
 
 - 拐角 (guǎi jiǎo) — угол, поворот (HSK 5)
 - 班主任 (bān zhǔ rèn) — классный руководитель (HSK 5)
+
+Rounding the corner of the classroom building, I ran right into my middle school homeroom teacher, whom I hadn't seen in years.
+
+- 拐角 (guǎi jiǎo) — corner (HSK 5)
+- 班主任 (bān zhǔ rèn) — homeroom teacher (HSK 5)
 
 ---
 
@@ -945,6 +1385,11 @@
 - 路口 (lù kǒu) — перекрёсток, развилка (HSK 4)
 - 通向 (tōng xiàng) — вести к (HSK 5)
 
+There's a three-way fork just ahead—left leads to the ancient town, and right takes the highway to the coast.
+
+- 路口 (lù kǒu) — intersection, fork (HSK 4)
+- 通向 (tōng xiàng) — lead to (HSK 5)
+
 ---
 
 刚才大家聊着聊着把话题岔开了，咱们还是先回到正题把预算敲定吧。
@@ -953,6 +1398,11 @@
 
 - 正题 (zhèng tí) — главная тема (HSK 6)
 - 敲定 (qiāo dìng) — окончательно согласовать (HSK 6)
+
+Our chat just wandered off onto a tangent—let's get back to the main topic and finalize the budget first.
+
+- 正题 (zhèng tí) — main topic (HSK 6)
+- 敲定 (qiāo dìng) — finalize, nail down (HSK 6)
 
 ---
 
@@ -965,6 +1415,11 @@
 - 雄壮 (xióng zhuàng) — величественный, мощный (HSK 6)
 - 国歌 (guó gē) — государственный гимн (HSK 5)
 
+On the school field at dawn, the five-starred red flag rose slowly to the stirring national anthem and fluttered in the wind.
+
+- 雄壮 (xióng zhuàng) — stirring, majestic (HSK 6)
+- 国歌 (guó gē) — national anthem (HSK 5)
+
 ---
 
 初春时节，公园湖畔的柳絮随风漫天飘扬，过敏体质的人出门最好戴上口罩。
@@ -973,6 +1428,11 @@
 
 - 过敏 (guò mǐn) — аллергия (HSK 5)
 - 口罩 (kǒu zhào) — маска (HSK 4)
+
+In early spring, willow catkins drift across the air by the park lake, so anyone prone to allergies should wear a mask outdoors.
+
+- 过敏 (guò mǐn) — allergy (HSK 5)
+- 口罩 (kǒu zhào) — face mask (HSK 4)
 
 ---
 
@@ -985,6 +1445,11 @@
 - 茂盛 (mào shèng) — пышный, густой (HSK 6)
 - 修剪 (xiū jiǎn) — подрезать, стричь (ветки) (HSK 6)
 
+The lush branches of this tree at the intersection blocked the traffic light, so parks workers trimmed it back this morning.
+
+- 茂盛 (mào shèng) — lush, dense (HSK 6)
+- 修剪 (xiū jiǎn) — prune, trim (HSK 6)
+
 ---
 
 为了防止强紫外线伤害眼睛，夏季户外登山最好戴上能遮挡阳光的墨镜。
@@ -993,3 +1458,10 @@
 
 - 紫外线 (zǐ wài xiàn) — ультрафиолет (HSK 6)
 - 伤害 (shāng hài) — вредить, ранить (HSK 5)
+
+To protect your eyes from harsh UV rays while hiking in summer, wear sunglasses that block the glare.
+
+- 紫外线 (zǐ wài xiàn) — ultraviolet rays (HSK 6)
+- 伤害 (shāng hài) — harm, damage (HSK 5)
+
+---

@@ -54,6 +54,12 @@
 - 场景 (chǎng jǐng) — сцена, обстановка (HSK 6)
 - 清晰 (qīng xī) — чёткий, ясный (HSK 6)
 
+The museum's miniature recreation of a Tang dynasty market is astonishingly lifelike—even tiny porcelain bowls on stalls stand out clearly.
+
+- 复原 (fù yuán) — to restore (HSK 6)
+- 场景 (chǎng jǐng) — scene (HSK 6)
+- 清晰 (qīng xī) — clear (HSK 6)
+
 ---
 
 那位特效化妆师手艺高超，给演员画出的老年皱纹和白发效果逼真得几乎以假乱真。
@@ -63,6 +69,12 @@
 - 特效 (tè xiào) — спецэффекты (HSK 6)
 - 皱纹 (zhòu wén) — морщины (HSK 6)
 - 高超 (gāo chāo) — высочайший, искусный (HSK 6)
+
+That SFX makeup artist is a wizard—the wrinkles and gray hair she painted on the actor looked almost indistinguishable from reality.
+
+- 特效 (tè xiào) — special effects (HSK 6)
+- 皱纹 (zhòu wén) — wrinkle (HSK 6)
+- 高超 (gāo chāo) — superb (HSK 6)
 
 ---
 
@@ -76,6 +88,12 @@
 - 真伪 (zhēn wěi) — истинность и ложность (HSK 6)
 - 以往 (yǐ wǎng) — прежде, в прошлом (HSK 6)
 
+In an internet age flooded with information, cultivating independent judgment to tell truth from falsehood matters more than ever.
+
+- 信息 (xìn xī) — information (HSK 4)
+- 真伪 (zhēn wěi) — truth vs. falsehood (HSK 6)
+- 以往 (yǐ wǎng) — in the past (HSK 6)
+
 ---
 
 经验丰富的老茶农只需闻一闻干茶的香气，就能准确辨别出它是今年春茶还是陈茶。
@@ -85,6 +103,12 @@
 - 香气 (xiāng qì) — аромат (HSK 6)
 - 准确 (zhǔn què) — точный (HSK 4)
 - 只需 (zhǐ xū) — нужно лишь (HSK 5)
+
+Just one sniff of dry leaves lets a veteran tea farmer accurately distinguish this spring's harvest from aged tea.
+
+- 香气 (xiāng qì) — aroma (HSK 6)
+- 准确 (zhǔn què) — accurate (HSK 4)
+- 只需 (zhǐ xū) — only need (HSK 5)
 
 ---
 
@@ -98,6 +122,12 @@
 - 大厅 (dà tīng) — большой зал, холл (HSK 5)
 - 室友 (shì yǒu) — сосед по комнате (HSK 5)
 
+Despite over ten years apart, he instantly recognized his closest college roommate across the packed departure hall.
+
+- 分别 (fēn bié) — to part (HSK 5)
+- 大厅 (dà tīng) — hall (HSK 5)
+- 室友 (shì yǒu) — roommate (HSK 5)
+
 ---
 
 这张泛黄的老照片边缘已经严重模糊，好在借助人工智能修复技术，人脸轮廓终于可以清晰辨认。
@@ -107,6 +137,12 @@
 - 模糊 (mó hu) — размытый, нечёткий (HSK 5)
 - 借助 (jiè zhù) — с помощью, при содействии (HSK 6)
 - 轮廓 (lún kuò) — очертания, контур (HSK 6)
+
+The edges of this yellowed old photo had blurred terribly, yet AI restoration finally brought the facial outlines back into sharp focus.
+
+- 模糊 (mó hu) — blurry (HSK 5)
+- 借助 (jiè zhù) — with the help of (HSK 6)
+- 轮廓 (lún kuò) — outline (HSK 6)
 
 ---
 
@@ -120,6 +156,12 @@
 - 酒店 (jiǔ diàn) — отель, ресторан (HSK 4)
 - 味道 (wèi dào) — вкус (HSK 4)
 
+Tucked inside an alley with plain decor, this family noodle shop simmers a broth every bit as rich as a five-star hotel.
+
+- 朴素 (pǔ sù) — simple, plain (HSK 6)
+- 酒店 (jiǔ diàn) — hotel (HSK 4)
+- 味道 (wèi dào) — flavor (HSK 4)
+
 ---
 
 她在极短时间内攻克了三项核心技术难题，所展现的专业水准完全不亚于资深架构师。
@@ -129,6 +171,12 @@
 - 展现 (zhǎn xiàn) — проявлять, демонстрировать (HSK 6)
 - 水准 (shuǐ zhǔn) — уровень, стандарт (HSK 6)
 - 资深 (zī shēn) — опытный, старший (HSK 6)
+
+She solved three core engineering problems in record time, showing a level of mastery rivaling senior architects.
+
+- 展现 (zhǎn xiàn) — to display (HSK 6)
+- 水准 (shuǐ zhǔn) — standard, level (HSK 6)
+- 资深 (zī shēn) — senior (HSK 6)
 
 ---
 
@@ -142,6 +190,12 @@
 - 比分 (bǐ fēn) — счёт (HSK 5)
 - 欢呼 (huān hū) — ликовать, приветствовать криками (HSK 6)
 
+The two table tennis stars in the final were dead even—every set stayed razor-tight, keeping the crowd roaring.
+
+- 乒乓球 (pīng pāng qiú) — table tennis (HSK 4)
+- 比分 (bǐ fēn) — score (HSK 5)
+- 欢呼 (huān hū) — cheering (HSK 6)
+
 ---
 
 这两款旗舰相机在画质和防抖性能上几乎不相上下，最终怎么选主要看个人操作手感。
@@ -151,6 +205,12 @@
 - 画质 (huà zhì) — качество изображения (HSK 6)
 - 操作 (cāo zuò) — управление, работа с техникой (HSK 5)
 - 几乎 (jī hū) — почти (HSK 3)
+
+Those two flagship cameras are virtually neck and neck on image quality and stabilization—choosing mainly comes down to ergonomics.
+
+- 画质 (huà zhì) — image quality (HSK 6)
+- 操作 (cāo zuò) — handling (HSK 5)
+- 几乎 (jī hū) — almost (HSK 3)
 
 ---
 
@@ -164,6 +224,12 @@
 - 差别 (chā bié) — разница, отличие (HSK 5)
 - 传统 (chuán tǒng) — традиция (HSK 5)
 
+Though regional Dragon Boat customs vary slightly, wrapping zongzi and racing dragon boats remain broadly the same everywhere.
+
+- 习俗 (xí sú) — custom (HSK 6)
+- 差别 (chā bié) — difference (HSK 5)
+- 传统 (chuán tǒng) — tradition (HSK 5)
+
 ---
 
 我仔细对比了市面上五款热销电饭煲的功能参数，发现它们的核心配置其实大同小异。
@@ -173,6 +239,12 @@
 - 对比 (duì bǐ) — сравнивать (HSK 5)
 - 热销 (rè xiāo) — хорошо продаваемый, хит продаж (HSK 6)
 - 配置 (pèi zhì) — комплектация, конфигурация (HSK 6)
+
+Comparing five bestselling rice cookers closely revealed their core specs are actually pretty much identical.
+
+- 对比 (duì bǐ) — to compare (HSK 5)
+- 热销 (rè xiāo) — bestselling (HSK 6)
+- 配置 (pèi zhì) — configuration (HSK 6)
 
 ---
 
@@ -186,6 +258,12 @@
 - 偏差 (piān chā) — отклонение, погрешность (HSK 6)
 - 降低 (jiàng dī) — снижать (HSK 4)
 
+Reading the classical source line by line alongside a modern translation sharply cuts the risk of misreading.
+
+- 原文 (yuán wén) — original text (HSK 5)
+- 偏差 (piān chā) — deviation (HSK 6)
+- 降低 (jiàng dī) — to reduce (HSK 4)
+
 ---
 
 每次体检报告出来后，她都会拿去年的化验单逐项对照，看看各项指标有没有改善。
@@ -195,6 +273,12 @@
 - 体检 (tǐ jiǎn) — медосмотр (HSK 5)
 - 指标 (zhǐ biāo) — показатель (HSK 6)
 - 改善 (gǎi shàn) — улучшаться (HSK 5)
+
+Every time her checkup report comes back, she lines it up against last year's lab sheet item by item to track progress.
+
+- 体检 (tǐ jiǎn) — physical exam (HSK 5)
+- 指标 (zhǐ biāo) — indicator (HSK 6)
+- 改善 (gǎi shàn) — to improve (HSK 5)
 
 ---
 
@@ -208,6 +292,12 @@
 - 羞涩 (xiū sè) — застенчивый (HSK 6)
 - 私下 (sī xià) — в частной обстановке (HSK 6)
 
+Commanding on stage yet shy and polite in private interviews—that endearing contrast won the rock singer tons of fans.
+
+- 采访 (cǎi fǎng) — interview (HSK 5)
+- 羞涩 (xiū sè) — shy (HSK 6)
+- 私下 (sī xià) — in private (HSK 6)
+
 ---
 
 初春的高原天气变幻莫测，白天的暖阳与入夜后的零下低温形成了极其强烈的温度反差。
@@ -217,6 +307,12 @@
 - 高原 (gāo yuán) — нагорье, плато (HSK 6)
 - 形成 (xíng chéng) — образовывать, формировать (HSK 5)
 - 低温 (dī wēn) — низкая температура (HSK 5)
+
+Early spring weather on the plateau shifts wildly, creating extreme temperature swings between sunny afternoons and sub-zero nights.
+
+- 高原 (gāo yuán) — plateau (HSK 6)
+- 形成 (xíng chéng) — to form (HSK 5)
+- 低温 (dī wēn) — low temperature (HSK 5)
 
 ---
 
@@ -230,6 +326,12 @@
 - 优势 (yōu shì) — преимущество (HSK 5)
 - 空间 (kōng jiān) — пространство (HSK 5)
 
+Among domestic family sedans at this price point, this new model dominates on both safety tech and cabin room.
+
+- 价位 (jià wèi) — price tier (HSK 6)
+- 优势 (yōu shì) — advantage (HSK 5)
+- 空间 (kōng jiān) — space (HSK 5)
+
 ---
 
 这家企业坚持平等雇佣原则，保证女性员工在晋升和薪酬方面享有与男性同等的权利。
@@ -239,6 +341,12 @@
 - 平等 (píng děng) — равный, равноправный (HSK 5)
 - 晋升 (jìn shēng) — повышение по службе (HSK 6)
 - 权利 (quán lì) — право, права (HSK 5)
+
+The company upholds equal-opportunity hiring, guaranteeing women equal rights in promotion and pay.
+
+- 平等 (píng děng) — equal (HSK 5)
+- 晋升 (jìn shēng) — promotion (HSK 6)
+- 权利 (quán lì) — rights (HSK 5)
 
 ---
 
@@ -252,6 +360,12 @@
 - 比例 (bǐ lì) — масштаб, пропорция (HSK 6)
 - 展品 (zhǎn pǐn) — экспонат (HSK 6)
 
+To protect ultra-fragile original bronzes during overseas tours, the museum commissioned craftsmen to craft exact 1:1 replicas.
+
+- 脆弱 (cuì ruò) — fragile (HSK 6)
+- 比例 (bǐ lì) — scale, ratio (HSK 6)
+- 展品 (zhǎn pǐn) — exhibit (HSK 6)
+
 ---
 
 未经授权擅自仿制他人专利产品并在市场上牟利，属于严重的知识产权侵权行为。
@@ -261,6 +375,12 @@
 - 授权 (shòu quán) — давать разрешение, уполномочивать (HSK 6)
 - 专利 (zhuān lì) — патент (HSK 6)
 - 侵权 (qīn quán) — нарушать права (HSK 6)
+
+Unauthorized copying of patented products for profit constitutes a serious intellectual property violation.
+
+- 授权 (shòu quán) — to authorize (HSK 6)
+- 专利 (zhuān lì) — patent (HSK 6)
+- 侵权 (qīn quán) — infringement (HSK 6)
 
 ---
 
@@ -274,6 +394,12 @@
 - 相似 (xiāng sì) — похожий (HSK 5)
 - 一模一样 (yī mú yī yàng) — как две капли воды (HSK 5)
 
+Not only do the twin sisters look nearly identical, even their voices sound uncanny—outsiders struggle to tell them apart.
+
+- 双胞胎 (shuāng bāo tāi) — twins (HSK 5)
+- 相似 (xiāng sì) — similar (HSK 5)
+- 一模一样 (yī mú yī yàng) — identical (HSK 5)
+
 ---
 
 在野外徒步时，学会用太阳方位和树木年轮来分辨方向是一项非常实用的生存技能。
@@ -283,6 +409,12 @@
 - 野外 (yě wài) — на природе, вне города (HSK 5)
 - 实用 (shí yòng) — практичный, полезный (HSK 5)
 - 技能 (jì néng) — навык, умение (HSK 6)
+
+Learning to orient yourself by the sun and tree rings is a handy survival skill on backcountry hikes.
+
+- 野外 (yě wài) — wilderness (HSK 5)
+- 实用 (shí yòng) — practical (HSK 5)
+- 技能 (jì néng) — skill (HSK 6)
 
 ---
 
@@ -296,6 +428,12 @@
 - 补充 (bǔ chōng) — дополнять (HSK 5)
 - 表决 (biǎo jué) — голосовать (HSK 6)
 
+Clear disagreement broke out over pricing strategy, so the manager suggested gathering extra market data before reconvening for a vote.
+
+- 策略 (cè lüè) — strategy (HSK 6)
+- 补充 (bǔ chōng) — to supplement (HSK 5)
+- 表决 (biǎo jué) — to vote (HSK 6)
+
 ---
 
 经过长达三小时坦诚而务实的沟通，双方终于弥合了核心分歧，顺利签署了合作备忘录。
@@ -305,6 +443,12 @@
 - 务实 (wù shí) — практичный, деловой (HSK 6)
 - 签署 (qiān shǔ) — подписывать (договор) (HSK 6)
 - 顺利 (shùn lì) — успешно (HSK 4)
+
+After three candid, pragmatic hours of talks, both sides bridged their core differences and signed the cooperation MOU.
+
+- 务实 (wù shí) — pragmatic (HSK 6)
+- 签署 (qiān shǔ) — to sign (HSK 6)
+- 顺利 (shùn lì) — smoothly (HSK 4)
 
 ---
 
@@ -318,6 +462,12 @@
 - 浇水 (jiāo shuǐ) — поливать (HSK 5)
 - 丰厚 (fēng hòu) — богатый, щедрый (HSK 6)
 
+Reading half an hour daily is just like watering and fertilizing the brain—over time it yields rich mental fruit.
+
+- 大脑 (dà nǎo) — brain (HSK 5)
+- 浇水 (jiāo shuǐ) — to water (HSK 5)
+- 丰厚 (fēng hòu) — bountiful (HSK 6)
+
 ---
 
 一位负责任的引路人就好比黑夜海面上的灯塔，能在你迷茫时指明前进的方向。
@@ -327,6 +477,12 @@
 - 灯塔 (dēng tǎ) — маяк (HSK 6)
 - 迷茫 (mí máng) — растерянный, потерянный (HSK 6)
 - 指明 (zhǐ míng) — указывать ясно (HSK 6)
+
+A responsible mentor is like a lighthouse over dark seas, pointing the way ahead whenever you feel lost.
+
+- 灯塔 (dēng tǎ) — lighthouse (HSK 6)
+- 迷茫 (mí máng) — lost, bewildered (HSK 6)
+- 指明 (zhǐ míng) — to point out (HSK 6)
 
 ---
 
@@ -340,6 +496,12 @@
 - 机构 (jī gòu) — организация, учреждение (HSK 6)
 - 协助 (xié zhù) — оказывать содействие (HSK 6)
 
+In an antique market mixing treasures and fakes, everyday collectors should rely on reputable appraisers to verify authenticity.
+
+- 收藏 (shōu cáng) — to collect (HSK 5)
+- 机构 (jī gòu) — agency (HSK 6)
+- 协助 (xié zhù) — to assist (HSK 6)
+
 ---
 
 这位珠宝专家拿着放大镜观察了不到两分钟，便准确鉴别出这颗祖母绿的产地和成色。
@@ -349,6 +511,12 @@
 - 珠宝 (zhū bǎo) — драгоценности, ювелирные изделия (HSK 6)
 - 放大镜 (fàng dà jìng) — лупа (HSK 6)
 - 产地 (chǎn dì) — место происхождения (HSK 6)
+
+Inspecting it under a loupe for under two minutes, the gemologist accurately identified the emerald's origin and clarity.
+
+- 珠宝 (zhū bǎo) — jewelry (HSK 6)
+- 放大镜 (fàng dà jìng) — magnifying glass (HSK 6)
+- 产地 (chǎn dì) — origin (HSK 6)
 
 ---
 
@@ -362,6 +530,12 @@
 - 活泼 (huó po) — живой, подвижный (HSK 4)
 - 开朗 (kāi lǎng) — открытый, жизнерадостный (HSK 5)
 
+Raised under the same roof, the sisters have polar-opposite personalities: the elder calm and reserved, the younger lively and outgoing.
+
+- 沉稳 (chén wěn) — composed (HSK 6)
+- 活泼 (huó po) — lively (HSK 4)
+- 开朗 (kāi lǎng) — outgoing (HSK 5)
+
 ---
 
 相比十年前那座略显安静的小城，如今高楼林立、地铁纵横的新城面貌已经截然不同了。
@@ -371,6 +545,12 @@
 - 面貌 (miàn mào) — облик, вид (HSK 6)
 - 如今 (rú jīn) — теперь, ныне (HSK 5)
 - 地铁 (dì tiě) — метро (HSK 3)
+
+Compared to that sleepy town ten years back, today's skyline of skyscrapers and crisscrossing subways is unrecognizable.
+
+- 面貌 (miàn mào) — appearance, face (HSK 6)
+- 如今 (rú jīn) — nowadays (HSK 5)
+- 地铁 (dì tiě) — subway (HSK 3)
 
 ---
 
@@ -384,6 +564,12 @@
 - 格局 (gé jú) — планировка, структура (HSK 6)
 - 修建 (xiū jiàn) — строить, возводить (HSK 6)
 
+Modeled strictly on classical Jiangnan garden layouts, this new scenic park exudes timeless charm between gray tiles and white walls.
+
+- 园林 (yuán lín) — garden (HSK 6)
+- 格局 (gé jú) — layout (HSK 6)
+- 修建 (xiū jiàn) — to build (HSK 6)
+
 ---
 
 公园里这几座仿古石桥虽然建成不过十年，但在周围古柳掩映下显得格外典雅和谐。
@@ -393,6 +579,12 @@
 - 典雅 (diǎn yǎ) — классически изящный (HSK 6)
 - 和谐 (hé xié) — гармоничный (HSK 6)
 - 建成 (jiàn chéng) — достроить, завершить строительство (HSK 5)
+
+Though barely ten years old, these neo-classical stone bridges framed by ancient willows look wonderfully poised and harmonious.
+
+- 典雅 (diǎn yǎ) — refined, classic (HSK 6)
+- 和谐 (hé xié) — harmonious (HSK 6)
+- 建成 (jiàn chéng) — completed (HSK 5)
 
 ---
 
@@ -406,6 +598,12 @@
 - 基因 (jī yīn) — ген, генетика (HSK 6)
 - 进展 (jìn zhǎn) — прогресс, продвижение (HSK 6)
 
+Through somatic cell cloning, scientists have made major strides in genetic conservation for rare endangered species.
+
+- 珍稀 (zhēn xī) — rare (HSK 6)
+- 基因 (jī yīn) — gene (HSK 6)
+- 进展 (jìn zhǎn) — progress (HSK 6)
+
 ---
 
 关于人类胚胎克隆所引发的伦理与法律边界问题，国际科学界至今仍在进行审慎探讨。
@@ -415,6 +613,12 @@
 - 伦理 (lún lǐ) — этика, моральные нормы (HSK 6)
 - 边界 (biān jiè) — граница, предел (HSK 6)
 - 探讨 (tàn tǎo) — обсуждать, исследовать (HSK 6)
+
+The ethical and legal boundaries raised by human embryo cloning remain under cautious debate worldwide.
+
+- 伦理 (lún lǐ) — ethics (HSK 6)
+- 边界 (biān jiè) — boundary (HSK 6)
+- 探讨 (tàn tǎo) — to discuss (HSK 6)
 
 ---
 
@@ -428,6 +632,12 @@
 - 氧气 (yǎng qì) — кислород (HSK 6)
 - 稀薄 (xī bó) — разрежённый (HSK 6)
 
+At 5,000 meters on the snowy plateau, thin oxygen meets blazing starlight—nature's majesty overwhelms the senses.
+
+- 海拔 (hǎi bá) — altitude (HSK 6)
+- 氧气 (yǎng qì) — oxygen (HSK 6)
+- 稀薄 (xī bó) — thin, rare (HSK 6)
+
 ---
 
 虽然只是亲手做的一顿家常便饭，但远道归来的儿子吃在嘴里却觉得无比香甜温暖。
@@ -437,6 +647,12 @@
 - 亲手 (qīn shǒu) — своими руками (HSK 5)
 - 归来 (guī lái) — вернуться (HSK 6)
 - 香甜 (xiāng tián) — душистый и сладкий, вкусный (HSK 5)
+
+Though just a home-cooked meal, to a son finally home from far away every bite tasted impossibly sweet and warm.
+
+- 亲手 (qīn shǒu) — homemade (HSK 5)
+- 归来 (guī lái) — to return (HSK 6)
+- 香甜 (xiāng tián) — delicious (HSK 5)
 
 ---
 
@@ -450,6 +666,12 @@
 - 顶尖 (dǐng jiān) — первоклассный, топовый (HSK 6)
 - 工程 (gōng chéng) — инженерный проект (HSK 5)
 
+After years of R&D breakthroughs, this domestically built cross-sea bridge rivals the world's finest engineering in wind and quake resistance.
+
+- 建造 (jiàn zào) — to build (HSK 5)
+- 顶尖 (dǐng jiān) — top-tier (HSK 6)
+- 工程 (gōng chéng) — project (HSK 5)
+
 ---
 
 秋天喀纳斯的湖光山色宛如一幅色彩浓郁的油画，绝美的风光足以与欧洲阿尔卑斯山相媲美。
@@ -459,6 +681,12 @@
 - 油画 (yóu huà) — картина маслом (HSK 5)
 - 风光 (fēng guāng) — пейзаж, виды (HSK 5)
 - 宛如 (wǎn rú) — словно, точно (HSK 6)
+
+Autumn colors around Lake Kanas look like a rich oil painting, easily rivaling the scenery of the European Alps.
+
+- 油画 (yóu huà) — oil painting (HSK 5)
+- 风光 (fēng guāng) — scenery (HSK 5)
+- 宛如 (wǎn rú) — just like (HSK 6)
 
 ---
 
@@ -472,6 +700,12 @@
 - 报销 (bào xiāo) — возмещать расходы (HSK 6)
 - 金额 (jīn é) — денежная сумма (HSK 6)
 
+Before every payday, accountants carefully verify timesheets and expense receipts to ensure every amount is spot-on.
+
+- 财务 (cái wù) — finance (HSK 6)
+- 报销 (bào xiāo) — reimbursement (HSK 6)
+- 金额 (jīn é) — amount (HSK 6)
+
 ---
 
 购买国际机票付款前，一定要逐字核对乘机人的姓名拼写、护照号码以及起飞日期。
@@ -481,6 +715,12 @@
 - 机票 (jī piào) — авиабилет (HSK 4)
 - 拼写 (pīn xiě) — написание по буквам (HSK 6)
 - 日期 (rì qī) — дата (HSK 4)
+
+Before paying for international airfare, verify every letter of the passenger's name, passport number, and departure date.
+
+- 机票 (jī piào) — plane ticket (HSK 4)
+- 拼写 (pīn xiě) — spelling (HSK 6)
+- 日期 (rì qī) — date (HSK 4)
 
 ---
 
@@ -494,6 +734,12 @@
 - 习惯 (xí guàn) — привычка (HSK 3)
 - 思考 (sī kǎo) — размышлять (HSK 5)
 
+My little niece not only bears a striking resemblance to her mom—she even tilts her head the exact same way while thinking.
+
+- 外甥女 (wài sheng nǚ) — niece (HSK 6)
+- 习惯 (xí guàn) — habit (HSK 3)
+- 思考 (sī kǎo) — to think (HSK 5)
+
 ---
 
 黄山云海之中有一座奇特的山峰，从西侧远看酷似一只正昂首眺望远方的巨龟。
@@ -503,6 +749,12 @@
 - 奇特 (qí tè) — причудливый, необычный (HSK 6)
 - 山峰 (shān fēng) — горная вершина (HSK 5)
 - 眺望 (tiào wàng) — смотреть вдаль (HSK 6)
+
+A dramatic peak rising above Huangshan's sea of clouds looks uncannily like a giant turtle craning its head toward the horizon.
+
+- 奇特 (qí tè) — peculiar (HSK 6)
+- 山峰 (shān fēng) — peak (HSK 5)
+- 眺望 (tiào wàng) — to gaze afar (HSK 6)
 
 ---
 
@@ -516,6 +768,12 @@
 - 纪念品 (jì niàn pǐn) — сувенир (HSK 5)
 - 特色 (tè sè) — особенность, колорит (HSK 5)
 
+Over-commercialized trendy ancient towns lately feature copy-paste shops and souvenirs, stripping away their authentic local flavor.
+
+- 古镇 (gǔ zhèn) — ancient town (HSK 5)
+- 纪念品 (jì niàn pǐn) — souvenir (HSK 5)
+- 特色 (tè sè) — local character (HSK 5)
+
 ---
 
 评委发现这两份参赛策划案的框架和措辞竟然大片雷同，于是立刻启动了原创性核查。
@@ -525,6 +783,12 @@
 - 框架 (kuàng jià) — структура, каркас (HSK 6)
 - 原创 (yuán chuàng) — оригинальный, авторский (HSK 6)
 - 核查 (hé chá) — проверять, расследовать (HSK 6)
+
+Spotting large stretches of identical phrasing and structure across two contest proposals, judges launched an originality review.
+
+- 框架 (kuàng jià) — framework (HSK 6)
+- 原创 (yuán chuàng) — original (HSK 6)
+- 核查 (hé chá) — to verify (HSK 6)
 
 ---
 
@@ -538,6 +802,12 @@
 - 变迁 (biàn qiān) — перемены (HSK 6)
 - 生动 (shēng dòng) — живой, выразительный (HSK 5)
 
+Lined with century-old arcades and traditional teahouses, this old street is a vivid microcosm of the city's modern transformation.
+
+- 保留 (bǎo liú) — to preserve (HSK 5)
+- 变迁 (biàn qiān) — change (HSK 6)
+- 生动 (shēng dòng) — vivid (HSK 5)
+
 ---
 
 他的个人创业历程正是过去三十年中国民营经济蓬勃发展的真实缩影。
@@ -547,6 +817,12 @@
 - 历程 (lì chéng) — путь, история развития (HSK 6)
 - 蓬勃 (péng bó) — бурный, процветающий (HSK 6)
 - 真实 (zhēn shí) — подлинный, реальный (HSK 5)
+
+His entrepreneurial journey mirrors the vibrant growth of China's private sector over the past three decades.
+
+- 历程 (lì chéng) — journey (HSK 6)
+- 蓬勃 (péng bó) — booming (HSK 6)
+- 真实 (zhēn shí) — real (HSK 5)
 
 ---
 
@@ -560,6 +836,12 @@
 - 周边 (zhōu biān) — окрестный, прилегающий (HSK 6)
 - 纷纷 (fēn fēn) — один за другим (HSK 5)
 
+After this neighborhood library's 'late-night study room' drew rave reviews, several nearby districts quickly copied the idea.
+
+- 好评 (hǎo píng) — positive review (HSK 5)
+- 周边 (zhōu biān) — surrounding (HSK 6)
+- 纷纷 (fēn fēn) — one by one (HSK 5)
+
 ---
 
 借鉴成功企业的经验固然有益，但如果不顾自身条件盲目效仿，往往会水土不服。
@@ -569,6 +851,12 @@
 - 借鉴 (jiè jiàn) — заимствовать опыт (HSK 6)
 - 条件 (tiáo jiàn) — условия (HSK 4)
 - 盲目 (máng mù) — слепо, бездумно (HSK 6)
+
+Borrowing proven strategies is smart, yet blindly copying others without factoring in your own reality usually backfires.
+
+- 借鉴 (jiè jiàn) — to learn from (HSK 6)
+- 条件 (tiáo jiàn) — condition (HSK 4)
+- 盲目 (máng mù) — blindly (HSK 6)
 
 ---
 
@@ -582,6 +870,12 @@
 - 定位 (dìng wèi) — позиционирование (HSK 6)
 - 方案 (fāng àn) — проект, план (HSK 5)
 
+One design targets luxury customization while the other chases mass-market value—with different positioning they aren't even comparable.
+
+- 定制 (dìng zhì) — custom-made (HSK 6)
+- 定位 (dìng wèi) — positioning (HSK 6)
+- 方案 (fāng àn) — proposal (HSK 5)
+
 ---
 
 论绘画功底和艺术境界，初学者临摹的习作自然不能和大师历经半生沉淀的真迹相提并论。
@@ -591,6 +885,12 @@
 - 功底 (gōng dǐ) — базовая подготовка, мастерство (HSK 6)
 - 大师 (dà shī) — мастер (HSK 6)
 - 沉淀 (chén diàn) — накопление (опыта) (HSK 6)
+
+In craft and artistic depth, a beginner's copy simply cannot be mentioned in the same breath as a master's lifetime original.
+
+- 功底 (gōng dǐ) — foundation (HSK 6)
+- 大师 (dà shī) — master (HSK 6)
+- 沉淀 (chén diàn) — accumulation (HSK 6)
 
 ---
 
@@ -604,6 +904,12 @@
 - 主场 (zhǔ chǎng) — домашняя арена (HSK 6)
 - 冠军 (guàn jūn) — чемпион (HSK 5)
 
+Despite a stark gap on paper, the underdog held the defending champions to a home draw through relentless team defense.
+
+- 顽强 (wán qiáng) — tenacious (HSK 6)
+- 主场 (zhǔ chǎng) — home court (HSK 6)
+- 冠军 (guàn jūn) — champion (HSK 5)
+
 ---
 
 为了缩小城乡教育资源悬殊的差距，当地近年来持续加大了对偏远乡村学校的硬件投入。
@@ -613,6 +919,12 @@
 - 缩小 (suō xiǎo) — сокращать, уменьшать (HSK 5)
 - 资源 (zī yuán) — ресурсы (HSK 5)
 - 投入 (tóu rù) — вложения, инвестировать (HSK 5)
+
+To narrow the glaring gap in urban-rural education resources, authorities have steadily ramped up funding for remote village schools.
+
+- 缩小 (suō xiǎo) — to narrow (HSK 5)
+- 资源 (zī yuán) — resource (HSK 5)
+- 投入 (tóu rù) — investment (HSK 5)
 
 ---
 
@@ -626,6 +938,12 @@
 - 枢纽 (shū niǔ) — транспортный узел (HSK 6)
 - 物流 (wù liú) — логистика (HSK 6)
 
+Sitting right beside a high-speed rail hub and international airport, this new industrial park enjoys unbeatable logistics access.
+
+- 地理位置 (dì lǐ wèi zhi) — location (HSK 5)
+- 枢纽 (shū niǔ) — hub (HSK 6)
+- 物流 (wù liú) — logistics (HSK 6)
+
 ---
 
 尽管成长在物质条件十分优越的家庭里，她却始终保持着勤俭踏实的好习惯。
@@ -635,6 +953,12 @@
 - 物质 (wù zhì) — материальный (HSK 5)
 - 勤俭 (qín jiǎn) — трудолюбивый и бережливый (HSK 6)
 - 保持 (bǎo chí) — сохранять (HSK 4)
+
+Despite growing up in a privileged family, she kept her diligent, frugal, grounded habits.
+
+- 物质 (wù zhì) — material (HSK 5)
+- 勤俭 (qín jiǎn) — thrifty (HSK 6)
+- 保持 (bǎo chí) — to maintain (HSK 4)
 
 ---
 
@@ -648,6 +972,12 @@
 - 巧妙 (qiǎo miào) — искусный (HSK 5)
 - 融入 (róng rù) — вписывать, интегрировать (HSK 6)
 
+This young architect's fresh, distinctive work always weaves natural light seamlessly into modern space.
+
+- 新颖 (xīn yǐng) — novel, fresh (HSK 6)
+- 巧妙 (qiǎo miào) — clever (HSK 5)
+- 融入 (róng rù) — to blend (HSK 6)
+
 ---
 
 没必要为了刻意追求与众不同而标新立异，找到真正适合自己的生活方式才最舒服。
@@ -657,6 +987,12 @@
 - 刻意 (kè yì) — нарочито (HSK 6)
 - 追求 (zhuī qiú) — стремиться к (HSK 5)
 - 适合 (shì hé) — подходить (HSK 4)
+
+No need to strain trying to look different just for show—finding a lifestyle that genuinely suits you feels best.
+
+- 刻意 (kè yì) — deliberately (HSK 6)
+- 追求 (zhuī qiú) — to pursue (HSK 5)
+- 适合 (shì hé) — to suit (HSK 4)
 
 ---
 
@@ -670,6 +1006,12 @@
 - 学者 (xué zhě) — учёный (HSK 6)
 - 辩论 (biàn lùn) — дебаты, дискуссия (HSK 5)
 
+At the symposium, two veteran scholars locked horns in a sparkling, point-by-point debate over the manuscript's dating.
+
+- 依据 (yī jù) — basis, evidence (HSK 6)
+- 学者 (xué zhě) — scholar (HSK 6)
+- 辩论 (biàn lùn) — debate (HSK 5)
+
 ---
 
 遇到观点冲突时一味针锋相对往往容易僵持不下，先听完对方的合理诉求反而更利于破局。
@@ -679,6 +1021,12 @@
 - 冲突 (chōng tū) — конфликт, столкновение (HSK 6)
 - 僵持 (jiāng chí) — зайти в тупик (HSK 6)
 - 诉求 (sù qiú) — требование, запрос (HSK 6)
+
+Meeting disagreement head-on only locks both sides in stalemate; hearing the other side's real needs first breaks the deadlock.
+
+- 冲突 (chōng tū) — conflict (HSK 6)
+- 僵持 (jiāng chí) — deadlock (HSK 6)
+- 诉求 (sù qiú) — demand, need (HSK 6)
 
 ---
 
@@ -692,6 +1040,12 @@
 - 稍微 (shāo wēi) — слегка, немного (HSK 4)
 - 厘米 (lí mǐ) — сантиметр (HSK 5)
 
+That landscape hanging dead center in the living room leans slightly right—mind nudging it straight by two centimeters?
+
+- 中央 (zhōng yāng) — center (HSK 5)
+- 稍微 (shāo wēi) — slightly (HSK 4)
+- 厘米 (lí mǐ) — centimeter (HSK 5)
+
 ---
 
 开会讨论时要注意紧扣议题，如果话题越扯越偏，一下午恐怕很难得出明确结论。
@@ -701,6 +1055,12 @@
 - 议题 (yì tí) — тема обсуждения (HSK 6)
 - 话题 (huà tí) — тема разговора (HSK 5)
 - 恐怕 (kǒng pà) — боюсь, пожалуй (HSK 4)
+
+Keep discussions anchored to the agenda—if we drift off topic, we'll spend all afternoon reaching zero conclusions.
+
+- 议题 (yì tí) — agenda topic (HSK 6)
+- 话题 (huà tí) — conversation (HSK 5)
+- 恐怕 (kǒng pà) — probably (HSK 4)
 
 ---
 
@@ -714,6 +1074,12 @@
 - 表述 (biǎo shù) — излагать, формулировка (HSK 6)
 - 纠纷 (jiū fēn) — спор, конфликт (HSK 6)
 
+Contract clauses must be crisp and exact—never vague or ambiguous phrasing that invites disputes down the road.
+
+- 措辞 (cuò cí) — wording (HSK 6)
+- 表述 (biǎo shù) — expression (HSK 6)
+- 纠纷 (jiū fēn) — dispute (HSK 6)
+
 ---
 
 面对同事关于是否参与新项目的询问，他始终态度暧昧，既不明确答应也不干脆拒绝。
@@ -723,6 +1089,12 @@
 - 询问 (xún wèn) — спрашивать, осведомляться (HSK 5)
 - 干脆 (gān cuì) — прямо, решительно (HSK 5)
 - 拒绝 (jù jué) — отказываться (HSK 4)
+
+Pressed on whether he'd join the new project, he stayed maddeningly vague—neither agreeing clearly nor flatly declining.
+
+- 询问 (xún wèn) — to inquire (HSK 5)
+- 干脆 (gān cuì) — decisively (HSK 5)
+- 拒绝 (jù jué) — to refuse (HSK 4)
 
 ---
 
@@ -736,6 +1108,12 @@
 - 品质 (pǐn zhì) — качество (HSK 5)
 - 手工 (shǒu gōng) — ручной труд (HSK 5)
 
+Forty years since opening, this heritage bakery still kneads dough by hand—unwavering quality with zero shortcuts.
+
+- 开业 (kāi yè) — to open (shop) (HSK 5)
+- 品质 (pǐn zhì) — quality (HSK 5)
+- 手工 (shǒu gōng) — handmade (HSK 5)
+
 ---
 
 无论在顺境还是逆境中，他对待学术研究的严谨态度二十年如一日，实在令人敬佩。
@@ -745,6 +1123,12 @@
 - 严谨 (yán jǐn) — строгий, добросовестный (HSK 6)
 - 敬佩 (jìng pèi) — восхищаться, уважать (HSK 6)
 - 学术 (xué shù) — научный (HSK 5)
+
+In triumph or hardship alike, his rigorous devotion to scholarship has stayed rock-steady for twenty years—truly admirable.
+
+- 严谨 (yán jǐn) — rigorous (HSK 6)
+- 敬佩 (jìng pèi) — to admire (HSK 6)
+- 学术 (xué shù) — academic (HSK 5)
 
 ---
 
@@ -758,6 +1142,12 @@
 - 平静 (píng jìng) — спокойный (HSK 5)
 - 银白 (yín bái) — серебристо-белый (HSK 6)
 
+Under clear summer skies, the luminous full moon mirrored across the still lake like a silver jade plate.
+
+- 倒映 (dào yìng) — to reflect (HSK 6)
+- 平静 (píng jìng) — calm (HSK 5)
+- 银白 (yín bái) — silvery white (HSK 6)
+
 ---
 
 清晨微风拂过稻田，层层金黄的麦浪随风起伏，在朝阳照射下好似一片闪闪发光的金色海洋。
@@ -767,6 +1157,12 @@
 - 起伏 (qǐ fú) — колыхаться, подниматься и опускаться (HSK 6)
 - 朝阳 (zhāo yáng) — утреннее солнце (HSK 6)
 - 海洋 (hǎi yáng) — океан, море (HSK 5)
+
+Morning breezes rippled waves of golden wheat under the rising sun, gleaming like a shimmering sea of gold.
+
+- 起伏 (qǐ fú) — to rise and fall (HSK 6)
+- 朝阳 (zhāo yáng) — morning sun (HSK 6)
+- 海洋 (hǎi yáng) — ocean (HSK 5)
 
 ---
 
@@ -780,6 +1176,12 @@
 - 充沛 (chōng pèi) — бьющий ключом, обильный (HSK 6)
 - 健康 (jiàn kāng) — здоровье (HSK 3)
 
+Regular exercise and full sleep keep energy brimming all day; conversely, chronic late nights quickly drain your health.
+
+- 充足 (chōng zú) — sufficient (HSK 5)
+- 充沛 (chōng pèi) — brimming (HSK 6)
+- 健康 (jiàn kāng) — health (HSK 3)
+
 ---
 
 产品口碑过硬自然会赢得回头客；反之，如果只顾着营销炒作却忽视质量，品牌很快就会失去信任。
@@ -789,6 +1191,12 @@
 - 口碑 (kǒu bēi) — репутация, молва (HSK 6)
 - 营销 (yíng xiāo) — маркетинг (HSK 6)
 - 质量 (zhì liàng) — качество (HSK 4)
+
+Great word-of-mouth earns repeat buyers; conversely, chasing hype while ignoring quality quickly kills customer trust.
+
+- 口碑 (kǒu bēi) — reputation (HSK 6)
+- 营销 (yíng xiāo) — marketing (HSK 6)
+- 质量 (zhì liàng) — quality (HSK 4)
 
 ---
 
@@ -802,6 +1210,12 @@
 - 标价 (biāo jià) — устанавливать цену, ценник (HSK 6)
 - 投诉 (tóu sù) — подавать жалобу (HSK 6)
 
+Charging thirty yuan inside the park for plain bottled water was so absurdly overpriced that tourists lodged immediate complaints.
+
+- 矿泉水 (kuàng quán shuǐ) — mineral water (HSK 4)
+- 标价 (biāo jià) — price tag (HSK 6)
+- 投诉 (tóu sù) — to complain (HSK 6)
+
 ---
 
 谣言传着传着就彻底走样了，到了第三个人嘴里已经编得离谱儿，跟事实完全沾不上边。
@@ -811,3 +1225,9 @@
 - 谣言 (yáo yán) — слух (HSK 6)
 - 走样 (zǒu yàng) — искажаться, терять первоначальный вид (HSK 6)
 - 事实 (shì shí) — факт (HSK 5)
+
+By the time the rumor hit the third person, it had mutated into total nonsense disconnected from reality.
+
+- 谣言 (yáo yán) — rumor (HSK 6)
+- 走样 (zǒu yàng) — to distort (HSK 6)
+- 事实 (shì shí) — fact (HSK 5)

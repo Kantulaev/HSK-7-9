@@ -67,6 +67,11 @@
 - 包含 (bāo hán) — включать в себя (HSK 5)
 - 赠送 (zèng sòng) — дарить, предоставлять в подарок (HSK 6)
 
+Booking a suite at this hotel includes not only a breakfast buffet for two, but also two complimentary hot-spring passes.
+
+- 包含 (bāo hán) — contain, include (HSK 5)
+- 赠送 (zèng sòng) — give as a gift (HSK 6)
+
 ---
 
 由于客户临时提出了修改需求，设计团队不得不加班付出额外的工作量。
@@ -75,6 +80,11 @@
 
 - 修改 (xiū gǎi) — вносить правки (HSK 4)
 - 加班 (jiā bān) — работать сверхурочно (HSK 4)
+
+When the client requested last-minute changes, the design team had to work overtime to handle the extra workload.
+
+- 修改 (xiū gǎi) — revise, modify (HSK 4)
+- 加班 (jiā bān) — work overtime (HSK 4)
 
 ---
 
@@ -87,6 +97,11 @@
 - 捐款 (juān kuǎn) — жертвовать деньги (HSK 5)
 - 专访 (zhuān fǎng) — эксклюзивное интервью (HSK 6)
 
+This entrepreneur who has donated tens of millions to charity keeps an extremely low profile and never gives exclusive media interviews.
+
+- 捐款 (juān kuǎn) — donate money (HSK 5)
+- 专访 (zhuān fǎng) — exclusive interview (HSK 6)
+
 ---
 
 他偏爱简约低调的穿衣风格，衣柜里几乎清一色都是黑白灰基础款。
@@ -95,6 +110,11 @@
 
 - 简约 (jiǎn yuē) — лаконичный, минималистичный (HSK 6)
 - 偏爱 (piān'ài) — питать особое пристрастие (HSK 6)
+
+He favors an understated, minimalist wardrobe filled almost entirely with black, white, and gray basics.
+
+- 简约 (jiǎn yuē) — minimalist, simple (HSK 6)
+- 偏爱 (piān'ài) — prefer, favor (HSK 6)
 
 ---
 
@@ -107,6 +127,11 @@
 - 富裕 (fù yù) — обеспеченный, зажиточный (HSK 6)
 - 怨言 (yuàn yán) — жалобы, ропот (HSK 6)
 
+Despite coming from a wealthy family, she wasn't pampered at all during rural fieldwork—eating and living alongside villagers without a single complaint.
+
+- 富裕 (fù yù) — wealthy, affluent (HSK 6)
+- 怨言 (yuàn yán) — complaint, grumble (HSK 6)
+
 ---
 
 这种兰花品种非常娇气，浇水太多容易烂根，阳光直射又会晒伤叶片。
@@ -115,6 +140,11 @@
 
 - 品种 (pǐn zhǒng) — сорт, порода (HSK 5)
 - 叶片 (yè piàn) — лист растения (HSK 6)
+
+This orchid variety is notoriously finicky: overwatering rots its roots, while direct sun scorches the leaves.
+
+- 品种 (pǐn zhǒng) — variety, breed (HSK 5)
+- 叶片 (yè piàn) — leaf blade (HSK 6)
 
 ---
 
@@ -127,6 +157,11 @@
 - 光线 (guāng xiàn) — свет, лучи (HSK 5)
 - 温馨 (wēn xīn) — уютный, душевный (HSK 6)
 
+The setting sun spilled soft golden light across the living room, instantly filling the whole space with warmth.
+
+- 光线 (guāng xiàn) — light, rays (HSK 5)
+- 温馨 (wēn xīn) — cozy, heartwarming (HSK 6)
+
 ---
 
 她的嗓音柔和甜美，每次听她主持深夜电台节目，总能让人心情平静下来。
@@ -135,6 +170,11 @@
 
 - 嗓音 (sǎng yīn) — голос, тембр (HSK 6)
 - 平静 (píng jìng) — спокойный (HSK 5)
+
+Her soft, sweet voice on the late-night radio show never fails to put listeners' minds at ease.
+
+- 嗓音 (sǎng yīn) — voice, timbre (HSK 6)
+- 平静 (píng jìng) — calm, peaceful (HSK 5)
 
 ---
 
@@ -147,6 +187,11 @@
 - 兼具 (jiān jù) — сочетать в себе (HSK 6)
 - 娱乐 (yú lè) — развлечение (HSK 5)
 
+Blending workplace tools and entertainment, this new social app has quickly won over young professionals.
+
+- 兼具 (jiān jù) — combine both (HSK 6)
+- 娱乐 (yú lè) — entertainment (HSK 5)
+
 ---
 
 在设计这款角色扮演游戏时，程序员为每种道具都设定了独特的数值属性。
@@ -155,6 +200,11 @@
 
 - 道具 (dào jù) — предмет, реквизит (HSK 6)
 - 设定 (shè dìng) — задавать, устанавливать (HSK 6)
+
+While designing this RPG, programmers assigned unique stat attributes to every piece of gear.
+
+- 道具 (dào jù) — item, prop (HSK 6)
+- 设定 (shè dìng) — configure, set (HSK 6)
 
 ---
 
@@ -167,6 +217,11 @@
 - 口音 (kǒu yīn) — акцент, выговор (HSK 5)
 - 亲切 (qīn qiè) — душевный, родной (HSK 5)
 
+Over twenty years after leaving his hometown, he still speaks with a thick Sichuan accent that sounds wonderfully endearing.
+
+- 口音 (kǒu yīn) — accent (HSK 5)
+- 亲切 (qīn qiè) — warm, endearing (HSK 5)
+
 ---
 
 清晨江面上飘着一层浓重的大雾，渡轮不得不放慢航速，不时拉响汽笛提醒。
@@ -175,6 +230,11 @@
 
 - 渡轮 (dù lún) — паром (HSK 6)
 - 不时 (bù shí) — время от времени (HSK 6)
+
+Thick fog blanketed the river at dawn, forcing the ferry to slow down and sound its horn every so often as a warning.
+
+- 渡轮 (dù lún) — ferry (HSK 6)
+- 不时 (bù shí) — from time to time (HSK 6)
 
 ---
 
@@ -187,6 +247,11 @@
 - 引入 (yǐn rù) — внедрять, вводить (HSK 6)
 - 装配 (zhuāng pèi) — сборка, монтаж (HSK 6)
 
+Introducing automated machinery completely reversed the factory's sluggish manual-assembly efficiency.
+
+- 引入 (yǐn rù) — introduce, bring in (HSK 6)
+- 装配 (zhuāng pèi) — assembly (HSK 6)
+
 ---
 
 长期熬夜和缺乏运动容易导致人体免疫力低下，一到换季就频频感冒。
@@ -195,6 +260,11 @@
 
 - 免疫力 (miǎn yì lì) — иммунитет (HSK 6)
 - 频频 (pín pín) — часто, раз за разом (HSK 6)
+
+Chronic late nights and lack of exercise easily weaken immunity, making you catch colds every time the seasons turn.
+
+- 免疫力 (miǎn yì lì) — immunity (HSK 6)
+- 频频 (pín pín) — frequently, repeatedly (HSK 6)
 
 ---
 
@@ -207,6 +277,11 @@
 - 攻势 (gōng shì) — наступление, натиск (HSK 6)
 - 连续 (lián xù) — подряд, непрерывно (HSK 5)
 
+Right from the second-half kickoff, the visitors launched an unstoppable wave of attacks and scored twice in ten minutes.
+
+- 攻势 (gōng shì) — offensive, onslaught (HSK 6)
+- 连续 (lián xù) — consecutive, in a row (HSK 5)
+
 ---
 
 绿色低碳转型已经成为全球经济发展势不可当的时代潮流。
@@ -215,6 +290,11 @@
 
 - 低碳 (dī tàn) — низкоуглеродный (HSK 6)
 - 潮流 (cháo liú) — тенденция, течение (HSK 6)
+
+The shift toward green, low-carbon growth has become an unstoppable trend of our times.
+
+- 低碳 (dī tàn) — low-carbon (HSK 6)
+- 潮流 (cháo liú) — trend, tide (HSK 6)
 
 ---
 
@@ -227,6 +307,11 @@
 - 昔日 (xī rì) — былые дни, прошлое (HSK 6)
 - 清澈 (qīng chè) — чистый, прозрачный (HSK 6)
 
+After years of ecological restoration, this once-foul stream has regained its former clarity and cleanliness.
+
+- 昔日 (xī rì) — former days, past (HSK 6)
+- 清澈 (qīng chè) — crystal clear (HSK 6)
+
 ---
 
 一走进这家日式料理店，洁净明亮的开放式厨房就立刻给人留下极佳的印象。
@@ -235,6 +320,11 @@
 
 - 厨房 (chú fáng) — кухня (HSK 4)
 - 印象 (yìn xiàng) — впечатление (HSK 4)
+
+The moment you step into this Japanese restaurant, the spotless, bright open kitchen leaves a wonderful first impression.
+
+- 厨房 (chú fáng) — kitchen (HSK 4)
+- 印象 (yìn xiàng) — impression (HSK 4)
 
 ---
 
@@ -247,6 +337,11 @@
 - 坚定 (jiān dìng) — твёрдый, решительный (HSK 5)
 - 瘦小 (shòu xiǎo) — худенький, невысокий (HSK 5)
 
+Petite and soft-spoken as she is, when facing matters of principle she stands firmer than anyone and never shows weakness.
+
+- 坚定 (jiān dìng) — firm, resolute (HSK 5)
+- 瘦小 (shòu xiǎo) — petite, slight (HSK 5)
+
 ---
 
 一味退让和软弱并不能换来真正的尊重，唯有守住底线才能赢得平等对待。
@@ -255,6 +350,11 @@
 
 - 尊重 (zūn zhòng) — уважать (HSK 4)
 - 退让 (tuì ràng) — уступать, отступать (HSK 6)
+
+Endless backing down and weakness never win genuine respect; only holding your line earns equal treatment.
+
+- 尊重 (zūn zhòng) — respect (HSK 4)
+- 退让 (tuì ràng) — give in, retreat (HSK 6)
 
 ---
 
@@ -267,6 +367,11 @@
 - 修订 (xiū dìng) — пересматривать (закон) (HSK 6)
 - 效益 (xiào yì) — эффект, выгода (HSK 6)
 
+The revised environmental law both protected ecosystems and pushed firms to upgrade technology, delivering double economic and ecological gains.
+
+- 修订 (xiū dìng) — revise, amend (HSK 6)
+- 效益 (xiào yì) — benefit, payoff (HSK 6)
+
 ---
 
 为了防止账号信息泄露，建议大家务必开启密码加短信验证码的双重保护功能。
@@ -275,6 +380,11 @@
 
 - 泄露 (xiè lòu) — утечка, разглашать (HSK 6)
 - 保护 (bǎo hù) — защищать (HSK 4)
+
+To guard against account leaks, turn on two-factor protection combining your password with an SMS verification code.
+
+- 泄露 (xiè lòu) — leak, divulge (HSK 6)
+- 保护 (bǎo hù) — protect (HSK 4)
 
 ---
 
@@ -287,6 +397,11 @@
 - 熬 (áo) — долго варить, томить (HSK 6)
 - 粘稠 (nián chóu) — густой и вязкий (HSK 6)
 
+The millet porridge Grandma simmered over low heat for two hours came out thick and velvety—one bowl warmed me right through.
+
+- 熬 (áo) — simmer slowly (HSK 6)
+- 粘稠 (nián chóu) — thick and creamy (HSK 6)
+
 ---
 
 这道菜勾芡时淀粉放得稍微多了一点，导致汤汁显得太稠，不够清爽。
@@ -295,6 +410,11 @@
 
 - 汤汁 (tāng zhī) — бульон, соус (HSK 6)
 - 清爽 (qīng shuǎng) — лёгкий, освежающий (HSK 6)
+
+A touch too much starch went in while thickening this dish, leaving the sauce a little heavy instead of light and crisp.
+
+- 汤汁 (tāng zhī) — broth, sauce (HSK 6)
+- 清爽 (qīng shuǎng) — light, refreshing (HSK 6)
 
 ---
 
@@ -307,6 +427,11 @@
 - 办理 (bàn lǐ) — оформлять (HSK 5)
 - 流程 (liú chéng) — процесс, порядок действий (HSK 6)
 
+Most government paperwork can now be handled on your phone, making the whole process far quicker than queuing at a service window.
+
+- 办理 (bàn lǐ) — handle, process (HSK 5)
+- 流程 (liú chéng) — workflow, procedure (HSK 6)
+
 ---
 
 熟悉常用的电脑快捷键组合，能够让日常办公排版效率提升一大截。
@@ -315,6 +440,11 @@
 
 - 组合 (zǔ hé) — комбинация, сочетание (HSK 5)
 - 提升 (tí shēng) — повышать (HSK 5)
+
+Mastering common keyboard shortcut combinations can drastically speed up your everyday document formatting.
+
+- 组合 (zǔ hé) — combination (HSK 5)
+- 提升 (tí shēng) — boost, improve (HSK 5)
 
 ---
 
@@ -327,6 +457,11 @@
 - 延误 (yán wù) — задержка (рейса) (HSK 6)
 - 来得及 (lái de jí) — успевать (HSK 4)
 
+Even though catching the early flight should leave enough time, departing a day ahead is safer in case weather causes delays.
+
+- 延误 (yán wù) — delay (HSK 6)
+- 来得及 (lái de jí) — make it in time (HSK 4)
+
 ---
 
 他平时做事深思熟虑、极其稳妥，把这次重要谈判交给他负责，老板完全放心。
@@ -335,6 +470,11 @@
 
 - 深思熟虑 (shēn sī shú lǜ) — тщательно обдумывать (HSK 6)
 - 放心 (fàng xīn) — быть спокойным (HSK 3)
+
+He's thorough and remarkably steady in everything he does, so the boss feels completely at ease handing him these key negotiations.
+
+- 深思熟虑 (shēn sī shú lǜ) — careful and thoughtful (HSK 6)
+- 放心 (fàng xīn) — feel reassured (HSK 3)
 
 ---
 
@@ -347,6 +487,11 @@
 - 拜访 (bài fǎng) — нанести визит (HSK 5)
 - 出差 (chū chāi) — быть в командировке (HSK 4)
 
+This business trip lasts just three days, yet we have to visit four clients—the schedule is packed tight.
+
+- 拜访 (bài fǎng) — call on, visit (HSK 5)
+- 出差 (chū chāi) — on a business trip (HSK 4)
+
 ---
 
 这部十二集短剧节奏极其紧凑，几乎没有多余废戏，每一集都充满悬念。
@@ -355,6 +500,11 @@
 
 - 多余 (duō yú) — лишний (HSK 5)
 - 悬念 (xuán niàn) — интрига, напряжённое ожидание (HSK 6)
+
+This twelve-episode miniseries moves at a brisk, tight pace with almost no filler—every episode keeps you guessing.
+
+- 多余 (duō yú) — extra, superfluous (HSK 5)
+- 悬念 (xuán niàn) — suspense (HSK 6)
 
 ---
 
@@ -367,6 +517,11 @@
 - 干燥 (gān zào) — сухой (HSK 5)
 - 可口 (kě kǒu) — вкусный, аппетитный (HSK 6)
 
+Autumn and winter in the north are dry, so stewed snow pear with rock sugar both soothes the throat and tastes deliciously sweet.
+
+- 干燥 (gān zào) — dry (HSK 5)
+- 可口 (kě kǒu) — tasty, palatable (HSK 6)
+
 ---
 
 一场淅淅沥沥的春雨悄然落下，把干涸了一个冬天的麦田彻底润透了。
@@ -375,6 +530,11 @@
 
 - 悄然 (qiǎo rán) — бесшумно, тихо (HSK 6)
 - 干涸 (gān hé) — пересохший (HSK 6)
+
+A gentle spring drizzle fell quietly, soaking the wheat fields parched from a long winter.
+
+- 悄然 (qiǎo rán) — quietly, silently (HSK 6)
+- 干涸 (gān hé) — parched, dried up (HSK 6)
 
 ---
 
@@ -387,6 +547,11 @@
 - 快速路 (kuài sù lù) — скоростная магистраль (HSK 6)
 - 路段 (lù duàn) — участок дороги (HSK 6)
 
+After the new elevated expressway opened, the river crossing that used to jam every morning and evening finally flowed smoothly.
+
+- 快速路 (kuài sù lù) — expressway (HSK 6)
+- 路段 (lù duàn) — road segment (HSK 6)
+
 ---
 
 由于提前做好了详尽沟通，两个跨国团队之间的项目协作进行得异常顺畅。
@@ -395,6 +560,11 @@
 
 - 详尽 (xiáng jìn) — подробный (HSK 6)
 - 异常 (yì cháng) — необычайно (HSK 6)
+
+Thanks to thorough communication up front, collaboration between the two international teams ran extraordinarily smoothly.
+
+- 详尽 (xiáng jìn) — thorough, detailed (HSK 6)
+- 异常 (yì cháng) — remarkably, unusually (HSK 6)
 
 ---
 
@@ -407,6 +577,11 @@
 - 玻璃 (bō li) — стекло (HSK 4)
 - 望去 (wàng qù) — посмотреть вдаль (HSK 5)
 
+Clad entirely in floor-to-ceiling glass and stone, the new provincial library looks remarkably imposing from afar.
+
+- 玻璃 (bō li) — glass (HSK 4)
+- 望去 (wàng qù) — look off into the distance (HSK 5)
+
 ---
 
 老城广场上这座雕梁画栋的古戏楼，历经数百年依然不减当年的气派。
@@ -415,6 +590,11 @@
 
 - 历经 (lì jīng) — пережить (HSK 6)
 - 当年 (dāng nián) — в те годы (HSK 5)
+
+This ornate antique opera pavilion on the old town square has weathered centuries without losing an ounce of its grandeur.
+
+- 历经 (lì jīng) — experience, weather (HSK 6)
+- 当年 (dāng nián) — back in those days (HSK 5)
 
 ---
 
@@ -427,6 +607,11 @@
 - 唯独 (wéi dú) — только, единственно (HSK 6)
 - 艰巨 (jiān jù) — трудный, тяжёлый (HSK 6)
 
+At the moment almost everyone else hesitated and pulled back, she alone stepped forward to take on the daunting task.
+
+- 唯独 (wéi dú) — only, solely (HSK 6)
+- 艰巨 (jiān jù) — arduous, daunting (HSK 6)
+
 ---
 
 这家藏在老街深处的甜品铺风味独特，是本地人心中独一无二的宝藏小店。
@@ -435,6 +620,11 @@
 
 - 独特 (dú tè) — уникальный (HSK 5)
 - 宝藏 (bǎo zàng) — сокровище, находка (HSK 6)
+
+This dessert shop tucked deep in the old street has a flavor all its own—a one-of-a-kind hidden gem to locals.
+
+- 独特 (dú tè) — unique (HSK 5)
+- 宝藏 (bǎo zàng) — hidden gem, treasure (HSK 6)
 
 ---
 
@@ -447,6 +637,11 @@
 - 发达 (fā dá) — развитый (HSK 5)
 - 天然 (tiān rán) — природный, натуральный (HSK 5)
 
+Modern textile technology is so advanced that many synthetic fibers rival natural cotton for breathability and warmth.
+
+- 发达 (fā dá) — developed, advanced (HSK 5)
+- 天然 (tiān rán) — natural (HSK 5)
+
 ---
 
 这座风景如画的城市湿地公园其实是一片人造湖泊，如今却成了候鸟栖息的天堂。
@@ -455,6 +650,11 @@
 
 - 湖泊 (hú pō) — озеро (HSK 6)
 - 栖息 (qī xī) — обитать, гнездиться (HSK 6)
+
+This picturesque urban wetland park is actually an artificial lake, yet it has become a paradise for migrating birds.
+
+- 湖泊 (hú pō) — lake (HSK 6)
+- 栖息 (qī xī) — inhabit, nest (HSK 6)
 
 ---
 
@@ -467,6 +667,11 @@
 - 残留 (cán liú) — оставаться (HSK 6)
 - 泥沙 (ní shā) — ил и песок (HSK 6)
 
+Once the floodwaters receded, volunteers grabbed shovels and hoses to clear the remaining silt and filth from the streets.
+
+- 残留 (cán liú) — remain, linger (HSK 6)
+- 泥沙 (ní shā) — mud and sand (HSK 6)
+
 ---
 
 互联网平台应当加大审核力度，彻底清除传播低俗污秽内容的不良账号。
@@ -475,6 +680,11 @@
 
 - 低俗 (dī sú) — вульгарный, низкопробный (HSK 6)
 - 清除 (qīng chú) — удалять, очищать (HSK 6)
+
+Online platforms should step up moderation to thoroughly wipe out rogue accounts spreading vulgar, offensive content.
+
+- 低俗 (dī sú) — vulgar, lowbrow (HSK 6)
+- 清除 (qīng chú) — wipe out, remove (HSK 6)
 
 ---
 
@@ -487,6 +697,11 @@
 - 玻璃 (bō li) — стекло (HSK 4)
 - 响 (xiǎng) — звучать, греметь (HSK 4)
 
+That deafening crack of thunder was terrifying—even the windowpanes rattled and hummed.
+
+- 玻璃 (bō li) — glass (HSK 4)
+- 响 (xiǎng) — ring, boom (HSK 4)
+
 ---
 
 小陈连续熬夜赶项目脸色苍白得吓人，同事们赶紧劝他回家好好补一觉。
@@ -495,6 +710,11 @@
 
 - 苍白 (cāng bái) — бледный (HSK 6)
 - 劝 (quàn) — уговаривать, советовать (HSK 5)
+
+Xiao Chen pulled so many late nights rushing the project that he looked alarmingly pale; his coworkers urged him to go home and catch up on sleep.
+
+- 苍白 (cāng bái) — pale (HSK 6)
+- 劝 (quàn) — urge, advise (HSK 5)
 
 ---
 
@@ -507,6 +727,11 @@
 - 具备 (jù bèi) — обладать (HSK 5)
 - 可贵 (kě guì) — ценный, драгоценный (HSK 6)
 
+Empathy and the habit of continuous learning are the most precious qualities an effective manager can have in the age of AI.
+
+- 具备 (jù bèi) — possess (HSK 5)
+- 可贵 (kě guì) — precious, valuable (HSK 6)
+
 ---
 
 这座沿海城市兼具开放包容与务实进取的文化特质，吸引了大批年轻人前来追梦。
@@ -515,6 +740,11 @@
 
 - 包容 (bāo róng) — терпимый, открытый (HSK 6)
 - 务实 (wù shí) — прагматичный (HSK 6)
+
+Combining open-minded inclusivity with pragmatic ambition, this coastal city draws legions of young dreamers.
+
+- 包容 (bāo róng) — inclusive, tolerant (HSK 6)
+- 务实 (wù shí) — pragmatic (HSK 6)
 
 ---
 
@@ -527,6 +757,11 @@
 - 指标 (zhǐ biāo) — показатель, индекс (HSK 6)
 - 综合 (zōng hé) — комплексный (HSK 5)
 
+When analyzing complex economic issues, you can't view one indicator in isolation—you must weigh all the data together.
+
+- 指标 (zhǐ biāo) — indicator, metric (HSK 6)
+- 综合 (zōng hé) — comprehensive (HSK 5)
+
 ---
 
 班主任发现新转来的同学有些内向，便特意组织小组游戏，不让他感到被孤立。
@@ -535,6 +770,11 @@
 
 - 内向 (nèi xiàng) — замкнутый, интровертный (HSK 5)
 - 组织 (zǔ zhī) — организовать (HSK 4)
+
+Noticing the new transfer student was a bit shy, the homeroom teacher ran group games so he wouldn't feel left out.
+
+- 内向 (nèi xiàng) — introverted (HSK 5)
+- 组织 (zǔ zhī) — organize (HSK 4)
 
 ---
 
@@ -547,6 +787,11 @@
 - 角落 (jiǎo luò) — угол, уголок (HSK 5)
 - 陆续 (lù xù) — один за другим (HSK 5)
 
+After the dismissal bell, everyone headed home one by one, leaving a single lonely basketball hoop in the corner of the playground.
+
+- 角落 (jiǎo luò) — corner (HSK 5)
+- 陆续 (lù xù) — one by one (HSK 5)
+
 ---
 
 深秋的大风吹落了满树黄叶，只剩下一两片还孤零零地挂在光秃秃的枝头。
@@ -555,6 +800,11 @@
 
 - 枝头 (zhī tóu) — верхушка ветки (HSK 6)
 - 黄叶 (huáng yè) — жёлтые листья (HSK 5)
+
+Late-autumn gales stripped the trees nearly bare, leaving only a leaf or two clinging stubbornly to the naked twigs.
+
+- 枝头 (zhī tóu) — tip of a branch (HSK 6)
+- 黄叶 (huáng yè) — yellow leaves (HSK 5)
 
 ---
 
@@ -567,6 +817,11 @@
 - 签订 (qiān dìng) — заключать (договор) (HSK 6)
 - 纠纷 (jiū fēn) — спор, конфликт (HSK 6)
 
+Read every attached clause word for word before signing a car contract to avoid unnecessary fee disputes later.
+
+- 签订 (qiān dìng) — sign (a contract) (HSK 6)
+- 纠纷 (jiū fēn) — dispute (HSK 6)
+
 ---
 
 这台新款咖啡机除了主机身外，还附带了奶泡杯、量勺和一份图文并茂的食谱。
@@ -575,6 +830,11 @@
 
 - 食谱 (shí pǔ) — книга рецептов (HSK 5)
 - 图文并茂 (tú wén bìng mào) — богато иллюстрированный (HSK 6)
+
+Besides the main unit, this new coffee machine comes with a milk pitcher, measuring scoop, and an illustrated recipe booklet.
+
+- 食谱 (shí pǔ) — cookbook, recipe book (HSK 5)
+- 图文并茂 (tú wén bìng mào) — richly illustrated (HSK 6)
 
 ---
 
@@ -587,6 +847,11 @@
 - 出征 (chū zhēng) — отправляться на состязание/в поход (HSK 6)
 - 信心 (xìn xīn) — уверенность (HSK 4)
 
+Even after days of intense training, the athletes departed for the tournament in high spirits and brimming with confidence.
+
+- 出征 (chū zhēng) — set out for competition (HSK 6)
+- 信心 (xìn xīn) — confidence (HSK 4)
+
 ---
 
 由于核心原材料严重短缺，今年该款精密仪器的研发与制造成本高昂。
@@ -595,6 +860,11 @@
 
 - 短缺 (duǎn quē) — дефицит, нехватка (HSK 6)
 - 成本 (chéng běn) — себестоимость, затраты (HSK 5)
+
+Because key raw materials are in severe short supply, R&D and manufacturing costs for this precision instrument have soared this year.
+
+- 短缺 (duǎn quē) — shortage, scarcity (HSK 6)
+- 成本 (chéng běn) — cost (HSK 5)
 
 ---
 
@@ -607,6 +877,11 @@
 - 针对 (zhēn duì) — направленный против (HSK 5)
 - 严惩 (yán chéng) — сурово наказывать (HSK 6)
 
+Scammers who specifically target elderly people living alone with telecom fraud are despicable and must be punished severely.
+
+- 针对 (zhēn duì) — aimed at, targeting (HSK 5)
+- 严惩 (yán chéng) — punish severely (HSK 6)
+
 ---
 
 夏夜里屋子里钻进一只可恶的蚊子，在耳边嗡嗡转个不停，害我整晚没睡踏实。
@@ -615,6 +890,11 @@
 
 - 蚊子 (wén zi) — комар (HSK 5)
 - 踏实 (tā shi) — спокойный, крепкий (сон) (HSK 5)
+
+A pesky mosquito snuck into the bedroom last summer night and buzzed around my ear so relentlessly that I barely slept.
+
+- 蚊子 (wén zi) — mosquito (HSK 5)
+- 踏实 (tā shi) — sound, restful (sleep) (HSK 5)
 
 ---
 
@@ -627,6 +907,11 @@
 - 倾听 (qīng tīng) — внимательно слушать (HSK 6)
 - 烦恼 (fán nǎo) — переживания, заботы (HSK 4)
 
+She's an extraordinarily empathetic listener—whenever friends run into trouble, she's the first person they want to talk to.
+
+- 倾听 (qīng tīng) — listen attentively (HSK 6)
+- 烦恼 (fán nǎo) — worries, troubles (HSK 4)
+
 ---
 
 古人教导我们勿以善小而不为，哪怕随手帮陌生人扶一下门，也能传递温暖。
@@ -635,6 +920,11 @@
 
 - 教导 (jiào dǎo) — наставлять, учить (HSK 6)
 - 传递 (chuán dì) — передавать (HSK 5)
+
+The ancients taught us never to skip a good deed just because it seems small—even holding a door for a stranger spreads warmth.
+
+- 教导 (jiào dǎo) — teach, guide (HSK 6)
+- 传递 (chuán dì) — pass on, convey (HSK 5)
 
 ---
 
@@ -647,6 +937,11 @@
 - 笑容 (xiào róng) — улыбка (HSK 5)
 - 无比 (wú bǐ) — бесподобный, необычайно (HSK 6)
 
+As I opened the window to the morning breeze, the freshly woken child broke into an irresistibly sweet smile.
+
+- 笑容 (xiào róng) — smile (HSK 5)
+- 无比 (wú bǐ) — incomparably, extraordinarily (HSK 6)
+
 ---
 
 这首歌旋律轻快，加上女歌手清澈甜美的声线，很快便风靡各大音乐榜单。
@@ -655,6 +950,11 @@
 
 - 风靡 (fēng mǐ) — стать повально популярным (HSK 6)
 - 榜单 (bǎng dān) — рейтинг, чарт (HSK 6)
+
+Its bouncy melody paired with the singer's crisp, sweet vocals quickly swept the music charts.
+
+- 风靡 (fēng mǐ) — sweep in popularity (HSK 6)
+- 榜单 (bǎng dān) — music chart, ranking (HSK 6)
 
 ---
 
@@ -667,6 +967,11 @@
 - 布局 (bù jú) — композиция, планировка (HSK 6)
 - 品味 (pǐn wèi) — смаковать, оценивать вкус (HSK 6)
 
+Every window and vista in a Jiangnan garden is thoughtfully composed—the closer you linger, the richer its quiet charm feels.
+
+- 布局 (bù jú) — layout, composition (HSK 6)
+- 品味 (pǐn wèi) — savor, appreciate (HSK 6)
+
 ---
 
 她虽然不是专业演员，但唱起这段经典京剧选段来字正腔圆，颇有几分名家韵味。
@@ -675,6 +980,11 @@
 
 - 选段 (xuǎn duàn) — отрывок, фрагмент (HSK 6)
 - 名家 (míng jiā) — знаменитый мастер (HSK 6)
+
+Though not a professional performer, her crisp diction on this classic Peking opera excerpt carries the unmistakable grace of a master.
+
+- 选段 (xuǎn duàn) — excerpt (HSK 6)
+- 名家 (míng jiā) — renowned master (HSK 6)
 
 ---
 
@@ -687,6 +997,11 @@
 - 改造 (gǎi zào) — преобразовывать (HSK 6)
 - 富饶 (fù ráo) — богатый, плодородный (HSK 6)
 
+With their bare hands, the pioneer farmers transformed the once-untamed Great Northern Wilderness into fertile farmland.
+
+- 改造 (gǎi zào) — transform, convert (HSK 6)
+- 富饶 (fù ráo) — fertile, rich (HSK 6)
+
 ---
 
 由于这几年工作太忙没空练琴，他从小苦练十年的小提琴手艺渐渐荒废了不少。
@@ -695,6 +1010,11 @@
 
 - 荒废 (huāng fèi) — запустить, растерять навык (HSK 6)
 - 手艺 (shǒu yì) — мастерство (HSK 6)
+
+Too busy with work to practice in recent years, he let the violin skills he spent a decade mastering gradually grow rusty.
+
+- 荒废 (huāng fèi) — neglect, let lapse (HSK 6)
+- 手艺 (shǒu yì) — craft, skill (HSK 6)
 
 ---
 
@@ -707,6 +1027,11 @@
 - 线索 (xiàn suǒ) — зацепка, нить (HSK 6)
 - 议题 (yì tí) — тема для обсуждения (HSK 6)
 
+This veteran journalist has a razor-sharp nose for news, routinely uncovering major social stories from subtle clues.
+
+- 线索 (xiàn suǒ) — clue, lead (HSK 6)
+- 议题 (yì tí) — issue, topic (HSK 6)
+
 ---
 
 面对瞬息万变的消费市场，只有反应敏锐的企业才能率先抓住新的增长机遇。
@@ -715,6 +1040,11 @@
 
 - 率先 (shuài xiān) — первым, впереди всех (HSK 6)
 - 机遇 (jī yù) — шанс, возможность (HSK 6)
+
+In a fast-shifting consumer market, only nimble companies can seize fresh growth opportunities first.
+
+- 率先 (shuài xiān) — take the lead, first (HSK 6)
+- 机遇 (jī yù) — opportunity (HSK 6)
 
 ---
 
@@ -727,6 +1057,11 @@
 - 讽刺 (fěng cì) — высмеивать, сатира (HSK 5)
 - 盲目 (máng mù) — слепой, безрассудный (HSK 6)
 
+Through a series of seemingly absurd comic scenes, this avant-garde play sharply satirizes modern society's blind status competition.
+
+- 讽刺 (fěng cì) — satirize, mock (HSK 5)
+- 盲目 (máng mù) — blind (HSK 6)
+
 ---
 
 有人竟然造谣说喝某种矿泉水能包治百病，这种荒诞言论稍有常识就不会相信。
@@ -735,6 +1070,11 @@
 
 - 造谣 (zào yáo) — распускать слухи (HSK 6)
 - 常识 (cháng shí) — здравый смысл (HSK 5)
+
+Someone actually spread a rumor that drinking a certain mineral water cures every disease—a claim so absurd no one with common sense buys it.
+
+- 造谣 (zào yáo) — spread rumors (HSK 6)
+- 常识 (cháng shí) — common sense (HSK 5)
 
 ---
 
@@ -747,6 +1087,11 @@
 - 巡逻 (xún luó) — патрулировать (HSK 6)
 - 盘查 (pán chá) — допрашивать, проверять (HSK 6)
 
+On his night patrol, the guard spotted two suspicious figures lurking in the underground garage and stepped up to question them and call the police.
+
+- 巡逻 (xún luó) — patrol (HSK 6)
+- 盘查 (pán chá) — question, check (HSK 6)
+
 ---
 
 收到陌生号码发来的中奖链接千万别点，遇到任何可疑情况请直接联系官方客服核实。
@@ -755,6 +1100,11 @@
 
 - 链接 (liàn jiē) — ссылка (HSK 6)
 - 核实 (hé shí) — проверить, уточнить (HSK 6)
+
+Never click prize links sent from unknown numbers—if anything looks suspicious, verify directly with official customer support.
+
+- 链接 (liàn jiē) — link (HSK 6)
+- 核实 (hé shí) — verify, confirm (HSK 6)
 
 ---
 
@@ -767,6 +1117,11 @@
 - 携手 (xié shǒu) — держась за руки (HSK 6)
 - 初恋 (chū liàn) — первая любовь (HSK 5)
 
+Even after ten years of marriage, the way this couple still strolls hand in hand feels as sweet as first love.
+
+- 携手 (xié shǒu) — hand in hand (HSK 6)
+- 初恋 (chū liàn) — first love (HSK 5)
+
 ---
 
 听完好友分享的求婚全过程，屏幕前的我们隔着手机都感受到了满满的甜蜜。
@@ -775,6 +1130,11 @@
 
 - 分享 (fēn xiǎng) — делиться (HSK 5)
 - 求婚 (qiú hūn) — сделать предложение (HSK 6)
+
+Hearing our friend recount the whole proposal, we could feel the sheer sweetness straight through the phone screen.
+
+- 分享 (fēn xiǎng) — share (HSK 5)
+- 求婚 (qiú hūn) — propose marriage (HSK 6)
 
 ---
 
@@ -787,6 +1147,11 @@
 - 帐篷 (zhàng peng) — палатка (HSK 6)
 - 防雨 (fáng yǔ) — водонепроницаемый (HSK 5)
 
+Just six hours after the quake, rescuers had pitched over two hundred simple waterproof tents on the school field.
+
+- 帐篷 (zhàng peng) — tent (HSK 6)
+- 防雨 (fáng yǔ) — waterproof, rainproof (HSK 5)
+
 ---
 
 这套入门教材把晦涩的语法编排得通俗简易，非常适合零基础的自学者使用。
@@ -795,6 +1160,11 @@
 
 - 通俗 (tōng sú) — доступный, популярный (HSK 6)
 - 入门 (rù mén) — введение, начальный уровень (HSK 6)
+
+This starter textbook turns dense grammar into plain, straightforward lessons—ideal for complete beginners studying on their own.
+
+- 通俗 (tōng sú) — plain, accessible (HSK 6)
+- 入门 (rù mén) — beginner, entry-level (HSK 6)
 
 ---
 
@@ -807,6 +1177,11 @@
 - 鼓舞 (gǔ wǔ) — воодушевлять (HSK 5)
 - 夺金 (duó jīn) — выиграть золотую медаль (HSK 6)
 
+The inspiring comeback story of the one-armed swimmer winning gold moved and lifted countless young people online.
+
+- 鼓舞 (gǔ wǔ) — inspire, uplift (HSK 5)
+- 夺金 (duó jīn) — win gold (HSK 6)
+
 ---
 
 每当备考复习觉得快坚持不下去时，他就会重看一遍自己最喜欢的励志电影打气。
@@ -815,6 +1190,11 @@
 
 - 备考 (bèi kǎo) — готовиться к экзамену (HSK 5)
 - 打气 (dǎ qì) — подбадривать (HSK 6)
+
+Whenever exam prep felt overwhelming, he would rewatch his favorite inspirational movie for a boost.
+
+- 备考 (bèi kǎo) — prepare for exams (HSK 5)
+- 打气 (dǎ qì) — cheer up, pep up (HSK 6)
 
 ---
 
@@ -827,6 +1207,11 @@
 - 维修 (wéi xiū) — ремонт (HSK 5)
 - 彻底 (chè dǐ) — полностью (HSK 5)
 
+After years of use, this old laptop's fan works off and on—looks like I should take it to the repair shop this weekend for a deep dust clean.
+
+- 维修 (wéi xiū) — repair, maintenance (HSK 5)
+- 彻底 (chè dǐ) — thoroughly (HSK 5)
+
 ---
 
 山区盘山路上手机信号时好时坏，如果电话突然断线，等我到了镇上再回拨给你。
@@ -835,6 +1220,11 @@
 
 - 信号 (xìn hào) — сигнал, связь (HSK 5)
 - 断线 (duàn xiàn) — обрыв связи (HSK 6)
+
+Cell signal on the winding mountain road cuts in and out; if we get disconnected, I'll call you back once we reach town.
+
+- 信号 (xìn hào) — signal (HSK 5)
+- 断线 (duàn xiàn) — drop a call, lose connection (HSK 6)
 
 ---
 
@@ -847,6 +1237,11 @@
 - 相比 (xiāng bǐ) — по сравнению с (HSK 5)
 - 协助 (xié zhù) — содействовать, помогать (HSK 6)
 
+Compared to the immense dedication the research team poured in over the years, my bit of logistics help feels utterly trivial.
+
+- 相比 (xiāng bǐ) — compared with (HSK 5)
+- 协助 (xié zhù) — assist (HSK 6)
+
 ---
 
 别把一次小测验的失利看得太重，放在整个人生长河里它不过是微不足道的小插曲。
@@ -855,6 +1250,11 @@
 
 - 插曲 (chā qǔ) — эпизод, вставная песня (HSK 6)
 - 测验 (cè yàn) — тест, проверка (HSK 5)
+
+Don't take one poor quiz too hard—across the long sweep of life, it's just a tiny, passing blip.
+
+- 插曲 (chā qǔ) — interlude, episode (HSK 6)
+- 测验 (cè yàn) — quiz, test (HSK 5)
 
 ---
 
@@ -867,6 +1267,11 @@
 - 频繁 (pín fán) — частый (HSK 6)
 - 推销 (tuī xiāo) — навязывать товар, продавать (HSK 6)
 
+Endless spam sales calls and ad texts leave many phone users thoroughly exasperated.
+
+- 频繁 (pín fán) — frequent (HSK 6)
+- 推销 (tuī xiāo) — pitch, aggressively sell (HSK 6)
+
 ---
 
 同样的道理他反复唠叨了不下十遍，连平时脾气最好的室友也听得有些厌烦了。
@@ -875,6 +1280,11 @@
 
 - 唠叨 (láo dao) — ворчать, нудно повторять (HSK 6)
 - 脾气 (pí qi) — характер, нрав (HSK 4)
+
+He repeated the same lecture at least ten times until even his easiest-going roommate grew fed up with listening.
+
+- 唠叨 (láo dao) — nag, drone on (HSK 6)
+- 脾气 (pí qi) — temper, disposition (HSK 4)
 
 ---
 
@@ -887,6 +1297,11 @@
 - 繁华 (fán huá) — оживлённый, процветающий (HSK 5)
 - 辞职 (cí zhí) — уволиться (HSK 5)
 
+After a decade working nonstop in a bustling metropolis, she gradually tired of the breakneck pace and decided to quit and move home.
+
+- 繁华 (fán huá) — bustling, prosperous (HSK 5)
+- 辞职 (cí zhí) — resign, quit (HSK 5)
+
 ---
 
 无论从事哪份职业，只要始终保持探索的好奇心，就不容易对日常工作感到厌倦。
@@ -895,6 +1310,11 @@
 
 - 从事 (cóng shì) — заниматься (делом) (HSK 5)
 - 好奇心 (hào qí xīn) — любопытство (HSK 5)
+
+No matter what line of work you choose, keeping a sense of curiosity makes it far harder to grow bored of your daily routine.
+
+- 从事 (cóng shì) — engage in (a profession) (HSK 5)
+- 好奇心 (hào qí xīn) — curiosity (HSK 5)
 
 ---
 
@@ -907,6 +1327,11 @@
 - 荷叶 (hé yè) — лист лотоса (HSK 6)
 - 露珠 (lù zhū) — капля росы (HSK 6)
 
+Morning sunlight washed over the emerald lotus leaves as crystal-clear dewdrops rolled back and forth in the breeze.
+
+- 荷叶 (hé yè) — lotus leaf (HSK 6)
+- 露珠 (lù zhū) — dewdrop (HSK 6)
+
 ---
 
 用东北五常新米蒸出的米饭颗粒饱满、色泽晶莹，还没加菜就香气扑鼻。
@@ -915,6 +1340,11 @@
 
 - 饱满 (bǎo mǎn) — полный, наливной (HSK 6)
 - 色泽 (sè zé) — цвет и блеск (HSK 6)
+
+Rice steamed from fresh Wuchang grains is plump and glistening—fragrant enough to tempt you before a single dish hits the table.
+
+- 饱满 (bǎo mǎn) — plump, full (HSK 6)
+- 色泽 (sè zé) — color and luster (HSK 6)
 
 ---
 
@@ -927,6 +1357,11 @@
 - 远离 (yuǎn lí) — вдали от (HSK 6)
 - 竹林 (zhú lín) — бамбуковая роща (HSK 5)
 
+Tucked away in a deep bamboo grove far from the main road, this old teahouse is blissfully quiet—perfect for a weekend spent reading.
+
+- 远离 (yuǎn lí) — far away from (HSK 6)
+- 竹林 (zhú lín) — bamboo grove (HSK 5)
+
 ---
 
 孩子放假去外婆家住了几天，家里虽然冷清了一点，但老两口难得清静了半周。
@@ -935,6 +1370,11 @@
 
 - 冷清 (lěng qīng) — пустынный, тихий (HSK 6)
 - 难得 (nán dé) — редкий (HSK 5)
+
+With the kids staying at Grandma's for a few days, the house feels a bit empty, yet the older couple enjoyed a rare stretch of peace and quiet.
+
+- 冷清 (lěng qīng) — quiet, deserted (HSK 6)
+- 难得 (nán dé) — rare (HSK 5)
 
 ---
 
@@ -947,6 +1387,11 @@
 - 上任 (shàng rèn) — вступить в должность (HSK 6)
 - 考核 (kǎo hé) — аттестация, проверка (HSK 6)
 
+The new sales director runs a tough ship—within his first week on the job, he overhauled the entire performance-review system.
+
+- 上任 (shàng rèn) — take office (HSK 6)
+- 考核 (kǎo hé) — evaluation, review (HSK 6)
+
 ---
 
 中国乒乓球队在本次世锦赛上延续了强势表现，几乎包揽了所有项目的冠军。
@@ -955,6 +1400,11 @@
 
 - 延续 (yán xù) — продолжать (HSK 6)
 - 包揽 (bāo lǎn) — забрать всё целиком (HSK 6)
+
+The Chinese table tennis team carried its dominant form into the world championships, sweeping nearly every title.
+
+- 延续 (yán xù) — continue, sustain (HSK 6)
+- 包揽 (bāo lǎn) — sweep, take all (HSK 6)
 
 ---
 
@@ -967,6 +1417,11 @@
 - 背影 (bèi yǐng) — силуэт со спины (HSK 5)
 - 读懂 (dú dǒng) — понять (смысл, чувства) (HSK 5)
 
+My father was never one for big speeches, yet watching his back as he quietly packed my suitcase told me everything about his deep love.
+
+- 背影 (bèi yǐng) — figure seen from behind (HSK 5)
+- 读懂 (dú dǒng) — understand deeply (HSK 5)
+
 ---
 
 这位男中音歌唱家的嗓音浑厚深沉，将这首怀念故乡的歌曲唱得荡气回肠。
@@ -975,6 +1430,11 @@
 
 - 浑厚 (hún hòu) — густой, бархатный (голос) (HSK 6)
 - 怀念 (huái niàn) — тосковать, с теплом вспоминать (HSK 5)
+
+The baritone's rich, resonant voice imbued this nostalgic song about home with stirring power.
+
+- 浑厚 (hún hòu) — rich, resonant (voice) (HSK 6)
+- 怀念 (huái niàn) — miss fondly, reminisce (HSK 5)
 
 ---
 
@@ -987,6 +1447,11 @@
 - 紧急 (jǐn jí) — срочный (HSK 5)
 - 琐事 (suǒ shì) — мелкие дела (HSK 6)
 
+When you're swamped at work, separate what matters most from what doesn't—knock out urgent core tasks first and push minor errands back.
+
+- 紧急 (jǐn jí) — urgent (HSK 5)
+- 琐事 (suǒ shì) — trivial chores (HSK 6)
+
 ---
 
 选学校时，食堂好不好吃其实只是次要因素，更关键的还是师资力量和学术氛围。
@@ -995,6 +1460,11 @@
 
 - 因素 (yīn sù) — фактор (HSK 5)
 - 氛围 (fēn wéi) — атмосфера (HSK 6)
+
+When choosing a school, whether the cafeteria food is great is really secondary; strong faculty and academic culture matter far more.
+
+- 因素 (yīn sù) — factor (HSK 5)
+- 氛围 (fēn wéi) — atmosphere (HSK 6)
 
 ---
 
@@ -1007,6 +1477,11 @@
 - 保护区 (bǎo hù qū) — заповедник (HSK 5)
 - 优良 (yōu liáng) — прекрасный, отличный (HSK 6)
 
+Blessed with healthy ecosystems, this national nature reserve shelters rare species including golden snub-nosed monkeys and giant pandas.
+
+- 保护区 (bǎo hù qū) — nature reserve (HSK 5)
+- 优良 (yōu liáng) — excellent, fine (HSK 6)
+
 ---
 
 植物园温室里培育了许多濒临灭绝的珍稀兰花，吸引不少植物学者专程前来研究。
@@ -1015,6 +1490,11 @@
 
 - 温室 (wēn shì) — теплица, оранжерея (HSK 6)
 - 培育 (péi yù) — выращивать, культивировать (HSK 6)
+
+The botanical garden's greenhouse nurtures many critically endangered orchids, drawing botanists from afar to study them.
+
+- 温室 (wēn shì) — greenhouse (HSK 6)
+- 培育 (péi yù) — cultivate, breed (HSK 6)
 
 ---
 
@@ -1027,6 +1507,11 @@
 - 汇报 (huì bào) — отчитываться (HSK 5)
 - 主题 (zhǔ tí) — тема (HSK 5)
 
+When briefing the team, get straight to the point concisely—don't ramble on off-topic.
+
+- 汇报 (huì bào) — report, brief (HSK 5)
+- 主题 (zhǔ tí) — theme, main point (HSK 5)
+
 ---
 
 虽说老妈临行前总爱啰唆个没完，但我心里明白，那字字句句都是对我的牵挂。
@@ -1035,3 +1520,10 @@
 
 - 临行 (lín xíng) — перед отъездом (HSK 6)
 - 牵挂 (qiān guà) — беспокоиться, переживать (HSK 6)
+
+Even though Mom always nags endlessly before I leave, deep down I know every single word comes from worry and love.
+
+- 临行 (lín xíng) — before departing (HSK 6)
+- 牵挂 (qiān guà) — worry about, care for (HSK 6)
+
+---

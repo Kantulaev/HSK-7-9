@@ -55,6 +55,11 @@
 - 卫星 (wèi xīng) — спутник (HSK 6)
 - 误差 (wù chā) — погрешность (HSK 6)
 
+Big screens in the ground control center display the lunar probe's precise flight trajectory in real time, every orbital parameter staying well within scheduled margin.
+
+- 卫星 (wèi xīng) — satellite (HSK 6)
+- 误差 (wù chā) — error margin (HSK 6)
+
 ---
 
 那次大学二年级偶然参加的跨国支教经历，彻底改变了她原本按部就班的人生轨迹，让她投身公益事业至今。
@@ -63,6 +68,11 @@
 
 - 按部就班 (àn bù jiù bān) — размеренно, по заведённому порядку (HSK 6)
 - 投身 (tóu shēn) — посвятить себя (HSK 6)
+
+That chance international volunteer-teaching stint in sophomore year completely altered her once predictable life trajectory, leading her into charity work to this day.
+
+- 按部就班 (àn bù jiù bān) — step by step, routine (HSK 6)
+- 投身 (tóu shēn) — devote oneself to (HSK 6)
 
 ---
 
@@ -75,6 +85,11 @@
 - 晶莹 (jīng yíng) — кристально чистый, сверкающий (HSK 6)
 - 露珠 (lù zhū) — капля росы (HSK 6)
 
+Morning lotus leaves glistened with crystal-clear dewdrops; whenever a breeze passed, the beads rolled back and forth along the veins, sparkling like diamonds in the sun.
+
+- 晶莹 (jīng yíng) — crystal clear (HSK 6)
+- 露珠 (lù zhū) — dewdrop (HSK 6)
+
 ---
 
 火车站候车大厅的电子屏上不停滚动播放着各趟列车的检票口编号和实时正晚点信息，方便旅客一目了然。
@@ -83,6 +98,11 @@
 
 - 候车 (hòu chē) — ждать поезда/автобуса (HSK 6)
 - 播放 (bō fàng) — транслировать, проигрывать (HSK 5)
+
+Electronic boards in the station waiting hall scroll nonstop through each train's boarding gate and real-time status so passengers can check at a glance.
+
+- 候车 (hòu chē) — wait for a train (HSK 6)
+- 播放 (bō fàng) — broadcast, display (HSK 5)
 
 ---
 
@@ -95,6 +115,11 @@
 - 谨慎 (jǐn shèn) — осторожный, осмотрительный (HSK 6)
 - 通行 (tōng xíng) — проезжать, движение (HSK 6)
 
+Ahead lies a misty, hairpin-packed mountain road; traffic police broadcast reminders urging drivers to slow down early, turn on fog lights, and proceed carefully.
+
+- 谨慎 (jǐn shèn) — cautious (HSK 6)
+- 通行 (tōng xíng) — pass through (HSK 6)
+
 ---
 
 一口气爬完八层楼梯后，爷爷坐在沙发上喝了两口温水，歇了十来分钟才慢慢把急促的呼吸缓过来。
@@ -103,6 +128,11 @@
 
 - 急促 (jí cù) — учащённый, порывистый (HSK 6)
 - 歇 (xiē) — передохнуть (HSK 5)
+
+After climbing eight flights of stairs in one go, Grandpa sat on the sofa sipping warm water and rested ten minutes before his rapid breathing finally slowed down.
+
+- 急促 (jí cù) — rapid, hurried (breath) (HSK 6)
+- 歇 (xiē) — take a breather (HSK 5)
 
 ---
 
@@ -115,6 +145,11 @@
 - 坑洼 (kēng wā) — ухабы, рытвины (HSK 6)
 - 椅背 (yǐ bèi) — спинка стула/сиденья (HSK 6)
 
+The old bus bumped down the potholed dirt road swaying left and right, leaving back-row passengers gripping the seats in front tightly.
+
+- 坑洼 (kēng wā) — potholes, ruts (HSK 6)
+- 椅背 (yǐ bèi) — seatback (HSK 6)
+
 ---
 
 午后烈日当空，湖面上反射出的强光晃得人睁不开眼睛，戴上一副偏光太阳镜立马舒服多了。
@@ -123,6 +158,11 @@
 
 - 反射 (fǎn shè) — отражать (свет) (HSK 6)
 - 太阳镜 (tài yáng jìng) — солнцезащитные очки (HSK 5)
+
+Under the blazing afternoon sun, glare bouncing off the lake blinded the eyes—slipping on polarized sunglasses made things instantly comfortable.
+
+- 反射 (fǎn shè) — reflect (light) (HSK 6)
+- 太阳镜 (tài yáng jìng) — sunglasses (HSK 5)
 
 ---
 
@@ -135,6 +175,11 @@
 - 如释重负 (rú shì zhòng fù) — как гора с плеч (HSK 6)
 - 慢悠悠 (màn yōu yōu) — неспешно, вразвалочку (HSK 6)
 
+After their very last final exam, a few relieved college students wandered lazily down the shopping street all afternoon with zero plans at all.
+
+- 如释重负 (rú shì zhòng fù) — as if a load lifted (HSK 6)
+- 慢悠悠 (màn yōu yōu) — leisurely (HSK 6)
+
 ---
 
 刚提的半桶清水在自行车车把上随着颠簸不停晃荡，骑出不到五十米就把我的裤脚溅湿了一大片。
@@ -143,6 +188,11 @@
 
 - 颠簸 (diān bǒ) — трясти, подбрасывать (в пути) (HSK 6)
 - 溅湿 (jiàn shī) — забрызгать (HSK 6)
+
+Half a bucket of clean water hanging off my bike handlebar sloshed wildly over every bump—less than fifty meters in, my pant legs were thoroughly splashed.
+
+- 颠簸 (diān bǒ) — bump, jolt (HSK 6)
+- 溅湿 (jiàn shī) — splash wet (HSK 6)
 
 ---
 
@@ -155,6 +205,11 @@
 - 消化 (xiāo huà) — переваривать пищу (HSK 5)
 - 凉爽 (liáng shuǎng) — прохладный, освежающий (HSK 5)
 
+After dinner, the older couple likes walking arm in arm along the riverfront path across from their compound for half an hour to aid digestion and catch the cool breeze.
+
+- 消化 (xiāo huà) — digest (HSK 5)
+- 凉爽 (liáng shuǎng) — cool, refreshing (HSK 5)
+
 ---
 
 周末去成都旅游时，我没去挤热门网红景点，而是沿着老街巷子随处溜达，意外发现了几家地道老茶馆。
@@ -163,6 +218,11 @@
 
 - 随处 (suí chù) — повсюду, где угодно (HSK 6)
 - 意外 (yì wài) — неожиданный (HSK 5)
+
+Visiting Chengdu over the weekend, I skipped the packed trendy sights and wandered aimlessly through old alleys, stumbling onto several authentic old teahouses.
+
+- 随处 (suí chù) — anywhere, everywhere (HSK 6)
+- 意外 (yì wài) — unexpected (HSK 5)
 
 ---
 
@@ -175,6 +235,11 @@
 - 流量 (liú liàng) — мобильный трафик (HSK 6)
 - 额外 (é wài) — дополнительный, сверх плана (HSK 6)
 
+Before traveling abroad, remember to activate an international data roaming pack in your carrier's app so you don't get hit with steep extra telecom bills.
+
+- 流量 (liú liàng) — mobile data (HSK 6)
+- 额外 (é wài) — extra, additional (HSK 6)
+
 ---
 
 每逢休年假，他最喜欢独自背上胶片相机漫游在欧洲古老石板街上，静静捕捉光影流转的温柔瞬间。
@@ -183,6 +248,11 @@
 
 - 胶片 (jiāo piàn) — фотоплёнка (HSK 6)
 - 捕捉 (bǔ zhuō) — ловить, схватывать (момент) (HSK 6)
+
+Every annual leave, he loves slinging a film camera over his shoulder and wandering Europe's cobblestone lanes alone, quietly capturing shifting light and shadow.
+
+- 胶片 (jiāo piàn) — film (camera) (HSK 6)
+- 捕捉 (bǔ zhuō) — capture (HSK 6)
 
 ---
 
@@ -195,6 +265,11 @@
 - 家属 (jiā shǔ) — члены семьи, родственники (HSK 6)
 - 指示灯 (zhǐ shì dēng) — индикаторная лампа (HSK 6)
 
+Outside the operating room, anxious family members paced endlessly up and down the long corridor, eyes locked on the glowing red indicator light.
+
+- 家属 (jiā shǔ) — family members (HSK 6)
+- 指示灯 (zhǐ shì dēng) — indicator light (HSK 6)
+
 ---
 
 手握两份各有利弊的工作录用通知，他在高薪大厂和成长性初创团队之间徘徊了整整一周才拿定主意。
@@ -203,6 +278,11 @@
 
 - 利弊 (lì bì) — плюсы и минусы (HSK 6)
 - 拿定主意 (ná dìng zhǔ yi) — принять твёрдое решение (HSK 6)
+
+Holding two job offers with competing pros and cons, he agonized between the high-paying tech giant and the fast-growing startup for a full week before deciding.
+
+- 利弊 (lì bì) — pros and cons (HSK 6)
+- 拿定主意 (ná dìng zhǔ yi) — make up one's mind (HSK 6)
 
 ---
 
@@ -215,6 +295,11 @@
 - 加固 (jiā gù) — укреплять, усиливать (HSK 6)
 - 屹立 (yì lì) — выситься, незыблемо стоять (HSK 6)
 
+Although Italy's world-famous Leaning Tower of Pisa tilts markedly to one side, repeated precision reinforcement has kept it standing solidly to this day.
+
+- 加固 (jiā gù) — reinforce (HSK 6)
+- 屹立 (yì lì) — stand tall and firm (HSK 6)
+
 ---
 
 为了促进区域教育均衡，今年财政拨款和优质师资培训名额明显向农村和偏远山区学校倾斜。
@@ -223,6 +308,11 @@
 
 - 拨款 (bō kuǎn) — выделять бюджетные средства (HSK 6)
 - 名额 (míng é) — квота, число мест (HSK 6)
+
+To promote balanced regional education, this year's budget allocations and top teacher-training quotas clearly tilted toward rural and remote mountain schools.
+
+- 拨款 (bō kuǎn) — allocate funds (HSK 6)
+- 名额 (míng é) — quota (HSK 6)
 
 ---
 
@@ -235,6 +325,11 @@
 - 气势 (qì shì) — мощь, размах (HSK 6)
 - 磅礴 (páng bó) — величественный, грандиозный (HSK 6)
 
+In the documentary footage, hundreds of horses thundered across the wide Hulunbuir grasslands kicking up clouds of dust—a breathtaking, awe-inspiring sight.
+
+- 气势 (qì shì) — momentum, grandeur (HSK 6)
+- 磅礴 (páng bó) — majestic, sweeping (HSK 6)
+
 ---
 
 为了迎接远道而来的老友，她提前把书房收拾得整整齐齐，特意腾出一张宽敞的榻榻米给客人休息。
@@ -243,6 +338,11 @@
 
 - 远道而来 (yuǎn dào ér lái) — приехать издалека (HSK 6)
 - 宽敞 (kuān chang) — просторный (HSK 5)
+
+To welcome her old friend visiting from afar, she tidied the study spotless ahead of time and freed up a spacious tatami room for them to rest.
+
+- 远道而来 (yuǎn dào ér lái) — come from afar (HSK 6)
+- 宽敞 (kuān chang) — spacious (HSK 5)
 
 ---
 
@@ -255,6 +355,11 @@
 - 半决赛 (bàn jué sài) — полуфинал (HSK 6)
 - 拼搏 (pīn bó) — упорно бороться (HSK 6)
 
+Though this young squad ultimately bowed out in the semifinals, the gritty resilience they showed against powerhouse rivals won every fan's applause.
+
+- 半决赛 (bàn jué sài) — semifinal (HSK 6)
+- 拼搏 (pīn bó) — fight hard (HSK 6)
+
 ---
 
 真正的工匠大师从不会因外界的几句赞誉而止步不前，他总是不断推翻自己、向更高的艺术高峰迈进。
@@ -263,6 +368,11 @@
 
 - 赞誉 (zàn yù) — похвала, признание (HSK 6)
 - 迈进 (mài jìn) — шагать вперёд (HSK 6)
+
+A true master craftsman never stops progressing over a bit of outside praise—they keep reinventing themselves and pushing toward higher peaks.
+
+- 赞誉 (zàn yù) — praise, acclaim (HSK 6)
+- 迈进 (mài jìn) — forge ahead (HSK 6)
 
 ---
 
@@ -275,6 +385,11 @@
 - 开演 (kāi yǎn) — начинаться (о спектакле/концерте) (HSK 6)
 - 礼堂 (lǐ táng) — актовый зал, концертный зал (HSK 6)
 
+With five minutes left before the symphony concert begins, the hall announcement gently reminds guests to take their ticketed seats promptly and silence their phones.
+
+- 开演 (kāi yǎn) — curtain up, show starts (HSK 6)
+- 礼堂 (lǐ táng) — auditorium (HSK 6)
+
 ---
 
 婚礼晚宴开始前，热情的伴郎伴娘引导来自各地的亲朋好友在写有姓名桌牌的圆桌旁依次就座。
@@ -283,6 +398,11 @@
 
 - 晚宴 (wǎn yàn) — торжественный ужин, банкет (HSK 6)
 - 亲朋好友 (qīn péng hǎo yǒu) — родные и близкие друзья (HSK 6)
+
+Before the wedding banquet kicked off, smiling groomsmen and bridesmaids guided relatives and friends to take their seats in turn at round tables marked with name cards.
+
+- 晚宴 (wǎn yàn) — banquet, dinner (HSK 6)
+- 亲朋好友 (qīn péng hǎo yǒu) — relatives and friends (HSK 6)
 
 ---
 
@@ -295,6 +415,11 @@
 - 致谢 (zhì xiè) — выражать благодарность (HSK 6)
 - 大幕 (dà mù) — театральный занавес (HSK 6)
 
+As the curtain slowly fell, the entire cast and crew joined hands at the front of the stage and bowed deeply to the thunderously applauding audience.
+
+- 致谢 (zhì xiè) — express thanks (HSK 6)
+- 大幕 (dà mù) — stage curtain (HSK 6)
+
 ---
 
 这位年逾七旬的老教授走上讲台前，总是先微笑着向台下年轻的同学们微微鞠躬，谦逊的风度令人敬佩。
@@ -303,6 +428,11 @@
 
 - 谦逊 (qiān xùn) — скромный, учтивый (HSK 6)
 - 敬佩 (jìng pèi) — глубоко уважать, восхищаться (HSK 6)
+
+Before stepping up to the lectern, this professor in his seventies always smiles and gives a slight bow to the young students—his humility inspires genuine admiration.
+
+- 谦逊 (qiān xùn) — humble, modest (HSK 6)
+- 敬佩 (jìng pèi) — admire, respect (HSK 6)
 
 ---
 
@@ -315,6 +445,11 @@
 - 二话不说 (èr huà bù shuō) — без лишних слов (HSK 6)
 - 肩 (jiān) — плечо (HSK 5)
 
+Seeing an elderly woman struggling with a twenty-jin sack of rice, the helpful courier didn't hesitate—he hoisted it onto his shoulder and carried it straight inside her home.
+
+- 二话不说 (èr huà bù shuō) — without a second word (HSK 6)
+- 肩 (jiān) — shoulder (HSK 5)
+
 ---
 
 在长达十公里的急行军和野外拉练中，战地记者扛着二十多斤重的专业摄像机一路紧跟队伍，拍下了无数珍贵画面。
@@ -323,6 +458,11 @@
 
 - 摄像机 (shè xiàng jī) — видеокамера (HSK 5)
 - 画面 (huà miàn) — кадр, изображение (HSK 5)
+
+During the ten-kilometer forced march and field drill, the war correspondent kept pace carrying a twenty-plus-jin pro video camera, capturing priceless footage.
+
+- 摄像机 (shè xiàng jī) — video camera (HSK 5)
+- 画面 (huà miàn) — frame, footage (HSK 5)
 
 ---
 
@@ -335,6 +475,11 @@
 - 黄昏 (huáng hūn) — сумерки, закат (HSK 6)
 - 绚烂 (xuàn làn) — великолепный, яркий (HSK 6)
 
+At dusk the wind died completely; the lake lay still as a mirror, crisply reflecting the glowing sunset clouds and distant white pagoda.
+
+- 黄昏 (huáng hūn) — dusk (HSK 6)
+- 绚烂 (xuàn làn) — gorgeous, brilliant (HSK 6)
+
 ---
 
 物理课上老师解释说，宇宙万物都处于永恒运动之中，我们日常生活中所说的“静止”其实只是相对参照物而言。
@@ -343,6 +488,11 @@
 
 - 永恒 (yǒng héng) — вечный (HSK 6)
 - 相对 (xiāng duì) — относительный (HSK 5)
+
+In physics class the teacher explained that everything in the universe is in perpetual motion—what we call 'at rest' daily is merely relative to a reference frame.
+
+- 永恒 (yǒng héng) — eternal (HSK 6)
+- 相对 (xiāng duì) — relative (HSK 5)
 
 ---
 
@@ -355,6 +505,11 @@
 - 岔路口 (chà lù kǒu) — развилка дорог (HSK 6)
 - 耽误 (dān wu) — задерживать, срывать (HSK 5)
 
+GPS warned we had just missed the airport fork, so the driver safely made a U-turn at the wide intersection ahead—thankfully we didn't miss check-in.
+
+- 岔路口 (chà lù kǒu) — fork in the road (HSK 6)
+- 耽误 (dān wu) — delay, hold up (HSK 5)
+
 ---
 
 这条老城区单行道极其狭窄且禁止掉头，自驾游的游客最好把车停在外围停车场再步行进古巷逛一逛。
@@ -363,6 +518,11 @@
 
 - 外围 (wài wéi) — внешний периметр, окраина (HSK 6)
 - 步行 (bù xíng) — идти пешком (HSK 5)
+
+This one-way lane in the old quarter is super narrow with no U-turns allowed; road-trippers do better parking on the perimeter and walking in.
+
+- 外围 (wài wéi) — outer perimeter (HSK 6)
+- 步行 (bù xíng) — walk on foot (HSK 5)
 
 ---
 
@@ -375,6 +535,11 @@
 - 海鸥 (hǎi ōu) — чайка (HSK 6)
 - 俯冲 (fǔ chōng) — пикировать (HSK 6)
 
+Facing the sea breeze on Qingdao's Zhanqiao Pier, hundreds of white seagulls soared freely between blue water and sky, occasionally swooping down for breadcrumbs.
+
+- 海鸥 (hǎi ōu) — seagull (HSK 6)
+- 俯冲 (fǔ chōng) — swoop, dive (HSK 6)
+
 ---
 
 儿时看着纸飞机划过夏日的湛蓝天空，他就暗暗立志长大后要当一名飞行员，驾驶国产客机在云端翱翔飞翔。
@@ -383,6 +548,11 @@
 
 - 立志 (lì zhì) — поставить цель, решиться (HSK 6)
 - 驾驶 (jià shǐ) — управлять (транспортом) (HSK 5)
+
+As a boy watching paper planes slice across the summer blue sky, he vowed to grow up to be a pilot flying domestic airliners through the clouds.
+
+- 立志 (lì zhì) — resolve, vow (HSK 6)
+- 驾驶 (jià shǐ) — pilot, drive (HSK 5)
 
 ---
 
@@ -395,6 +565,11 @@
 - 合影 (hé yǐng) — совместное фото (HSK 5)
 - 招呼 (zhāo hu) — окликать, приглашать (HSK 5)
 
+Before snapping the family portrait, the photographer warmly called relatives on both edges to huddle closer around Grandma and Grandpa for a tighter, cozier shot.
+
+- 合影 (hé yǐng) — group photo (HSK 5)
+- 招呼 (zhāo hu) — call out, beckon (HSK 5)
+
 ---
 
 为了让这款传统中式点心赢得更多Z世代年轻消费者的喜爱，研发团队在低糖配方与潮玩包装上主动向潮流靠拢。
@@ -403,6 +578,11 @@
 
 - 潮流 (cháo liú) — тренд, мода, течение (HSK 6)
 - 点心 (diǎn xin) — выпечка, десерты (HSK 5)
+
+To win over more Gen Z fans for this traditional Chinese pastry, the R&D team leaned toward current trends with lower-sugar recipes and trendy collectible packaging.
+
+- 潮流 (cháo liú) — trend, fashion (HSK 6)
+- 点心 (diǎn xin) — pastry, snack (HSK 5)
 
 ---
 
@@ -415,6 +595,11 @@
 - 湍急 (tuān jí) — бурный, стремительный (о течении) (HSK 6)
 - 渡船 (dù chuán) — паром (HSK 6)
 
+This newly completed cable-stayed bridge spans two kilometers across surging river waters, finally ending generations of crossing by ferry.
+
+- 湍急 (tuān jí) — swift, turbulent (HSK 6)
+- 渡船 (dù chuán) — ferry boat (HSK 6)
+
 ---
 
 优秀的音乐作品拥有跨越语言障碍和国界隔阂的神奇力量，总能在不同文化背景的听众心中激起深深共鸣。
@@ -423,6 +608,11 @@
 
 - 隔阂 (gé hé) — отчуждение, барьер (HSK 6)
 - 共鸣 (gòng míng) — отклик, резонанс (HSK 6)
+
+Great music holds the magical power to cross language barriers and national divides, sparking deep resonance in listeners from every background.
+
+- 隔阂 (gé hé) — rift, barrier (HSK 6)
+- 共鸣 (gòng míng) — resonance (HSK 6)
 
 ---
 
@@ -435,6 +625,11 @@
 - 回响 (huí xiǎng) — отголосок, эхо (HSK 6)
 - 岁月 (suì yuè) — годы, время (HSK 6)
 
+Pushing open the wooden gate of the century-old courtyard and watching dappled tree shadows drift slowly with the sun, you can almost hear time echoing softly across gray bricks and tiles.
+
+- 回响 (huí xiǎng) — echo, resonance (HSK 6)
+- 岁月 (suì yuè) — years, passing time (HSK 6)
+
 ---
 
 村里将分散闲置的零碎耕地依法流转给现代农业合作社实行机械化规模种植后，每亩收益比过去翻了一番。
@@ -443,6 +638,11 @@
 
 - 耕地 (gēng dì) — пахотная земля (HSK 6)
 - 收益 (shōu yì) — прибыль, доход (HSK 6)
+
+Once the village legally transferred scattered, idle plots to a modern farming co-op for mechanized large-scale planting, per-mu yields doubled.
+
+- 耕地 (gēng dì) — farmland (HSK 6)
+- 收益 (shōu yì) — return, income (HSK 6)
 
 ---
 
@@ -455,6 +655,11 @@
 - 往返 (wǎng fǎn) — туда и обратно (HSK 6)
 - 络绎不绝 (luò yì bù jué) — непрерывным потоком (HSK 6)
 
+With the new intercity bullet train running, the trip between Shanghai and Suzhou takes just twenty-five minutes—commuters travel back and forth in an endless stream morning and night.
+
+- 往返 (wǎng fǎn) — round-trip (HSK 6)
+- 络绎不绝 (luò yì bù jué) — in an endless stream (HSK 6)
+
 ---
 
 因为忘记带合同附件公章，他在办公室和打印店之间来回跑了三趟，累得满头大汗总算把材料备齐。
@@ -463,6 +668,11 @@
 
 - 附件 (fù jiàn) — приложение (к документу) (HSK 6)
 - 备齐 (bèi qí) — подготовить в полном комплекте (HSK 6)
+
+Forgetting to bring the official stamp for the contract annex, he ran back and forth between the office and print shop three times, finally assembling everything in a sweat.
+
+- 附件 (fù jiàn) — attachment, annex (HSK 6)
+- 备齐 (bèi qí) — get everything ready (HSK 6)
 
 ---
 
@@ -475,6 +685,11 @@
 - 被动 (bèi dòng) — пассивный, в невыгодном положении (HSK 5)
 - 局势 (jú shì) — ситуация, обстановка (HSK 6)
 
+At halftime the coach boldly switched formations and brought on two speedy wingers—a masterstroke that completely reversed their passive first-half deficit.
+
+- 被动 (bèi dòng) — passive, on the back foot (HSK 5)
+- 局势 (jú shì) — situation, state of play (HSK 6)
+
 ---
 
 新任团队接手后狠抓产品体验并大幅优化售后服务，仅用半年便扭转了品牌持续三年的亏损颓势。
@@ -483,6 +698,11 @@
 
 - 接手 (jiē shǒu) — принять дела, взять на себя (HSK 6)
 - 亏损 (kuī sǔn) — убыток, дефицит (HSK 6)
+
+After the new leadership took over, focused hard on product experience, and overhauled support, they reversed three straight years of losses in just six months.
+
+- 接手 (jiē shǒu) — take over (HSK 6)
+- 亏损 (kuī sǔn) — loss, deficit (HSK 6)
 
 ---
 
@@ -495,6 +715,11 @@
 - 惊讶 (jīng yà) — удивляться, изумлённый (HSK 5)
 - 同桌 (tóng zhuō) — сосед по парте (HSK 5)
 
+Walking through the crowded airport hall, hearing someone call his childhood nickname from behind, he spun around in surprise—it was his high-school deskmate he hadn't seen in ten years.
+
+- 惊讶 (jīng yà) — surprised, astonished (HSK 5)
+- 同桌 (tóng zhuō) — deskmate (HSK 5)
+
 ---
 
 别因为一点误会就赌气扭头离开，坐下来把心里话摊开说清楚，其实根本不是什么化解不了的大矛盾。
@@ -503,6 +728,11 @@
 
 - 赌气 (dǔ qì) — дуться, делать назло сгоряча (HSK 6)
 - 摊开 (tān kāi) — выложить начистоту, разложить (HSK 6)
+
+Don't storm off in a huff over a small misunderstanding—sit down and lay your thoughts out openly; it's rarely a problem you can't resolve.
+
+- 赌气 (dǔ qì) — sulk, act out of spite (HSK 6)
+- 摊开 (tān kāi) — lay out openly (HSK 6)
 
 ---
 
@@ -515,6 +745,11 @@
 - 展现 (zhǎn xiàn) — раскрываться, представать (HSK 6)
 - 艰苦 (jiān kǔ) — тяжёлый, трудный (HSK 5)
 
+After four grueling hours of climbing, we finally crossed the 4,800-meter snow pass, and a dazzling azure glacial lake suddenly unfolded below.
+
+- 展现 (zhǎn xiàn) — reveal, appear (HSK 6)
+- 艰苦 (jiān kǔ) — arduous, hard (HSK 5)
+
 ---
 
 无论在何种情况下，新闻报道都应当严守真实客观的职业准则，绝不能为了追求流量而越过法律与道德底线。
@@ -523,6 +758,11 @@
 
 - 准则 (zhǔn zé) — принцип, норма (HSK 6)
 - 道德 (dào dé) — мораль, нравственность (HSK 5)
+
+No matter the circumstances, journalism must hold fast to truth and objectivity, never crossing legal or ethical lines just to chase traffic.
+
+- 准则 (zhǔn zé) — standard, principle (HSK 6)
+- 道德 (dào dé) — morality, ethics (HSK 5)
 
 ---
 
@@ -535,6 +775,11 @@
 - 产能 (chǎn néng) — производственная мощность (HSK 6)
 - 释放 (shì fàng) — высвобождать (HSK 6)
 
+Weighed down by a surge in overseas raw-material supply, domestic battery-grade lithium carbonate prices have slid noticeably for several straight months this year.
+
+- 产能 (chǎn néng) — production capacity (HSK 6)
+- 释放 (shì fàng) — release, unleash (HSK 6)
+
 ---
 
 股市短期下跌本来就是投资市场的正常波动，理性投资者应当看重企业长期基本面，切忌情绪化盲目抛售。
@@ -543,6 +788,11 @@
 
 - 抛售 (pāo shòu) — массово сбрасывать (акции, товар) (HSK 6)
 - 理性 (lǐ xìng) — рациональный (HSK 6)
+
+Short-term dips are normal volatility in equity markets; rational investors focus on long-term fundamentals and avoid emotional panic-selling.
+
+- 抛售 (pāo shòu) — sell off, dump (HSK 6)
+- 理性 (lǐ xìng) — rational (HSK 6)
 
 ---
 
@@ -555,6 +805,11 @@
 - 席卷 (xí juǎn) — пронестись, охватить вихрем (HSK 6)
 - 返航 (fǎn háng) — возвращаться (в порт/на базу) (HSK 6)
 
+Fierce wind and rain swept across the sea, tossing the small sightseeing yacht violently; the captain decisively ordered full speed back to harbor for shelter.
+
+- 席卷 (xí juǎn) — sweep across (HSK 6)
+- 返航 (fǎn háng) — return to port (HSK 6)
+
 ---
 
 喝这瓶纯天然非浓缩橙汁之前，记得先盖紧瓶盖轻轻摇晃几下，把沉淀在瓶底的果肉摇匀再饮用。
@@ -563,6 +818,11 @@
 
 - 沉淀 (chén diàn) — оседать, осадок (HSK 6)
 - 饮用 (yǐn yòng) — пить, употреблять (напитки) (HSK 6)
+
+Before drinking this pure not-from-concentrate orange juice, tighten the cap and gently shake a few times to blend the settled pulp.
+
+- 沉淀 (chén diàn) — settle, sediment (HSK 6)
+- 饮用 (yǐn yòng) — drink, consume (HSK 6)
 
 ---
 
@@ -575,6 +835,11 @@
 - 抓拍 (zhuā pāi) — поймать удачный кадр (HSK 6)
 - 珍贵 (zhēn guì) — драгоценный, редкий (HSK 5)
 
+Clad in camouflage, the wildlife photographer lay completely still on damp moss for two full hours before finally snapping a rare shot of a snow leopard hunting.
+
+- 抓拍 (zhuā pāi) — snap, capture (HSK 6)
+- 珍贵 (zhēn guì) — precious, rare (HSK 5)
+
 ---
 
 午后的暖阳照在窗台上，那只胖乎乎的橘猫蜷成一团打着小呼噜，整整一下午晒得一动不动，惬意极了。
@@ -583,6 +848,11 @@
 
 - 窗台 (chuāng tái) — подоконник (HSK 6)
 - 惬意 (qiè yì) — уютный, комфортный (HSK 6)
+
+Warm afternoon sun bathed the windowsill where the chubby orange cat curled into a purring ball, basking completely motionless all afternoon.
+
+- 窗台 (chuāng tái) — windowsill (HSK 6)
+- 惬意 (qiè yì) — cozy, content (HSK 6)
 
 ---
 
@@ -595,6 +865,11 @@
 - 损伤 (sǔn shāng) — повреждать, травмировать (HSK 6)
 - 轮流 (lún liú) — по очереди, чередуя (HSK 5)
 
+Sitting hunched at a desk for long hours easily strains the lower back, so many designers have switched to sit-stand desks, standing two hours a day.
+
+- 损伤 (sǔn shāng) — injure, damage (HSK 6)
+- 轮流 (lún liú) — take turns, alternate (HSK 5)
+
 ---
 
 暴风雪中，两位边防战士依然如青松般笔直站立在界碑旁执行哨位任务，凛冽寒风丝毫吹不动他们的身影。
@@ -603,6 +878,11 @@
 
 - 笔直 (bǐ zhí) — прямой как стрела (HSK 6)
 - 身影 (shēn yǐng) — силуэт, фигура (HSK 5)
+
+Amid the blizzard, two border guards still stood straight as pines beside the boundary marker on sentry duty, unmoved by the biting wind.
+
+- 笔直 (bǐ zhí) — bolt upright (HSK 6)
+- 身影 (shēn yǐng) — figure, silhouette (HSK 5)
 
 ---
 
@@ -615,6 +895,11 @@
 - 熟睡 (shú shuì) — крепко спать (HSK 6)
 - 瞬间 (shùn jiān) — вмиг, мгновение (HSK 6)
 
+A thunderclap cracked right outside at midnight, rattling the balcony's sliding glass door and jolting the sleeping puppy wide awake.
+
+- 熟睡 (shú shuì) — deeply asleep (HSK 6)
+- 瞬间 (shùn jiān) — in an instant (HSK 6)
+
 ---
 
 这记时速高达两百公里的网球发球力道惊人，对手勉强用球拍接住时，整条右手手臂都被震得隐隐发麻。
@@ -623,6 +908,11 @@
 
 - 力道 (lì dào) — сила удара (HSK 6)
 - 发麻 (fā má) — неметь, колоть (HSK 6)
+
+The 200-km/h serve carried staggering force; when his opponent barely blocked it with his racket, the shock sent a faint numbness shooting up his right arm.
+
+- 力道 (lì dào) — power, force (HSK 6)
+- 发麻 (fā má) — go numb (HSK 6)
 
 ---
 
@@ -635,6 +925,11 @@
 - 跑道 (pǎo dào) — взлётно-посадочная полоса (HSK 6)
 - 毛毯 (máo tǎn) — шерстяное одеяло, плед (HSK 5)
 
+With a rare blizzard icing the runways, nearly a thousand passengers were stranded in the departure hall tonight; airport staff quickly handed out hot meals and blankets.
+
+- 跑道 (pǎo dào) — runway (HSK 6)
+- 毛毯 (máo tǎn) — blanket (HSK 5)
+
 ---
 
 由于部分外贸集装箱报关单据填写有误，这批出口机械配件在港口海关仓库滞留了整整五天才获准放行。
@@ -643,6 +938,11 @@
 
 - 单据 (dān jù) — документы, квитанции (HSK 6)
 - 放行 (fàng xíng) — пропускать, давать разрешение на вывоз (HSK 6)
+
+Because several export container customs forms were filled out wrong, this shipment of machinery parts sat stuck in the port bonded warehouse for five full days before clearing.
+
+- 单据 (dān jù) — documents, forms (HSK 6)
+- 放行 (fàng xíng) — clear, release (HSK 6)
 
 ---
 
@@ -655,6 +955,11 @@
 - 铃声 (líng shēng) — звук звонка (HSK 5)
 - 打扰 (dǎ rǎo) — беспокоить, мешать (HSK 4)
 
+When studying inside the quiet reading room, please set your phone to silent or gentle vibrate so ringtones don't disturb fellow readers.
+
+- 铃声 (líng shēng) — ringtone (HSK 5)
+- 打扰 (dǎ rǎo) — disturb (HSK 4)
+
 ---
 
 随着长征火箭点火起飞，发射场周围的大地都随之发出轻微震动，观礼台上的观众们激动地欢呼鼓掌。
@@ -663,6 +968,11 @@
 
 - 火箭 (huǒ jiàn) — ракета (HSK 6)
 - 发射 (fā shè) — запускать (ракету) (HSK 6)
+
+As the Long March rocket ignited and lifted off, the ground around the launchpad trembled gently while spectators in the viewing stand cheered and applauded excitedly.
+
+- 火箭 (huǒ jiàn) — rocket (HSK 6)
+- 发射 (fā shè) — launch (HSK 6)
 
 ---
 
@@ -675,6 +985,11 @@
 - 午休 (wǔ xiū) — обеденный перерыв (HSK 5)
 - 干活 (gàn huó) — работать, делать дело (HSK 5)
 
+During lunch break after eating, I like heading downstairs to stroll a couple laps around the pocket garden beside our office tower, soaking up sun and feeling sharper in the afternoon.
+
+- 午休 (wǔ xiū) — lunch break (HSK 5)
+- 干活 (gàn huó) — work, get things done (HSK 5)
+
 ---
 
 眼珠子别老对着电脑屏幕一动不动，每隔一小时抬起头来望望远处绿树、轻轻转悠一下眼球，对保护视力很有帮助。
@@ -683,6 +998,11 @@
 
 - 视力 (shì lì) — зрение (HSK 5)
 - 保护 (bǎo hù) — беречь, защищать (HSK 4)
+
+Don't stare nonstop at a screen—every hour look up at distant green trees and gently roll your eyes to protect your vision.
+
+- 视力 (shì lì) — eyesight (HSK 5)
+- 保护 (bǎo hù) — protect (HSK 4)
 
 ---
 
@@ -695,6 +1015,11 @@
 - 传奇 (chuán qí) — легендарный (HSK 6)
 - 享誉 (xiǎng yù) — пользоваться славой (HSK 6)
 
+Inspired in her youth by that legendary woman architect's work, she followed in her mentor's artistic footsteps and eventually became an internationally celebrated designer herself.
+
+- 传奇 (chuán qí) — legendary (HSK 6)
+- 享誉 (xiǎng yù) — be renowned (HSK 6)
+
 ---
 
 年轻人不必盲目追随瞬息万变的网红穿搭风潮，找到真正契合自身身材和生活节奏的风格才最耐看。
@@ -703,6 +1028,11 @@
 
 - 风潮 (fēng cháo) — модная волна, поветрие (HSK 6)
 - 耐看 (nài kàn) — не приедаться взгляду, быть по-настоящему красивым (HSK 6)
+
+Young people needn't blindly chase fleeting viral fashion fads—finding a style that genuinely fits your build and pace of life stays timeless longest.
+
+- 风潮 (fēng cháo) — fad, trend wave (HSK 6)
+- 耐看 (nài kàn) — timeless, pleasing to the eye (HSK 6)
 
 ---
 
@@ -715,6 +1045,11 @@
 - 和煦 (hé xù) — ласковый, тёплый (о ветре/солнце) (HSK 6)
 - 纯粹 (chún cuì) — чистый, искренний (HSK 6)
 
+Warm breezes drifted through the spring rapeseed fields as kids waved paper pinwheels and chased one another laughing along the ridges—a picture of pure childhood joy.
+
+- 和煦 (hé xù) — warm, balmy (HSK 6)
+- 纯粹 (chún cuì) — pure (HSK 6)
+
 ---
 
 不管处于人生哪个阶段，只要内心还保有一份热爱与好奇，我们就永远有勇气去追逐属于自己的星辰大海。
@@ -723,6 +1058,11 @@
 
 - 勇气 (yǒng qì) — смелость, мужество (HSK 5)
 - 热爱 (rè ài) — горячо любить (HSK 5)
+
+Whatever stage of life you're in, as long as passion and curiosity still live inside, you always have the courage to chase your own stars and seas.
+
+- 勇气 (yǒng qì) — courage (HSK 5)
+- 热爱 (rè ài) — deeply love (HSK 5)
 
 ---
 
@@ -735,6 +1075,11 @@
 - 放归 (fàng guī) — выпустить обратно в природу (HSK 6)
 - 迁徙 (qiān xǐ) — мигрировать (HSK 6)
 
+Researchers fitted these rehabilitated, released giant pandas with lightweight satellite collars to track their migration paths deep in the mountains long-term.
+
+- 放归 (fàng guī) — release back to the wild (HSK 6)
+- 迁徙 (qiān xǐ) — migrate (HSK 6)
+
 ---
 
 警方通过分析沿途监控录像和手机基站信号，顺藤摸瓜连续追踪了四十八小时，最终在邻省将肇事逃逸司机成功抓获。
@@ -743,6 +1088,11 @@
 
 - 肇事 (zhào shì) — учинить аварию/инцидент (HSK 6)
 - 抓获 (zhuā huò) — задержать, поймать (HSK 6)
+
+Analyzing roadside CCTV and cell-tower signals, police followed the trail nonstop for forty-eight hours before arresting the hit-and-run driver in a neighboring province.
+
+- 肇事 (zhào shì) — cause an accident (HSK 6)
+- 抓获 (zhuā huò) — apprehend, capture (HSK 6)
 
 ---
 
@@ -755,6 +1105,11 @@
 - 流星 (liú xīng) — метеор, падающая звезда (HSK 6)
 - 繁星 (fán xīng) — мириады звёзд (HSK 6)
 
+On a clear autumn night, a dazzling meteor sliced silently across the star-studded sky, trailing a long silver streak as it fell into the distance.
+
+- 流星 (liú xīng) — meteor (HSK 6)
+- 繁星 (fán xīng) — myriad stars (HSK 6)
+
 ---
 
 高空施工脚手架外侧都必须严密铺设双层安全防护网，杜绝扳手、螺丝等任何杂物意外坠落伤及下方路人。
@@ -763,6 +1118,11 @@
 
 - 铺设 (pū shè) — укладывать, натягивать (HSK 6)
 - 杜绝 (dù jué) — полностью исключить (HSK 6)
+
+Double-layer safety netting must be tightly hung outside high-rise scaffolding to ensure wrenches, screws, or any debris never fall and hurt passersby below.
+
+- 铺设 (pū shè) — install, lay out (HSK 6)
+- 杜绝 (dù jué) — prevent completely (HSK 6)
 
 ---
 
@@ -775,6 +1135,11 @@
 - 延伸 (yán shēn) — простираться, тянуться (HSK 6)
 - 冰封 (bīng fēng) — скованный льдом (HSK 6)
 
+After a fresh snowfall, a trail of sika deer tracks of varying depth crossed the quiet morning forest all the way down to the frozen brook.
+
+- 延伸 (yán shēn) — stretch, extend (HSK 6)
+- 冰封 (bīng fēng) — icebound, frozen (HSK 6)
+
 ---
 
 这位热爱地理的旅行作家花了十年时间走遍五大洲，他的足迹遍布六十多个国家和地区，写下了八部畅销游记。
@@ -783,3 +1148,8 @@
 
 - 畅销 (chàng xiāo) — бестселлер, пользоваться высоким спросом (HSK 6)
 - 游记 (yóu jì) — путевые заметки (HSK 6)
+
+This geography-loving travel writer spent ten years crossing five continents, leaving footsteps in over sixty countries and penning eight bestselling travelogues.
+
+- 畅销 (chàng xiāo) — bestselling (HSK 6)
+- 游记 (yóu jì) — travelogue (HSK 6)

@@ -37,6 +37,12 @@
 - 海滨 (hǎi bīn) — морское побережье (HSK 6)
 - 综合 (zōng hé) — совокупный, комплексный (HSK 5)
 
+With tourism rebounding across the board this year, summer visitors to this seaside town surged, bringing impressive overall tourism revenue.
+
+- 复苏 (fù sū) — recover, rebound (HSK 6)
+- 海滨 (hǎi bīn) — coastal, seaside (HSK 6)
+- 综合 (zōng hé) — comprehensive (HSK 5)
+
 ---
 
 别小看每天省下十几块钱的日常小习惯，长期坚持下来一年也能攒下一笔颇为可观的存款。
@@ -46,6 +52,12 @@
 - 小看 (xiǎo kàn) — недооценивать (HSK 6)
 - 攒 (zǎn) — копить (HSK 6)
 - 存款 (cún kuǎn) — сбережения, вклад (HSK 5)
+
+Don't underestimate the tiny habit of saving a dozen-plus yuan a day—stick with it and it adds up to a handsome nest egg over a year.
+
+- 小看 (xiǎo kàn) — underestimate (HSK 6)
+- 攒 (zǎn) — save up (HSK 6)
+- 存款 (cún kuǎn) — savings (HSK 5)
 
 ---
 
@@ -59,6 +71,12 @@
 - 瞩目 (zhǔ mù) — приковывать внимание (HSK 6)
 - 业绩 (yè jì) — деловые достижения (HSK 6)
 
+Through thirty years of tireless struggle, this homegrown firm that started as a workshop built dazzling results drawing eyes across the global industry.
+
+- 不懈 (bù xiè) — untiring (HSK 6)
+- 瞩目 (zhǔ mù) — eye-catching (HSK 6)
+- 业绩 (yè jì) — performance, track record (HSK 6)
+
 ---
 
 夜幕降临，新建成的市中心大剧院外立面灯光全部点亮，整座建筑金碧辉煌，宛如一颗璀璨明珠。
@@ -68,6 +86,12 @@
 - 宛如 (wǎn rú) — словно, подобно (HSK 6)
 - 璀璨 (cuǐ càn) — сверкающий, блестящий (HSK 6)
 - 点亮 (diǎn liàng) — зажечь (огни) (HSK 5)
+
+At nightfall every facade light on the new downtown grand theater blazed on, gleaming golden like a dazzling pearl.
+
+- 宛如 (wǎn rú) — just like (HSK 6)
+- 璀璨 (cuǐ càn) — dazzling, radiant (HSK 6)
+- 点亮 (diǎn liàng) — light up (HSK 5)
 
 ---
 
@@ -81,6 +105,12 @@
 - 命运 (mìng yùn) — судьба (HSK 5)
 - 宣传 (xuān chuán) — реклама, огласка (HSK 5)
 
+Living anonymously in the Gobi desert for thirty years, that scientist never chased sensational publicity—yet changed an entire nation's destiny.
+
+- 奉献 (fèng xiàn) — dedicate (HSK 6)
+- 命运 (mìng yùn) — destiny (HSK 5)
+- 宣传 (xuān chuán) — publicity (HSK 5)
+
 ---
 
 伟大并非只有惊天动地的壮举，在平凡岗位上几十年如一日默默坚守，同样值得全社会的敬意。
@@ -90,6 +120,12 @@
 - 壮举 (zhuàng jǔ) — героический подвиг (HSK 6)
 - 平凡 (píng fán) — обыкновенный, скромный (HSK 6)
 - 敬意 (jìng yì) — почтение, уважение (HSK 6)
+
+Greatness isn't only earth-shattering heroic feats—quietly holding an ordinary post day after day for decades deserves equal respect.
+
+- 壮举 (zhuàng jǔ) — heroic feat (HSK 6)
+- 平凡 (píng fán) — ordinary (HSK 6)
+- 敬意 (jìng yì) — respect (HSK 6)
 
 ---
 
@@ -103,6 +139,12 @@
 - 突破 (tū pò) — прорыв (HSK 6)
 - 变革 (biàn gé) — преобразование, переворот (HSK 6)
 
+With rapid breakthroughs in AI and foundation models, global software engineering faces an unprecedented, profound transformation.
+
+- 飞速 (fēi sù) — rapid (HSK 6)
+- 突破 (tū pò) — breakthrough (HSK 6)
+- 变革 (biàn gé) — transformation (HSK 6)
+
 ---
 
 今年夏天欧洲多地遭遇了有气象记录以来前所未有的持续极端高温，给当地农业生产造成严重影响。
@@ -112,6 +154,12 @@
 - 气象 (qì xiàng) — метеорология, погода (HSK 6)
 - 极端 (jí duān) — экстремальный (HSK 6)
 - 持续 (chí xù) — продолжительный (HSK 5)
+
+This summer parts of Europe endured unprecedented, sustained extreme heat unmatched since weather records began, battering local farming.
+
+- 气象 (qì xiàng) — meteorology (HSK 6)
+- 极端 (jí duān) — extreme (HSK 6)
+- 持续 (chí xù) — sustained (HSK 5)
 
 ---
 
@@ -125,6 +173,12 @@
 - 强敌 (qiáng dí) — сильный соперник (HSK 6)
 - 闯进 (chuǎng jìn) — пробиться в (HSK 6)
 
+Written off before the tournament, this amateur squad knocked off powerhouse after powerhouse straight to the final—utterly unbelievable.
+
+- 业余 (yè yú) — amateur (HSK 5)
+- 强敌 (qiáng dí) — formidable rival (HSK 6)
+- 闯进 (chuǎng jìn) — break into (HSK 6)
+
 ---
 
 站在秦始皇兵马俑坑前，亲眼目睹两千多年前工匠塑造出的千人千面陶俑，那份精湛工艺实在令人难以置信。
@@ -134,6 +188,12 @@
 - 目睹 (mù dǔ) — видеть собственными глазами (HSK 6)
 - 精湛 (jīng zhàn) — искусный, совершенный (HSK 6)
 - 工艺 (gōng yì) — мастерство, искусство (HSK 6)
+
+Standing before the Terracotta Warriors pit and seeing thousands of individualized faces sculpted over two millennia ago leaves craftsmanship almost beyond belief.
+
+- 目睹 (mù dǔ) — witness firsthand (HSK 6)
+- 精湛 (jīng zhàn) — superb, consummate (HSK 6)
+- 工艺 (gōng yì) — craft (HSK 6)
 
 ---
 
@@ -147,6 +207,12 @@
 - 宏大 (hóng dà) — грандиозный, масштабный (HSK 6)
 - 堪称 (kān chēng) — по праву называться (HSK 6)
 
+Compiled over ten years, this monumental encyclopedia—massive in scope and meticulous in scholarship—stands unmatched in dictionary publishing history.
+
+- 历时 (lì shí) — last, span (HSK 6)
+- 宏大 (hóng dà) — grand, monumental (HSK 6)
+- 堪称 (kān chēng) — deserves to be called (HSK 6)
+
 ---
 
 这位短跑名将在同一届世锦赛上接连打破三项世界纪录，创下了令整个田径界沸腾的前无古人的壮举。
@@ -156,6 +222,12 @@
 - 接连 (jiē lián) — подряд, один за другим (HSK 6)
 - 纪录 (jì lù) — рекорд (HSK 5)
 - 沸腾 (fèi téng) — бурлить, ликовать (HSK 6)
+
+Breaking three world records at a single World Championships, this sprint legend pulled off an unprecedented feat that thrilled track fans worldwide.
+
+- 接连 (jiē lián) — back to back (HSK 6)
+- 纪录 (jì lù) — record (HSK 5)
+- 沸腾 (fèi téng) — erupt, boil over (HSK 6)
 
 ---
 
@@ -169,6 +241,12 @@
 - 神秘 (shén mì) — таинственный (HSK 5)
 - 迷宫 (mí gōng) — лабиринт (HSK 6)
 
+Inside this century-old limestone cavern, colored lights glow across bizarrely shaped stalactites like stepping into a mysterious underground maze.
+
+- 形态 (xíng tài) — form, shape (HSK 6)
+- 神秘 (shén mì) — mysterious (HSK 5)
+- 迷宫 (mí gōng) — labyrinth (HSK 6)
+
 ---
 
 这台老冰箱今天早上突然发出一种低沉而怪异的嗡嗡声，咱们还是赶紧联系售后师傅上门检修吧。
@@ -178,6 +256,12 @@
 - 低沉 (dī chén) — глухой, низкий (звук) (HSK 6)
 - 售后 (shòu hòu) — послепродажный сервис (HSK 6)
 - 检修 (jiǎn xiū) — осмотреть и починить (HSK 6)
+
+The old fridge suddenly started emitting a low, bizarre hum this morning—let's call service right away to inspect it.
+
+- 低沉 (dī chén) — low, deep (sound) (HSK 6)
+- 售后 (shòu hòu) — after-sales service (HSK 6)
+- 检修 (jiǎn xiū) — inspect and repair (HSK 6)
 
 ---
 
@@ -191,6 +275,12 @@
 - 高空 (gāo kōng) — большая высота (HSK 6)
 - 屏住 (bǐng zhù) — затаить (дыхание) (HSK 6)
 
+Riding a unicycle blindfolded across a high wire twenty meters off the floor, the acrobat left the entire crowd holding its breath through the heart-stopping act.
+
+- 杂技 (zá jì) — acrobatics (HSK 6)
+- 高空 (gāo kōng) — high altitude (HSK 6)
+- 屏住 (bǐng zhù) — hold (breath) (HSK 6)
+
 ---
 
 那位资深船长在回忆录里详细讲述了当年在风暴中心成功营救遇险货轮的那场惊心动魄的海上救援。
@@ -200,6 +290,12 @@
 - 资深 (zī shēn) — опытный, со стажем (HSK 6)
 - 营救 (yíng jiù) — спасать, выручать (HSK 6)
 - 遇险 (yù xiǎn) — терпеть бедствие (HSK 6)
+
+In his memoir, the veteran captain vividly recounted the heart-stopping ocean rescue of a stricken cargo ship right inside the storm's eye.
+
+- 资深 (zī shēn) — veteran, experienced (HSK 6)
+- 营救 (yíng jiù) — rescue (HSK 6)
+- 遇险 (yù xiǎn) — be in distress (HSK 6)
 
 ---
 
@@ -213,6 +309,12 @@
 - 参展 (cān zhǎn) — участвовать в выставке (HSK 6)
 - 盛况 (shèng kuàng) — грандиозный размах (HSK 6)
 
+Drawing thousands of exhibitors from over 150 countries and regions, this year's international import expo reached an unprecedented scale.
+
+- 博览会 (bó lǎn huì) — expo, fair (HSK 6)
+- 参展 (cān zhǎn) — exhibit (HSK 6)
+- 盛况 (shèng kuàng) — grand spectacle (HSK 6)
+
 ---
 
 今年春节档多部高质量国产影片同时上映，全国各大影院一票难求，观影热潮空前高涨。
@@ -222,6 +324,12 @@
 - 上映 (shàng yìng) — выходить в прокат (HSK 6)
 - 热潮 (rè cháo) — бум, волна энтузиазма (HSK 6)
 - 高涨 (gāo zhǎng) — стремительно расти (HSK 6)
+
+With multiple acclaimed domestic films opening simultaneously for Spring Festival, nationwide theaters sold out—moviegoing mania hit record highs.
+
+- 上映 (shàng yìng) — hit theaters (HSK 6)
+- 热潮 (rè cháo) — craze, boom (HSK 6)
+- 高涨 (gāo zhǎng) — surge (HSK 6)
 
 ---
 
@@ -235,6 +343,12 @@
 - 特质 (tè zhì) — особое качество, черта (HSK 6)
 - 经历 (jīng lì) — опыт, пережитое (HSK 4)
 
+No two leaves on Earth share identical veins, and every person's life story and personality traits are equally one of a kind.
+
+- 纹理 (wén lǐ) — grain, vein (HSK 6)
+- 特质 (tè zhì) — trait (HSK 6)
+- 经历 (jīng lì) — experience (HSK 4)
+
 ---
 
 这座位于海边悬崖上的孤独图书馆凭借简约通透的建筑美学，成为了深受建筑迷喜爱的独一无二的地标。
@@ -244,6 +358,12 @@
 - 简约 (jiǎn yuē) — лаконичный, минималистичный (HSK 6)
 - 通透 (tōng tòu) — светлый, сквозной (HSK 6)
 - 地标 (dì biāo) — знаковое здание, ориентир (HSK 6)
+
+Perched above a seaside cliff, the minimalist, sunlit 'Solitary Library' has become a one-of-a-kind landmark beloved by architecture fans.
+
+- 简约 (jiǎn yuē) — minimalist (HSK 6)
+- 通透 (tōng tòu) — airy, bright (HSK 6)
+- 地标 (dì biāo) — landmark (HSK 6)
 
 ---
 
@@ -257,6 +377,12 @@
 - 映入眼帘 (yìng rù yǎn lián) — предстать перед взором (HSK 6)
 - 改造 (gǎi zào) — переоборудовать (HSK 6)
 
+Turning down the bluestone lane, a café remodeled from an old residence came into view, bamboo shadows and carved windows looking wonderfully charming.
+
+- 拐 (guǎi) — turn (HSK 5)
+- 映入眼帘 (yìng rù yǎn lián) — come into sight (HSK 6)
+- 改造 (gǎi zào) — renovate (HSK 6)
+
 ---
 
 她今天佩戴的那枚银杏叶造型胸针虽然不大，但工艺精巧别致，为整套素色风衣增添了亮眼一笔。
@@ -266,6 +392,12 @@
 - 胸针 (xiōng zhēn) — брошь (HSK 6)
 - 精巧 (jīng qiǎo) — искусный, изящный (HSK 6)
 - 风衣 (fēng yī) — плащ, тренч (HSK 6)
+
+Though small, the ginkgo-leaf brooch she wore today was intricately crafted, adding a standout accent to her minimalist trench coat.
+
+- 胸针 (xiōng zhēn) — brooch (HSK 6)
+- 精巧 (jīng qiǎo) — exquisite (HSK 6)
+- 风衣 (fēng yī) — trench coat (HSK 6)
 
 ---
 
@@ -279,6 +411,12 @@
 - 侵蚀 (qīn shí) — размывать, выветривать (HSK 6)
 - 奇观 (qí guān) — чудо, диковинное зрелище (HSK 6)
 
+Millennia of wind erosion sculpted Xinjiang's Ghost City Yardang formations into bizarre natural wonders resembling ruined fortress castles.
+
+- 地貌 (dì mào) — landform (HSK 6)
+- 侵蚀 (qīn shí) — erode (HSK 6)
+- 奇观 (qí guān) — natural wonder (HSK 6)
+
 ---
 
 深海热泉附近生活着许多造型奇特的发光生物，它们完全不依赖阳光就能依靠化学能繁衍生息。
@@ -288,6 +426,12 @@
 - 深海 (shēn hǎi) — глубокое море (HSK 6)
 - 依赖 (yī lài) — зависеть от (HSK 6)
 - 繁衍 (fán yǎn) — размножаться, продолжать род (HSK 6)
+
+Bizarre bioluminescent creatures thrive around deep-sea hydrothermal vents, living and multiplying on chemical energy without a ray of sunlight.
+
+- 深海 (shēn hǎi) — deep sea (HSK 6)
+- 依赖 (yī lài) — rely on (HSK 6)
+- 繁衍 (fán yǎn) — reproduce (HSK 6)
 
 ---
 
@@ -301,6 +445,12 @@
 - 线索 (xiàn suǒ) — улика, нить расследования (HSK 6)
 - 失窃 (shī qiè) — быть украденным (HSK 6)
 
+Opening straight away with a bizarre locked-room theft, this detective novel's gripping clues kept readers turning pages deep into the night.
+
+- 推理 (tuī lǐ) — mystery, deduction (HSK 6)
+- 线索 (xiàn suǒ) — clue (HSK 6)
+- 失窃 (shī qiè) — be stolen (HSK 6)
+
 ---
 
 昨晚我做了一个特别离奇的梦，梦见自己骑着一条会飞的大鲤鱼穿过云层去上班，醒来后自己都笑喷了。
@@ -310,6 +460,12 @@
 - 云层 (yún céng) — слой облаков (HSK 6)
 - 穿过 (chuān guò) — пролетать / проходить сквозь (HSK 5)
 - 醒来 (xǐng lái) — проснуться (HSK 4)
+
+I had the wildest dream last night—riding a giant flying carp straight through the clouds to work; I burst out laughing when I woke up.
+
+- 云层 (yún céng) — cloud layer (HSK 6)
+- 穿过 (chuān guò) — pass through (HSK 5)
+- 醒来 (xǐng lái) — wake up (HSK 4)
 
 ---
 
@@ -323,6 +479,12 @@
 - 乘坐 (chéng zuò) — ехать на (транспорте) (HSK 4)
 - 早已 (zǎo yǐ) — давно уже (HSK 5)
 
+Scanning phones for subway rides and groceries feels totally routine today, yet just a dozen years ago it seemed astonishingly novel.
+
+- 见怪不怪 (jiàn guài bù guài) — take for granted (HSK 6)
+- 乘坐 (chéng zuò) — ride (transit) (HSK 4)
+- 早已 (zǎo yǐ) — long ago (HSK 5)
+
 ---
 
 春天在北方海滨城市遇到一场短暂的“太阳雪”并不算太稀奇，不过阳光下雪花飞舞的景象依然很迷人。
@@ -332,6 +494,12 @@
 - 短暂 (duǎn zàn) — кратковременный (HSK 6)
 - 景象 (jǐng xiàng) — картина, зрелище (HSK 6)
 - 迷人 (mí rén) — очаровательный, завораживающий (HSK 5)
+
+Catching a brief 'sun-snow' shower along a northern coast in spring isn't all that rare, yet snowflakes swirling in bright sunshine remain enchanting.
+
+- 短暂 (duǎn zàn) — brief (HSK 6)
+- 景象 (jǐng xiàng) — scene, sight (HSK 6)
+- 迷人 (mí rén) — enchanting (HSK 5)
 
 ---
 
@@ -345,6 +513,12 @@
 - 成群 (chéng qún) — стадами, группами (HSK 6)
 - 繁星 (fán xīng) — множество звёзд (HSK 6)
 
+Visiting the highland grasslands for the first time, my little nephew found white yurts, grazing yak herds, and starry skies endlessly fascinating.
+
+- 高原 (gāo yuán) — plateau (HSK 6)
+- 成群 (chéng qún) — in herds/groups (HSK 6)
+- 繁星 (fán xīng) — myriad stars (HSK 6)
+
 ---
 
 这家科技馆今年新增了许多互动式虚拟现实体验项目，新奇有趣的玩法让大朋友小朋友都流连忘返。
@@ -354,6 +528,12 @@
 - 互动 (hù dòng) — интерактивный (HSK 6)
 - 虚拟 (xū nǐ) — виртуальный (HSK 6)
 - 流连忘返 (liú lián wàng fǎn) — не хотеть уходить от восторга (HSK 6)
+
+The science museum added interactive VR exhibits this year whose fresh, playful setups kept kids and adults reluctant to leave.
+
+- 互动 (hù dòng) — interactive (HSK 6)
+- 虚拟 (xū nǐ) — virtual (HSK 6)
+- 流连忘返 (liú lián wàng fǎn) — linger happily (HSK 6)
 
 ---
 
@@ -367,6 +547,12 @@
 - 冷清 (lěng qīng) — пустынный, безлюдный (HSK 6)
 - 推出 (tuī chū) — запускать, представлять (HSK 5)
 
+Launching a wave of down-to-earth charity events upon taking office, the new director turned the once-sleepy community center vibrant and thriving.
+
+- 上任 (shàng rèn) — take office (HSK 6)
+- 冷清 (lěng qīng) — quiet, deserted (HSK 6)
+- 推出 (tuī chū) — launch (HSK 5)
+
 ---
 
 爷爷特别会讲故事，每回给孙子讲《西游记》里的三打白骨精，连表情带手势讲得有声有色，孩子听得入了迷。
@@ -376,6 +562,12 @@
 - 手势 (shǒu shì) — жест (HSK 6)
 - 入迷 (rù mí) — увлечься, заслушаться (HSK 6)
 - 表情 (biǎo qíng) — выражение лица, мимика (HSK 5)
+
+Grandpa is a born storyteller—acting out Monkey King scenes with full expressions and hand gestures, leaving his grandson utterly spellbound.
+
+- 手势 (shǒu shì) — gesture (HSK 6)
+- 入迷 (rù mí) — fascinated (HSK 6)
+- 表情 (biǎo qíng) — facial expression (HSK 5)
 
 ---
 
@@ -389,6 +581,12 @@
 - 展位 (zhǎn wèi) — выставочный стенд (HSK 6)
 - 屏幕 (píng mù) — экран (HSK 5)
 
+At today's tech showcase, that paper-thin flexible screen rolling up like a scroll stole every eye—crowds packed the booth all day.
+
+- 卷曲 (juǎn qū) — roll, curl (HSK 6)
+- 展位 (zhǎn wèi) — booth (HSK 6)
+- 屏幕 (píng mù) — screen (HSK 5)
+
 ---
 
 作为全场年纪最小的参赛选手，这位十六岁少女沉稳大气的钢琴演奏格外引人注目，最终一举摘得金奖。
@@ -398,6 +596,12 @@
 - 选手 (xuǎn shǒu) — участник соревнований (HSK 5)
 - 演奏 (yǎn zòu) — исполнять (на инструменте) (HSK 6)
 - 摘得 (zhāi dé) — завоевать (награду) (HSK 6)
+
+Youngest contestant in the hall, the sixteen-year-old girl's poised, sweeping piano playing commanded attention and swept straight to gold.
+
+- 选手 (xuǎn shǒu) — contestant (HSK 5)
+- 演奏 (yǎn zòu) — perform (HSK 6)
+- 摘得 (zhāi dé) — win (an award) (HSK 6)
 
 ---
 
@@ -411,6 +615,12 @@
 - 寒暄 (hán xuān) — обмениваться светскими любезностями (HSK 6)
 - 发亮 (fā liàng) — засиять, загореться (HSK 5)
 
+The old watchmaker tucked deep down the alley is a bit eccentric—averse to small talk, yet eyes lighting up at any tricky century-old timepiece.
+
+- 钟表 (zhōng biǎo) — clocks and watches (HSK 6)
+- 寒暄 (hán xuān) — small talk (HSK 6)
+- 发亮 (fā liàng) — light up (HSK 5)
+
 ---
 
 初春山区的天气脾气十分古怪，上午还是艳阳高照暖如初夏，下午一阵乌云飘过居然下起了豆大的冰雹。
@@ -420,3 +630,9 @@
 - 乌云 (wū yún) — тёмная туча (HSK 6)
 - 居然 (jū rán) — неожиданно, вдруг (HSK 5)
 - 冰雹 (bīng báo) — град (HSK 6)
+
+Early spring mountain weather acts downright bizarre—sunny and summer-warm all morning, then dark clouds rolling over to dump pea-sized hail.
+
+- 乌云 (wū yún) — dark cloud (HSK 6)
+- 居然 (jū rán) — unexpectedly (HSK 5)
+- 冰雹 (bīng báo) — hail (HSK 6)

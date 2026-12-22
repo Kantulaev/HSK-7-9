@@ -51,6 +51,11 @@
 - 收拾 (shōu shi) — убираться, приводить в порядок (HSK 4)
 - 可惜 (kě xī) — жаль, к сожалению (HSK 4)
 
+Sorting through the old house bookshelf, I dug out a cassette of English golden oldies Dad treasured in youth—pity we no longer own a tape player.
+
+- 收拾 (shōu shi) — to tidy up (HSK 4)
+- 可惜 (kě xī) — pity, unfortunately (HSK 4)
+
 ---
 
 在数字音乐普及以前，学生们学外语几乎全靠反复倒带听课本配套的磁带练习听力。
@@ -59,6 +64,11 @@
 
 - 配套 (pèi tào) — идущий в комплекте (HSK 6)
 - 练习 (liàn xí) — тренироваться, практиковать (HSK 3)
+
+Before digital music went mainstream, students practiced listening almost entirely by rewinding textbook companion cassettes over and over.
+
+- 配套 (pèi tào) — matching, companion (HSK 6)
+- 练习 (liàn xí) — to practice (HSK 3)
 
 ---
 
@@ -71,6 +81,11 @@
 - 酷暑 (kù shǔ) — сильный зной (HSK 6)
 - 巡检 (xún jiǎn) — обходить с проверкой (HSK 6)
 
+To prevent summer peak blackouts, power crews braved 40°C heat inspecting high-voltage grids so households stayed cool.
+
+- 酷暑 (kù shǔ) — sweltering heat (HSK 6)
+- 巡检 (xún jiǎn) — to inspect (HSK 6)
+
 ---
 
 随着风电和光伏发电量迅速攀升，建设更加灵活可靠的智能电网成为了能源转型的关键。
@@ -79,6 +94,11 @@
 
 - 攀升 (pān shēng) — стремительно расти (HSK 6)
 - 可靠 (kě kào) — надёжный (HSK 5)
+
+As wind and solar output climb fast, building more flexible, reliable smart grids has become key to the energy transition.
+
+- 攀升 (pān shēng) — to climb, to rise (HSK 6)
+- 可靠 (kě kào) — reliable (HSK 5)
 
 ---
 
@@ -91,6 +111,11 @@
 - 老化 (lǎo huà) — старение, износ (HSK 6)
 - 更换 (gēng huàn) — заменять (HSK 5)
 
+Worn, tangled stairwell wires in this old building were replaced together by licensed electricians and encased in fireproof conduits.
+
+- 老化 (lǎo huà) — aging (HSK 6)
+- 更换 (gēng huàn) — to replace (HSK 5)
+
 ---
 
 暴风雨夜千万不要靠近垂落在地面的断裂电线，发现险情应第一时间远离并拨打电力抢修电话。
@@ -99,6 +124,11 @@
 
 - 靠近 (kào jìn) — приближаться (HSK 5)
 - 远离 (yuǎn lí) — держаться подальше (HSK 6)
+
+During storms, never go near downed power lines—back away immediately and call emergency power repair.
+
+- 靠近 (kào jìn) — to approach (HSK 5)
+- 远离 (yuǎn lí) — to stay away from (HSK 6)
 
 ---
 
@@ -111,6 +141,11 @@
 - 警惕 (jǐng tì) — бдительность (HSK 6)
 - 陌生 (mò shēng) — незнакомый (HSK 5)
 
+Telecom and online scams keep spawning new tricks—stay alert around unfamiliar links or messages asking for verification codes.
+
+- 警惕 (jǐng tì) — vigilance (HSK 6)
+- 陌生 (mò shēng) — unfamiliar (HSK 5)
+
 ---
 
 过去十年里，我国电信运营商不断提速降费，让偏远山村也能顺畅接入高速宽带和移动网络。
@@ -119,6 +154,11 @@
 
 - 顺畅 (shùn chàng) — гладкий, бесперебойный (HSK 6)
 - 偏远 (piān yuǎn) — отдалённый (HSK 6)
+
+Over the past decade, telecom carriers kept boosting speeds and cutting fees, linking even remote mountain villages to fast broadband.
+
+- 顺畅 (shùn chàng) — smooth, seamless (HSK 6)
+- 偏远 (piān yuǎn) — remote (HSK 6)
 
 ---
 
@@ -131,6 +171,11 @@
 - 升级 (shēng jí) — обновлять, улучшать (HSK 6)
 - 干脆 (gān cuì) — попросту, решительно (HSK 5)
 
+Tired of my PC stuttering and crashing while editing HD video, I upgraded its RAM straight from 8 GB to 32 GB.
+
+- 升级 (shēng jí) — to upgrade (HSK 6)
+- 干脆 (gān cuì) — simply, decisively (HSK 5)
+
 ---
 
 手机相册里存了上万张照片和聊天视频，系统天天弹出内存不足的提示，得赶紧清理备份了。
@@ -139,6 +184,11 @@
 
 - 提示 (tí shì) — подсказка, уведомление (HSK 5)
 - 清理 (qīng lǐ) — очищать (HSK 6)
+
+With ten thousand photos and videos clogging my phone, low-memory alerts pop up daily—time to clean up and back up.
+
+- 提示 (tí shì) — prompt, alert (HSK 5)
+- 清理 (qīng lǐ) — to clean up (HSK 6)
 
 ---
 
@@ -151,6 +201,11 @@
 - 风趣 (fēng qù) — остроумный, с юмором (HSK 6)
 - 忠实 (zhōng shí) — верный, преданный (HSK 6)
 
+Winning fans with witty science clips, she amassed over three million loyal followers on short-video platforms in just six months.
+
+- 风趣 (fēng qù) — witty, humorous (HSK 6)
+- 忠实 (zhōng shí) — loyal (HSK 6)
+
 ---
 
 演唱会开票不到一分钟就售罄了，可见这位实力派歌手在年轻群体中拥有多么庞大的粉丝基础。
@@ -159,6 +214,11 @@
 
 - 庞大 (páng dà) — огромный (HSK 6)
 - 群体 (qún tǐ) — группа людей, аудитория (HSK 6)
+
+Concert tickets sold out in under a minute—proof of this powerhouse singer's massive fanbase among young listeners.
+
+- 庞大 (páng dà) — huge, massive (HSK 6)
+- 群体 (qún tǐ) — group, audience (HSK 6)
 
 ---
 
@@ -171,6 +231,11 @@
 - 瞬间 (shùn jiān) — мгновение (HSK 6)
 - 短暂 (duǎn zàn) — кратковременный (HSK 6)
 
+The moment the midnight flash sale opened, millions of incoming hits briefly crashed the e-commerce platform's servers.
+
+- 瞬间 (shùn jiān) — instant, moment (HSK 6)
+- 短暂 (duǎn zàn) — brief (HSK 6)
+
 ---
 
 为了降低机房冷却能耗，这家科技巨头把超大型数据中心和服务器集群建在了气候凉爽的贵州山谷里。
@@ -179,6 +244,11 @@
 
 - 能耗 (néng hào) — энергопотребление (HSK 6)
 - 凉爽 (liáng shuǎng) — прохладный (HSK 5)
+
+To cut cooling bills, the tech giant placed its massive data center and server clusters inside a cool mountain valley in Guizhou.
+
+- 能耗 (néng hào) — energy consumption (HSK 6)
+- 凉爽 (liáng shuǎng) — cool (HSK 5)
 
 ---
 
@@ -191,6 +261,11 @@
 - 承载 (chéng zài) — нести нагрузку, обеспечивать (HSK 6)
 - 受损 (shòu sǔn) — быть повреждённым (HSK 6)
 
+Subsea fiber-optic cables carry the vast majority of global internet data—any damage slows connections across multiple countries.
+
+- 承载 (chéng zài) — to bear, to carry (HSK 6)
+- 受损 (shòu sǔn) — damaged (HSK 6)
+
 ---
 
 小区完成光纤入户改造、铺设了全新高速光缆后，家里同时看高清电影和打网游也丝毫不卡顿。
@@ -199,6 +274,11 @@
 
 - 铺设 (pū shè) — прокладывать (кабель/рельсы) (HSK 6)
 - 丝毫 (sī háo) — ни капли, ничуть (HSK 6)
+
+Once the complex upgraded to high-speed fiber-to-the-home, streaming HD movies and gaming simultaneously stopped lagging completely.
+
+- 铺设 (pū shè) — to lay (cables) (HSK 6)
+- 丝毫 (sī háo) — not a bit (HSK 6)
 
 ---
 
@@ -211,6 +291,11 @@
 - 拦截 (lán jié) — перехватывать, блокировать (HSK 6)
 - 攻击 (gōng jī) — атаковать, атака (HSK 6)
 
+The global bank's cybersecurity team thwarted a massive hacker attack, keeping millions of customers' funds safe.
+
+- 拦截 (lán jié) — to intercept, to block (HSK 6)
+- 攻击 (gōng jī) — attack, to attack (HSK 6)
+
 ---
 
 平时不要在公共免费无线网环境下登录网银或输入密码，以免给不法黑客留下窃取信息的可乘之机。
@@ -219,6 +304,11 @@
 
 - 窃取 (qiè qǔ) — похищать, воровать (HSK 6)
 - 密码 (mì mǎ) — пароль (HSK 4)
+
+Never log into online banking or enter passwords over free public Wi-Fi, lest hackers steal your credentials.
+
+- 窃取 (qiè qǔ) — to steal (HSK 6)
+- 密码 (mì mǎ) — password (HSK 4)
 
 ---
 
@@ -231,6 +321,11 @@
 - 安装 (ān zhuāng) — устанавливать, монтировать (HSK 5)
 - 失物 (shī wù) — потерянная вещь (HSK 6)
 
+HD security cameras at complex gates and inside elevators both deter theft and help residents recover lost items.
+
+- 安装 (ān zhuāng) — to install (HSK 5)
+- 失物 (shī wù) — lost property (HSK 6)
+
 ---
 
 环保部门利用卫星遥感和河道水质自动监控设备，全天候追踪重点企业的排污情况。
@@ -239,6 +334,11 @@
 
 - 追踪 (zhuī zōng) — отслеживать (HSK 6)
 - 设备 (shè bèi) — оборудование (HSK 5)
+
+Environmental regulators combine satellite sensing with automated river monitors to track major polluters round the clock.
+
+- 追踪 (zhuī zōng) — to track (HSK 6)
+- 设备 (shè bèi) — equipment (HSK 5)
 
 ---
 
@@ -251,6 +351,11 @@ IT-отдел установил новый корпоративный межс�
 - 部署 (bù shǔ) — развёртывать, внедрять (HSK 6)
 - 恶意 (è yì) — вредоносный, злой умысел (HSK 6)
 
+IT rolled out a next-gen enterprise firewall across the intranet, blocking most phishing emails and malware.
+
+- 部署 (bù shǔ) — to deploy (HSK 6)
+- 恶意 (è yì) — malicious (HSK 6)
+
 ---
 
 在家庭和学校之间筑起一道反校园欺凌的制度防火墙，才能让每一个孩子安心快乐地成长。
@@ -259,6 +364,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 欺凌 (qī líng) — травля, буллинг (HSK 6)
 - 安心 (ān xīn) — спокойный, без тревоги (HSK 5)
+
+Building an institutional firewall against bullying between home and school lets every child grow up safe and happy.
+
+- 欺凌 (qī líng) — bullying (HSK 6)
+- 安心 (ān xīn) — at ease, secure (HSK 5)
 
 ---
 
@@ -271,6 +381,11 @@ IT-отдел установил новый корпоративный межс�
 - 开通 (kāi tōng) — подключить, активировать (HSK 5)
 - 流量 (liú liàng) — мобильный трафик (HSK 5)
 
+Remember to activate an international roaming data pack before flying out on business so maps and client chats work right after landing.
+
+- 开通 (kāi tōng) — to activate (HSK 5)
+- 流量 (liú liàng) — mobile data (HSK 5)
+
 ---
 
 我国几年前就全面取消了手机国内长途和漫游费，无论去哪个省份出差接打电话都很省心。
@@ -279,6 +394,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 取消 (qǔ xiāo) — отменять (HSK 5)
 - 省心 (shěng xīn) — без хлопот, спокойно (HSK 6)
+
+Domestic long-distance and roaming fees were scrapped years ago, making phone calls seamless across every province.
+
+- 取消 (qǔ xiāo) — to abolish, to cancel (HSK 5)
+- 省心 (shěng xīn) — worry-free (HSK 6)
 
 ---
 
@@ -291,6 +411,11 @@ IT-отдел установил новый корпоративный межс�
 - 活跃 (huó yuè) — активный (HSK 5)
 - 论文 (lùn wén) — научная статья, диссертация (HSK 5)
 
+Working on the frontier of quantum computing and biomedicine, this young scholar has published repeatedly in top journals.
+
+- 活跃 (huó yuè) — active (HSK 5)
+- 论文 (lùn wén) — paper, thesis (HSK 5)
+
 ---
 
 参加这次世界人工智能大会，让我近距离接触到了全球最前沿的机器人技术与行业应用趋势。
@@ -299,6 +424,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 趋势 (qū shì) — тенденция, тренд (HSK 5)
 - 接触 (jiē chù) — соприкасаться, знакомиться (HSK 5)
+
+Attending the World AI Conference brought me face-to-face with cutting-edge robotics and real-world industry trends.
+
+- 趋势 (qū shì) — trend (HSK 5)
+- 接触 (jiē chù) — to come into contact with (HSK 5)
 
 ---
 
@@ -311,6 +441,11 @@ IT-отдел установил новый корпоративный межс�
 - 夺冠 (duó guàn) — завоевать чемпионство (HSK 6)
 - 纪录 (jì lù) — рекорд (HSK 5)
 
+On blistering form today, the nineteen-year-old swimmer dominated the final for gold while shattering a five-year world record.
+
+- 夺冠 (duó guàn) — to win the title (HSK 6)
+- 纪录 (jì lù) — record (HSK 5)
+
 ---
 
 抢春运火车票的时候，他盯着电脑屏幕每隔两秒就猛按一次刷新键，生怕错过刚放出来的退票。
@@ -319,6 +454,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 屏幕 (píng mù) — экран (HSK 5)
 - 错过 (cuò guò) — упустить (HSK 4)
+
+Snagging Lunar New Year train tickets, he hammered refresh every two seconds afraid to miss newly released refunds.
+
+- 屏幕 (píng mù) — screen (HSK 5)
+- 错过 (cuò guò) — to miss (HSK 4)
 
 ---
 
@@ -331,6 +471,11 @@ IT-отдел установил новый корпоративный межс�
 - 画面 (huà miàn) — изображение, кадр (HSK 5)
 - 信号 (xìn hào) — сигнал (HSK 5)
 
+Whenever snow static hit our old black-and-white TV as a kid, Dad hurried to twist the long metal rabbit-ear antennas for a signal.
+
+- 画面 (huà miàn) — image, picture (HSK 5)
+- 信号 (xìn hào) — signal (HSK 5)
+
 ---
 
 如今智能手机早就把接收天线巧妙隐藏在了机身内部，外观变得更加简洁轻薄、握持舒适。
@@ -339,6 +484,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 隐藏 (yǐn cáng) — скрывать (HSK 6)
 - 简洁 (jiǎn jié) — лаконичный, простой (HSK 6)
+
+Smartphones now tuck receiving antennas neatly inside the body, giving them sleek, thin frames that feel great to hold.
+
+- 隐藏 (yǐn cáng) — to hide (HSK 6)
+- 简洁 (jiǎn jié) — minimal, clean (HSK 6)
 
 ---
 
@@ -351,6 +501,11 @@ IT-отдел установил новый корпоративный межс�
 - 规模 (guī mó) — масштаб, численность (HSK 5)
 - 融入 (róng rù) — влиться, стать частью (HSK 6)
 
+Industry reports show China's internet user base has topped one billion, with mobile pay and online shopping woven into daily life.
+
+- 规模 (guī mó) — scale, size (HSK 5)
+- 融入 (róng rù) — to blend into (HSK 6)
+
 ---
 
 这位普通外卖员雨夜帮迷路老人回家的短视频传上网后，瞬间收获了数百万热心网民的点赞。
@@ -359,6 +514,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 迷路 (mí lù) — заблудиться (HSK 4)
 - 热心 (rè xīn) — отзывчивый (HSK 4)
+
+A clip of an ordinary delivery rider guiding a lost senior home on a rainy night instantly drew millions of likes online.
+
+- 迷路 (mí lù) — to get lost (HSK 4)
+- 热心 (rè xīn) — warm-hearted (HSK 4)
 
 ---
 
@@ -371,6 +531,11 @@ IT-отдел установил новый корпоративный межс�
 - 打造 (dǎ zào) — создавать, выстраивать (HSK 6)
 - 节目 (jié mù) — телепередача, номер (HSK 4)
 
+Beyond CCTV's New Year Gala, Henan Satellite TV's stunning traditional dance specials regularly sweep social media every Eve.
+
+- 打造 (dǎ zào) — to craft, to create (HSK 6)
+- 节目 (jié mù) — TV program (HSK 4)
+
 ---
 
 这档聚焦乡村美食与非遗传承的纪录片昨晚在东方卫视首播，收视率立刻登上了同时段第一。
@@ -379,6 +544,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 传承 (chuán chéng) — наследие, передавать традиции (HSK 6)
 - 登上 (dēng shàng) — подняться на, возглавить (HSK 5)
+
+Focusing on rural food and heritage crafts, this documentary premiered last night on Dragon TV and instantly topped its timeslot.
+
+- 传承 (chuán chéng) — heritage, passing down (HSK 6)
+- 登上 (dēng shàng) — to climb onto, to top (HSK 5)
 
 ---
 
@@ -391,6 +561,11 @@ IT-отдел установил новый корпоративный межс�
 - 耳机 (ěr jī) — наушники (HSK 5)
 - 担心 (dān xīn) — беспокоиться (HSK 3)
 
+Switching to noise-canceling wireless earbuds ended the rush-hour subway dread of tangled cords catching on someone's bag.
+
+- 耳机 (ěr jī) — headphones, earbuds (HSK 5)
+- 担心 (dān xīn) — to worry (HSK 3)
+
 ---
 
 现在很多咖啡馆的桌面都内置了无线充电板，手机往上面轻轻一放就能随时补充电量。
@@ -399,6 +574,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 桌面 (zhuō miàn) — поверхность стола (HSK 5)
 - 补充 (bǔ chōng) — восполнять (HSK 5)
+
+Many cafés now embed wireless charging pads right into tables—just set your phone down to top up anytime.
+
+- 桌面 (zhuō miàn) — tabletop (HSK 5)
+- 补充 (bǔ chōng) — to replenish (HSK 5)
 
 ---
 
@@ -411,6 +591,11 @@ IT-отдел установил новый корпоративный межс�
 - 色彩 (sè cǎi) — цвет, краски (HSK 5)
 - 采购 (cǎi gòu) — закупать (HSK 6)
 
+Demanding exact color accuracy, the design studio bought pro-grade high-resolution desktop monitors.
+
+- 色彩 (sè cǎi) — color (HSK 5)
+- 采购 (cǎi gòu) — to procure, to buy (HSK 6)
+
 ---
 
 长期低头盯着笔记本电脑容易颈椎疼，在桌面上外接一台高度合适的护眼显示器舒服多了。
@@ -419,6 +604,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 舒服 (shū fu) — удобно, комфортно (HSK 3)
 - 长期 (cháng qī) — длительный (HSK 5)
+
+Hunching over a laptop all day strains the neck; plugging in an eye-care monitor at proper height feels far better.
+
+- 舒服 (shū fu) — comfortable (HSK 3)
+- 长期 (cháng qī) — long-term (HSK 5)
 
 ---
 
@@ -431,6 +621,11 @@ IT-отдел установил новый корпоративный межс�
 - 微小 (wēi xiǎo) — крошечный, мелкий (HSK 6)
 - 精密 (jīng mì) — точный, прецизионный (HSK 6)
 
+From phones to EVs, tiny precision semiconductor chips serve as the true "brains" of modern electronics.
+
+- 微小 (wēi xiǎo) — tiny (HSK 6)
+- 精密 (jīng mì) — precision (HSK 6)
+
 ---
 
 经过科研团队数年潜心攻关，这家企业成功量产了性能更强、功耗更低的新一代自研芯片。
@@ -439,6 +634,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 性能 (xìng néng) — характеристики, производительность (HSK 6)
 - 成功 (chéng gōng) — успешно (HSK 4)
+
+After years of R&D, the firm entered mass production on a faster, lower-power self-developed chip.
+
+- 性能 (xìng néng) — performance (HSK 6)
+- 成功 (chéng gōng) — successfully (HSK 4)
 
 ---
 
@@ -451,6 +651,11 @@ IT-отдел установил новый корпоративный межс�
 - 远程 (yuǎn chéng) — удалённый, дистанционный (HSK 6)
 - 提前 (tí qián) — заранее (HSK 4)
 
+Before heading home, I just open the app remotely to fire up the robot vacuum and AC half an hour early.
+
+- 远程 (yuǎn chéng) — remote (HSK 6)
+- 提前 (tí qián) — in advance (HSK 4)
+
 ---
 
 儿子生日那天收到了爷爷送的越野遥控赛车，高兴得立刻拉着小伙伴们跑去小区广场试玩。
@@ -459,6 +664,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 越野 (yuè yě) — внедорожный, по пересечённой местности (HSK 6)
 - 广场 (guǎng chǎng) — площадь (HSK 4)
+
+For his birthday, my son got an off-road RC race car from Grandpa and dashed straight to the courtyard with friends to test it.
+
+- 越野 (yuè yě) — off-road (HSK 6)
+- 广场 (guǎng chǎng) — square, plaza (HSK 4)
 
 ---
 
@@ -471,6 +681,11 @@ IT-отдел установил новый корпоративный межс�
 - 尺寸 (chǐ cùn) — размер, габариты (HSK 6)
 - 美观 (měi guān) — красивый, эстетичный (HSK 6)
 
+Unlike bulky old CRT sets, slim energy-saving flat-screen LCD TVs mount neatly on the wall, looking sleek and saving space.
+
+- 尺寸 (chǐ cùn) — size, dimensions (HSK 6)
+- 美观 (měi guān) — attractive, aesthetic (HSK 6)
+
 ---
 
 机场候机大厅的巨大液晶显示屏实时滚动着各趟航班的登机口与起飞状态，一目了然。
@@ -479,6 +694,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 实时 (shí shí) — в реальном времени (HSK 6)
 - 滚动 (gǔn dòng) — прокручиваться, катиться (HSK 6)
+
+Huge LCD departure boards in the terminal stream gates and flight status in real time—crystal clear at a glance.
+
+- 实时 (shí shí) — real-time (HSK 6)
+- 滚动 (gǔn dòng) — to scroll (HSK 6)
 
 ---
 
@@ -491,6 +711,11 @@ IT-отдел установил новый корпоративный межс�
 - 熟悉 (shú xī) — знакомый (HSK 4)
 - 感动 (gǎn dòng) — трогать до глубины души (HSK 4)
 
+When the familiar theme swelled and the giant silver screen lit up, longtime film fans throughout the theater teared up.
+
+- 熟悉 (shú xī) — familiar (HSK 4)
+- 感动 (gǎn dòng) — moved, touched (HSK 4)
+
 ---
 
 这位在话剧舞台深耕十年的实力女演员首次登上大银幕，就凭借细腻表演斩获最佳新人奖。
@@ -499,6 +724,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 细腻 (xì nì) — тонкий, деликатный (HSK 6)
 - 表演 (biǎo yǎn) — игра, исполнение (HSK 4)
+
+After ten years on the theater stage, the actress made her big-screen debut and won Best Newcomer for her nuanced turn.
+
+- 细腻 (xì nì) — delicate, subtle (HSK 6)
+- 表演 (biǎo yǎn) — acting, performance (HSK 4)
 
 ---
 
@@ -511,6 +741,11 @@ IT-отдел установил новый корпоративный межс�
 - 损坏 (sǔn huài) — повредиться, сломаться (HSK 6)
 - 恢复 (huī fù) — восстанавливать (HSK 5)
 
+Never keep vital work files solely on a local hard drive—if hardware dies suddenly, recovery is a nightmare.
+
+- 损坏 (sǔn huài) — to break, to be damaged (HSK 6)
+- 恢复 (huī fù) — to recover (HSK 5)
+
 ---
 
 把旧笔记本里的机械硬盘换成高速固态硬盘后，开机时间直接从一分钟缩短到了八秒钟。
@@ -519,6 +754,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 缩短 (suō duǎn) — сокращать (HSK 5)
 - 开机 (kāi jī) — включать (компьютер/телефон) (HSK 5)
+
+Swapping my old laptop's spinning drive for a fast SSD slashed boot time from a full minute to eight seconds.
+
+- 缩短 (suō duǎn) — to shorten (HSK 5)
+- 开机 (kāi jī) — to boot up (HSK 5)
 
 ---
 
@@ -531,6 +771,11 @@ IT-отдел установил новый корпоративный межс�
 - 查询 (chá xún) — искать, справляться (HSK 5)
 - 功能 (gōng néng) — функция (HSK 5)
 
+The revamped campus portal redesigned its homepage, pinning class schedules and library bookings right up top.
+
+- 查询 (chá xún) — to query, to look up (HSK 5)
+- 功能 (gōng néng) — function, feature (HSK 5)
+
 ---
 
 点开他的个人社交媒体主页，里面清一色全都是他走遍全国各地拍摄的星空与雪山摄影作品。
@@ -539,6 +784,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 拍摄 (pāi shè) — снимать (фото/видео) (HSK 5)
 - 作品 (zuò pǐn) — работы, произведения (HSK 5)
+
+Open his social media homepage and it's pure starry skies and snowy peaks shot all across the country.
+
+- 拍摄 (pāi shè) — to photograph, to shoot (HSK 5)
+- 作品 (zuò pǐn) — works (HSK 5)
 
 ---
 
@@ -551,6 +801,11 @@ IT-отдел установил новый корпоративный межс�
 - 漫步 (màn bù) — прогуливаться (HSK 6)
 - 眼镜 (yǎn jìng) — очки (HSK 3)
 
+Slip on these VR goggles and stroll right inside the ancient Roman Colosseum from two thousand years ago without leaving your sofa.
+
+- 漫步 (màn bù) — to stroll (HSK 6)
+- 眼镜 (yǎn jìng) — glasses, goggles (HSK 3)
+
 ---
 
 网络虚拟世界虽然丰富多彩，但我们绝不能因此忽视现实生活中与亲友面对面的真诚交流。
@@ -559,6 +814,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 忽视 (hū shì) — игнорировать, упускать (HSK 5)
 - 真诚 (zhēn chéng) — искренний (HSK 5)
+
+Rich as virtual worlds are, we must never neglect honest face-to-face connection with real family and friends.
+
+- 忽视 (hū shì) — to neglect (HSK 5)
+- 真诚 (zhēn chéng) — sincere (HSK 5)
 
 ---
 
@@ -571,6 +831,11 @@ IT-отдел установил новый корпоративный межс�
 - 免费 (miǎn fèi) — бесплатно (HSK 4)
 - 安全 (ān quán) — безопасность, безопасный (HSK 4)
 
+To make aging apartments safer, the neighborhood installed free smart smoke-alarm units in every solo senior's home this year.
+
+- 免费 (miǎn fèi) — free of charge (HSK 4)
+- 安全 (ān quán) — safe, safety (HSK 4)
+
 ---
 
 这件摆在美术馆中庭的大型互动光影装置非常奇妙，只要观众走近，灯光就会随脚步变换颜色。
@@ -579,6 +844,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 互动 (hù dòng) — интерактивный, взаимодействовать (HSK 5)
 - 变换 (biàn huàn) — меняться, чередоваться (HSK 6)
+
+This interactive light-and-shadow installation in the gallery atrium shifts colors with every visitor's footsteps.
+
+- 互动 (hù dòng) — interactive (HSK 5)
+- 变换 (biàn huàn) — to shift, to transform (HSK 6)
 
 ---
 
@@ -591,6 +861,11 @@ IT-отдел установил новый корпоративный межс�
 - 注视 (zhù shì) — пристально смотреть (HSK 6)
 - 太空 (tài kōng) — космос (HSK 5)
 
+Under millions of breathless eyes, the Shenzhou crewed spacecraft lifted off with a deafening roar toward vast space.
+
+- 注视 (zhù shì) — to gaze intently (HSK 6)
+- 太空 (tài kōng) — outer space (HSK 5)
+
 ---
 
 宇航员在空间站圆满完成半年科学实验任务后，乘坐返回舱飞船平稳降落在了预定草原着陆场。
@@ -599,6 +874,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 圆满 (yuán mǎn) — успешный, безупречный (HSK 6)
 - 降落 (jiàng luò) — приземляться, садиться (HSK 5)
+
+Wrapping up six months of station experiments, astronauts touched down smoothly inside the return capsule on the grassland landing zone.
+
+- 圆满 (yuán mǎn) — satisfactory, complete (HSK 6)
+- 降落 (jiàng luò) — to land (HSK 5)
 
 ---
 
@@ -611,6 +891,11 @@ IT-отдел установил новый корпоративный межс�
 - 画质 (huà zhì) — качество изображения (HSK 6)
 - 替代 (tì dài) — заменять (HSK 6)
 
+Handy as phone cameras keep getting, pro digital DSLRs stay irreplaceable for photographers chasing peak image quality.
+
+- 画质 (huà zhì) — image quality (HSK 6)
+- 替代 (tì dài) — to replace (HSK 6)
+
 ---
 
 每逢双十一大促，各大电商平台的手机、平板和蓝牙音箱等数码产品总是降价幅度最大的品类。
@@ -619,6 +904,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 降价 (jiàng jià) — снижать цену (HSK 5)
 - 产品 (chǎn pǐn) — продукция, товар (HSK 5)
+
+Every Singles' Day sale, digital gadgets—phones, tablets, Bluetooth speakers—post the steepest markdowns across platforms.
+
+- 降价 (jiàng jià) — to cut prices (HSK 5)
+- 产品 (chǎn pǐn) — product (HSK 5)
 
 ---
 
@@ -631,6 +921,11 @@ IT-отдел установил новый корпоративный межс�
 - 保留 (bǎo liú) — сохранять (HSK 5)
 - 新闻 (xīn wén) — новости (HSK 3)
 
+Grandpa still wakes early for radio broadcasts, clicking on his vintage bedside set every dawn for news and opera.
+
+- 保留 (bǎo liú) — to keep, to preserve (HSK 5)
+- 新闻 (xīn wén) — news (HSK 3)
+
 ---
 
 居家应急包里最好常备一台手摇发电的小收音机，万一遇到台风断电断网还能及时接收官方预警。
@@ -639,6 +934,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 预警 (yù jǐng) — предупреждение, оповещение (HSK 6)
 - 接收 (jiē shōu) — принимать (сигнал) (HSK 6)
+
+Keep a hand-crank radio inside your home emergency kit—if typhoons knock out power and cell towers, you still catch official alerts.
+
+- 预警 (yù jǐng) — early warning (HSK 6)
+- 接收 (jiē shōu) — to receive (HSK 6)
 
 ---
 
@@ -651,6 +951,11 @@ IT-отдел установил новый корпоративный межс�
 - 养成 (yǎng chéng) — выработать (привычку) (HSK 4)
 - 论文 (lùn wén) — диплом, научная работа (HSK 5)
 
+After a sudden blue screen nearly cost me my thesis, I started backing everything up weekly to both cloud storage and an external drive.
+
+- 养成 (yǎng chéng) — to form (a habit) (HSK 4)
+- 论文 (lùn wén) — thesis, paper (HSK 5)
+
 ---
 
 给手机升级新系统之前，工程师建议先完整备份微信聊天记录和家庭相册，以防意外丢失。
@@ -659,6 +964,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 完整 (wán zhěng) — полный, целый (HSK 5)
 - 丢失 (diū shī) — потерять, утратить (HSK 6)
+
+Before updating your phone OS, engineers advise backing up chat logs and photo albums completely to guard against surprise loss.
+
+- 完整 (wán zhěng) — complete, full (HSK 5)
+- 丢失 (diū shī) — to lose (HSK 6)
 
 ---
 
@@ -671,6 +981,11 @@ IT-отдел установил новый корпоративный межс�
 - 减轻 (jiǎn qīng) — облегчать, уменьшать (HSK 5)
 - 纪念品 (jì niàn pǐn) — сувенир, памятная вещь (HSK 5)
 
+To shave weight, modern ultrabooks dropped optical drives long ago, turning old movie DVDs into keepsakes.
+
+- 减轻 (jiǎn qīng) — to reduce (HSK 5)
+- 纪念品 (jì niàn pǐn) — souvenir, keepsake (HSK 5)
+
 ---
 
 这张经典专辑的原版限量光盘虽然发行于二十年前，但音质纯净通透，至今仍是发烧友心头好。
@@ -679,6 +994,11 @@ IT-отдел установил новый корпоративный межс�
 
 - 发行 (fā xíng) — выпускать, издавать (HSK 6)
 - 纯净 (chún jìng) — чистый, прозрачный (HSK 6)
+
+Though issued twenty years ago, this limited original CD still sounds remarkably pure and crisp—a favorite among audiophiles.
+
+- 发行 (fā xíng) — to release, to issue (HSK 6)
+- 纯净 (chún jìng) — pure, clear (HSK 6)
 
 ---
 
@@ -691,6 +1011,11 @@ IT-отдел установил новый корпоративный межс�
 - 可疑 (kě yí) — подозрительный (HSK 6)
 - 扫描 (sǎo miáo) — сканировать (HSK 5)
 
+Clicking a shady email attachment flooded my screen with pop-ups—I cut the internet fast and ran a full antivirus scan.
+
+- 可疑 (kě yí) — suspicious (HSK 6)
+- 扫描 (sǎo miáo) — to scan (HSK 5)
+
 ---
 
 平时给电脑定期更新系统补丁、开启实时防护杀毒，就能挡住绝大多数常见的木马程序。
@@ -699,3 +1024,10 @@ IT-отдел установил новый корпоративный межс�
 
 - 定期 (dìng qī) — регулярно (HSK 5)
 - 更新 (gēng xīn) — обновлять (HSK 5)
+
+Regularly patching your system and keeping real-time antivirus active blocks most everyday trojans.
+
+- 定期 (dìng qī) — regularly (HSK 5)
+- 更新 (gēng xīn) — to update (HSK 5)
+
+---

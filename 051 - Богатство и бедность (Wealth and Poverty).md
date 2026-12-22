@@ -44,6 +44,11 @@
 - 庄园 (zhuāng yuán) — поместье, усадьба (HSK 6)
 - 开放 (kāi fàng) — открывать (для посещения) (HSK 5)
 
+This eighteenth-century manor once belonged to a European noble family and now welcomes the public as an art museum.
+
+- 庄园 (zhuāng yuán) — estate, manor (HSK 6)
+- 开放 (kāi fàng) — to open to the public (HSK 5)
+
 ---
 
 真正的精神贵族并不取决于银行账户里有多少存款，而在于内心的高尚品格与对他人的慈悲。
@@ -52,6 +57,11 @@
 
 - 取决于 (qǔ jué yú) — зависеть от (HSK 6)
 - 高尚 (gāo shàng) — благородный, возвышенный (HSK 6)
+
+True nobility has nothing to do with bank balances—it lives in upright character and compassion for others.
+
+- 取决于 (qǔ jué yú) — to depend on (HSK 6)
+- 高尚 (gāo shàng) — noble (HSK 6)
 
 ---
 
@@ -64,6 +74,11 @@
 - 低调 (dī diào) — скромный, неброский (HSK 6)
 - 存款 (cún kuǎn) — вклад, сбережения (HSK 5)
 
+This self-made billionaire lives remarkably simply—flying economy while quietly funding fifty Hope elementary schools.
+
+- 低调 (dī diào) — low-key, modest (HSK 6)
+- 存款 (cún kuǎn) — deposit, savings (HSK 5)
+
 ---
 
 他总幻想买彩票中大奖一夜变成大富翁，却连每天准时起床上班这样的小事都坚持不了。
@@ -72,6 +87,11 @@
 
 - 幻想 (huàn xiǎng) — фантазировать (HSK 5)
 - 坚持 (jiān chí) — держаться, упорствовать (HSK 4)
+
+He daydreams of winning the lottery and turning millionaire overnight, yet can't even keep showing up to work on time.
+
+- 幻想 (huàn xiǎng) — to fantasize (HSK 5)
+- 坚持 (jiān chí) — to stick to (HSK 4)
 
 ---
 
@@ -84,6 +104,11 @@
 - 吉利 (jí lì) — счастливый, благополучный (HSK 6)
 - 春节 (chūn jié) — Праздник весны (Новый год) (HSK 4)
 
+Visiting kin over Spring Festival, everyone greets each other with "Gong Xi Fa Cai," wishing a thriving, lucky year ahead.
+
+- 吉利 (jí lì) — auspicious, lucky (HSK 6)
+- 春节 (chūn jié) — Spring Festival (HSK 4)
+
 ---
 
 脚踏实地把产品品质和服务口碑做好，企业自然会稳步盈利，千万别走歪门邪道想着投机发财。
@@ -92,6 +117,11 @@
 
 - 盈利 (yíng lì) — получать прибыль (HSK 6)
 - 口碑 (kǒu bēi) — репутация, молва (HSK 6)
+
+Nail quality and word of mouth steadily and profits follow naturally—skip shady shortcuts chasing quick riches.
+
+- 盈利 (yíng lì) — to turn a profit (HSK 6)
+- 口碑 (kǒu bēi) — reputation (HSK 6)
 
 ---
 
@@ -104,6 +134,11 @@
 - 肥沃 (féi wò) — плодородный (HSK 6)
 - 便利 (biàn lì) — удобный (HSK 5)
 
+Fertile and well-connected, this Jiangnan water town has long been a prosperous "land of fish and rice."
+
+- 肥沃 (féi wò) — fertile (HSK 6)
+- 便利 (biàn lì) — convenient (HSK 5)
+
 ---
 
 物质生活越来越富足之后，人们开始把更多精力投入到旅游、阅读和艺术欣赏等精神追求上。
@@ -112,6 +147,11 @@
 
 - 物质 (wù zhì) — материальный (HSK 5)
 - 追求 (zhuī qiú) — стремление, стремиться (HSK 5)
+
+As material comfort rises, people pour more energy into travel, reading, art, and richer inner lives.
+
+- 物质 (wù zhì) — material (HSK 5)
+- 追求 (zhuī qiú) — pursuit, to pursue (HSK 5)
 
 ---
 
@@ -124,6 +164,11 @@
 - 公布 (gōng bù) — публиковать, объявлять (HSK 5)
 - 首次 (shǒu cì) — впервые (HSK 6)
 
+The latest global tech rich list debuted several young founders working deep in AI and clean energy.
+
+- 公布 (gōng bù) — to publish, to release (HSK 5)
+- 首次 (shǒu cì) — for the first time (HSK 6)
+
 ---
 
 许多西方慈善富豪选择在晚年将大部分个人资产捐给科研和教育基金，以回馈社会大众。
@@ -132,6 +177,11 @@
 
 - 慈善 (cí shàn) — благотворительность (HSK 6)
 - 回馈 (huí kuì) — отблагодарить, вернуть долг обществу (HSK 6)
+
+Many philanthropic billionaires pledge most of their wealth in later life to science and education funds to give back.
+
+- 慈善 (cí shàn) — charity (HSK 6)
+- 回馈 (huí kuì) — to give back (HSK 6)
 
 ---
 
@@ -144,6 +194,11 @@
 - 公平 (gōng píng) — справедливый (HSK 5)
 - 避免 (bì miǎn) — избегать (HSK 5)
 
+Fair, strong public schooling keeps upward mobility open and stops income classes from hardening.
+
+- 公平 (gōng píng) — fair (HSK 5)
+- 避免 (bì miǎn) — to avoid (HSK 5)
+
 ---
 
 这项针对新市民住房保障的惠民政策，精准覆盖了城市里的中低收入工薪阶层。
@@ -152,6 +207,11 @@
 
 - 覆盖 (fù gài) — охватывать (HSK 6)
 - 精准 (jīng zhǔn) — точный, адресный (HSK 6)
+
+This housing support policy targets new city residents, precisely reaching low- and middle-income working families.
+
+- 覆盖 (fù gài) — to cover (HSK 6)
+- 精准 (jīng zhǔn) — targeted, precise (HSK 6)
 
 ---
 
@@ -164,6 +224,11 @@
 - 资金 (zī jīn) — средства, капитал (HSK 5)
 - 房租 (fáng zū) — арендная плата (HSK 5)
 
+Cash flow ran so tight in his startup's first year that he once couldn't scrape together next month's rent.
+
+- 资金 (zī jīn) — funds, capital (HSK 5)
+- 房租 (fáng zū) — rent (HSK 5)
+
 ---
 
 在众人面前被直接拆穿谎言后，他脸涨得通红，神情窘迫得恨不得找条地缝钻进去。
@@ -172,6 +237,11 @@
 
 - 拆穿 (chāi chuān) — разоблачить (HSK 6)
 - 神情 (shén qíng) — выражение лица (HSK 6)
+
+Exposed in his lie before everyone, his face flushed crimson—so embarrassed he wished the floor would swallow him whole.
+
+- 拆穿 (chāi chuān) — to expose (HSK 6)
+- 神情 (shén qíng) — expression (HSK 6)
 
 ---
 
@@ -184,6 +254,11 @@
 - 单薄 (dān bó) — тонкий, лёгкий (об одежде) (HSK 6)
 - 救助 (jiù zhù) — оказывать помощь, спасать (HSK 6)
 
+On a freezing winter night, officers spotted a thinly dressed drifter begging on the station plaza and brought him straight to a shelter.
+
+- 单薄 (dān bó) — thin (clothing) (HSK 6)
+- 救助 (jiù zhù) — to aid, to rescue (HSK 6)
+
 ---
 
 现在各地民政部门完善了社会兜底保障机制，街头靠乞讨维生的现象已经比十年前少多了。
@@ -192,6 +267,11 @@
 
 - 完善 (wán shàn) — совершенствовать (HSK 5)
 - 现象 (xiàn xiàng) — явление (HSK 5)
+
+With stronger social safety nets in place, street begging has become far rarer than a decade ago.
+
+- 完善 (wán shàn) — to improve (HSK 5)
+- 现象 (xiàn xiàng) — phenomenon (HSK 5)
 
 ---
 
@@ -204,6 +284,11 @@
 - 平等 (píng děng) — равный (HSK 5)
 - 待遇 (dài yù) — обращение, условия, льготы (HSK 5)
 
+Everyone stands equal before the law—no official deserves special perks or privileges above the rules.
+
+- 平等 (píng děng) — equal (HSK 5)
+- 待遇 (dài yù) — treatment, perks (HSK 5)
+
 ---
 
 成为航空公司金卡会员后，可以享受机场贵宾休息室和优先登机等多项专属出行特权。
@@ -212,6 +297,11 @@
 
 - 优先 (yōu xiān) — приоритетный, в первую очередь (HSK 6)
 - 专属 (zhuān shǔ) — эксклюзивный, персональный (HSK 6)
+
+Airline gold status unlocks airport lounges, priority boarding, and other exclusive travel privileges.
+
+- 优先 (yōu xiān) — priority (HSK 6)
+- 专属 (zhuān shǔ) — exclusive (HSK 6)
 
 ---
 
@@ -224,6 +314,11 @@
 - 节俭 (jié jiǎn) — бережливый, экономный (HSK 6)
 - 大方 (dà fang) — щедрый (HSK 5)
 
+Old Wang pinches pennies on his own clothes and meals, yet turns extraordinarily generous donating to village roads and schools.
+
+- 节俭 (jié jiǎn) — frugal, thrifty (HSK 6)
+- 大方 (dà fang) — generous (HSK 5)
+
 ---
 
 有些年轻人为了在朋友面前装阔绰，不惜刷爆多张信用卡买奢侈品，结果背上了沉重债务。
@@ -232,6 +327,11 @@
 
 - 不惜 (bù xī) — не жалея, не останавливаясь перед (HSK 6)
 - 债务 (zhài wù) — долг, задолженность (HSK 6)
+
+Some youths max out credit cards on luxury goods just to act loaded in front of friends, sinking under heavy debt.
+
+- 不惜 (bù xī) — stopping at nothing (HSK 6)
+- 债务 (zhài wù) — debt (HSK 6)
 
 ---
 
@@ -244,6 +344,11 @@
 - 淡泊 (dàn bó) — равнодушный к мирской суете (HSK 6)
 - 潜心 (qián xīn) — сосредоточенно, вдумчиво (HSK 6)
 
+Indifferent to fame and fortune, the veteran scientist turned down lucrative endorsements to focus quietly on basic research.
+
+- 淡泊 (dàn bó) — aloof from fame/wealth (HSK 6)
+- 潜心 (qián xīn) — deeply focused (HSK 6)
+
 ---
 
 在浮躁的名利场里，一个人如果守不住内心底线，很容易就会在追逐金钱与虚荣中迷失自我。
@@ -252,6 +357,11 @@
 
 - 浮躁 (fú zào) — суетливый, поверхностный (HSK 6)
 - 迷失 (mí shī) — потеряться, сбиться с пути (HSK 6)
+
+In a noisy chase for status and cash, anyone without inner boundaries easily loses themselves in vanity.
+
+- 浮躁 (fú zào) — impetuous, restless (HSK 6)
+- 迷失 (mí shī) — to lose one's way (HSK 6)
 
 ---
 
@@ -264,6 +374,11 @@
 - 尊严 (zūn yán) — достоинство (HSK 6)
 - 悲惨 (bēi cǎn) — трагический, жалкий (HSK 6)
 
+Ancient Roman war captives were forced into slavery, enduring grim lives in arenas and estates stripped of dignity and freedom.
+
+- 尊严 (zūn yán) — dignity (HSK 6)
+- 悲惨 (bēi cǎn) — miserable (HSK 6)
+
 ---
 
 智能手机本该是方便沟通的高效工具，千万不要整天沉迷刷屏，反倒让自己成了手机的奴隶。
@@ -272,6 +387,11 @@
 
 - 沉迷 (chén mí) — увязать, впадать в зависимость (HSK 6)
 - 工具 (gōng jù) — инструмент (HSK 4)
+
+Smartphones should be handy tools, not masters—don't scroll yourself into becoming a slave to your screen.
+
+- 沉迷 (chén mí) — to be addicted to (HSK 6)
+- 工具 (gōng jù) — tool (HSK 4)
 
 ---
 
@@ -284,6 +404,11 @@
 - 度假 (dù jià) — проводить отпуск (HSK 5)
 - 装修 (zhuāng xiū) — отделка, ремонт (HSK 5)
 
+Perched beside the bay, this lavish five-star resort frames endless sapphire sea through floor-to-ceiling windows.
+
+- 度假 (dù jià) — to vacation (HSK 5)
+- 装修 (zhuāng xiū) — decor, renovation (HSK 5)
+
 ---
 
 这部历史大片汇聚了多位影帝影后，演员阵容堪称豪华，还没上映预售票房就已突破亿元。
@@ -292,6 +417,11 @@
 
 - 汇聚 (huì jù) — собирать вместе (HSK 6)
 - 阵容 (zhèn róng) — состав (команды/актёров) (HSK 6)
+
+Packed with award-winning stars, this blockbuster historical epic racked up over 100 million yuan in presales before opening.
+
+- 汇聚 (huì jù) — to bring together (HSK 6)
+- 阵容 (zhèn róng) — cast, lineup (HSK 6)
 
 ---
 
@@ -304,6 +434,11 @@
 - 勤劳 (qín láo) — трудолюбивый (HSK 5)
 - 乡下 (xiāng xià) — деревня, село (HSK 5)
 
+To put both kids through college at once, their hardworking parents scrimped for years in the village, never buying themselves new clothes.
+
+- 勤劳 (qín láo) — hardworking (HSK 5)
+- 乡下 (xiāng xià) — countryside (HSK 5)
+
 ---
 
 刚工作那两年，小陈为了尽快攒够买房首付，每天自己带午饭、节衣缩食，终于实现了安家梦想。
@@ -312,6 +447,11 @@
 
 - 攒 (zǎn) — копить (HSK 6)
 - 实现 (shí xiàn) — осуществить (HSK 5)
+
+Living frugally and packing homemade lunches during his first two working years let Xiao Chen save his down payment and buy a home.
+
+- 攒 (zǎn) — to save up (HSK 6)
+- 实现 (shí xiàn) — to realize (HSK 5)
 
 ---
 
@@ -324,6 +464,11 @@
 - 闭塞 (bì sè) — глухой, отрезанный (HSK 6)
 - 生态 (shēng tài) — экологический (HSK 6)
 
+Once isolated and dirt-poor, this mountain village now boasts paved roads, eco-tourism, and neat modern houses.
+
+- 闭塞 (bì sè) — isolated (HSK 6)
+- 生态 (shēng tài) — ecological (HSK 6)
+
 ---
 
 真正可怕的往往不是物质上的暂时贫穷，而是精神上的懒惰以及对未来彻底丧失希望。
@@ -332,6 +477,11 @@
 
 - 暂时 (zàn shí) — временный (HSK 4)
 - 丧失 (sàng shī) — утратить, потерять (HSK 6)
+
+Often scarier than temporary material poverty is laziness of spirit and losing all hope for tomorrow.
+
+- 暂时 (zàn shí) — temporary (HSK 4)
+- 丧失 (sàng shī) — to lose (HSK 6)
 
 ---
 
@@ -344,6 +494,11 @@
 - 打烊 (dǎ yàng) — закрываться (о магазине) (HSK 6)
 - 饥饿 (jī è) — голодный, голод (HSK 6)
 
+Every snowy evening before closing, the kind baker hands warm loaves to hungry beggars passing outside.
+
+- 打烊 (dǎ yàng) — to close shop (HSK 6)
+- 饥饿 (jī è) — hungry (HSK 6)
+
 ---
 
 马克·吐温的经典小说《王子与乞丐》通过互换身份的奇遇，深刻讽刺了当时的等级不公。
@@ -352,6 +507,11 @@
 
 - 互换 (hù huàn) — обменяться (HSK 6)
 - 讽刺 (fěng cì) — высмеивать, сатира (HSK 6)
+
+Mark Twain's "The Prince and the Pauper" swaps two boys' identities to sharply satirize class injustice.
+
+- 互换 (hù huàn) — to swap (HSK 6)
+- 讽刺 (fěng cì) — to satirize (HSK 6)
 
 ---
 
@@ -364,6 +524,11 @@
 - 不懈 (bù xiè) — неустанный (HSK 6)
 - 荒凉 (huāng liáng) — пустынный, заброшенный (HSK 6)
 
+Decades of relentless effort lifted this once barren county into comfortable, thriving prosperity.
+
+- 不懈 (bù xiè) — untiring (HSK 6)
+- 荒凉 (huāng liáng) — desolate (HSK 6)
+
 ---
 
 他们家虽然算不上大富大贵，但夫妻俩工作稳定、衣食无忧，在城里过着温馨富足的小康日子。
@@ -372,6 +537,11 @@
 
 - 温馨 (wēn xīn) — уютный, тёплый (HSK 6)
 - 稳定 (wěn dìng) — стабильный (HSK 5)
+
+Not mega-rich, yet with steady jobs and zero money worries, they enjoy a warm, comfortable middle-class life.
+
+- 温馨 (wēn xīn) — cozy, warm (HSK 6)
+- 稳定 (wěn dìng) — stable (HSK 5)
 
 ---
 
@@ -384,6 +554,11 @@
 - 理性 (lǐ xìng) — разумный, рациональный (HSK 6)
 - 追捧 (zhuī pěng) — гоняться за, превозносить (HSK 6)
 
+As spending habits mature, many young buyers skip blindly chasing luxury bags priced in the tens of thousands.
+
+- 理性 (lǐ xìng) — rational (HSK 6)
+- 追捧 (zhuī pěng) — to chase eagerly (HSK 6)
+
 ---
 
 对工作节奏快得喘不过气的大城市上班族而言，周末睡到自然醒简直是一种难得的奢侈享受。
@@ -392,6 +567,11 @@
 
 - 节奏 (jié zòu) — ритм, темп (HSK 6)
 - 难得 (nán dé) — редкий (HSK 5)
+
+For breathless big-city workers, simply sleeping in naturally on weekends feels like a rare luxury.
+
+- 节奏 (jié zòu) — pace, rhythm (HSK 6)
+- 难得 (nán dé) — rare (HSK 5)
 
 ---
 
@@ -404,6 +584,11 @@
 - 蕴藏 (yùn cáng) — таить в себе, содержать (HSK 6)
 - 矿产 (kuàng chǎn) — полезные ископаемые (HSK 6)
 
+Deep beneath the seabed lie both ancient Maritime Silk Road shipwrecks and rich natural gas and mineral treasures.
+
+- 蕴藏 (yùn cáng) — to contain, to hide (HSK 6)
+- 矿产 (kuàng chǎn) — minerals (HSK 6)
+
 ---
 
 老一辈手艺人脑子里记着上百种传统编织技法，对非遗保护来说是一座无价的文化宝藏。
@@ -412,6 +597,11 @@
 
 - 无价 (wú jià) — бесценный (HSK 6)
 - 技法 (jì fǎ) — техника, приём (HSK 6)
+
+Elderly artisans keeping a hundred weaving techniques in their heads represent a priceless cultural treasure.
+
+- 无价 (wú jià) — priceless (HSK 6)
+- 技法 (jì fǎ) — technique (HSK 6)
 
 ---
 
@@ -424,6 +614,11 @@
 - 严禁 (yán jìn) — строго запрещать (HSK 6)
 - 建立 (jiàn lì) — создавать (HSK 5)
 
+Changbai Mountain's primeval forest nurtures prized ginseng and lingzhi under strict reserve protection against poaching.
+
+- 严禁 (yán jìn) — to strictly prohibit (HSK 6)
+- 建立 (jiàn lì) — to establish (HSK 5)
+
 ---
 
 博物馆特展厅里展出了一批明清宫廷名贵玉器和书画，每件文物前都配有详细的语音讲解。
@@ -432,6 +627,11 @@
 
 - 展出 (zhǎn chū) — выставлять (HSK 6)
 - 详细 (xiáng xì) — подробный (HSK 4)
+
+The museum's special gallery displays precious Ming-Qing court jades and scrolls with detailed audio guides.
+
+- 展出 (zhǎn chū) — to display (HSK 6)
+- 详细 (xiáng xì) — detailed (HSK 4)
 
 ---
 
@@ -444,6 +644,11 @@
 - 低谷 (dī gǔ) — спад, трудная полоса (HSK 6)
 - 真情 (zhēn qíng) — искреннее чувство (HSK 6)
 
+Fair-weather praise is easy; standing by a friend in dark times is rare—loyalty in tough lows counts most.
+
+- 低谷 (dī gǔ) — low point (HSK 6)
+- 真情 (zhēn qíng) — true affection (HSK 6)
+
 ---
 
 他犯错后没有寻找任何借口推卸责任，而是当众诚恳道歉并立即弥补，这种担当精神十分可贵。
@@ -452,6 +657,11 @@
 
 - 诚恳 (chéng kěn) — искренний, честный (HSK 6)
 - 弥补 (mí bǔ) — восполнять, исправлять (HSK 6)
+
+Owning mistakes plainly without excuses, apologizing openly, and fixing them right away shows rare integrity.
+
+- 诚恳 (chéng kěn) — sincere (HSK 6)
+- 弥补 (mí bǔ) — to make up for (HSK 6)
 
 ---
 
@@ -464,6 +674,11 @@
 - 不起眼 (bù qǐ yǎn) — неприметный (HSK 6)
 - 鉴定 (jiàn dìng) — оценивать, проводить экспертизу (HSK 6)
 
+That unremarkable teapot in Grandpa's study turned out under expert appraisal to be a priceless Qing masterwork.
+
+- 不起眼 (bù qǐ yǎn) — unassuming (HSK 6)
+- 鉴定 (jiàn dìng) — to appraise (HSK 6)
+
 ---
 
 在信息爆炸的时代，光会背书早已不值钱了，真正稀缺的是独立思考和解决复杂问题的能力。
@@ -472,6 +687,11 @@
 
 - 稀缺 (xī quē) — редкий, дефицитный (HSK 6)
 - 复杂 (fù zá) — сложный (HSK 4)
+
+In today's info flood, pure rote memory isn't worth much—independent thought and solving messy problems hold real value.
+
+- 稀缺 (xī quē) — scarce (HSK 6)
+- 复杂 (fù zá) — complex (HSK 4)
 
 ---
 
@@ -484,6 +704,11 @@
 - 继承 (jì chéng) — наследовать (HSK 6)
 - 肆意 (sì yì) — безудержно, произвольно (HSK 6)
 
+Squandering his father's rich inheritance on partying and excess wiped out the entire fortune in under five years.
+
+- 继承 (jì chéng) — to inherit (HSK 6)
+- 肆意 (sì yì) — recklessly (HSK 6)
+
 ---
 
 青春时光就像沙漏里的细沙一样一去不返，千万别把大好年华随意挥霍在毫无意义的熬夜刷手机上。
@@ -492,6 +717,11 @@
 
 - 年华 (nián huá) — молодые годы, время (HSK 6)
 - 熬夜 (áo yè) — не спать допоздна (HSK 5)
+
+Youth slips away like sand in an hourglass—stop squandering golden years on mindless late-night phone scrolling.
+
+- 年华 (nián huá) — prime years (HSK 6)
+- 熬夜 (áo yè) — to stay up late (HSK 5)
 
 ---
 
@@ -504,6 +734,11 @@
 - 电商 (diàn shāng) — электронная коммерция (HSK 6)
 - 带领 (dài lǐng) — вести за собой (HSK 5)
 
+Back home after college, she sold local honey and walnuts nationwide via livestream e-commerce, helping the whole village prosper.
+
+- 电商 (diàn shāng) — e-commerce (HSK 6)
+- 带领 (dài lǐng) — to lead (HSK 5)
+
 ---
 
 要致富先修路，自从这条平坦宽阔的盘山公路通车后，山里的农产品外运成本立刻降了一半。
@@ -512,6 +747,11 @@
 
 - 平坦 (píng tǎn) — ровный (HSK 6)
 - 成本 (chéng běn) — затраты, себестоимость (HSK 5)
+
+Roads bring wealth—once the smooth mountain highway opened, farm shipping costs dropped in half overnight.
+
+- 平坦 (píng tǎn) — flat, smooth (HSK 6)
+- 成本 (chéng běn) — cost (HSK 5)
 
 ---
 
@@ -524,6 +764,11 @@
 - 加快 (jiā kuài) — ускорять (HSK 5)
 - 清洁 (qīng jié) — чистый, экологичный (HSK 6)
 
+Oil and coal will run dry eventually, pushing every country to speed up clean solar and wind development.
+
+- 加快 (jiā kuài) — to accelerate (HSK 5)
+- 清洁 (qīng jié) — clean (HSK 6)
+
 ---
 
 写完第三部长篇小说后，她感到创作灵感暂时枯竭，决定背起相机去西南高原采风休息半年。
@@ -532,6 +777,11 @@
 
 - 灵感 (líng gǎn) — вдохновение (HSK 6)
 - 长篇 (cháng piān) — полнометражный, большой (роман) (HSK 6)
+
+After finishing her third novel, she felt creative inspiration run dry and took her camera to the southwest highlands to recharge.
+
+- 灵感 (líng gǎn) — inspiration (HSK 6)
+- 长篇 (cháng piān) — full-length (novel) (HSK 6)
 
 ---
 
@@ -544,6 +794,11 @@
 - 冷清 (lěng qīng) — безлюдный, пустынный (HSK 6)
 - 人气 (rén qì) — популярность, оживлённость (HSK 6)
 
+Once the subway exit opened, this sleepy old commercial street roared back to life with booming cafés and teahouses.
+
+- 冷清 (lěng qīng) — deserted (HSK 6)
+- 人气 (rén qì) — popularity (HSK 6)
+
 ---
 
 一家企业想要基业长青、持续兴旺发达，既离不开过硬的技术创新，更离不开诚实守信的经营之道。
@@ -552,3 +807,10 @@
 
 - 创新 (chuàng xīn) — инновация (HSK 5)
 - 诚实 (chéng shí) — честный (HSK 4)
+
+Lasting business prosperity demands both sharp innovation and honest, trustworthy management.
+
+- 创新 (chuàng xīn) — innovation (HSK 5)
+- 诚实 (chéng shí) — honest (HSK 4)
+
+---

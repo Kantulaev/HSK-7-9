@@ -55,6 +55,11 @@
 - 舞台 (wǔ tái) — сцена (HSK 5)
 - 基本功 (jī běn gōng) — базовая техника (HSK 6)
 
+To make it onto the city theater stage, she has practiced ballet fundamentals diligently every day since she was six.
+
+- 舞台 (wǔ tái) — stage (HSK 5)
+- 基本功 (jī běn gōng) — fundamentals, basic technique (HSK 6)
+
 ---
 
 昨晚国家大剧院上演的经典芭蕾舞剧《天鹅湖》座无虚席。
@@ -63,6 +68,11 @@
 
 - 经典 (jīng diǎn) — классический (HSK 5)
 - 座无虚席 (zuò wú xū xí) — яблоку негде упасть, аншлаг (HSK 6)
+
+Last night's performance of the classic ballet Swan Lake at the National Centre for the Performing Arts was sold out.
+
+- 经典 (jīng diǎn) — classic, classical (HSK 5)
+- 座无虚席 (zuò wú xū xí) — packed to capacity, sold out (HSK 6)
 
 ---
 
@@ -75,6 +85,11 @@
 - 弹奏 (tán zòu) — играть (на инструменте) (HSK 6)
 - 天衣无缝 (tiān yī wú fèng) — безупречный, без изъяна (HSK 6)
 
+At the variety show, Xiao Li played piano to accompany the choir, and the two blended seamlessly.
+
+- 弹奏 (tán zòu) — play (an instrument) (HSK 6)
+- 天衣无缝 (tiān yī wú fèng) — flawless, seamless (HSK 6)
+
 ---
 
 在悠扬的吉他伴奏下，这位民谣歌手深情地唱起了一首怀旧老歌。
@@ -83,6 +98,11 @@
 
 - 悠扬 (yōu yáng) — мелодичный, протяжный (HSK 6)
 - 深情 (shēn qíng) — проникновенный (HSK 6)
+
+To the melodious accompaniment of the guitar, the folk singer soulfully sang a nostalgic old song.
+
+- 悠扬 (yōu yáng) — melodious, lingering (HSK 6)
+- 深情 (shēn qíng) — deeply affectionate, soulful (HSK 6)
 
 ---
 
@@ -95,6 +115,11 @@
 - 精美 (jīng měi) — изысканный (HSK 6)
 - 价值 (jià zhí) — ценность (HSK 5)
 
+The Mogao Caves in Dunhuang preserve a vast number of exquisite ancient murals of immense historical and artistic value.
+
+- 精美 (jīng měi) — exquisite (HSK 6)
+- 价值 (jià zhí) — value (HSK 5)
+
 ---
 
 为了让老旧小区焕发活力，社区请来美术学院的学生在围墙上画了壁画。
@@ -103,6 +128,11 @@
 
 - 焕发 (huàn fā) — засиять, обрести новую жизнь (HSK 6)
 - 围墙 (wéi qiáng) — ограда, стена (HSK 6)
+
+To breathe new life into the aging neighborhood, the community invited art school students to paint murals on the surrounding walls.
+
+- 焕发 (huàn fā) — glow with new vitality (HSK 6)
+- 围墙 (wéi qiáng) — enclosing wall, fence wall (HSK 6)
 
 ---
 
@@ -115,6 +145,11 @@
 - 剧本 (jù běn) — сценарий (HSK 6)
 - 查阅 (chá yuè) — справляться, изучать (документы) (HSK 6)
 
+To give this historical drama a solid script, the screenwriter spent two full years consulting historical archives.
+
+- 剧本 (jù běn) — script, screenplay (HSK 6)
+- 查阅 (chá yuè) — consult, look up (documents) (HSK 6)
+
 ---
 
 一部电影要想打动观众，光有明星远远不够，更离不开优秀编剧的巧妙构思。
@@ -123,6 +158,11 @@
 
 - 打动 (dǎ dòng) — тронуть, взволновать (HSK 5)
 - 构思 (gòu sī) — замысел, продумывать сюжет (HSK 6)
+
+For a film to move its audience, star power alone is far from enough—it relies even more on a great screenwriter's ingenious plot design.
+
+- 打动 (dǎ dòng) — move, touch emotionally (HSK 5)
+- 构思 (gòu sī) — conceive, plot design (HSK 6)
 
 ---
 
@@ -135,6 +175,11 @@
 - 鲜艳 (xiān yàn) — яркий, красочный (HSK 5)
 - 爱不释手 (ài bù shì shǒu) — не мочь выпустить из рук (HSK 6)
 
+This children's popular science book features vivid, exquisite illustrations that kids can't put down.
+
+- 鲜艳 (xiān yàn) — bright, colorful (HSK 5)
+- 爱不释手 (ài bù shì shǒu) — can't put it down (HSK 6)
+
 ---
 
 她业余时间专门给杂志和绘本画插图，画风温暖治愈，很受读者喜爱。
@@ -143,6 +188,11 @@
 
 - 业余 (yè yú) — свободный от работы (HSK 5)
 - 温暖 (wēn nuǎn) — тёплый (HSK 4)
+
+In her spare time she illustrates magazines and picture books; her warm, healing style is beloved by readers.
+
+- 业余 (yè yú) — spare-time, amateur (HSK 5)
+- 温暖 (wēn nuǎn) — warm (HSK 4)
 
 ---
 
@@ -155,6 +205,11 @@
 - 科幻 (kē huàn) — научная фантастика (HSK 6)
 - 突破 (tū pò) — преодолеть рубеж (HSK 6)
 
+This domestic sci-fi blockbuster released over the summer boasted stunning visual effects and quickly surpassed one billion yuan at the box office.
+
+- 科幻 (kē huàn) — science fiction (HSK 6)
+- 突破 (tū pò) — break through, surpass (HSK 6)
+
 ---
 
 周末我更喜欢窝在沙发上看一部节奏舒缓的文艺片，而不是热闹的商业大片。
@@ -163,6 +218,11 @@
 
 - 舒缓 (shū huǎn) — неспешный, плавный (HSK 6)
 - 商业 (shāng yè) — коммерческий (HSK 5)
+
+On weekends I'd rather curl up on the sofa with a gently paced arthouse film than watch a noisy commercial blockbuster.
+
+- 舒缓 (shū huǎn) — soothing, unhurried (HSK 6)
+- 商业 (shāng yè) — commercial (HSK 5)
 
 ---
 
@@ -175,6 +235,11 @@
 - 清脆 (qīng cuì) — звонкий, чистый (HSK 6)
 - 曲调 (qǔ diào) — мелодия (HSK 6)
 
+By the bamboo grove at dawn, an old artisan blew into his bamboo flute, drawing forth crisp, lilting notes.
+
+- 清脆 (qīng cuì) — crisp, clear-toned (HSK 6)
+- 曲调 (qǔ diào) — melody, tune (HSK 6)
+
 ---
 
 笛子是中国传统民族乐器之一，携带方便，音色明亮动人。
@@ -183,6 +248,11 @@
 
 - 乐器 (yuè qì) — музыкальный инструмент (HSK 5)
 - 明亮 (míng liàng) — яркий, светлый (HSK 5)
+
+The bamboo flute is a traditional Chinese folk instrument—easy to carry, with a bright and moving tone.
+
+- 乐器 (yuè qì) — musical instrument (HSK 5)
+- 明亮 (míng liàng) — bright, luminous (HSK 5)
 
 ---
 
@@ -195,6 +265,11 @@
 - 青铜 (qīng tóng) — бронза (HSK 6)
 - 纪念 (jì niàn) — увековечивать память (HSK 5)
 
+A bronze sculpture stands tall in the city park square, commemorating a century of the port's development.
+
+- 青铜 (qīng tóng) — bronze (HSK 6)
+- 纪念 (jì niàn) — commemorate (HSK 5)
+
 ---
 
 参观欧洲艺术博物馆时，他对文艺复兴时期的大理石雕塑赞叹不已。
@@ -203,6 +278,11 @@
 
 - 赞叹 (zàn tàn) — восхищаться (HSK 6)
 - 时期 (shí qī) — эпоха, период (HSK 5)
+
+While touring art museums in Europe, he marveled endlessly at the marble sculptures of the Renaissance.
+
+- 赞叹 (zàn tàn) — marvel at, admire (HSK 6)
+- 时期 (shí qī) — era, period (HSK 5)
 
 ---
 
@@ -215,6 +295,11 @@
 - 表现力 (biǎo xiàn lì) — выразительность (HSK 6)
 - 热泪盈眶 (rè lèi yíng kuàng) — глаза наполнились слезами (HSK 6)
 
+Although she didn't understand Italian, the opera singer's deeply expressive voice still brought tears to her eyes.
+
+- 表现力 (biǎo xiàn lì) — expressiveness (HSK 6)
+- 热泪盈眶 (rè lèi yíng kuàng) — eyes brimming with tears (HSK 6)
+
 ---
 
 今年艺术节引进了多部世界著名歌剧，市民在家门口就能欣赏到顶级演出。
@@ -223,6 +308,11 @@
 
 - 引进 (yǐn jìn) — привозить, внедрять (HSK 6)
 - 欣赏 (xīn shǎng) — любоваться, наслаждаться (HSK 5)
+
+This year's arts festival brought in several world-famous operas, letting residents enjoy top-tier performances right in their own city.
+
+- 引进 (yǐn jìn) — bring in, introduce (HSK 6)
+- 欣赏 (xīn shǎng) — appreciate, enjoy (HSK 5)
 
 ---
 
@@ -235,6 +325,11 @@
 - 广为 (guǎng wéi) — широко (HSK 6)
 - 平凡 (píng fán) — обыкновенный, скромный (HSK 6)
 
+This widely sung song lovingly praises the humble beauty of ordinary workers who quietly devote themselves.
+
+- 广为 (guǎng wéi) — widely (HSK 6)
+- 平凡 (píng fán) — ordinary, humble (HSK 6)
+
 ---
 
 诗人用质朴的语言歌颂了故乡壮丽的山河与淳朴善良的乡亲。
@@ -243,6 +338,11 @@
 
 - 质朴 (zhì pǔ) — простой, безыскусный (HSK 6)
 - 壮丽 (zhuàng lì) — величественный (HSK 6)
+
+In plain, unadorned language, the poet extolled his hometown's magnificent mountains and rivers and its warmhearted villagers.
+
+- 质朴 (zhì pǔ) — simple, unadorned (HSK 6)
+- 壮丽 (zhuàng lì) — magnificent, majestic (HSK 6)
 
 ---
 
@@ -255,6 +355,11 @@
 - 佳节 (jiā jié) — праздник (HSK 6)
 - 精彩 (jīng cǎi) — замечательный, яркий (HSK 4)
 
+On every major traditional festival, local ethnic minority residents gather around bonfires to sing, dance, and put on vibrant musical performances.
+
+- 佳节 (jiā jié) — fine festival, holiday (HSK 6)
+- 精彩 (jīng cǎi) — wonderful, brilliant (HSK 4)
+
 ---
 
 春节联欢晚会的开场歌舞喜气洋洋，立刻把节日的热烈气氛推向了高潮。
@@ -263,6 +368,11 @@
 
 - 高潮 (gāo cháo) — кульминация, подъём (HSK 6)
 - 热烈 (rè liè) — горячий, бурный (HSK 5)
+
+The jubilant opening song-and-dance number at the Spring Festival Gala immediately brought the festive atmosphere to a climax.
+
+- 高潮 (gāo cháo) — climax, peak (HSK 6)
+- 热烈 (rè liè) — warm, fervent (HSK 5)
 
 ---
 
@@ -275,6 +385,11 @@
 - 现场 (xiàn chǎng) — живой, на месте (HSK 5)
 - 震撼 (zhèn hàn) — потрясать (HSK 6)
 
+Hearing a live symphony orchestra, the sweeping grandeur of a hundred instruments playing together is deeply awe-inspiring.
+
+- 现场 (xiàn chǎng) — live, on site (HSK 5)
+- 震撼 (zhèn hàn) — shake, awe (HSK 6)
+
 ---
 
 这个周末，省交响乐团将在音乐厅免费举办一场面向市民的新年交响乐音乐会。
@@ -283,6 +398,11 @@
 
 - 举办 (jǔ bàn) — проводить, организовывать (HSK 4)
 - 市民 (shì mín) — горожане (HSK 5)
+
+This weekend, the provincial symphony orchestra will hold a free New Year's concert for the public at the concert hall.
+
+- 举办 (jǔ bàn) — hold, organize (HSK 4)
+- 市民 (shì mín) — citizens, city residents (HSK 5)
 
 ---
 
@@ -295,6 +415,11 @@
 - 传统 (chuán tǒng) — традиционный (HSK 5)
 - 戏迷 (xì mí) — театрал, любитель оперы (HSK 6)
 
+Every year, this century-old theater revives several classic traditional plays to the delight of theater buffs.
+
+- 传统 (chuán tǒng) — traditional (HSK 5)
+- 戏迷 (xì mí) — opera/theater buff (HSK 6)
+
 ---
 
 今年戏剧节的参演剧目题材丰富，既有厚重的历史剧，也有贴近生活的喜剧。
@@ -303,6 +428,11 @@
 
 - 题材 (tí cái) — тематика, сюжет (HSK 6)
 - 喜剧 (xǐ jù) — комедия (HSK 5)
+
+This year's drama festival offers a wide range of themes, from weighty historical dramas to relatable comedies.
+
+- 题材 (tí cái) — theme, subject matter (HSK 6)
+- 喜剧 (xǐ jù) — comedy (HSK 5)
 
 ---
 
@@ -315,6 +445,11 @@
 - 悬疑 (xuán yí) — интрига, детектив (HSK 6)
 - 结局 (jié jú) — финал, развязка (HSK 6)
 
+This suspense drama's plot is full of tightly interlocking twists and turns—you can't guess the ending until the very last episode.
+
+- 悬疑 (xuán yí) — suspense, mystery (HSK 6)
+- 结局 (jié jú) — ending, finale (HSK 6)
+
 ---
 
 虽然特效十分华丽，但这电影剧情略显拖沓，看完后口碑评价褒贬不一。
@@ -323,6 +458,11 @@
 
 - 华丽 (huá lì) — роскошный, пышный (HSK 6)
 - 拖沓 (tuō tà) — затянутый, медлительный (HSK 6)
+
+Despite gorgeous visual effects, the film's plot drags a little, leaving audience reviews sharply divided.
+
+- 华丽 (huá lì) — gorgeous, lavish (HSK 6)
+- 拖沓 (tuō tà) — drawn-out, sluggish (HSK 6)
 
 ---
 
@@ -335,6 +475,11 @@
 - 形象 (xíng xiàng) — образ, персонаж (HSK 5)
 - 海报 (hǎi bào) — плакат, постер (HSK 5)
 
+The subway station is lined with safety posters featuring cute cartoon characters that kids understand at a glance.
+
+- 形象 (xíng xiàng) — image, character (HSK 5)
+- 海报 (hǎi bào) — poster (HSK 5)
+
 ---
 
 小时候每到傍晚六点，他都会准时守在电视机前等着看自己最爱的卡通片。
@@ -343,6 +488,11 @@
 
 - 准时 (zhǔn shí) — вовремя, точно в срок (HSK 4)
 - 守 (shǒu) — ждать, караулить (HSK 5)
+
+As a child, every evening at six sharp he would sit glued to the TV waiting for his favorite cartoon.
+
+- 准时 (zhǔn shí) — on time, punctually (HSK 4)
+- 守 (shǒu) — wait by, keep watch (HSK 5)
 
 ---
 
@@ -355,6 +505,11 @@
 - 诗歌 (shī gē) — поэзия, стихи (HSK 5)
 - 赞美 (zàn měi) — воспевать, хвалить (HSK 5)
 
+At the school poetry evening, she passionately recited a modern poem celebrating spring.
+
+- 诗歌 (shī gē) — poetry, poems (HSK 5)
+- 赞美 (zàn měi) — praise, extol (HSK 5)
+
 ---
 
 每天早晨大声朗诵外语短文，对纠正发音和培养语感非常有帮助。
@@ -363,6 +518,11 @@
 
 - 纠正 (jiū zhèng) — исправлять (HSK 6)
 - 发音 (fā yīn) — произношение (HSK 4)
+
+Reading short foreign-language passages aloud every morning greatly helps correct pronunciation and build a feel for the language.
+
+- 纠正 (jiū zhèng) — correct (HSK 6)
+- 发音 (fā yīn) — pronunciation (HSK 4)
 
 ---
 
@@ -375,6 +535,11 @@
 - 家喻户晓 (jiā yù hù xiǎo) — известный каждому (HSK 6)
 - 古典 (gǔ diǎn) — классический (HSK 5)
 
+Dream of the Red Chamber and Journey to the West are household classics of Chinese literature well worth rereading.
+
+- 家喻户晓 (jiā yù hù xiǎo) — known to every household (HSK 6)
+- 古典 (gǔ diǎn) — classical (HSK 5)
+
 ---
 
 暑假期间，老师鼓励同学们多阅读几部世界名著，开阔自己的文化视野。
@@ -383,6 +548,11 @@
 
 - 鼓励 (gǔ lì) — поощрять, воодушевлять (HSK 4)
 - 视野 (shì yě) — кругозор (HSK 6)
+
+Over summer break, the teacher encouraged students to read several world masterpieces to broaden their cultural horizons.
+
+- 鼓励 (gǔ lì) — encourage (HSK 4)
+- 视野 (shì yě) — horizons, perspective (HSK 6)
 
 ---
 
@@ -395,6 +565,11 @@
 - 讲究 (jiǎng jiu) — придавать большое значение (HSK 5)
 - 勾勒 (gōu lè) — набросать контуры (HSK 6)
 
+Traditional Chinese ink-wash painting emphasizes brushstrokes and tonal ink variation, capturing poetic landscapes in just a few strokes.
+
+- 讲究 (jiǎng jiu) — be particular about, emphasize (HSK 5)
+- 勾勒 (gōu lè) — sketch the outline of (HSK 6)
+
 ---
 
 书法课上，老师教大家先静下心来慢慢研墨，再提笔练习楷书。
@@ -403,6 +578,11 @@
 
 - 书法 (shū fǎ) — каллиграфия (HSK 4)
 - 静下心 (jìng xià xīn) — успокоиться, сосредоточиться (HSK 5)
+
+In calligraphy class, the teacher first asks everyone to calm their minds and grind the ink slowly before practicing regular script.
+
+- 书法 (shū fǎ) — calligraphy (HSK 4)
+- 静下心 (jìng xià xīn) — calm one's mind (HSK 5)
 
 ---
 
@@ -415,6 +595,11 @@
 - 灵巧 (líng qiǎo) — ловкий, искусный (HSK 6)
 - 栩栩如生 (xǔ xǔ rú shēng) — как живой (HSK 6)
 
+At the intangible cultural heritage exhibition, a folk artisan deftly worked the strings to make the puppets on stage seem alive.
+
+- 灵巧 (líng qiǎo) — deft, nimble (HSK 6)
+- 栩栩如生 (xǔ xǔ rú shēng) — lifelike, vivid (HSK 6)
+
 ---
 
 这座儿童剧场周末专门安排了童话木偶戏，逗得台下小朋友哈哈大笑。
@@ -423,6 +608,11 @@
 
 - 童话 (tóng huà) — сказка (HSK 5)
 - 安排 (ān pái) — организовать, запланировать (HSK 4)
+
+This children's theater scheduled a fairy-tale puppet show for the weekend, sending the kids in the audience into fits of laughter.
+
+- 童话 (tóng huà) — fairy tale (HSK 5)
+- 安排 (ān pái) — arrange, schedule (HSK 4)
 
 ---
 
@@ -435,6 +625,11 @@
 - 归功于 (guī gōng yú) — приписывать заслугу (HSK 6)
 - 付出 (fù chū) — отдавать силы, вкладывать (HSK 5)
 
+The success of a great gala isn't just thanks to the performers onstage, but also to countless unsung crew members working behind the scenes.
+
+- 归功于 (guī gōng yú) — attribute credit to (HSK 6)
+- 付出 (fù chū) — give, put in effort (HSK 5)
+
 ---
 
 这部纪录片首次曝光了经典动画电影长达五年的幕后制作花絮。
@@ -443,6 +638,11 @@
 
 - 首次 (shǒu cì) — впервые (HSK 6)
 - 花絮 (huā xù) — закулисные кадры, интересные детали (HSK 6)
+
+For the first time, this documentary reveals behind-the-scenes footage from five years of making the classic animated film.
+
+- 首次 (shǒu cì) — for the first time (HSK 6)
+- 花絮 (huā xù) — behind-the-scenes tidbits/footage (HSK 6)
 
 ---
 
@@ -455,6 +655,11 @@
 - 话剧 (huà jù) — драматический спектакль (HSK 5)
 - 停息 (tíng xī) — утихнуть, прекратиться (HSK 6)
 
+As the curtain fell on the final act of the play, the entire audience rose to their feet in prolonged applause.
+
+- 话剧 (huà jù) — stage play, drama (HSK 5)
+- 停息 (tíng xī) — cease, die down (HSK 6)
+
 ---
 
 刚才街角陌生人主动扶起摔倒老人的感人一幕，恰好被路人拍了下来。
@@ -463,6 +668,11 @@
 
 - 恰好 (qià hǎo) — как раз, случайно совпало (HSK 6)
 - 扶 (fú) — поддержать, помочь встать (HSK 5)
+
+The touching moment a stranger stepped forward on the corner to help up an elderly man who had fallen was caught on camera by a passerby.
+
+- 恰好 (qià hǎo) — just then, happen to (HSK 6)
+- 扶 (fú) — support, help up (HSK 5)
 
 ---
 
@@ -475,6 +685,11 @@
 - 方案 (fāng'àn) — план, проект (HSK 5)
 - 定案 (dìng'àn) — утвердить окончательно (HSK 6)
 
+After everyone spent the whole morning debating the proposal, the most experienced chief designer finally gave the go-ahead.
+
+- 方案 (fāng'àn) — plan, proposal (HSK 5)
+- 定案 (dìng'àn) — finalize, approve (HSK 6)
+
 ---
 
 这笔合作涉及多个部门的利益，我个人做不了主，得等董事会开会拍板。
@@ -483,6 +698,11 @@
 
 - 利益 (lì yì) — интересы, выгода (HSK 5)
 - 做主 (zuò zhǔ) — принимать решение (HSK 6)
+
+This partnership affects multiple departments' interests; I can't decide on my own—it needs the board's final approval.
+
+- 利益 (lì yì) — interests, benefit (HSK 5)
+- 做主 (zuò zhǔ) — make the decision (HSK 6)
 
 ---
 
@@ -495,6 +715,11 @@
 - 台词 (tái cí) — реплики (в пьесе/кино) (HSK 6)
 - 入行 (rù háng) — войти в профессию (HSK 6)
 
+Many powerhouse actors who are now famous nationwide started out as extras without a single line of dialogue.
+
+- 台词 (tái cí) — lines (in a play/film) (HSK 6)
+- 入行 (rù háng) — enter the industry (HSK 6)
+
 ---
 
 就算只是在舞台剧里跑龙套，他也认真揣摩动作，从不敷衍了事。
@@ -503,6 +728,11 @@
 
 - 揣摩 (chuǎi mó) — вдумываться, тщательно обдумывать (HSK 6)
 - 敷衍 (fū yǎn) — делать спустя рукава (HSK 6)
+
+Even when playing just a walk-on extra on stage, he carefully studies every movement and never phones it in.
+
+- 揣摩 (chuǎi mó) — ponder carefully, study (HSK 6)
+- 敷衍 (fū yǎn) — go through the motions (HSK 6)
 
 ---
 
@@ -515,6 +745,11 @@
 - 重温 (chóng wēn) — снова пережить, освежить в памяти (HSK 6)
 - 打算 (dǎ suàn) — планировать (HSK 3)
 
+I heard the city cinema is re-screening that classic old film, so I plan to invite a friend to revisit it this weekend.
+
+- 重温 (chóng wēn) — relive, revisit (HSK 6)
+- 打算 (dǎ suàn) — plan to (HSK 3)
+
 ---
 
 医生仔细看了看刚拍完的肺部CT片子，笑着告诉他没有任何异常。
@@ -523,6 +758,11 @@
 
 - 仔细 (zǐ xì) — внимательно (HSK 4)
 - 异常 (yì cháng) — отклонение, аномалия (HSK 6)
+
+The doctor carefully examined the newly taken chest CT scan and smiled to tell him everything looked normal.
+
+- 仔细 (zǐ xì) — carefully (HSK 4)
+- 异常 (yì cháng) — abnormal, anomaly (HSK 6)
 
 ---
 
@@ -535,6 +775,11 @@
 - 版面 (bǎn miàn) — полоса, макет страницы (HSK 6)
 - 精简 (jīng jiǎn) — сокращать, упрощать (HSK 6)
 
+Due to limited newspaper layout and space, the editor had to trim the long report down to a thousand words.
+
+- 版面 (bǎn miàn) — page layout, spread (HSK 6)
+- 精简 (jīng jiǎn) — streamline, cut down (HSK 6)
+
 ---
 
 作者在这本传记里用了整整三章的篇幅，细致描写主人公的求学岁月。
@@ -543,6 +788,11 @@
 
 - 细致 (xì zhì) — подробный, детальный (HSK 6)
 - 岁月 (suì yuè) — годы, время (HSK 6)
+
+In this biography, the author devotes three whole chapters to detailing the protagonist's student years.
+
+- 细致 (xì zhì) — detailed, meticulous (HSK 6)
+- 岁月 (suì yuè) — years, passage of time (HSK 6)
 
 ---
 
@@ -555,6 +805,11 @@
 - 乘凉 (chéng liáng) — отдыхать в прохладе (HSK 6)
 - 浮现 (fú xiàn) — всплывать (в памяти) (HSK 6)
 
+Whenever I hear this old song, warm snapshots of cooling off in the courtyard on summer childhood nights come flooding back.
+
+- 乘凉 (chéng liáng) — enjoy the cool air (HSK 6)
+- 浮现 (fú xiàn) — emerge, come to mind (HSK 6)
+
 ---
 
 老师在课堂上播放了一段五分钟的纪录片片段，用来帮助大家理解课文背景。
@@ -563,6 +818,11 @@
 
 - 播放 (bō fàng) — воспроизводить, транслировать (HSK 5)
 - 背景 (bèi jǐng) — фон, исторический контекст (HSK 5)
+
+In class, the teacher played a five-minute documentary clip to help everyone understand the lesson's historical context.
+
+- 播放 (bō fàng) — play, broadcast (HSK 5)
+- 背景 (bèi jǐng) — background, context (HSK 5)
 
 ---
 
@@ -575,6 +835,11 @@
 - 期待 (qī dài) — ждать с нетерпением (HSK 5)
 - 同步 (tóng bù) — одновременно, синхронно (HSK 6)
 
+This eagerly awaited animated film is set to open simultaneously in major theaters nationwide on National Day.
+
+- 期待 (qī dài) — look forward to (HSK 5)
+- 同步 (tóng bù) — simultaneously (HSK 6)
+
 ---
 
 新片上映仅仅三天，社交平台上关于结局的讨论热度就居高不下。
@@ -583,6 +848,11 @@
 
 - 讨论 (tǎo lùn) — обсуждать (HSK 4)
 - 平台 (píng tái) — платформа (HSK 6)
+
+Just three days after the new film premiered, debate over its ending was already trending hotly on social media.
+
+- 讨论 (tǎo lùn) — discuss (HSK 4)
+- 平台 (píng tái) — platform (HSK 6)
 
 ---
 
@@ -595,6 +865,11 @@
 - 远近闻名 (yuǎn jìn wén míng) — славиться повсюду (HSK 6)
 - 怀表 (huái biǎo) — карманные часы (HSK 6)
 
+The old master at the alley entrance is famous far and wide for his watchmaking craft—he can even fix pocket watches stopped for decades.
+
+- 远近闻名 (yuǎn jìn wén míng) — famous far and wide (HSK 6)
+- 怀表 (huái biǎo) — pocket watch (HSK 6)
+
 ---
 
 为了让这门传统竹编手艺不失传，他决定在短视频平台免费开设教学课。
@@ -603,6 +878,11 @@
 
 - 失传 (shī chuán) — быть утраченным (о ремесле) (HSK 6)
 - 开设 (kāi shè) — открывать (курс) (HSK 6)
+
+To keep this traditional bamboo-weaving craft from dying out, he decided to offer free tutorials on a short-video platform.
+
+- 失传 (shī chuán) — be lost, die out (of a craft) (HSK 6)
+- 开设 (kāi shè) — open, launch (a course) (HSK 6)
 
 ---
 
@@ -615,6 +895,11 @@
 - 抵制 (dǐ zhì) — бойкотировать, противостоять (HSK 6)
 - 侵权 (qīn quán) — нарушение авторских прав (HSK 6)
 
+We should firmly support original design and resolutely reject plagiarism, piracy, and copyright infringement.
+
+- 抵制 (dǐ zhì) — boycott, resist (HSK 6)
+- 侵权 (qīn quán) — infringe rights/copyright (HSK 6)
+
 ---
 
 这位独立音乐人今年发行的首张原创专辑融合了江南评弹和流行元素。
@@ -623,6 +908,11 @@
 
 - 专辑 (zhuān jí) — музыкальный альбом (HSK 5)
 - 融合 (róng hé) — сливаться, сочетать (HSK 6)
+
+This indie musician's debut original album released this year blends Jiangnan pingtan storytelling with pop elements.
+
+- 专辑 (zhuān jí) — album (HSK 5)
+- 融合 (róng hé) — blend, merge (HSK 6)
 
 ---
 
@@ -635,6 +925,11 @@
 - 抓紧 (zhuā jǐn) — не упускать, спешно делать (HSK 5)
 - 服装 (fú zhuāng) — одежда, костюм (HSK 5)
 
+With ten minutes left before curtain, the performers backstage hurried to straighten their costumes and cheer one another on.
+
+- 抓紧 (zhuā jǐn) — make the most of, hurry to (HSK 5)
+- 服装 (fú zhuāng) — clothing, costume (HSK 5)
+
 ---
 
 技术人员正在优化网站后台的数据库结构，以应对双十一期间的超高流量。
@@ -643,6 +938,11 @@
 
 - 结构 (jié gòu) — структура (HSK 5)
 - 流量 (liú liàng) — трафик, поток (HSK 6)
+
+Engineers are optimizing the website's backend database architecture to handle the massive traffic spike during Singles' Day.
+
+- 结构 (jié gòu) — structure, architecture (HSK 5)
+- 流量 (liú liàng) — traffic, flow (HSK 6)
 
 ---
 
@@ -655,6 +955,11 @@
 - 轻快 (qīng kuài) — лёгкий, бодрый (HSK 5)
 - 节奏 (jié zòu) — ритм (HSK 5)
 
+As the sun sets in the west, groups of older women always gather on the small park plaza to do square dancing to upbeat rhythms.
+
+- 轻快 (qīng kuài) — lighthearted, brisk (HSK 5)
+- 节奏 (jié zòu) — rhythm, beat (HSK 5)
+
 ---
 
 秋风拂过，金黄的银杏叶在空中翩翩起舞，把整条林荫道装点得如诗如画。
@@ -663,6 +968,11 @@
 
 - 装点 (zhuāng diǎn) — украшать (HSK 6)
 - 林荫道 (lín yīn dào) — тенистая аллея (HSK 6)
+
+When the autumn breeze blows, golden ginkgo leaves dance in the air, turning the tree-lined avenue into a living painting.
+
+- 装点 (zhuāng diǎn) — adorn, decorate (HSK 6)
+- 林荫道 (lín yīn dào) — tree-lined avenue (HSK 6)
 
 ---
 
@@ -675,6 +985,11 @@
 - 组建 (zǔ jiàn) — создавать, формировать (HSK 6)
 - 感染力 (gǎn rǎn lì) — магнетизм, сила воздействия (HSK 6)
 
+This rock band formed by college students won over a huge fanbase with their electrifying live shows.
+
+- 组建 (zǔ jiàn) — form, establish (HSK 6)
+- 感染力 (gǎn rǎn lì) — charisma, infectious energy (HSK 6)
+
 ---
 
 每逢周末傍晚，海边咖啡馆都会邀请当地爵士乐队驻场演奏。
@@ -683,6 +998,11 @@
 
 - 邀请 (yāo qǐng) — приглашать (HSK 4)
 - 演奏 (yǎn zòu) — исполнять музыку (HSK 5)
+
+Every weekend evening, the seaside café invites a local jazz band to perform a live residency.
+
+- 邀请 (yāo qǐng) — invite (HSK 4)
+- 演奏 (yǎn zòu) — perform (music) (HSK 5)
 
 ---
 
@@ -695,6 +1015,11 @@
 - 舞台 (wǔ tái) — сцена (HSK 5)
 - 难求 (nán qiú) — трудно достать (HSK 6)
 
+Lao She's stage play Teahouse has remained a perennial favorite for decades, with tickets hard to come by every time it runs.
+
+- 舞台 (wǔ tái) — stage (HSK 5)
+- 难求 (nán qiú) — hard to obtain (HSK 6)
+
 ---
 
 比赛最后三十秒内主队连进两球，在主场观众面前上演了一场惊天大逆转。
@@ -703,6 +1028,11 @@
 
 - 逆转 (nì zhuǎn) — перелом, камбэк (HSK 6)
 - 主场 (zhǔ chǎng) — домашнее поле (HSK 6)
+
+In the final thirty seconds, the home team scored twice to pull off a stunning comeback right before their home crowd.
+
+- 逆转 (nì zhuǎn) — turnaround, comeback (HSK 6)
+- 主场 (zhǔ chǎng) — home field/court (HSK 6)
 
 ---
 
@@ -715,6 +1045,11 @@
 - 映衬 (yìng chèn) — оттенять, подчёркивать (HSK 6)
 - 灯光 (dēng guāng) — освещение, свет (HSK 5)
 
+The moment you step inside the karst cave, the wildly shaped stalactites look astonishingly magical beneath the lights.
+
+- 映衬 (yìng chèn) — set off, contrast with (HSK 6)
+- 灯光 (dēng guāng) — lighting (HSK 5)
+
 ---
 
 世界就是这么奇妙，两个素不相识的人竟在异国他乡的列车上成了挚友。
@@ -723,6 +1058,11 @@
 
 - 素不相识 (sù bù xiāng shí) — быть совершенно незнакомыми (HSK 6)
 - 异国他乡 (yì guó tā xiāng) — чужбина, далёкая страна (HSK 6)
+
+The world is full of wonders—two complete strangers can end up becoming lifelong friends on a train in a foreign land.
+
+- 素不相识 (sù bù xiāng shí) — complete strangers (HSK 6)
+- 异国他乡 (yì guó tā xiāng) — a foreign land (HSK 6)
 
 ---
 
@@ -735,6 +1075,11 @@
 - 大致 (dà zhì) — примерно, в общих чертах (HSK 6)
 - 默写 (mò xiě) — писать по памяти (HSK 5)
 
+Although she has never studied formal music theory, she can roughly transcribe the sheet music from memory after hearing a tune once.
+
+- 大致 (dà zhì) — roughly, approximately (HSK 6)
+- 默写 (mò xiě) — write from memory (HSK 5)
+
 ---
 
 钢琴老师一边打着节拍，一边耐心地教初学的孩子辨认五线谱上的乐谱符号。
@@ -743,6 +1088,11 @@
 
 - 节拍 (jié pāi) — такт, ритм (HSK 6)
 - 辨认 (biàn rèn) — различать, распознавать (HSK 6)
+
+Tapping out the beat, the piano teacher patiently taught the young beginner how to read the musical notation on the staff.
+
+- 节拍 (jié pāi) — beat, tempo (HSK 6)
+- 辨认 (biàn rèn) — distinguish, recognize (HSK 6)
 
 ---
 
@@ -755,6 +1105,11 @@
 - 元宵节 (Yuán xiāo jié) — Праздник фонарей (HSK 5)
 - 欢快 (huān kuài) — весёлый, живой (HSK 6)
 
+On the Lantern Festival, the fifteenth day of the first lunar month, drums and gongs echo through northern towns as brightly dressed villagers joyfully perform the yangge dance.
+
+- 元宵节 (Yuán xiāo jié) — Lantern Festival (HSK 5)
+- 欢快 (huān kuài) — cheerful, lively (HSK 6)
+
 ---
 
 如今在许多北方城市的清晨公园里，依然能看到精神矍铄的老人聚在一起扭秧歌。
@@ -763,6 +1118,11 @@
 
 - 清晨 (qīng chén) — раннее утро (HSK 5)
 - 依然 (yī rán) — по-прежнему (HSK 5)
+
+Even today, early in the morning in many northern city parks, you can still see energetic seniors gathering to dance yangge.
+
+- 清晨 (qīng chén) — early morning (HSK 5)
+- 依然 (yī rán) — still, as before (HSK 5)
 
 ---
 
@@ -775,6 +1135,11 @@
 - 曲折 (qū zhé) — запутанный, извилистый (HSK 6)
 - 蕴含 (yùn hán) — заключать в себе (HSK 6)
 
+Jin Yong's martial arts novels not only feature gripping, twisting plots, but also embody a deep love of home and country.
+
+- 曲折 (qū zhé) — twisting, intricate (HSK 6)
+- 蕴含 (yùn hán) — contain, embody (HSK 6)
+
 ---
 
 许多外国观众正是通过经典中国武侠电影，开始对中华传统武术产生浓厚兴趣的。
@@ -783,3 +1148,10 @@
 
 - 浓厚 (nóng hòu) — глубокий, сильный (интерес) (HSK 6)
 - 武术 (wǔ shù) — ушу, боевые искусства (HSK 5)
+
+Many international viewers first developed a strong interest in traditional Chinese martial arts through classic wuxia films.
+
+- 浓厚 (nóng hòu) — strong, keen (interest) (HSK 6)
+- 武术 (wǔ shù) — martial arts, wushu (HSK 5)
+
+---

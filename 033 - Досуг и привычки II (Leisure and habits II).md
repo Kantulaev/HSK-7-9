@@ -36,6 +36,11 @@
 - 盛名 (shèng míng) — высокая слава (HSK 6)
 - 艺术 (yì shù) — искусство (HSK 4)
 
+Suzhou, Hunan, Guangdong, and Shu embroidery are China's four most celebrated traditional hand-embroidery art forms.
+
+- 盛名 (shèng míng) — high renown, fame (HSK 6)
+- 艺术 (yì shù) — art (HSK 4)
+
 ---
 
 这条真丝围巾边角的梅花刺绣精致极了，每一片花瓣的针脚都细腻均匀。
@@ -44,6 +49,11 @@
 
 - 梅花 (méi huā) — цветы сливы мэйхуа (HSK 5)
 - 均匀 (jūn yún) — ровный, равномерный (HSK 5)
+
+The plum-blossom embroidery on the corner of this silk scarf is exquisite—every petal's stitching is fine and even.
+
+- 梅花 (méi huā) — plum blossom (HSK 5)
+- 均匀 (jūn yún) — even, uniform (HSK 5)
 
 ---
 
@@ -56,6 +66,11 @@
 - 简朴 (jiǎn pǔ) — простой, скромный (HSK 6)
 - 书摊 (shū tān) — книжный лоток (HSK 5)
 
+Professor Lin lives very frugally; his only hobby is browsing used-book stalls to hunt down old Republican-era editions.
+
+- 简朴 (jiǎn pǔ) — simple, frugal (HSK 6)
+- 书摊 (shū tān) — bookstall (HSK 5)
+
 ---
 
 每个人都有点小嗜好，只要不伤害健康也不妨碍别人，其实都能给平淡生活添彩。
@@ -64,6 +79,11 @@
 
 - 妨碍 (fáng ài) — мешать, препятствовать (HSK 6)
 - 平淡 (píng dàn) — спокойный, будничный (HSK 5)
+
+Everyone has little pastimes; as long as they don't harm your health or bother others, they actually add color to everyday life.
+
+- 妨碍 (fáng ài) — to hinder, to bother (HSK 6)
+- 平淡 (píng dàn) — ordinary, plain (HSK 5)
 
 ---
 
@@ -76,6 +96,11 @@
 - 瞄准 (miáo zhǔn) — целиться (HSK 6)
 - 靶心 (bǎ xīn) — центр мишени (HSK 6)
 
+When I tried archery at the shooting range, the coach reminded me to keep my back straight and aim steadily at the bull's-eye before releasing.
+
+- 瞄准 (miáo zhǔn) — to aim at (HSK 6)
+- 靶心 (bǎ xīn) — bull's-eye (HSK 6)
+
 ---
 
 小猫睡醒伸懒腰时，会高高地把柔软的小背弓成一道圆圆的小桥，可爱极了。
@@ -84,6 +109,11 @@
 
 - 伸懒腰 (shēn lǎn yāo) — потягиваться (HSK 5)
 - 柔软 (róu ruǎn) — мягкий, гибкий (HSK 5)
+
+When the kitten wakes up and stretches, it arches its soft little back high like a tiny round bridge—utterly adorable.
+
+- 伸懒腰 (shēn lǎn yāo) — to stretch (HSK 5)
+- 柔软 (róu ruǎn) — soft, supple (HSK 5)
 
 ---
 
@@ -96,6 +126,11 @@
 - 干爽 (gān shuǎng) — сухой и свежий (HSK 6)
 - 适应 (shì yìng) — привыкнуть, адаптироваться (HSK 4)
 
+Used to the crisp, dry climate of the north, I had a hard time adjusting to the damp air during the rainy season when I first moved south.
+
+- 干爽 (gān shuǎng) — dry and crisp (HSK 6)
+- 适应 (shì yìng) — to adapt, to get used to (HSK 4)
+
 ---
 
 长辈疼爱孩子很正常，但千万不能毫无原则地纵容，把孩子给惯坏了。
@@ -104,6 +139,11 @@
 
 - 疼爱 (téng ài) — нежно любить (HSK 5)
 - 纵容 (zòng róng) — потакать (HSK 6)
+
+It is natural for elders to dote on children, but they must never indulge them without boundaries and spoil them.
+
+- 疼爱 (téng ài) — to love dearly, to dote on (HSK 5)
+- 纵容 (zòng róng) — to indulge, to spoil (HSK 6)
 
 ---
 
@@ -116,6 +156,11 @@
 - 压轴 (yā zhòu) — гвоздь программы (HSK 6)
 - 回荡 (huí dàng) — разноситься эхом (HSK 6)
 
+The finale of the anniversary gala was the entire school singing the alma mater in unison, their neat, ringing voices echoing across the auditorium.
+
+- 压轴 (yā zhòu) — finale, highlight (HSK 6)
+- 回荡 (huí dàng) — to echo, to reverberate (HSK 6)
+
 ---
 
 退休后妈妈加入了社区女子合唱团，每周排练两次，整个人开朗年轻了不少。
@@ -124,6 +169,11 @@
 
 - 排练 (pái liàn) — репетировать (HSK 5)
 - 开朗 (kāi lǎng) — жизнерадостный, открытый (HSK 5)
+
+After retiring, Mom joined the community women's choir, rehearsing twice a week, and seems much more cheerful and youthful.
+
+- 排练 (pái liàn) — to rehearse (HSK 5)
+- 开朗 (kāi lǎng) — cheerful, outgoing (HSK 5)
 
 ---
 
@@ -136,6 +186,11 @@
 - 僵硬 (jiāng yìng) — окоченевший, скованный (HSK 6)
 - 温泉 (wēn quán) — горячий источник (HSK 5)
 
+After skiing all day in winter until you're completely stiff, taking a steaming sauna at a hot-spring hotel in the evening is the best cure for fatigue.
+
+- 僵硬 (jiāng yìng) — stiff, rigid (HSK 6)
+- 温泉 (wēn quán) — hot spring (HSK 5)
+
 ---
 
 医生提醒高血压患者尽量别蒸时间过长的桑拿，以免高温引起头晕不适。
@@ -144,6 +199,11 @@
 
 - 头晕 (tóu yūn) — головокружение (HSK 5)
 - 患者 (huàn zhě) — пациент (HSK 6)
+
+Doctors advise people with high blood pressure to avoid staying in a sauna too long, lest the high heat cause dizziness or discomfort.
+
+- 头晕 (tóu yūn) — dizziness (HSK 5)
+- 患者 (huàn zhě) — patient (HSK 6)
 
 ---
 
@@ -156,6 +216,11 @@
 - 一转眼 (yī zhuǎn yǎn) — в мгновение ока (HSK 5)
 - 本来 (běn lái) — сначала, первоначально (HSK 4)
 
+Scrolling through short videos is dangerously addictive; you mean to watch just five minutes to relax, and in a blink two hours are gone.
+
+- 一转眼 (yī zhuǎn yǎn) — in the blink of an eye (HSK 5)
+- 本来 (běn lái) — originally, at first (HSK 4)
+
 ---
 
 这款麻辣小鱼干香酥微辣，越嚼越香，吃了一口就停不下来简直让人上瘾。
@@ -164,6 +229,11 @@
 
 - 香酥 (xiāng sū) — ароматный и хрустящий (HSK 6)
 - 嚼 (jiáo) — жевать (HSK 5)
+
+These spicy dried mini fish are crisp and aromatic, getting tastier the more you chew—one bite and you can't stop; they're truly addictive.
+
+- 香酥 (xiāng sū) — fragrant and crispy (HSK 6)
+- 嚼 (jiáo) — to chew (HSK 5)
 
 ---
 
@@ -176,6 +246,11 @@
 - 艺人 (yì rén) — артист, мастер (HSK 5)
 - 人群 (rén qún) — толпа (HSK 5)
 
+When going to rural temple fairs as a kid, I loved squeezing to the front of the crowd to watch folk performers putting on lively lion and dragon dances.
+
+- 艺人 (yì rén) — folk artist, performer (HSK 5)
+- 人群 (rén qún) — crowd (HSK 5)
+
 ---
 
 和真诚的朋友相处要坦诚相待，千万别为了占点小便宜在背后耍滑头。
@@ -184,6 +259,11 @@
 
 - 相处 (xiāng chǔ) — ладить, общаться (HSK 5)
 - 坦诚 (tǎn chéng) — искренний (HSK 6)
+
+When dealing with sincere friends, treat them openly and honestly—never play clever tricks behind their backs for petty gain.
+
+- 相处 (xiāng chǔ) — to get along, to interact (HSK 5)
+- 坦诚 (tǎn chéng) — candid, sincere (HSK 6)
 
 ---
 
@@ -196,6 +276,11 @@
 - 主题 (zhǔ tí) — тема, тематический (HSK 5)
 - 表演 (biǎo yǎn) — выступление, шоу (HSK 3)
 
+We took the kids to spend the whole day at the new ocean theme park over the weekend; he clapped excitedly throughout the dolphin show.
+
+- 主题 (zhǔ tí) — theme (HSK 5)
+- 表演 (biǎo yǎn) — performance, show (HSK 3)
+
 ---
 
 这片水草丰美的自然湿地每年冬天都会迎来上万只候鸟，成了名副其实的鸟类乐园。
@@ -204,6 +289,11 @@
 
 - 候鸟 (hòu niǎo) — перелётные птицы (HSK 6)
 - 迎来 (yíng lái) — встречать, принимать (HSK 5)
+
+Rich in water and grass, this natural wetland welcomes tens of thousands of migratory birds every winter, making it a true paradise for birds.
+
+- 候鸟 (hòu niǎo) — migratory bird (HSK 6)
+- 迎来 (yíng lái) — to welcome, to greet (HSK 5)
 
 ---
 
@@ -216,6 +306,11 @@
 - 童话 (tóng huà) — сказка (HSK 5)
 - 勇敢 (yǒng gǎn) — смелый (HSK 4)
 
+At the end of the fairy tale "Little Red Riding Hood," a brave and clever hunter arrives just in time to rescue Little Red Riding Hood and her grandmother.
+
+- 童话 (tóng huà) — fairy tale (HSK 5)
+- 勇敢 (yǒng gǎn) — brave (HSK 4)
+
 ---
 
 经验丰富的老猎人光看雪地上留下的梅花状脚印，就能辨别出动物刚离开多久。
@@ -224,6 +319,11 @@
 
 - 脚印 (jiǎo yìn) — след (HSK 5)
 - 辨别 (biàn bié) — различать, определять (HSK 6)
+
+An experienced old hunter can tell how long ago an animal passed just by looking at the plum-shaped paw prints left in the snow.
+
+- 脚印 (jiǎo yìn) — footprint, track (HSK 5)
+- 辨别 (biàn bié) — to distinguish, to identify (HSK 6)
 
 ---
 
@@ -236,6 +336,11 @@
 - 乘客 (chéng kè) — пассажир (HSK 4)
 - 凑 (còu) — собраться вместе (HSK 6)
 
+It was terribly boring on the long-distance slow train, so four strangers in the same compartment teamed up to play cards.
+
+- 乘客 (chéng kè) — passenger (HSK 4)
+- 凑 (còu) — to gather together (HSK 6)
+
 ---
 
 除夕夜吃完年夜饭，我们一家人围在暖烘烘的客厅茶几边打扑克、嗑瓜子守岁。
@@ -244,6 +349,11 @@
 
 - 年夜饭 (nián yè fàn) — новогодний ужин (HSK 5)
 - 暖烘烘 (nuǎn hōng hōng) — уютно-тёплый (HSK 6)
+
+After finishing the New Year's Eve dinner, our family gathered around the coffee table in the cozy living room to play cards, crack sunflower seeds, and wait up for midnight.
+
+- 年夜饭 (nián yè fàn) — New Year's Eve dinner (HSK 5)
+- 暖烘烘 (nuǎn hōng hōng) — nice and warm (HSK 6)
 
 ---
 
@@ -256,6 +366,11 @@
 - 热情 (rè qíng) — радушный (HSK 3)
 - 安排 (ān pái) — организовать (HSK 4)
 
+During our week volunteering to teach in the mountains, the local school was very welcoming and arranged clean food and lodging for us free of charge.
+
+- 热情 (rè qíng) — warm, hospitable (HSK 3)
+- 安排 (ān pái) — to arrange (HSK 4)
+
 ---
 
 徒步穿越这条经典山线前，领队早早联系好了沿途农家乐，提前把食宿全都敲定。
@@ -264,6 +379,11 @@
 
 - 领队 (lǐng duì) — руководитель группы (HSK 5)
 - 沿途 (yán tú) — по пути (HSK 6)
+
+Before hiking across this classic mountain route, the group leader contacted farmstays along the way well in advance and locked in all meals and lodging.
+
+- 领队 (lǐng duì) — group leader (HSK 5)
+- 沿途 (yán tú) — along the way (HSK 6)
 
 ---
 
@@ -276,6 +396,11 @@
 - 保暖 (bǎo nuǎn) — сохранять тепло (HSK 5)
 - 接近 (jiē jìn) — приближаться к (HSK 5)
 
+When camping on high-altitude meadows in late autumn, nighttime temperatures approach freezing, so be sure to bring a warm down sleeping bag.
+
+- 保暖 (bǎo nuǎn) — to keep warm (HSK 5)
+- 接近 (jiē jìn) — to approach, to be close to (HSK 5)
+
 ---
 
 妈妈给刚满一岁的宝宝买了一件分腿纯棉睡袋，这样他半夜怎么翻身踢被子也不怕着凉。
@@ -284,6 +409,11 @@
 
 - 翻身 (fān shēn) — переворачиваться (HSK 5)
 - 着凉 (zháo liáng) — простудиться (HSK 4)
+
+Mom bought a split-leg pure cotton sleeping bag for her one-year-old baby so he won't catch a chill no matter how much he rolls around and kicks in the night.
+
+- 翻身 (fān shēn) — to roll over (HSK 5)
+- 着凉 (zháo liáng) — to catch a cold (HSK 4)
 
 ---
 
@@ -296,6 +426,11 @@
 - 水洼 (shuǐ wā) — лужа (HSK 6)
 - 开心 (kāi xīn) — радостный (HSK 3)
 
+As the sky cleared after the rain, a few children in rain boots immediately ran into the yard to splash and play joyfully in the shallow puddles.
+
+- 水洼 (shuǐ wā) — puddle (HSK 6)
+- 开心 (kāi xīn) — happy, joyful (HSK 3)
+
 ---
 
 别把孩子的周末全都塞满各种补习班，留出半天让他们去大自然里自由玩耍同样重要。
@@ -304,6 +439,11 @@
 
 - 塞满 (sāi mǎn) — забить до отказа (HSK 5)
 - 补习班 (bǔ xí bān) — дополнительные курсы (HSK 5)
+
+Don't pack a child's entire weekend with tutoring classes—setting aside half a day for free play in nature is just as important.
+
+- 塞满 (sāi mǎn) — to cram full (HSK 5)
+- 补习班 (bǔ xí bān) — cram school, tutoring class (HSK 5)
 
 ---
 
@@ -316,6 +456,11 @@
 - 老花镜 (lǎo huā jìng) — очки для дальнозорких (HSK 5)
 - 兰花 (lán huā) — орхидея (HSK 5)
 
+Putting on her reading glasses and sitting by the sunlit windowsill, Grandma carefully embroidered a sprig of orchid stitch by stitch on the corner of a handkerchief.
+
+- 老花镜 (lǎo huā jìng) — reading glasses (HSK 5)
+- 兰花 (lán huā) — orchid (HSK 5)
+
 ---
 
 女儿校服的袖口不小心划破了，妈妈灵机一动在破口处绣了一颗可爱的小星星。
@@ -324,6 +469,11 @@
 
 - 校服 (xiào fú) — школьная форма (HSK 4)
 - 灵机一动 (líng jī yī dòng) — внезапно осенила идея (HSK 6)
+
+My daughter accidentally tore the cuff of her school uniform, and Mom had a clever idea—embroidering a cute little star right over the tear.
+
+- 校服 (xiào fú) — school uniform (HSK 4)
+- 灵机一动 (líng jī yī dòng) — to have a bright idea (HSK 6)
 
 ---
 
@@ -336,6 +486,11 @@
 - 严肃 (yán sù) — серьёзный, строгий (HSK 5)
 - 肝脏 (gān zàng) — печень (HSK 6)
 
+The doctor warned him sternly that chronic heavy drinking not only severely damages the liver but also easily triggers cardiovascular disease.
+
+- 严肃 (yán sù) — serious, stern (HSK 5)
+- 肝脏 (gān zàng) — liver (HSK 6)
+
 ---
 
 朋友聚会适度小酌几杯能助兴，但千万别借酒消愁甚至染上酗酒的恶习。
@@ -344,6 +499,11 @@
 
 - 小酌 (xiǎo zhuó) — выпить понемногу (HSK 6)
 - 恶习 (è xí) — дурная привычка (HSK 6)
+
+Having a few moderate drinks at a gathering adds cheer, but never drown your sorrows in alcohol or pick up the bad habit of heavy drinking.
+
+- 小酌 (xiǎo zhuó) — to drink moderately (HSK 6)
+- 恶习 (è xí) — bad habit (HSK 6)
 
 ---
 
@@ -356,6 +516,11 @@
 - 自制 (zì zhì) — домашнего приготовления (HSK 5)
 - 三明治 (sān míng zhì) — сэндвич (HSK 4)
 
+With bright spring sunshine, my best friend and I packed homemade sandwiches, fruit, and a checkered blanket for a picnic by the park lake.
+
+- 自制 (zì zhì) — homemade (HSK 5)
+- 三明治 (sān míng zhì) — sandwich (HSK 4)
+
 ---
 
 准备户外野餐时带几张湿纸巾和一个大垃圾袋，既方便擦手又能保持草坪干净。
@@ -364,6 +529,11 @@
 
 - 湿纸巾 (shī zhǐ jīn) — влажные салфетки (HSK 5)
 - 草坪 (cǎo píng) — газон, лужайка (HSK 5)
+
+Bring a few wet wipes and a large trash bag when packing for an outdoor picnic—convenient for wiping hands and keeping the lawn clean.
+
+- 湿纸巾 (shī zhǐ jīn) — wet wipes (HSK 5)
+- 草坪 (cǎo píng) — lawn (HSK 5)
 
 ---
 
@@ -376,6 +546,11 @@
 - 好奇 (hào qí) — любопытный (HSK 5)
 - 科技馆 (kē jì guǎn) — музей науки и техники (HSK 5)
 
+Stepping into the futuristic new science museum, the child looked around wide-eyed with curiosity, unable to stop glancing in every direction.
+
+- 好奇 (hào qí) — curious (HSK 5)
+- 科技馆 (kē jì guǎn) — science museum (HSK 5)
+
 ---
 
 在马路上骑电动车一定要目视前方专心看路，切忌边骑车边东张西望或者看手机。
@@ -384,3 +559,8 @@
 
 - 专心 (zhuān xīn) — сосредоточенно (HSK 4)
 - 切忌 (qiè jì) — категорически избегать (HSK 6)
+
+When riding an e-bike on the road, always keep your eyes ahead and focus—never glance around or check your phone while riding.
+
+- 专心 (zhuān xīn) — focused, attentive (HSK 4)
+- 切忌 (qiè jì) — must never, strictly avoid (HSK 6)

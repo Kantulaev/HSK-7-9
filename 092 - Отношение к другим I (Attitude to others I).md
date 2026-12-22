@@ -72,6 +72,12 @@
 - 氛围 (fēn wéi) — атмосфера (HSK 6)
 - 自在 (zì zài) — свободно, непринуждённо (HSK 6)
 
+This cosmopolitan metropolis isn't only fast-paced—its cultural atmosphere is remarkably inclusive, instantly putting newcomers at ease.
+
+- 都市 (dū shì) — metropolis (HSK 6)
+- 氛围 (fēn wéi) — atmosphere (HSK 6)
+- 自在 (zì zài) — at ease (HSK 6)
+
 ---
 
 夫妻之间相处贵在互相理解和包容，不必为生活中的鸡毛蒜皮斤斤计较。
@@ -81,6 +87,12 @@
 - 相处 (xiāng chǔ) — ладить, общаться (HSK 5)
 - 理解 (lǐ jiě) — понимать (HSK 4)
 - 计较 (jì jiào) — считаться, мелочиться (HSK 6)
+
+Getting along in marriage hinges on mutual understanding and tolerance, without nitpicking over every trivial household detail.
+
+- 相处 (xiāng chǔ) — to get along (HSK 5)
+- 理解 (lǐ jiě) — to understand (HSK 4)
+- 计较 (jì jiào) — to nitpick, fuss over (HSK 6)
 
 ---
 
@@ -94,6 +106,12 @@
 - 原本 (yuán běn) — первоначально (HSK 6)
 - 最终 (zuì zhōng) — в конечном итоге (HSK 5)
 
+In a classic martial arts novel, a young man trains tirelessly in swordsmanship for ten years intending to avenge his master, yet ultimately chooses to repay hatred with kindness.
+
+- 经典 (jīng diǎn) — classic (HSK 5)
+- 原本 (yuán běn) — originally (HSK 6)
+- 最终 (zuì zhōng) — ultimately (HSK 5)
+
 ---
 
 法治社会讲究通过合法途径维护自身权益，绝不允许任何人以私下报仇的方式解决问题。
@@ -103,6 +121,12 @@
 - 途径 (tú jìng) — путь, способ (HSK 6)
 - 维护 (wéi hù) — защищать, отстаивать (HSK 5)
 - 权益 (quán yì) — права и интересы (HSK 6)
+
+A society ruled by law emphasizes defending one's rights through legal channels and never allows anyone to settle scores through private revenge.
+
+- 途径 (tú jìng) — channel, avenue (HSK 6)
+- 维护 (wéi hù) — to uphold, defend (HSK 5)
+- 权益 (quán yì) — rights and interests (HSK 6)
 
 ---
 
@@ -116,6 +140,12 @@
 - 协调 (xié tiáo) — координировать, согласовывать (HSK 5)
 - 主管 (zhǔ guǎn) — руководитель, заведующий (HSK 6)
 
+Two departments were locked in heated arguments over division of duties until the supervisor stepped in to mediate for half an hour and smoothed everything over.
+
+- 分工 (fēn gōng) — division of labor (HSK 6)
+- 协调 (xié tiáo) — to coordinate (HSK 5)
+- 主管 (zhǔ guǎn) — supervisor (HSK 6)
+
 ---
 
 你尽管安心准备明天的演讲，剩下的场地布置和设备调试交给我来摆平。
@@ -125,6 +155,12 @@
 - 演讲 (yǎn jiǎng) — выступление, речь (HSK 5)
 - 布置 (bù zhì) — оформлять, расставлять (HSK 5)
 - 设备 (shè bèi) — оборудование (HSK 5)
+
+Just focus calmly on preparing tomorrow's speech—leave the venue setup and equipment testing to me to handle.
+
+- 演讲 (yǎn jiǎng) — speech (HSK 5)
+- 布置 (bù zhì) — to set up, arrange (HSK 5)
+- 设备 (shè bèi) — equipment (HSK 5)
 
 ---
 
@@ -138,6 +174,12 @@
 - 蓄意 (xù yì) — преднамеренно, умышленно (HSK 6)
 - 寒心 (hán xīn) — горько разочаровываться (HSK 6)
 
+Instead of appreciating a colleague's well-meaning work reminder, he tripped him up behind his back out of spite—truly disheartening.
+
+- 善意 (shàn yì) — good intentions (HSK 6)
+- 蓄意 (xù yì) — deliberately, intentionally (HSK 6)
+- 寒心 (hán xīn) — disheartened (HSK 6)
+
 ---
 
 公司建立了完善的匿名举报保护机制，坚决杜绝任何针对举报人的打击报复行为。
@@ -147,6 +189,12 @@
 - 机制 (jī zhì) — механизм, система (HSK 6)
 - 杜绝 (dù jué) — пресекать, искоренять (HSK 6)
 - 举报 (jǔ bào) — сообщать о нарушении (HSK 6)
+
+The company set up a comprehensive anonymous whistleblower-protection system, firmly stamping out any retaliation against informants.
+
+- 机制 (jī zhì) — mechanism (HSK 6)
+- 杜绝 (dù jué) — to eradicate, stamp out (HSK 6)
+- 举报 (jǔ bào) — to report (a violation) (HSK 6)
 
 ---
 
@@ -160,6 +208,12 @@
 - 手段 (shǒu duàn) — средство, приём (HSK 6)
 - 换取 (huàn qǔ) — обменивать, добывать (HSK 6)
 
+Open and aboveboard in character, he has always disdained using opportunistic tricks to trade for fame or fortune.
+
+- 光明磊落 (guāng míng lěi luò) — honest and upright (HSK 6)
+- 手段 (shǒu duàn) — means, tactic (HSK 6)
+- 换取 (huàn qǔ) — to trade for (HSK 6)
+
 ---
 
 面对网络上毫无根据的恶意挑衅，这位学者只是一笑置之，根本不屑回应。
@@ -169,6 +223,12 @@
 - 根据 (gēn jù) — основание (HSK 4)
 - 挑衅 (tiǎo xìn) — провокация, выпад (HSK 6)
 - 回应 (huí yìng) — отвечать, реагировать (HSK 6)
+
+Confronted with baseless online provocations, the scholar simply smiled it off, considering them beneath a response.
+
+- 根据 (gēn jù) — basis, grounds (HSK 4)
+- 挑衅 (tiǎo xìn) — provocation (HSK 6)
+- 回应 (huí yìng) — to respond (HSK 6)
 
 ---
 
@@ -182,6 +242,12 @@
 - 响亮 (xiǎng liàng) — звонкий, громкий (HSK 6)
 - 痛快 (tòng kuài) — отрадно, от души (HSK 5)
 
+In the movie, the hero delivered a resounding slap in front of everyone to the treacherous villain, drawing cheers of delight from the audience.
+
+- 主角 (zhǔ jué) — protagonist (HSK 5)
+- 响亮 (xiǎng liàng) — resounding, loud (HSK 6)
+- 痛快 (tòng kuài) — satisfying, gratifying (HSK 5)
+
 ---
 
 事实的真相像一记无声的耳光，狠狠打在了那些四处造谣中伤的人脸上。
@@ -191,6 +257,12 @@
 - 事实 (shì shí) — факт (HSK 5)
 - 造谣 (zào yáo) — распускать слухи (HSK 6)
 - 无声 (wú shēng) — беззвучный (HSK 5)
+
+The truth hit like a silent slap across the faces of those who had been spreading slanderous rumors everywhere.
+
+- 事实 (shì shí) — fact (HSK 5)
+- 造谣 (zào yáo) — to spread rumors (HSK 6)
+- 无声 (wú shēng) — silent (HSK 5)
 
 ---
 
@@ -204,6 +276,12 @@
 - 诚实 (chéng shí) — честный (HSK 4)
 - 尊重 (zūn zhòng) — уважать (HSK 4)
 
+All honest work has dignity; anyone earning a living honestly with their own hands deserves respect and should never be looked down upon.
+
+- 劳动 (láo dòng) — labor, work (HSK 5)
+- 诚实 (chéng shí) — honest (HSK 4)
+- 尊重 (zūn zhòng) — to respect (HSK 4)
+
 ---
 
 他平时嘴上标榜公平正义，背地里却徇私舞弊，这种言行不一的做法让人打心底里鄙视。
@@ -213,6 +291,12 @@
 - 正义 (zhèng yì) — справедливость (HSK 6)
 - 背地里 (bèi dì lǐ) — тайком, за спиной (HSK 6)
 - 做法 (zuò fǎ) — поступок, метод (HSK 5)
+
+He always preaches fairness and justice aloud while playing favorites behind closed doors—such hypocrisy makes people despise him from the bottom of their hearts.
+
+- 正义 (zhèng yì) — justice (HSK 6)
+- 背地里 (bèi dì lǐ) — behind one's back (HSK 6)
+- 做法 (zuò fǎ) — practice, action (HSK 5)
 
 ---
 
@@ -226,6 +310,12 @@
 - 盲目 (máng mù) — слепой, бездумный (HSK 6)
 - 看重 (kàn zhòng) — высоко ценить (HSK 6)
 
+More and more modern young people embrace minimalism, valuing quality of life over blindly hoarding material goods.
+
+- 品质 (pǐn zhì) — quality (HSK 5)
+- 盲目 (máng mù) — blindly (HSK 6)
+- 看重 (kàn zhòng) — to value highly (HSK 6)
+
 ---
 
 中华民族自古以来就崇尚和平与诚信，这些传统美德至今仍深深影响着我们。
@@ -235,6 +325,12 @@
 - 和平 (hé píng) — мир (HSK 5)
 - 诚信 (chéng xìn) — честность и доверие (HSK 6)
 - 美德 (měi dé) — добродетель (HSK 6)
+
+The Chinese nation has cherished peace and integrity since ancient times, traditional virtues that still deeply influence us today.
+
+- 和平 (hé píng) — peace (HSK 5)
+- 诚信 (chéng xìn) — integrity, honesty (HSK 6)
+- 美德 (měi dé) — virtue (HSK 6)
 
 ---
 
@@ -248,6 +344,12 @@
 - 镇定 (zhèn dìng) — спокойный, невозмутимый (HSK 6)
 - 笑话 (xiào hua) — высмеивать, шутка (HSK 4)
 
+My older brother deliberately hid behind the door and jumped out trying to scare my sister, only for the calm little sister to burst out laughing at him instead.
+
+- 躲 (duǒ) — to hide (HSK 5)
+- 镇定 (zhèn dìng) — calm, composed (HSK 6)
+- 笑话 (xiào hua) — to tease, laugh at (HSK 4)
+
 ---
 
 教育孩子时别总拿“不听话就叫警察抓你”这种话去吓唬他，会给孩子留下心理阴影。
@@ -257,6 +359,12 @@
 - 教育 (jiào yù) — воспитывать, образование (HSK 4)
 - 心理 (xīn lǐ) — психология, психика (HSK 5)
 - 阴影 (yīn yǐng) — тень, травма (HSK 6)
+
+Don't discipline kids by constantly scaring them with threats like 'If you don't behave, the police will arrest you'—it leaves lasting psychological shadows.
+
+- 教育 (jiào yù) — to educate, raise (HSK 4)
+- 心理 (xīn lǐ) — psychology (HSK 5)
+- 阴影 (yīn yǐng) — shadow, trauma (HSK 6)
 
 ---
 
@@ -270,6 +378,12 @@
 - 吸引 (xī yǐn) — привлекать (HSK 4)
 - 好奇 (hào qí) — любопытный (HSK 5)
 
+The film's plot was actually quite ordinary; it only pulled in curious viewers thanks to an avalanche of early commercial hype.
+
+- 商业 (shāng yè) — commercial (HSK 5)
+- 吸引 (xī yǐn) — to attract (HSK 4)
+- 好奇 (hào qí) — curious (HSK 5)
+
 ---
 
 取得一点成绩后要保持清醒头脑，千万不要在周围人的盲目吹捧中迷失方向。
@@ -279,6 +393,12 @@
 - 清醒 (qīng xǐng) — трезвый, ясный (HSK 6)
 - 迷失 (mí shī) — терять (ориентир) (HSK 6)
 - 成绩 (chéng jì) — достижение, результат (HSK 3)
+
+Keep a clear head after scoring a little success—never lose your bearings amid blind flattery from those around you.
+
+- 清醒 (qīng xǐng) — clear-headed (HSK 6)
+- 迷失 (mí shī) — to lose one's way (HSK 6)
+- 成绩 (chéng jì) — achievement (HSK 3)
 
 ---
 
@@ -292,6 +412,12 @@
 - 挑战 (tiǎo zhàn) — вызов, испытание (HSK 5)
 - 守护 (shǒu hù) — оберегать, охранять (HSK 6)
 
+Facing the stark challenge of global climate change, nations around the world can protect our blue planet only by joining hands in cooperation.
+
+- 严峻 (yán jùn) — severe, stern (HSK 6)
+- 挑战 (tiǎo zhàn) — challenge (HSK 5)
+- 守护 (shǒu hù) — to guard, protect (HSK 6)
+
 ---
 
 结婚二十年来，他们夫妻俩始终携手并肩，一起走过了人生中大大小小的风雨。
@@ -301,6 +427,12 @@
 - 始终 (shǐ zhōng) — неизменно, от начала до конца (HSK 5)
 - 风雨 (fēng yǔ) — невзгоды, бури (HSK 5)
 - 并肩 (bìng jiān) — плечом к плечу (HSK 6)
+
+Over twenty years of marriage, the couple has always walked hand in hand, weathering life's storms large and small together.
+
+- 始终 (shǐ zhōng) — always, consistently (HSK 5)
+- 风雨 (fēng yǔ) — storms, hardships (HSK 5)
+- 并肩 (bìng jiān) — side by side (HSK 6)
 
 ---
 
@@ -314,6 +446,12 @@
 - 临时 (lín shí) — внеплановый, срочный (HSK 5)
 - 变动 (biàn dòng) — изменение (HSK 6)
 
+Sorry to message and disturb your rest so late, but tomorrow morning's meeting agenda has just had a last-minute change.
+
+- 会议 (huì yì) — meeting (HSK 4)
+- 临时 (lín shí) — temporary, last-minute (HSK 5)
+- 变动 (biàn dòng) — change (HSK 6)
+
 ---
 
 看书房灯还亮着，我本来想进去问个问题，又怕打搅他构思文章就悄悄退了出来。
@@ -323,6 +461,12 @@
 - 构思 (gòu sī) — обдумывать замысел (HSK 6)
 - 悄悄 (qiāo qiāo) — тихонько (HSK 5)
 - 退 (tuì) — отступать, выходить (HSK 5)
+
+Seeing the study light still on, I initially wanted to step in with a question, yet afraid of interrupting his flow while plotting an essay, I quietly backed out.
+
+- 构思 (gòu sī) — to conceive, draft (HSK 6)
+- 悄悄 (qiāo qiāo) — quietly (HSK 5)
+- 退 (tuì) — to retreat, back out (HSK 5)
 
 ---
 
@@ -336,6 +480,12 @@
 - 弥补 (mí bǔ) — возмещать, восполнять (HSK 6)
 - 损失 (sǔn shī) — ущерб, потеря (HSK 5)
 
+Seeing him sincerely admit his mistake and proactively make up for the loss, the victim ultimately chose to forgive him.
+
+- 承认 (chéng rèn) — to admit (HSK 5)
+- 弥补 (mí bǔ) — to compensate, make up for (HSK 6)
+- 损失 (sǔn shī) — loss (HSK 5)
+
 ---
 
 学会宽恕他人的无心之过，不仅是一种大度的修养，更是对自我心灵的解放。
@@ -345,6 +495,12 @@
 - 大度 (dà dù) — великодушный (HSK 6)
 - 修养 (xiū yǎng) — воспитанность, внутренняя культура (HSK 6)
 - 解放 (jiě fàng) — освобождать (HSK 5)
+
+Learning to forgive others' unintentional mistakes isn't only a mark of generous character—it also frees your own heart.
+
+- 大度 (dà dù) — magnanimous (HSK 6)
+- 修养 (xiū yǎng) — personal cultivation (HSK 6)
+- 解放 (jiě fàng) — liberation, freeing (HSK 5)
 
 ---
 
@@ -358,6 +514,12 @@
 - 利益 (lì yì) — выгода, интересы (HSK 5)
 - 竟然 (jìng rán) — неожиданно, вопреки ожиданиям (HSK 4)
 
+He never imagined that the partner who had fought side by side with him for years building the startup would actually betray the entire team for profit.
+
+- 打拼 (dǎ pīn) — to strive, hustle (HSK 6)
+- 利益 (lì yì) — benefit, interest (HSK 5)
+- 竟然 (jìng rán) — unexpectedly (HSK 4)
+
 ---
 
 无论遇到多大的诱惑，一个人都不应该背叛自己的良知与初心。
@@ -367,6 +529,12 @@
 - 诱惑 (yòu huò) — соблазн, искушение (HSK 6)
 - 无论 (wú lùn) — независимо от (HSK 4)
 - 良知 (liáng zhī) — совесть (HSK 6)
+
+No matter how great the temptation, a person should never betray their own conscience and original intentions.
+
+- 诱惑 (yòu huò) — temptation (HSK 6)
+- 无论 (wú lùn) — no matter how (HSK 4)
+- 良知 (liáng zhī) — conscience (HSK 6)
 
 ---
 
@@ -380,6 +548,12 @@
 - 丝毫 (sī háo) — ничуть, ни малейшей степени (HSK 6)
 - 高端 (gāo duān) — премиальный, высокого класса (HSK 6)
 
+In driving range and smart-assist tech, this domestic new-energy vehicle is not the slightest bit inferior to comparable foreign luxury models.
+
+- 智能 (zhì néng) — smart, intelligent (HSK 6)
+- 丝毫 (sī háo) — in the slightest (HSK 6)
+- 高端 (gāo duān) — high-end (HSK 6)
+
 ---
 
 虽然她年纪是合唱团里最小的，但登台演唱时的气场与唱功一点也不逊色于前辈。
@@ -389,6 +563,12 @@
 - 合唱 (hé chàng) — хоровое пение (HSK 6)
 - 登台 (dēng tái) — выходить на сцену (HSK 6)
 - 前辈 (qián bèi) — старшее поколение, наставники (HSK 6)
+
+Although she's the youngest member of the choir, her stage presence and vocals are every bit as strong as the veterans'.
+
+- 合唱 (hé chàng) — choir, chorus (HSK 6)
+- 登台 (dēng tái) — to take the stage (HSK 6)
+- 前辈 (qián bèi) — senior, predecessor (HSK 6)
 
 ---
 
@@ -402,6 +582,12 @@
 - 金鱼 (jīn yú) — золотая рыбка (HSK 5)
 - 足足 (zú zú) — целых, полных (HSK 6)
 
+This calico cat crouched beside the fishbowl, staring motionlessly at the goldfish swimming inside for a full half hour.
+
+- 蹲 (dūn) — to crouch (HSK 5)
+- 金鱼 (jīn yú) — goldfish (HSK 5)
+- 足足 (zú zú) — a full (duration) (HSK 6)
+
 ---
 
 为了赶在截止时间前提交报告，他已经连续三个小时紧盯着屏幕核对每一行数据。
@@ -411,6 +597,12 @@
 - 截止 (jié zhǐ) — истекать (о сроке) (HSK 6)
 - 提交 (tí jiāo) — подавать, отправлять (HSK 5)
 - 核对 (hé duì) — сверять, проверять (HSK 6)
+
+Racing to submit the report before the deadline, he has been glued to the screen verifying every row of data for three straight hours.
+
+- 截止 (jié zhǐ) — deadline (HSK 6)
+- 提交 (tí jiāo) — to submit (HSK 5)
+- 核对 (hé duì) — to verify (HSK 6)
 
 ---
 
@@ -424,6 +616,12 @@
 - 隐瞒 (yǐn mán) — скрывать, утаивать (HSK 6)
 - 副作用 (fù zuò yòng) — побочный эффект (HSK 6)
 
+Some exaggerated diet ads deliberately conceal side effects, easily misleading impatient consumers into buying blindly.
+
+- 夸张 (kuā zhāng) — exaggerated (HSK 5)
+- 隐瞒 (yǐn mán) — to conceal (HSK 6)
+- 副作用 (fù zuò yòng) — side effect (HSK 6)
+
 ---
 
 媒体在报道突发事件时必须核实信息来源，切忌断章取义从而误导公众判断。
@@ -433,6 +631,12 @@
 - 核实 (hé shí) — проверять, сверять факты (HSK 6)
 - 公众 (gōng zhòng) — общественность (HSK 6)
 - 判断 (pàn duàn) — суждение, оценивать (HSK 4)
+
+When reporting breaking events, media outlets must verify their sources and avoid quoting out of context in ways that mislead public judgment.
+
+- 核实 (hé shí) — to verify facts (HSK 6)
+- 公众 (gōng zhòng) — the public (HSK 6)
+- 判断 (pàn duàn) — judgment (HSK 4)
 
 ---
 
@@ -446,6 +650,12 @@
 - 虚假 (xū jiǎ) — ложный, фальшивый (HSK 6)
 - 承担 (chéng dān) — нести (ответственность) (HSK 5)
 
+The internet is not a lawless zone—fabricating false information to maliciously defame others likewise carries legal liability.
+
+- 编造 (biān zào) — to fabricate (HSK 6)
+- 虚假 (xū jiǎ) — false, fake (HSK 6)
+- 承担 (chéng dān) — to bear (liability) (HSK 5)
+
 ---
 
 面对竞争对手接二连三的公开诽谤，这家企业决定搜集证据，正式向法院提起诉讼。
@@ -455,6 +665,12 @@
 - 证据 (zhèng jù) — доказательство (HSK 5)
 - 法院 (fǎ yuàn) — суд (HSK 5)
 - 诉讼 (sù sòng) — судебный иск (HSK 6)
+
+Faced with repeated public defamation from a competitor, the company decided to gather evidence and formally file suit in court.
+
+- 证据 (zhèng jù) — evidence (HSK 5)
+- 法院 (fǎ yuàn) — court (HSK 5)
+- 诉讼 (sù sòng) — lawsuit (HSK 6)
 
 ---
 
@@ -468,6 +684,12 @@
 - 藏书 (cáng shū) — книжный фонд, собрание книг (HSK 6)
 - 惊人 (jīng rén) — поразительный (HSK 6)
 
+Don't underestimate this tiny corner bookshop despite its modest storefront—its collection of out-of-print editions is astonishingly rich.
+
+- 门面 (mén miàn) — storefront (HSK 6)
+- 藏书 (cáng shū) — book collection (HSK 6)
+- 惊人 (jīng rén) — astonishing (HSK 6)
+
 ---
 
 任何一场比赛都不能小看对手，哪怕领先再多，一旦松懈就可能被逆转翻盘。
@@ -477,6 +699,12 @@
 - 领先 (lǐng xiān) — лидировать, опережать (HSK 6)
 - 松懈 (sōng xiè) — расслабляться, ослаблять бдительность (HSK 6)
 - 逆转 (nì zhuǎn) — переломить ход, развернуть (HSK 6)
+
+Never underestimate your opponent in any match; no matter how big your lead, letting up for a moment invites a comeback.
+
+- 领先 (lǐng xiān) — to lead (HSK 6)
+- 松懈 (sōng xiè) — to slack off (HSK 6)
+- 逆转 (nì zhuǎn) — to reverse, turn around (HSK 6)
 
 ---
 
@@ -490,6 +718,12 @@
 - 宝宝 (bǎo bao) — малыш (HSK 5)
 - 额头 (é tóu) — лоб (HSK 6)
 
+Every morning before leaving for work, the young mother leans down to softly kiss her soundly sleeping baby's forehead.
+
+- 熟睡 (shú shuì) — sound asleep (HSK 6)
+- 宝宝 (bǎo bao) — baby (HSK 5)
+- 额头 (é tóu) — forehead (HSK 6)
+
 ---
 
 夺得奥运会金牌的那一刻，激动万分的运动员热泪盈眶，深情地吻了吻胸前的奖牌。
@@ -499,6 +733,12 @@
 - 金牌 (jīn pái) — золотая медаль (HSK 5)
 - 激动 (jī dòng) — взволнованный (HSK 4)
 - 奖牌 (jiǎng pái) — медаль (HSK 5)
+
+The moment she won Olympic gold, the overwhelmed athlete welled up with tears and tenderly kissed the medal hanging against her chest.
+
+- 金牌 (jīn pái) — gold medal (HSK 5)
+- 激动 (jī dòng) — emotional, excited (HSK 4)
+- 奖牌 (jiǎng pái) — medal (HSK 5)
 
 ---
 
@@ -512,6 +752,12 @@
 - 挑选 (tiāo xuǎn) — выбирать (HSK 5)
 - 妥当 (tuǒ dàng) — уместный, правильный (HSK 6)
 
+Everyone has different tastes in food, so it's wiser to pass the menu around and let each person pick their own dishes.
+
+- 菜单 (cài dān) — menu (HSK 3)
+- 挑选 (tiāo xuǎn) — to pick, select (HSK 5)
+- 妥当 (tuǒ dàng) — proper, appropriate (HSK 6)
+
 ---
 
 为了摸清年轻读者的阅读喜好，这家出版社专门在线上发起了一次大型问卷调查。
@@ -521,6 +767,12 @@
 - 出版社 (chū bǎn shè) — издательство (HSK 5)
 - 问卷 (wèn juàn) — анкета, опросник (HSK 6)
 - 发起 (fā qǐ) — инициировать, запускать (HSK 6)
+
+To learn what young readers enjoy, this publisher launched a large-scale online questionnaire survey.
+
+- 出版社 (chū bǎn shè) — publishing house (HSK 5)
+- 问卷 (wèn juàn) — questionnaire (HSK 6)
+- 发起 (fā qǐ) — to launch, initiate (HSK 6)
 
 ---
 
@@ -534,6 +786,12 @@
 - 演变 (yǎn biàn) — перерастать, эволюционировать (HSK 6)
 - 人格 (rén gé) — личность, достоинство (HSK 6)
 
+Debates can be sharp and candid with everyone voicing their views, but must never degenerate into malicious insults against the other person's dignity.
+
+- 辩论 (biàn lùn) — debate (HSK 5)
+- 演变 (yǎn biàn) — to evolve into (HSK 6)
+- 人格 (rén gé) — personality, dignity (HSK 6)
+
 ---
 
 面对突如其来的当众侮辱，他没有失态大骂，而是用冷静有力的反驳维护了尊严。
@@ -543,6 +801,12 @@
 - 反驳 (fǎn bó) — возражать, опровергать (HSK 6)
 - 尊严 (zūn yán) — достоинство (HSK 6)
 - 冷静 (lěng jìng) — спокойный, хладнокровный (HSK 4)
+
+Confronted with a sudden public insult, he didn't lose his temper and swear back—instead, he defended his dignity with a calm, sharp rebuttal.
+
+- 反驳 (fǎn bó) — to refute (HSK 6)
+- 尊严 (zūn yán) — dignity (HSK 6)
+- 冷静 (lěng jìng) — calm (HSK 4)
 
 ---
 
@@ -556,6 +820,12 @@
 - 毅然 (yì rán) — решительно, твёрдо (HSK 6)
 - 由衷 (yóu zhōng) — искренний, от всего сердца (HSK 6)
 
+This scientist turned down lucrative offers overseas and resolutely returned to devote himself to basic research—his devotion to country commands heartfelt admiration.
+
+- 待遇 (dài yù) — compensation, perks (HSK 5)
+- 毅然 (yì rán) — resolutely (HSK 6)
+- 由衷 (yóu zhōng) — heartfelt (HSK 6)
+
 ---
 
 哪怕身处逆境，她也从未抱怨过一句，这种乐观坚韧的性格让我非常敬佩。
@@ -565,6 +835,12 @@
 - 逆境 (nì jìng) — невзгоды, неблагоприятные условия (HSK 6)
 - 抱怨 (bào yuàn) — жаловаться (HSK 5)
 - 坚韧 (jiān rèn) — стойкий, упорный (HSK 6)
+
+Even in adversity she never uttered a single complaint; her optimistic, resilient spirit inspires deep respect in me.
+
+- 逆境 (nì jìng) — adversity (HSK 6)
+- 抱怨 (bào yuàn) — to complain (HSK 5)
+- 坚韧 (jiān rèn) — resilient (HSK 6)
 
 ---
 
@@ -578,6 +854,12 @@
 - 风险 (fēng xiǎn) — риск (HSK 5)
 - 误会 (wù huì) — неправильно понять (HSK 4)
 
+Old Wang actually raised objections to help the project dodge risks—don't mistake him for deliberately picking a fight with you.
+
+- 规避 (guī bì) — to avoid, evade (HSK 6)
+- 风险 (fēng xiǎn) — risk (HSK 5)
+- 误会 (wù huì) — to misunderstand (HSK 4)
+
 ---
 
 今天出门真不顺，先是堵车后是下雨，感觉连老天爷都在跟我作对似的。
@@ -587,6 +869,12 @@
 - 堵车 (dǔ chē) — пробка на дороге (HSK 4)
 - 感觉 (gǎn jué) — ощущать, чувство (HSK 4)
 - 顺 (shùn) — гладко, удачно (HSK 5)
+
+Today has been nothing but bad luck—first traffic jams, then pouring rain; it feels like even the heavens are working against me.
+
+- 堵车 (dǔ chē) — traffic jam (HSK 4)
+- 感觉 (gǎn jué) — to feel (HSK 4)
+- 顺 (shùn) — smooth (HSK 5)
 
 ---
 
@@ -600,6 +888,12 @@
 - 言语 (yán yǔ) — слова, речь (HSK 6)
 - 不好意思 (bù hǎo yì si) — неловко, извините (HSK 4)
 
+My words just now were terribly presumptuous—truly sorry. Please be magnanimous and don't take it to heart.
+
+- 冒犯 (mào fàn) — to offend (HSK 6)
+- 言语 (yán yǔ) — words, speech (HSK 6)
+- 不好意思 (bù hǎo yì si) — sorry, embarrassed (HSK 4)
+
 ---
 
 老张不仅为人宽厚海量，而且酒量惊人，在朋友聚会上总能把气氛烘托得很热闹。
@@ -609,6 +903,12 @@
 - 宽厚 (kuān hòu) — добродушный, снисходительный (HSK 6)
 - 气氛 (qì fēn) — атмосфера, обстановка (HSK 5)
 - 热闹 (rè nao) — оживлённый, весёлый (HSK 4)
+
+Old Zhang isn't just bighearted and tolerant—he can hold an astonishing amount of liquor too, always keeping friends' gatherings lively.
+
+- 宽厚 (kuān hòu) — generous, kindly (HSK 6)
+- 气氛 (qì fēn) — atmosphere (HSK 5)
+- 热闹 (rè nao) — lively (HSK 4)
 
 ---
 
@@ -622,6 +922,12 @@
 - 鼓掌 (gǔ zhǎng) — аплодировать (HSK 4)
 - 一线 (yī xiàn) — передовая линия (HSK 6)
 
+At the disaster-relief benefit gala, the entire audience rose to applaud, saluting the firefighters standing guard day and night on the front lines.
+
+- 灾害 (zāi hài) — disaster (HSK 5)
+- 鼓掌 (gǔ zhǎng) — to applaud (HSK 4)
+- 一线 (yī xiàn) — front line (HSK 6)
+
 ---
 
 这位年轻导演在新作中融入了许多黑白默片镜头，借此向电影史上的大师们致敬。
@@ -631,6 +937,12 @@
 - 导演 (dǎo yǎn) — режиссёр (HSK 5)
 - 融入 (róng rù) — вплетать, вливаться (HSK 6)
 - 大师 (dà shī) — мастер, мэтр (HSK 6)
+
+This young director wove numerous black-and-white silent-film shots into his latest work as a tribute to cinema's great masters.
+
+- 导演 (dǎo yǎn) — director (HSK 5)
+- 融入 (róng rù) — to blend in (HSK 6)
+- 大师 (dà shī) — master (HSK 6)
 
 ---
 
@@ -644,6 +956,12 @@
 - 任性 (rèn xìng) — своенравный, капризный (HSK 6)
 - 养成 (yǎng chéng) — вырабатывать (привычку) (HSK 4)
 
+If a child's small bad habits are endlessly indulged unchecked, over time they easily turn into selfishness and willful stubbornness.
+
+- 自私 (zì sī) — selfish (HSK 5)
+- 任性 (rèn xìng) — willful, headstrong (HSK 6)
+- 养成 (yǎng chéng) — to develop (a habit) (HSK 4)
+
 ---
 
 面对校园欺凌现象，学校必须做到零容忍，绝不能姑息纵容任何伤害同学的行为。
@@ -653,6 +971,12 @@
 - 容忍 (róng rěn) — терпеть, мириться (HSK 6)
 - 伤害 (shāng hài) — причинять вред (HSK 5)
 - 行为 (xíng wéi) — поведение, поступок (HSK 5)
+
+When it comes to campus bullying, schools must maintain zero tolerance and never excuse or indulge any behavior that harms classmates.
+
+- 容忍 (róng rěn) — to tolerate (HSK 6)
+- 伤害 (shāng hài) — to harm (HSK 5)
+- 行为 (xíng wéi) — behavior (HSK 5)
 
 ---
 
@@ -666,6 +990,12 @@
 - 握手 (wò shǒu) — пожать руки (HSK 4)
 - 原本 (yuán běn) — изначально (HSK 6)
 
+As the proverb says, feuds are better untied than tied; the two families never had a deep grudge anyway, so sitting down for a good chat let them shake hands and make peace.
+
+- 俗话 (sú huà) — proverb, saying (HSK 6)
+- 握手 (wò shǒu) — to shake hands (HSK 4)
+- 原本 (yuán běn) — originally (HSK 6)
+
 ---
 
 他们虽然在商场上是针锋相对的对手，但在生活中却并无私仇，见面依然客客气气。
@@ -675,6 +1005,12 @@
 - 商场 (shāng chǎng) — деловая арена, рынок (HSK 5)
 - 客气 (kè qi) — вежливый (HSK 4)
 - 对手 (duì shǒu) — соперник (HSK 5)
+
+Though fierce rivals in business, they harbor no personal grudge outside work and remain completely polite whenever they cross paths.
+
+- 商场 (shāng chǎng) — business world (HSK 5)
+- 客气 (kè qi) — polite (HSK 4)
+- 对手 (duì shǒu) — opponent (HSK 5)
 
 ---
 
@@ -688,6 +1024,12 @@
 - 邻居 (lín jū) — сосед (HSK 3)
 - 差点 (chà diǎn) — чуть было не (HSK 4)
 
+That salesman hyped an ordinary health supplement to the skies and nearly conned our neighbor Uncle Wang into buying it.
+
+- 保健品 (bǎo jiàn pǐn) — health supplement (HSK 6)
+- 邻居 (lín jū) — neighbor (HSK 3)
+- 差点 (chà diǎn) — almost (HSK 4)
+
 ---
 
 咱们合作靠的是实打实的方案和数据，千万别拿一套空话来忽悠客户。
@@ -697,6 +1039,12 @@
 - 合作 (hé zuò) — сотрудничество (HSK 4)
 - 数据 (shù jù) — данные (HSK 5)
 - 客户 (kè hù) — клиент (HSK 5)
+
+Our partnership rests on solid plans and real data—don't ever try to smooth-talk clients with empty promises.
+
+- 合作 (hé zuò) — cooperation (HSK 4)
+- 数据 (shù jù) — data (HSK 5)
+- 客户 (kè hù) — client (HSK 5)
 
 ---
 
@@ -710,6 +1058,12 @@
 - 主动 (zhǔ dòng) — по своей инициативе (HSK 4)
 - 家具 (jiā jù) — мебель (HSK 4)
 
+I felt pretty awkward when we first moved into the new complex, yet the neighbors across the hall turned out wonderfully friendly and even volunteered to help carry furniture.
+
+- 拘谨 (jū jǐn) — reserved, stiff (HSK 6)
+- 主动 (zhǔ dòng) — proactively (HSK 4)
+- 家具 (jiā jù) — furniture (HSK 4)
+
 ---
 
 一个友善的微笑和一句真诚的问候，往往能迅速拉近陌生人之间的心理距离。
@@ -719,6 +1073,12 @@
 - 微笑 (wēi xiào) — улыбка (HSK 4)
 - 问候 (wèn hòu) — приветствие, справляться о делах (HSK 5)
 - 距离 (jù lí) — расстояние, дистанция (HSK 4)
+
+A warm smile and a sincere greeting can often swiftly close the emotional gap between strangers.
+
+- 微笑 (wēi xiào) — smile (HSK 4)
+- 问候 (wèn hòu) — greeting (HSK 5)
+- 距离 (jù lí) — distance (HSK 4)
 
 ---
 
@@ -732,6 +1092,12 @@
 - 密切 (mì qiè) — тесный, близкий (HSK 5)
 - 联系 (lián xì) — связь, контактировать (HSK 4)
 
+Professor Lin and I first met at an international academic conference ten years ago and have stayed in close touch ever since.
+
+- 学术 (xué shù) — academic (HSK 5)
+- 密切 (mì qiè) — close, tight (HSK 5)
+- 联系 (lián xì) — contact (HSK 4)
+
 ---
 
 在茫茫人海中能够相识相知本身就是一种难得的缘分，值得我们用心去珍惜。
@@ -741,6 +1107,12 @@
 - 难得 (nán dé) — редкий, ценный (HSK 5)
 - 缘分 (yuán fèn) — судьба, предначертанная встреча (HSK 6)
 - 珍惜 (zhēn xī) — дорожить, беречь (HSK 5)
+
+Getting to know and truly understand someone in a vast sea of people is itself a rare stroke of fate worth cherishing wholeheartedly.
+
+- 难得 (nán dé) — rare, precious (HSK 5)
+- 缘分 (yuán fèn) — fate, destiny (HSK 6)
+- 珍惜 (zhēn xī) — to cherish (HSK 5)
 
 ---
 
@@ -754,6 +1126,12 @@
 - 暑假 (shǔ jià) — летние каникулы (HSK 4)
 - 约定 (yuē dìng) — договариваться (HSK 5)
 
+On the final day of summer camp, the kids clasped hands reluctant to part, promising to meet again next summer vacation.
+
+- 告别 (gào bié) — to say goodbye (HSK 5)
+- 暑假 (shǔ jià) — summer vacation (HSK 4)
+- 约定 (yuē dìng) — to agree, promise (HSK 5)
+
 ---
 
 列车缓缓驶离站台，她依然站在车窗边向送行的父母挥手，满眼都是依依不舍。
@@ -763,6 +1141,12 @@
 - 列车 (liè chē) — поезд (HSK 5)
 - 站台 (zhàn tái) — перрон, платформа (HSK 5)
 - 挥手 (huī shǒu) — махать рукой (HSK 5)
+
+As the train slowly pulled away from the platform, she stood by the window waving to her parents seeing her off, eyes brimming with reluctance to leave.
+
+- 列车 (liè chē) — train (HSK 5)
+- 站台 (zhàn tái) — platform (HSK 5)
+- 挥手 (huī shǒu) — to wave (HSK 5)
 
 ---
 
@@ -776,6 +1160,12 @@
 - 业绩 (yè jì) — трудовые показатели (HSK 6)
 - 升职 (shēng zhí) — получить повышение (HSK 6)
 
+Seeing a colleague earn an early promotion through stellar results, he felt zero envy and was genuinely thrilled for them.
+
+- 凭借 (píng jiè) — by means of (HSK 6)
+- 业绩 (yè jì) — performance, results (HSK 6)
+- 升职 (shēng zhí) — to get promoted (HSK 6)
+
 ---
 
 别人赚钱辛苦付出了多少你没看见，只看着人家成果就眼红，其实一点意义也没有。
@@ -785,6 +1175,12 @@
 - 付出 (fù chū) — вкладывать, отдавать (HSK 5)
 - 成果 (chéng guǒ) — плоды, результат (HSK 5)
 - 意义 (yì yì) — смысл (HSK 5)
+
+You haven't seen how hard others worked to earn their income—feeling jealous just looking at the results serves no purpose at all.
+
+- 付出 (fù chū) — to put in effort (HSK 5)
+- 成果 (chéng guǒ) — fruit, result (HSK 5)
+- 意义 (yì yì) — meaning, point (HSK 5)
 
 ---
 
@@ -798,6 +1194,12 @@
 - 个子 (gè zi) — рост (HSK 3)
 - 敢 (gǎn) — осмеливаться (HSK 4)
 
+Growing up at school, whenever anyone dared bully his little sister, her not-so-tall older brother was always the first to rush forward and shield her.
+
+- 护 (hù) — to protect, shield (HSK 5)
+- 个子 (gè zi) — height, stature (HSK 3)
+- 敢 (gǎn) — to dare (HSK 4)
+
 ---
 
 景区里的几家黑店专门欺负不熟悉行情的外地游客，不久就被市场监管部门查封了。
@@ -807,6 +1209,12 @@
 - 景区 (jǐng qū) — туристическая зона (HSK 6)
 - 行情 (háng qíng) — рыночная конъюнктура, цены (HSK 6)
 - 查封 (chá fēng) — опечатать, закрыть (HSK 6)
+
+A few shady shops inside the scenic spot specialized in ripping off unfamiliar out-of-town tourists, and were swiftly shut down by market regulators.
+
+- 景区 (jǐng qū) — scenic area (HSK 6)
+- 行情 (háng qíng) — market prices (HSK 6)
+- 查封 (chá fēng) — to seal and shut down (HSK 6)
 
 ---
 
@@ -820,6 +1228,12 @@
 - 持久 (chí jiǔ) — длительный, стойкий (HSK 6)
 - 赢得 (yíng dé) — завоевать (HSK 5)
 
+Even though market competition is brutal, companies with solid products and thoughtful service can still win lasting word-of-mouth.
+
+- 竞争 (jìng zhēng) — competition (HSK 4)
+- 持久 (chí jiǔ) — lasting (HSK 6)
+- 赢得 (yíng dé) — to win (HSK 5)
+
 ---
 
 那部反战纪录片通过真实影像揭示了战争的残酷，让观众更加深刻地体会到和平的可贵。
@@ -829,6 +1243,12 @@
 - 揭示 (jiē shì) — раскрывать, показывать (HSK 6)
 - 深刻 (shēn kè) — глубокий (HSK 5)
 - 可贵 (kě guì) — ценный, драгоценный (HSK 6)
+
+Through authentic footage, that anti-war documentary laid bare the cruelty of war, deepening viewers' appreciation for how precious peace is.
+
+- 揭示 (jiē shì) — to reveal (HSK 6)
+- 深刻 (shēn kè) — profound (HSK 5)
+- 可贵 (kě guì) — precious (HSK 6)
 
 ---
 
@@ -842,6 +1262,12 @@
 - 尖锐 (jiān ruì) — острый, резкий (HSK 6)
 - 坦率 (tǎn shuài) — откровенный, прямой (HSK 6)
 
+Faced with a reporter's sharp question about product defects, the spokesperson didn't dodge it and instead candidly published the remediation plan.
+
+- 缺陷 (quē xiàn) — defect, flaw (HSK 6)
+- 尖锐 (jiān ruì) — sharp, pointed (HSK 6)
+- 坦率 (tǎn shuài) — frank, candid (HSK 6)
+
 ---
 
 依照相关回避制度，凡是与考生有亲属关系的评委都不得参与本次面试打分。
@@ -851,6 +1277,12 @@
 - 制度 (zhì dù) — система, правила (HSK 5)
 - 亲属 (qīn shǔ) — родственник (HSK 6)
 - 评委 (píng wěi) — член жюри (HSK 6)
+
+Under recusal rules, any judge related to an examinee is barred from scoring that candidate's interview.
+
+- 制度 (zhì dù) — system, rule (HSK 5)
+- 亲属 (qīn shǔ) — relative (HSK 6)
+- 评委 (píng wěi) — judge (HSK 6)
 
 ---
 
@@ -864,6 +1296,12 @@
 - 自责 (zì zé) — корить себя (HSK 6)
 - 受阻 (shòu zǔ) — встретить препятствие (HSK 6)
 
+This setback is mainly my own fault for not preparing thoroughly—you already helped tremendously, so please don't blame yourself.
+
+- 充分 (chōng fèn) — sufficient, thorough (HSK 5)
+- 自责 (zì zé) — to blame oneself (HSK 6)
+- 受阻 (shòu zǔ) — blocked, obstructed (HSK 6)
+
 ---
 
 遇到困难时只知道一味怨天尤人无济于事，静下心来寻找解决办法才最要紧。
@@ -873,6 +1311,12 @@
 - 无济于事 (wú jì yú shì) — не поможет делу, бесполезно (HSK 6)
 - 要紧 (yào jǐn) — важный, существенный (HSK 5)
 - 寻找 (xún zhǎo) — искать (HSK 5)
+
+When trouble hits, merely blaming heaven and everyone else accomplishes nothing; calming down to find a solution matters most.
+
+- 无济于事 (wú jì yú shì) — of no help (HSK 6)
+- 要紧 (yào jǐn) — vital, important (HSK 5)
+- 寻找 (xún zhǎo) — to search for (HSK 5)
 
 ---
 
@@ -886,6 +1330,12 @@
 - 调整 (tiáo zhěng) — корректировка, перестановка (HSK 5)
 - 适应 (shì yìng) — адаптироваться (HSK 4)
 
+Initially she felt strong resistance toward the sudden job transfer, yet after adapting for two weeks she discovered a whole new sense of enjoyment.
+
+- 岗位 (gǎng wèi) — post, position (HSK 6)
+- 调整 (tiáo zhěng) — adjustment (HSK 5)
+- 适应 (shì yìng) — to adapt (HSK 4)
+
 ---
 
 在大自然不可抗拒的强大力量面前，人类必须始终怀有一颗敬畏之心。
@@ -895,6 +1345,12 @@
 - 力量 (lì liàng) — сила (HSK 5)
 - 人类 (rén lèi) — человечество (HSK 5)
 - 敬畏 (jìng wèi) — благоговеть (HSK 6)
+
+Before the irresistible force of nature, humanity must always carry a heart filled with awe.
+
+- 力量 (lì liàng) — strength, power (HSK 5)
+- 人类 (rén lèi) — humanity (HSK 5)
+- 敬畏 (jìng wèi) — awe, reverence (HSK 6)
 
 ---
 
@@ -908,6 +1364,12 @@
 - 广告 (guǎng gào) — реклама (HSK 4)
 - 产生 (chǎn shēng) — возникать, вызывать (HSK 4)
 
+This mobile app pops up several unclosable ads every single time it opens, leaving many longtime users feeling thoroughly fed up.
+
+- 应用 (yìng yòng) — app, application (HSK 5)
+- 广告 (guǎng gào) — advertisement (HSK 4)
+- 产生 (chǎn shēng) — to generate, produce (HSK 4)
+
 ---
 
 虽然她对那种浮夸的推销方式颇为反感，但出于礼貌还是耐心听对方把话讲完了。
@@ -917,6 +1379,12 @@
 - 浮夸 (fú kuā) — напыщенный, хвастливый (HSK 6)
 - 出于 (chū yú) — исходя из, из-за (HSK 6)
 - 方式 (fāng shì) — способ, манера (HSK 5)
+
+Though strongly put off by that flashy sales pitch, she politely sat patiently until the speaker finished.
+
+- 浮夸 (fú kuā) — showy, exaggerated (HSK 6)
+- 出于 (chū yú) — out of (courtesy) (HSK 6)
+- 方式 (fāng shì) — manner, way (HSK 5)
 
 ---
 
@@ -930,6 +1398,12 @@
 - 舒服 (shū fu) — удобный, приятный (HSK 3)
 - 每当 (měi dāng) — всякий раз когда (HSK 6)
 
+Whenever the kitten curls up for a nap on the sofa, she softly strokes its plush back and it purrs contentedly.
+
+- 柔软 (róu ruǎn) — soft (HSK 5)
+- 舒服 (shū fu) — comfortable (HSK 3)
+- 每当 (měi dāng) — whenever (HSK 6)
+
 ---
 
 老人站在故居的石阶前，深情地抚摸着斑驳的木门，仿佛又回到了遥远的童年。
@@ -939,6 +1413,12 @@
 - 故居 (gù jū) — старый дом, родовое жилище (HSK 6)
 - 仿佛 (fǎng fú) — словно, будто (HSK 5)
 - 童年 (tóng nián) — детство (HSK 5)
+
+Standing before the stone steps of his ancestral home, the old man tenderly caressed the weathered wooden door as if returning to his distant childhood.
+
+- 故居 (gù jū) — former residence (HSK 6)
+- 仿佛 (fǎng fú) — as if (HSK 5)
+- 童年 (tóng nián) — childhood (HSK 5)
 
 ---
 
@@ -952,6 +1432,12 @@
 - 消遣 (xiāo qiǎn) — развлечение, забава (HSK 6)
 - 终究 (zhōng jiū) — в конечном счёте (HSK 6)
 
+Love is serious and precious; treating someone else's sincerity as a plaything to toy with inevitably brings bitter consequences.
+
+- 严肃 (yán sù) — serious (HSK 5)
+- 消遣 (xiāo qiǎn) — pastime, amusement (HSK 6)
+- 终究 (zhōng jiū) — ultimately (HSK 6)
+
 ---
 
 历史上那些只顾着玩弄权术、忽视百姓疾苦的奸臣，无一例外都遭到了后人的唾弃。
@@ -961,6 +1447,12 @@
 - 百姓 (bǎi xìng) — простой народ (HSK 5)
 - 忽视 (hū shì) — игнорировать, пренебрегать (HSK 5)
 - 例外 (lì wài) — исключение (HSK 6)
+
+Throughout history, treacherous ministers who only toyed with political intrigue while ignoring ordinary people's suffering were universally scorned by posterity.
+
+- 百姓 (bǎi xìng) — common people (HSK 5)
+- 忽视 (hū shì) — to neglect (HSK 5)
+- 例外 (lì wài) — exception (HSK 6)
 
 ---
 
@@ -974,6 +1466,12 @@
 - 涉及 (shè jí) — затрагивать, касаться (HSK 6)
 - 规划 (guī huà) — планирование, план (HSK 6)
 
+This budget affects the entire company's annual financial plan; as just a department assistant, I really can't call the shots for leadership.
+
+- 预算 (yù suàn) — budget (HSK 6)
+- 涉及 (shè jí) — to involve (HSK 6)
+- 规划 (guī huà) — planning (HSK 6)
+
 ---
 
 孩子已经成年了，关于专业选择和职业方向，家长可以给建议，但最终还是让他自己做主。
@@ -983,6 +1481,12 @@
 - 成年 (chéng nián) — совершеннолетний (HSK 6)
 - 职业 (zhí yè) — профессия (HSK 4)
 - 建议 (jiàn yì) — совет, предложение (HSK 4)
+
+Your child is already an adult—parents can offer advice on majors and careers, but ultimately let them decide for themselves.
+
+- 成年 (chéng nián) — adult (HSK 6)
+- 职业 (zhí yè) — career (HSK 4)
+- 建议 (jiàn yì) — suggestion (HSK 4)
 
 ---
 
@@ -996,6 +1500,12 @@
 - 衣物 (yī wù) — одежда, вещи (HSK 6)
 - 前夕 (qián xī) — канун (HSK 6)
 
+On the eve of Spring Festival, neighborhood committee staff went door to door with rice, flour, and winter clothing to check in on seniors living alone.
+
+- 社区 (shè qū) — community (HSK 5)
+- 衣物 (yī wù) — clothing (HSK 6)
+- 前夕 (qián xī) — eve of (HSK 6)
+
 ---
 
 文艺志愿团冒着酷暑来到建筑工地，为辛勤劳动的一线工人们献上了一场精彩的慰问演出。
@@ -1005,6 +1515,12 @@
 - 酷暑 (kù shǔ) — сильная жара, зной (HSK 6)
 - 辛勤 (xīn qín) — усердный, трудолюбивый (HSK 6)
 - 演出 (yǎn chū) — выступление, концерт (HSK 4)
+
+Braving the blistering heat, a volunteer arts troupe visited the construction site to put on a lively morale-boosting show for hardworking frontline builders.
+
+- 酷暑 (kù shǔ) — intense summer heat (HSK 6)
+- 辛勤 (xīn qín) — hardworking (HSK 6)
+- 演出 (yǎn chū) — performance (HSK 4)
 
 ---
 
@@ -1018,6 +1534,12 @@
 - 璀璨 (cuǐ càn) — сияющий, сверкающий (HSK 6)
 - 沉思 (chén sī) — глубокие раздумья (HSK 6)
 
+In the stillness of the night, he stood alone on the mountaintop deck, gazing long at the sparkling stars overhead lost in thought.
+
+- 独自 (dú zì) — alone (HSK 5)
+- 璀璨 (cuǐ càn) — brilliant, sparkling (HSK 6)
+- 沉思 (chén sī) — deep thought (HSK 6)
+
 ---
 
 画展大厅里，她在一幅描绘江南水乡的油画前停下脚步，专注地凝视了许久。
@@ -1027,6 +1549,12 @@
 - 描绘 (miáo huì) — изображать, описывать (HSK 6)
 - 专注 (zhuān zhù) — сосредоточенно (HSK 6)
 - 许久 (xǔ jiǔ) — очень долго (HSK 6)
+
+Inside the gallery hall, she paused before an oil painting depicting a Jiangnan water town and gazed intently at it for a long time.
+
+- 描绘 (miáo huì) — to depict (HSK 6)
+- 专注 (zhuān zhù) — intently, focused (HSK 6)
+- 许久 (xǔ jiǔ) — a long while (HSK 6)
 
 ---
 
@@ -1040,6 +1568,12 @@
 - 细节 (xì jié) — деталь, подробность (HSK 5)
 - 事故 (shì gù) — авария, происшествие (HSK 5)
 
+Many serious accidents begin with tiny overlooked flaws, so safety inspections must never dismiss a single detail.
+
+- 漏洞 (lòu dòng) — loophole, flaw (HSK 6)
+- 细节 (xì jié) — detail (HSK 5)
+- 事故 (shì gù) — accident (HSK 5)
+
 ---
 
 只看重理论知识而轻视动手实践，很难在科研和工程领域真正做出突破。
@@ -1049,6 +1583,12 @@
 - 理论 (lǐ lùn) — теория (HSK 5)
 - 实践 (shí jiàn) — практика (HSK 5)
 - 突破 (tū pò) — прорыв (HSK 6)
+
+Overvaluing book theory while looking down on hands-on practice makes it very hard to achieve real breakthroughs in science or engineering.
+
+- 理论 (lǐ lùn) — theory (HSK 5)
+- 实践 (shí jiàn) — practice (HSK 5)
+- 突破 (tū pò) — breakthrough (HSK 6)
 
 ---
 
@@ -1062,6 +1602,12 @@
 - 下属 (xià shǔ) — подчинённый (HSK 6)
 - 渐渐 (jiàn jiàn) — постепенно (HSK 5)
 
+He always refuses to hear others' views during team discussions; that bossy style gradually discouraged his subordinates from speaking up.
+
+- 作风 (zuò fēng) — style of conduct (HSK 6)
+- 下属 (xià shǔ) — subordinate (HSK 6)
+- 渐渐 (jiàn jiàn) — gradually (HSK 5)
+
 ---
 
 小区门口总有几辆车霸道地横停在人行道上，给老人和推婴儿车的家长带来极大不便。
@@ -1071,6 +1617,12 @@
 - 人行道 (rén xíng dào) — тротуар (HSK 5)
 - 婴儿 (yīng ér) — младенец (HSK 5)
 - 不便 (bú biàn) — неудобство (HSK 5)
+
+Outside the complex gate there are always cars arrogantly parked sideways across the sidewalk, causing huge hassle for seniors and parents pushing strollers.
+
+- 人行道 (rén xíng dào) — sidewalk (HSK 5)
+- 婴儿 (yīng ér) — infant, baby (HSK 5)
+- 不便 (bú biàn) — inconvenience (HSK 5)
 
 ---
 
@@ -1084,6 +1636,12 @@
 - 准时 (zhǔn shí) — вовремя (HSK 4)
 - 主人 (zhǔ rén) — хозяин (HSK 5)
 
+This sheepdog is fiercely loyal to its master—rain or shine, every evening it races right down to the village entrance to welcome him home.
+
+- 迎接 (yíng jiē) — to welcome, greet (HSK 5)
+- 准时 (zhǔn shí) — on time (HSK 4)
+- 主人 (zhǔ rén) — master, owner (HSK 5)
+
 ---
 
 老陈在公司最困难的时期不离不弃，这份难得的忠心让老板一直铭记在心。
@@ -1093,6 +1651,12 @@
 - 时期 (shí qī) — период, время (HSK 5)
 - 铭记 (míng jì) — твёрдо помнить (HSK 6)
 - 难得 (nán dé) — редкий, ценный (HSK 5)
+
+Old Chen stood by the company through its darkest period without wavering; the boss has always kept that rare loyalty etched in memory.
+
+- 时期 (shí qī) — period, time (HSK 5)
+- 铭记 (míng jì) — to engrave in memory (HSK 6)
+- 难得 (nán dé) — rare (HSK 5)
 
 ---
 
@@ -1106,6 +1670,12 @@
 - 施舍 (shī shě) — подавать милостыню (HSK 6)
 - 尊严 (zūn yán) — достоинство (HSK 6)
 
+True dignity and respect are earned through your own strength, never won by bowing your head and begging for charity.
+
+- 实力 (shí lì) — strength, capability (HSK 5)
+- 施舍 (shī shě) — charity, alms (HSK 6)
+- 尊严 (zūn yán) — dignity (HSK 6)
+
 ---
 
 在连续数月大旱之后，古老村庄里的乡亲们望着干涸的农田，默默乞求上天早日降下甘霖。
@@ -1115,6 +1685,12 @@
 - 农田 (nóng tián) — сельскохозяйственные поля (HSK 6)
 - 早日 (zǎo rì) — поскорее (HSK 6)
 - 默默 (mò mò) — молча, тихо (HSK 5)
+
+After months of unrelenting drought, villagers gazed across the parched fields, silently pleading with heaven for timely rain.
+
+- 农田 (nóng tián) — farmland (HSK 6)
+- 早日 (zǎo rì) — soon, early (HSK 6)
+- 默默 (mò mò) — silently (HSK 5)
 
 ---
 
@@ -1128,6 +1704,12 @@
 - 表现 (biǎo xiàn) — выступление, проявление (HSK 4)
 - 输 (shū) — проигрывать (HSK 4)
 
+Watching his opponent's fluid, dazzling performance, even though he lost the final he conceded defeat completely with genuine admiration.
+
+- 精彩 (jīng cǎi) — brilliant, dazzling (HSK 4)
+- 表现 (biǎo xiàn) — performance (HSK 4)
+- 输 (shū) — to lose (HSK 4)
+
 ---
 
 要让大家真正服气，光靠嗓门大没用，必须拿出经得起检验的真本事。
@@ -1137,6 +1719,12 @@
 - 检验 (jiǎn yàn) — проверять, испытывать (HSK 6)
 - 本事 (běn shi) — умение, мастерство (HSK 5)
 - 光靠 (guāng kào) — опираться лишь на (HSK 5)
+
+Shouting loud won't win anyone over—you have to prove real skill that stands up to scrutiny.
+
+- 检验 (jiǎn yàn) — to test, verify (HSK 6)
+- 本事 (běn shi) — ability, skill (HSK 5)
+- 光靠 (guāng kào) — relying solely on (HSK 5)
 
 ---
 
@@ -1150,6 +1738,12 @@
 - 相邻 (xiāng lín) — соседний, смежный (HSK 6)
 - 长期 (cháng qī) — длительный (HSK 5)
 
+Due to lingering historical grievances and poor communication, these two neighboring tribes long viewed each other with hostility.
+
+- 缺乏 (quē fá) — to lack (HSK 5)
+- 相邻 (xiāng lín) — neighboring (HSK 6)
+- 长期 (cháng qī) — long-term (HSK 5)
+
 ---
 
 面对新技术带来的行业变革，我们应当主动学习适应，而不是抱着敌视态度一味排斥。
@@ -1159,6 +1753,12 @@
 - 变革 (biàn gé) — преобразование, реформа (HSK 6)
 - 排斥 (pái chì) — отвергать, вытеснять (HSK 6)
 - 行业 (háng yè) — отрасль, сфера (HSK 5)
+
+Facing industry transformations brought by new technology, we should proactively learn and adapt rather than clinging to hostility and shutting it out.
+
+- 变革 (biàn gé) — transformation (HSK 6)
+- 排斥 (pái chì) — to reject, exclude (HSK 6)
+- 行业 (háng yè) — industry (HSK 5)
 
 ---
 
@@ -1172,6 +1772,12 @@
 - 矛盾 (máo dùn) — противоречие, конфликт (HSK 5)
 - 故意 (gù yì) — намеренно (HSK 4)
 
+The two departments had originally worked together harmoniously; conflict only flared up because someone stirred the pot with malicious gossip.
+
+- 融洽 (róng qià) — harmonious (HSK 6)
+- 矛盾 (máo dùn) — conflict (HSK 5)
+- 故意 (gù yì) — deliberately (HSK 4)
+
 ---
 
 他们多年的交情牢不可破，岂是几句居心叵测的挑拨离间就能轻易破坏的。
@@ -1181,6 +1787,12 @@
 - 交情 (jiāo qíng) — дружба, приятельские отношения (HSK 6)
 - 轻易 (qīng yì) — легко, запросто (HSK 5)
 - 破坏 (pò huài) — разрушать (HSK 5)
+
+Their decades-long friendship is rock solid—how could a few scheming attempts to drive a wedge between them ever break it easily?
+
+- 交情 (jiāo qíng) — friendship (HSK 6)
+- 轻易 (qīng yì) — easily (HSK 5)
+- 破坏 (pò huài) — to destroy (HSK 5)
 
 ---
 
@@ -1194,6 +1806,12 @@
 - 宁愿 (nìng yuàn) — предпочитать, лучше уж (HSK 5)
 - 凭 (píng) — благодаря, за счёт (HSK 5)
 
+Proud and stubborn by nature, he would rather grind upward step by step on real ability than ever grovel and suck up to the powerful.
+
+- 倔强 (jué jiàng) — stubborn, unyielding (HSK 6)
+- 宁愿 (nìng yuàn) — would rather (HSK 5)
+- 凭 (píng) — relying on (HSK 5)
+
 ---
 
 职场中最令人不齿的，就是那些自己不干实事、整天只知道拍马屁巴结领导的人。
@@ -1203,6 +1821,12 @@
 - 职场 (zhí chǎng) — рабочая среда, сфера работы (HSK 6)
 - 实事 (shí shì) — реальное дело (HSK 5)
 - 领导 (lǐng dǎo) — руководитель (HSK 4)
+
+What people look down on most at work are those who get zero real work done and spend all day flattering and sucking up to the boss.
+
+- 职场 (zhí chǎng) — workplace (HSK 6)
+- 实事 (shí shì) — real work (HSK 5)
+- 领导 (lǐng dǎo) — boss, leader (HSK 4)
 
 ---
 
@@ -1216,6 +1840,12 @@
 - 奖金 (jiǎng jīn) — премия (HSK 4)
 - 分明 (fēn míng) — чёткий, ясный (HSK 6)
 
+The boss has always rewarded merit and penalized slacking clearly—just do solid work, and he'll never shortchange you on your year-end bonus.
+
+- 踏实 (tā shi) — down-to-earth, solid (HSK 5)
+- 奖金 (jiǎng jīn) — bonus (HSK 4)
+- 分明 (fēn míng) — clear-cut (HSK 6)
+
 ---
 
 父母省吃俭用供孩子们读书，自己舍不得买新衣服，却从未在吃穿上亏待过儿女。
@@ -1225,3 +1855,9 @@
 - 省吃俭用 (shěng chī jiǎn yòng) — экономить на всём (HSK 6)
 - 舍不得 (shě bu de) — жалеть (тратить, расставаться) (HSK 5)
 - 儿女 (ér nǚ) — дети (сыновья и дочери) (HSK 5)
+
+Our parents pinched pennies to put us through school—never willing to buy new clothes for themselves, yet never once letting their children go short on food or clothing.
+
+- 省吃俭用 (shěng chī jiǎn yòng) — to live frugally (HSK 6)
+- 舍不得 (shě bu de) — reluctant to spend (HSK 5)
+- 儿女 (ér nǚ) — sons and daughters (HSK 5)

@@ -46,6 +46,11 @@
 - 邻里 (lín lǐ) — соседи (HSK 6)
 - 热络 (rè luò) — тёплый, дружеский (HSK 6)
 
+Back when we lived in an old courtyard house, neighbors were wonderfully close—dropping by across the way with a bowl in hand to chat was an everyday thing.
+
+- 邻里 (lín lǐ) — neighbors (HSK 6)
+- 热络 (rè luò) — warm, chummy (HSK 6)
+
 ---
 
 大年初二按习俗大家要走亲访友，我们一家准备提着年货去姑姑家串门拜年。
@@ -54,6 +59,11 @@
 
 - 习俗 (xí sú) — обычай (HSK 6)
 - 拜年 (bài nián) — поздравлять с Новым годом (HSK 5)
+
+By custom, families visit relatives on the second day of the Lunar New Year; we're bringing holiday gifts to drop by my aunt's place.
+
+- 习俗 (xí sú) — custom, tradition (HSK 6)
+- 拜年 (bài nián) — pay a New Year visit (HSK 5)
 
 ---
 
@@ -66,6 +76,11 @@
 - 游子 (yóu zǐ) — человек на чужбине (HSK 6)
 - 思念 (sī niàn) — тосковать, скучать (HSK 5)
 
+Every Mid-Autumn Festival, travelers far from home feel a deep wave of longing for their hometown and loved ones.
+
+- 游子 (yóu zǐ) — wanderer far from home (HSK 6)
+- 思念 (sī niàn) — miss deeply, yearn for (HSK 5)
+
 ---
 
 真是人生何处不相逢，没想到离开校园十年后，竟在异国机场偶遇了当年的同桌。
@@ -74,6 +89,11 @@
 
 - 偶遇 (ǒu yù) — случайно встретиться (HSK 6)
 - 同桌 (tóng zhuō) — сосед по парте (HSK 5)
+
+What a small world—ten years after leaving school, I unexpectedly bumped into my old deskmate at an airport abroad.
+
+- 偶遇 (ǒu yù) — chance encounter (HSK 6)
+- 同桌 (tóng zhuō) — deskmate (HSK 5)
 
 ---
 
@@ -86,6 +106,11 @@
 - 凯旋 (kǎi xuán) — вернуться с победой (HSK 6)
 - 横幅 (héng fú) — баннер, транспарант (HSK 6)
 
+When the champion racing team returned in triumph, cheering fans carrying flowers and banners instantly crowded around the captain.
+
+- 凯旋 (kǎi xuán) — return in triumph (HSK 6)
+- 横幅 (héng fú) — banner (HSK 6)
+
 ---
 
 这座古老亭台四周被盛开的樱花树团团簇拥，春风一吹便下起浪漫的花瓣雨。
@@ -94,6 +119,11 @@
 
 - 盛开 (shèng kāi) — пышно цвести (HSK 5)
 - 花瓣 (huā bàn) — лепесток (HSK 6)
+
+Framed by blooming cherry trees all around, the ancient pavilion disappears in a romantic shower of petals whenever the spring breeze blows.
+
+- 盛开 (shèng kāi) — in full bloom (HSK 5)
+- 花瓣 (huā bàn) — petal (HSK 6)
 
 ---
 
@@ -106,6 +136,11 @@
 - 开业 (kāi yè) — открыться (о заведении) (HSK 5)
 - 回头客 (huí tóu kè) — постоянный клиент (HSK 6)
 
+This newly opened artisan bakery uses honest ingredients and greets customers warmly, drawing plenty of repeat patrons every day.
+
+- 开业 (kāi yè) — open for business (HSK 5)
+- 回头客 (huí tóu kè) — repeat customer (HSK 6)
+
 ---
 
 离开咖啡馆时，店员微笑着帮我拉开玻璃门，并礼貌地道谢欢迎下次光顾。
@@ -114,6 +149,11 @@
 
 - 礼貌 (lǐ mào) — вежливо (HSK 4)
 - 微笑 (wēi xiào) — улыбаться (HSK 4)
+
+As I left the café, the barista smiled, held open the glass door, and politely thanked me, inviting me back soon.
+
+- 礼貌 (lǐ mào) — politely (HSK 4)
+- 微笑 (wēi xiào) — smile (HSK 4)
 
 ---
 
@@ -126,6 +166,11 @@
 - 深造 (shēn zào) — продолжать высшее образование (HSK 6)
 - 毅然 (yì rán) — решительно, твёрдо (HSK 6)
 
+After five years of graduate study abroad, he graciously declined high-paying offers and resolutely returned home to serve his community.
+
+- 深造 (shēn zào) — pursue advanced study (HSK 6)
+- 毅然 (yì rán) — resolutely (HSK 6)
+
 ---
 
 傍晚听见楼道里熟悉的脚步声，小狗欢快地摇着尾巴冲到门口迎接主人归来。
@@ -134,6 +179,11 @@
 
 - 脚步声 (jiǎo bù shēng) — звук шагов (HSK 5)
 - 迎接 (yíng jiē) — встречать (HSK 5)
+
+Hearing familiar footsteps in the hallway at dusk, the puppy bounded happily to the door wagging its tail to greet its owner home.
+
+- 脚步声 (jiǎo bù shēng) — footsteps (HSK 5)
+- 迎接 (yíng jiē) — welcome, greet (HSK 5)
 
 ---
 
@@ -146,6 +196,11 @@
 - 分散 (fēn sàn) — рассредоточиться, разъехаться (HSK 5)
 - 畅聊 (chàng liáo) — вдоволь поболтать (HSK 6)
 
+At our twentieth college reunion, classmates scattered across the globe savored a rare night together, talking well past midnight.
+
+- 分散 (fēn sàn) — scatter, disperse (HSK 5)
+- 畅聊 (chàng liáo) — chat freely (HSK 6)
+
 ---
 
 元宵节晚上，全家人欢聚在院子里赏花灯、吃汤圆，处处洋溢着节日的喜悦。
@@ -154,6 +209,11 @@
 
 - 汤圆 (tāng yuán) — сладкие рисовые шарики (HSK 5)
 - 喜悦 (xǐ yuè) — радость (HSK 6)
+
+On Lantern Festival night, the whole family gathered in the courtyard to admire glowing lanterns and eat sweet rice balls, brimming with joy.
+
+- 汤圆 (tāng yuán) — sweet rice balls (HSK 5)
+- 喜悦 (xǐ yuè) — joy (HSK 6)
 
 ---
 
@@ -166,6 +226,11 @@
 - 蜿蜒 (wān yán) — извиваться (HSK 6)
 - 清泉 (qīng quán) — чистый родник (HSK 6)
 
+Countless clear mountain springs wind down the valleys, finally converging into a mighty, endlessly rushing river.
+
+- 蜿蜒 (wān yán) — wind, meander (HSK 6)
+- 清泉 (qīng quán) — clear spring (HSK 6)
+
 ---
 
 本届人工智能国际峰会汇聚了全球两百多位顶尖学者与科技企业创始人。
@@ -174,6 +239,11 @@
 
 - 峰会 (fēng huì) — саммит (HSK 6)
 - 创始人 (chuàng shǐ rén) — основатель (HSK 6)
+
+This international AI summit brought together more than two hundred top scholars and tech founders from around the globe.
+
+- 峰会 (fēng huì) — summit (HSK 6)
+- 创始人 (chuàng shǐ rén) — founder (HSK 6)
 
 ---
 
@@ -186,6 +256,11 @@
 - 亲手 (qīn shǒu) — собственноручно (HSK 5)
 - 火锅 (huǒ guō) — китайский самовар хого (HSK 4)
 
+Next Saturday happens to be my birthday—I'd love to invite a few closest friends over for a homemade hotpot.
+
+- 亲手 (qīn shǒu) — personally, by hand (HSK 5)
+- 火锅 (huǒ guō) — hotpot (HSK 4)
+
 ---
 
 这位知名建筑师近期应邀前往欧洲多所大学举办巡回演讲，分享绿色建筑理念。
@@ -194,6 +269,11 @@
 
 - 应邀 (yìng yāo) — по приглашению (HSK 6)
 - 理念 (lǐ niàn) — концепция, идея (HSK 6)
+
+This acclaimed architect recently traveled to several European universities by invitation to give a lecture tour on green design.
+
+- 应邀 (yìng yāo) — by invitation (HSK 6)
+- 理念 (lǐ niàn) — concept, philosophy (HSK 6)
 
 ---
 
@@ -206,6 +286,11 @@
 - 连绵 (lián mián) — непрерывный, затяжной (HSK 6)
 - 灿烂 (càn làn) — сияющий, яркий (HSK 5)
 
+After a full week of nonstop overcast rain, this morning finally brought long-awaited brilliant sunshine.
+
+- 连绵 (lián mián) — continuous, prolonged (HSK 6)
+- 灿烂 (càn làn) — bright, radiant (HSK 5)
+
 ---
 
 推开老宅院门，闻着厨房飘来的熟悉菜香，他脸上露出了久违的轻松笑容。
@@ -214,6 +299,11 @@
 
 - 熟悉 (shú xi) — знакомый (HSK 4)
 - 轻松 (qīng sōng) — лёгкий, непринуждённый (HSK 4)
+
+Pushing open the old courtyard gate and catching the familiar aroma drifting from the kitchen, he broke into a long-absent, relaxed smile.
+
+- 熟悉 (shú xi) — familiar (HSK 4)
+- 轻松 (qīng sōng) — relaxed, easy (HSK 4)
 
 ---
 
@@ -226,6 +316,11 @@
 - 恭敬 (gōng jìng) — почтительно (HSK 6)
 - 荣幸 (róng xìng) — честь, удача (HSK 5)
 
+Meeting this celebrated master translator, he shook hands respectfully and said, 'I have admired your name for so long—it's a true honor.'
+
+- 恭敬 (gōng jìng) — respectfully (HSK 6)
+- 荣幸 (róng xìng) — honor (HSK 5)
+
 ---
 
 我对林教授在古籍研究方面的成就久仰已久，今天终于有机会当面向您请教。
@@ -234,6 +329,11 @@
 
 - 成就 (chéng jiù) — достижение (HSK 5)
 - 当面 (dāng miàn) — лично, с глазу на глаз (HSK 6)
+
+I have long admired Professor Lin's achievements in classical-text research—today I finally get to seek your advice in person.
+
+- 成就 (chéng jiù) — achievement (HSK 5)
+- 当面 (dāng miàn) — face to face (HSK 6)
 
 ---
 
@@ -246,6 +346,11 @@
 - 旅途 (lǚ tú) — дорога, путешествие (HSK 5)
 - 旅馆 (lǚ guǎn) — гостиница (HSK 4)
 
+Though we were just strangers crossing paths on the road, this warmhearted local helped carry our luggage and find a guesthouse.
+
+- 旅途 (lǚ tú) — journey (HSK 5)
+- 旅馆 (lǚ guǎn) — inn, hotel (HSK 4)
+
 ---
 
 人生中许多萍水相逢的善意瞬间，哪怕多年以后回想起来依然觉得心里暖暖的。
@@ -254,6 +359,11 @@
 
 - 回想 (huí xiǎng) — вспоминать (HSK 5)
 - 瞬间 (shùn jiān) — мгновение (HSK 6)
+
+Many passing moments of kindness from strangers still warm the heart years later when you look back on them.
+
+- 回想 (huí xiǎng) — recall, look back on (HSK 5)
+- 瞬间 (shùn jiān) — moment, instant (HSK 6)
 
 ---
 
@@ -266,6 +376,11 @@
 - 接待 (jiē dài) — принимать (гостей) (HSK 5)
 - 布置 (bù zhì) — обустраивать, украшать (HSK 5)
 
+To host the visiting overseas partner team tomorrow morning, the admin department set up the conference room and coffee break in advance.
+
+- 接待 (jiē dài) — receive, host (guests) (HSK 5)
+- 布置 (bù zhì) — arrange, set up (HSK 5)
+
 ---
 
 前台登记簿上详细记录了今天所有来访客人的姓名、单位以及预计停留时间。
@@ -274,6 +389,11 @@
 
 - 登记 (dēng jì) — регистрироваться (HSK 5)
 - 停留 (tíng liú) — останавливаться, задерживаться (HSK 6)
+
+The front-desk log carefully records every visitor's name, organization, and expected length of stay.
+
+- 登记 (dēng jì) — register, sign in (HSK 5)
+- 停留 (tíng liú) — stay, remain (HSK 6)
 
 ---
 
@@ -286,6 +406,11 @@
 - 严谨 (yán jǐn) — строгий (HSK 6)
 - 无故 (wú gù) — без причины (HSK 6)
 
+This veteran professor holds himself to strict standards—in thirty years of teaching, he never once missed a class without good reason.
+
+- 严谨 (yán jǐn) — rigorous, strict (HSK 6)
+- 无故 (wú gù) — without cause (HSK 6)
+
 ---
 
 主力前锋因膝盖拉伤遗憾缺席本场决赛，球队不得不临时启用年轻替补上场。
@@ -294,6 +419,11 @@
 
 - 遗憾 (yí hàn) — к сожалению, досада (HSK 5)
 - 启用 (qǐ yòng) — задействовать, выпустить (HSK 6)
+
+With their star striker sidelined from the final by a knee strain, the team had to call on a young substitute.
+
+- 遗憾 (yí hàn) — regrettable, unfortunately (HSK 5)
+- 启用 (qǐ yòng) — deploy, bring in (HSK 6)
 
 ---
 
@@ -306,6 +436,11 @@
 - 住院 (zhù yuàn) — лечь в больницу (HSK 4)
 - 结伴 (jié bàn) — объединиться в компанию (HSK 6)
 
+Hearing their middle-school Chinese teacher was hospitalized, a dozen classmates bought a bouquet and went together to visit.
+
+- 住院 (zhù yuàn) — be hospitalized (HSK 4)
+- 结伴 (jié bàn) — go together (HSK 6)
+
 ---
 
 工作再忙，也要尽量多抽空回老家探望年迈的父母，陪他们吃顿家常便饭。
@@ -314,6 +449,11 @@
 
 - 年迈 (nián mài) — преклонного возраста (HSK 6)
 - 抽空 (chōu kòng) — выкроить время (HSK 5)
+
+No matter how hectic work gets, try to carve out time to go home, visit aging parents, and share a simple meal together.
+
+- 年迈 (nián mài) — elderly, aging (HSK 6)
+- 抽空 (chōu kòng) — find/spare time (HSK 5)
 
 ---
 
@@ -326,6 +466,11 @@
 - 访谈 (fǎng tán) — интервью, ток-шоу (HSK 6)
 - 解读 (jiě dú) — разъяснять, толковать (HSK 6)
 
+Tonight's finance interview show features a renowned economist as a special guest breaking down the latest monetary policy.
+
+- 访谈 (fǎng tán) — interview, talk show (HSK 6)
+- 解读 (jiě dú) — interpret, unpack (HSK 6)
+
 ---
 
 作为本次国际电影节的特邀评委，她在一周内认真观看了二十多部入围新片。
@@ -334,6 +479,11 @@
 
 - 评委 (píng wěi) — член жюри (HSK 6)
 - 入围 (rù wéi) — войти в шорт-лист (HSK 6)
+
+Serving as a specially invited juror at this international film festival, she carefully watched more than twenty shortlisted films in one week.
+
+- 评委 (píng wěi) — jury member (HSK 6)
+- 入围 (rù wéi) — be shortlisted (HSK 6)
 
 ---
 
@@ -346,6 +496,11 @@
 - 奔波 (bēn bō) — мотаться в разъездах (HSK 6)
 - 劳累 (láo lèi) — уставать (HSK 6)
 
+However exhausting the holiday travel rush gets, just thinking about reuniting with family on New Year's Eve puts smiles on everyone's faces.
+
+- 奔波 (bēn bō) — rush about, travel hard (HSK 6)
+- 劳累 (láo lèi) — exhausted (HSK 6)
+
 ---
 
 在警方和公益组织的接力帮助下，走失多年的孩子终于与苦苦寻找的父母重新团聚。
@@ -354,6 +509,11 @@
 
 - 走失 (zǒu shī) — потеряться, пропасть (HSK 6)
 - 寻找 (xún zhǎo) — искать (HSK 4)
+
+Thanks to joint efforts by police and charities, the child missing for years was finally reunited with his searching parents.
+
+- 走失 (zǒu shī) — go missing, get lost (HSK 6)
+- 寻找 (xún zhǎo) — search for (HSK 4)
 
 ---
 
@@ -366,6 +526,11 @@
 - 初次 (chū cì) — впервые (HSK 5)
 - 书店 (shū diàn) — книжный магазин (HSK 3)
 
+Who would have guessed that two people who attended the same university years earlier would first meet in a bookshop a thousand miles away?
+
+- 初次 (chū cì) — for the first time (HSK 5)
+- 书店 (shū diàn) — bookstore (HSK 3)
+
 ---
 
 两支实力相当的顶级强队在半决赛提前相遇，这场焦点之战让所有球迷大饱眼福。
@@ -374,6 +539,11 @@
 
 - 实力 (shí lì) — сила, мощь (HSK 5)
 - 半决赛 (bàn jué sài) — полуфинал (HSK 5)
+
+Two evenly matched powerhouse teams collided early in the semifinals, treating fans to a marquee showdown.
+
+- 实力 (shí lì) — strength, caliber (HSK 5)
+- 半决赛 (bàn jué sài) — semifinal (HSK 5)
 
 ---
 
@@ -386,6 +556,11 @@
 - 繁忙 (fán máng) — загруженный, занятой (HSK 5)
 - 商业 (shāng yè) — деловой, коммерческий (HSK 5)
 
+Year-end business gets brutal—almost every evening he's stuck at client dinners and networking obligations he can't turn down.
+
+- 繁忙 (fán máng) — busy, hectic (HSK 5)
+- 商业 (shāng yè) — business, commercial (HSK 5)
+
 ---
 
 相比热闹却令人疲惫的无效社交应酬，他更愿意把下班后的时间留给家人和阅读。
@@ -394,6 +569,11 @@
 
 - 疲惫 (pí bèi) — измученный, усталый (HSK 6)
 - 无效 (wú xiào) — бесполезный, неэффективный (HSK 6)
+
+Rather than noisy, draining empty socializing, he'd much rather save his evenings for family and a good book.
+
+- 疲惫 (pí bèi) — weary, exhausted (HSK 6)
+- 无效 (wú xiào) — fruitless, pointless (HSK 6)
 
 ---
 
@@ -406,6 +586,11 @@
 - 康复 (kāng fù) — восстановление, реабилитация (HSK 6)
 - 克服 (kè fú) — преодолеть (HSK 5)
 
+After a full year of structured rehab, the veteran overcame his serious injury and returned to pro competition.
+
+- 康复 (kāng fù) — rehabilitation (HSK 6)
+- 克服 (kè fú) — overcome (HSK 5)
+
 ---
 
 时隔十五年重返故乡，眼前的绿水青山和崭新柏油路让他差点儿认不出记忆中的村口。
@@ -414,6 +599,11 @@
 
 - 时隔 (shí gé) — спустя время (HSK 6)
 - 崭新 (zhǎn xīn) — совершенно новый (HSK 6)
+
+Returning to his hometown after fifteen years, lush hills and fresh asphalt nearly kept him from recognizing the village entrance.
+
+- 时隔 (shí gé) — after an interval of (HSK 6)
+- 崭新 (zhǎn xīn) — brand-new (HSK 6)
 
 ---
 
@@ -426,6 +616,11 @@
 - 挑选 (tiāo xuǎn) — выбирать (HSK 5)
 - 恩师 (ēn shī) — уважаемый наставник (HSK 6)
 
+Every time he returns home for Spring Festival, his first stop is bringing carefully chosen tea to pay respects to his eighty-year-old mentor.
+
+- 挑选 (tiāo xuǎn) — select carefully (HSK 5)
+- 恩师 (ēn shī) — beloved mentor (HSK 6)
+
 ---
 
 小说里年轻书生千里迢迢赶到京城，就是为了拜见仰慕已久的文坛泰斗。
@@ -434,6 +629,11 @@
 
 - 仰慕 (yǎng mù) — восхищаться, почитать (HSK 6)
 - 京城 (jīng chéng) — столица (HSK 6)
+
+In the novel, the young scholar journeys a thousand miles to the capital purely to meet a literary master he has long revered.
+
+- 仰慕 (yǎng mù) — admire, revere (HSK 6)
+- 京城 (jīng chéng) — capital city (HSK 6)
 
 ---
 
@@ -446,6 +646,11 @@
 - 飞抵 (fēi dǐ) — прилететь в (HSK 6)
 - 过冬 (guò dōng) — зимовать (HSK 5)
 
+Once winter settles in, flocks of black-headed gulls fly from Siberia to winter at Kunming's Green Lake, becoming a beloved local sight.
+
+- 飞抵 (fēi dǐ) — fly to, arrive by air (HSK 6)
+- 过冬 (guò dōng) — spend the winter (HSK 5)
+
 ---
 
 周末阳光明媚，许多热爱骑行的年轻人成群结队沿着环湖绿道迎风前行。
@@ -454,6 +659,11 @@
 
 - 明媚 (míng mèi) — яркий, солнечный (HSK 6)
 - 骑行 (qí xíng) — велопрогулка (HSK 6)
+
+On bright sunny weekends, young cycling enthusiasts ride in groups along the lakeside greenway into the breeze.
+
+- 明媚 (míng mèi) — bright and sunny (HSK 6)
+- 骑行 (qí xíng) — cycling (HSK 6)
 
 ---
 
@@ -466,6 +676,11 @@
 - 地道 (dì dao) — настоящий, аутентичный (HSK 6)
 - 提前 (tí qián) — заранее (HSK 4)
 
+If you're free next weekend, bring the kids to visit our new place—I'll cook a few authentic hometown dishes ahead of time.
+
+- 地道 (dì dao) — authentic (HSK 6)
+- 提前 (tí qián) — in advance (HSK 4)
+
 ---
 
 今晚的科普直播间请来了两位资深航天专家作客，在线解答网友们关于月球的提问。
@@ -474,6 +689,11 @@
 
 - 资深 (zī shēn) — опытный, авторитетный (HSK 6)
 - 解答 (jiě dá) — давать ответ, разъяснять (HSK 5)
+
+Tonight's science livestream welcomes two veteran aerospace experts as guests to answer viewers' questions about the moon live.
+
+- 资深 (zī shēn) — veteran, senior (HSK 6)
+- 解答 (jiě dá) — answer, explain (HSK 5)
 
 ---
 
@@ -486,6 +706,11 @@
 - 双边 (shuāng biān) — двусторонний (HSK 6)
 - 商讨 (shāng tǎo) — обсуждать (HSK 6)
 
+The two heads of state will hold formal bilateral talks during the summit, focusing on climate cooperation and trade.
+
+- 双边 (shuāng biān) — bilateral (HSK 6)
+- 商讨 (shāng tǎo) — discuss, confer (HSK 6)
+
 ---
 
 双方负责人约好周三下午在公司总部会面，当面敲定年度战略合作的最终细节。
@@ -494,6 +719,11 @@
 
 - 总部 (zǒng bù) — штаб-квартира (HSK 6)
 - 细节 (xì jié) — детали, подробности (HSK 5)
+
+Both team leads scheduled a Wednesday afternoon meeting at headquarters to iron out the final details of the annual strategic partnership.
+
+- 总部 (zǒng bù) — headquarters (HSK 6)
+- 细节 (xì jié) — details (HSK 5)
 
 ---
 
@@ -506,6 +736,11 @@
 - 安检 (ān jiǎn) — досмотр безопасности (HSK 5)
 - 再三 (zài sān) — вновь и вновь (HSK 6)
 
+Waving goodbye at airport security as her daughter set off to study overseas, Mom fought back tears and repeatedly reminded her to take care.
+
+- 安检 (ān jiǎn) — security check (HSK 5)
+- 再三 (zài sān) — again and again (HSK 6)
+
 ---
 
 部门同事们特意为即将调任新城市的老周办了一场温馨欢快的送别聚餐。
@@ -514,6 +749,11 @@
 
 - 调任 (diào rèn) — перевестись на другую должность (HSK 6)
 - 聚餐 (jù cān) — совместный ужин (HSK 5)
+
+Coworkers threw a warm, lively farewell dinner for Old Zhou ahead of his transfer to a new city.
+
+- 调任 (diào rèn) — be transferred (job) (HSK 6)
+- 聚餐 (jù cān) — group dinner (HSK 5)
 
 ---
 
@@ -526,6 +766,11 @@
 - 候机楼 (hòu jī lóu) — терминал аэропорта (HSK 6)
 - 舒适 (shū shì) — комфортный (HSK 5)
 
+The second floor of the terminal houses a quiet, comfortable VIP airline lounge offering hot meals and showers for long-haul travelers.
+
+- 候机楼 (hòu jī lóu) — airport terminal (HSK 6)
+- 舒适 (shū shì) — comfortable (HSK 5)
+
 ---
 
 开幕式现场，礼仪人员微笑着引导远道而来的各国贵宾在前排就座。
@@ -534,6 +779,11 @@
 
 - 开幕式 (kāi mù shì) — церемония открытия (HSK 5)
 - 就座 (jiù zuò) — занять место (HSK 6)
+
+At the opening ceremony, hosts smiled as they ushered honored guests from afar to their front-row seats.
+
+- 开幕式 (kāi mù shì) — opening ceremony (HSK 5)
+- 就座 (jiù zuò) — take one's seat (HSK 6)
 
 ---
 
@@ -546,6 +796,11 @@
 - 代表团 (dài biǎo tuán) — делегация (HSK 5)
 - 为期 (wéi qī) — продолжительностью (HSK 6)
 
+A twelve-member university delegation arrived safely at its partner institution yesterday to begin a five-day academic visit.
+
+- 代表团 (dài biǎo tuán) — delegation (HSK 5)
+- 为期 (wéi qī) — lasting (a period) (HSK 6)
+
 ---
 
 我们一行四人沿着川西高原自驾了一周，一路上互相照应，留下了无数难忘瞬间。
@@ -554,6 +809,11 @@
 
 - 照应 (zhào ying) — присматривать друг за другом (HSK 6)
 - 难忘 (nán wàng) — незабываемый (HSK 5)
+
+The four of us road-tripped through the western Sichuan plateau for a week, looking out for one another and making unforgettable memories.
+
+- 照应 (zhào ying) — look after each other (HSK 6)
+- 难忘 (nán wàng) — unforgettable (HSK 5)
 
 ---
 
@@ -566,6 +826,11 @@
 - 起跑线 (qǐ pǎo xiàn) — линия старта (HSK 6)
 - 冲出 (chōng chū) — вырваться вперёд (HSK 5)
 
+The moment the starter's pistol cracked, all eight 100-meter finalists exploded off the starting line like arrows from a bow.
+
+- 起跑线 (qǐ pǎo xiàn) — starting line (HSK 6)
+- 冲出 (chōng chū) — burst out (HSK 5)
+
 ---
 
 面对突发暴雪，社区工作人员和热心业主一齐动手，很快就把院子里的积雪铲净了。
@@ -574,6 +839,11 @@
 
 - 突发 (tū fā) — внезапный (HSK 6)
 - 积雪 (jī xuě) — накопившийся снег (HSK 6)
+
+When a sudden blizzard struck, property staff and kind residents pitched in together and quickly shoveled the courtyard clear.
+
+- 突发 (tū fā) — sudden (HSK 6)
+- 积雪 (jī xuě) — accumulated snow (HSK 6)
 
 ---
 
@@ -586,6 +856,11 @@
 - 特产 (tè chǎn) — местный специалитет (HSK 5)
 - 返程 (fǎn chéng) — обратный путь (HSK 6)
 
+I'm heading to the high-speed station at nine tomorrow morning to see my uncle off and pass along a box of hometown specialties.
+
+- 特产 (tè chǎn) — local specialty (HSK 5)
+- 返程 (fǎn chéng) — return trip (HSK 6)
+
 ---
 
 得知老支书即将退休回乡，全村老小自发来到村口排起长队为他热情送行。
@@ -594,3 +869,10 @@
 
 - 退休 (tuì xiū) — выйти на пенсию (HSK 5)
 - 自发 (zì fā) — по собственной инициативе (HSK 6)
+
+Hearing the veteran Party secretary was retiring back to his village, locals young and old lined up spontaneously at the gate to give him a warm send-off.
+
+- 退休 (tuì xiū) — retire (HSK 5)
+- 自发 (zì fā) — spontaneously (HSK 6)
+
+---

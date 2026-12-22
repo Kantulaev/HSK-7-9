@@ -50,6 +50,11 @@
 - 夕阳 (xī yáng) — заходящее солнце (HSK 6)
 - 沉入 (chén rù) — погружаться в (HSK 6)
 
+With cool summer sea breezes, the family laid a picnic mat on golden sand listening to waves as the setting sun dipped below the horizon.
+
+- 夕阳 (xī yáng) — setting sun (HSK 6)
+- 沉入 (chén rù) — to sink into (HSK 6)
+
 ---
 
 这片远离喧嚣的小众海滩沙质细腻洁白，海水退潮后还能在礁石缝里捡到不少小螃蟹。
@@ -58,6 +63,11 @@
 
 - 细腻 (xì nì) — тонкий, нежный (HSK 6)
 - 礁石 (jiāo shí) — риф, прибрежные камни (HSK 6)
+
+This quiet, little-known beach boasts silky white sand—once tide goes out, you can scoop up tiny crabs hiding in reef crevices.
+
+- 细腻 (xì nì) — fine, delicate (HSK 6)
+- 礁石 (jiāo shí) — reef, rocks (HSK 6)
 
 ---
 
@@ -70,6 +80,11 @@
 - 测量 (cè liáng) — измерять (HSK 6)
 - 划定 (huà dìng) — провести границу, определить (HSK 6)
 
+After cross-checking survey figures on the map repeatedly, both delegations drew a crisp, clear forest-management boundary.
+
+- 测量 (cè liáng) — to measure, to survey (HSK 6)
+- 划定 (huà dìng) — to demarcate (HSK 6)
+
 ---
 
 善良宽容固然可贵，但做人必须守住是非界线，绝不能为了合群而触碰法律红线。
@@ -78,6 +93,11 @@
 
 - 固然 (gù rán) — конечно, хотя и (HSK 6)
 - 是非 (shì fēi) — правда и ложь (HSK 6)
+
+Kindness and tolerance are precious, yet everyone must keep a firm line between right and wrong—never cross legal bounds just to fit in.
+
+- 固然 (gù rán) — granted, admittedly (HSK 6)
+- 是非 (shì fēi) — right and wrong (HSK 6)
 
 ---
 
@@ -90,6 +110,11 @@
 - 格局 (gé jú) — масштаб мышления, кругозор (HSK 6)
 - 经历 (jīng lì) — пережить, опыт (HSK 4)
 
+Read ten thousand books, walk ten thousand miles—broad experience naturally lifts your perspective and outlook on life.
+
+- 格局 (gé jú) — outlook, mindset (HSK 6)
+- 经历 (jīng lì) — experience (HSK 4)
+
 ---
 
 这位老书法家练字六十年，如今笔法早已达到收放自如、物我两忘的极高艺术境界。
@@ -98,6 +123,11 @@
 
 - 自如 (zì rú) — свободно, непринуждённо (HSK 6)
 - 艺术 (yì shù) — искусство (HSK 4)
+
+Sixty years with a brush brought the old calligrapher to effortless artistic mastery where stroke and self dissolve into one.
+
+- 自如 (zì rú) — effortlessly, freely (HSK 6)
+- 艺术 (yì shù) — art (HSK 4)
 
 ---
 
@@ -110,6 +140,11 @@
 - 划分 (huà fēn) — делить, разграничивать (HSK 6)
 - 时差 (shí chā) — разница во времени (HSK 5)
 
+Using a globe, the geography teacher showed intuitively how longitude splits time zones and why eastern and western hemispheres differ.
+
+- 划分 (huà fēn) — to divide (HSK 6)
+- 时差 (shí chā) — time difference (HSK 5)
+
 ---
 
 救援直升机接到求救信号后，迅速根据手机传回的精确经度和纬度锁定了被困驴友的位置。
@@ -118,6 +153,11 @@
 
 - 精确 (jīng què) — точный (HSK 6)
 - 被困 (bèi kùn) — оказаться в ловушке (HSK 6)
+
+Upon catching the distress ping, the rescue chopper locked onto the stranded hikers instantly via exact GPS latitude and longitude.
+
+- 精确 (jīng què) — exact, precise (HSK 6)
+- 被困 (bèi kùn) — trapped, stranded (HSK 6)
 
 ---
 
@@ -130,6 +170,11 @@
 - 连绵 (lián mián) — тянуться непрерывной цепью (HSK 6)
 - 绚丽 (xuàn lì) — яркий, красочный (HSK 6)
 
+Driving through towering ranges in late autumn, rolling mountain ridges glowed blazing red and gold with maple leaves.
+
+- 连绵 (lián mián) — continuous, rolling (HSK 6)
+- 绚丽 (xuàn lì) — gorgeous, vibrant (HSK 6)
+
 ---
 
 铁路建设者逢山开路、遇水架桥，硬是在险峻山岭中修通了这条造福沿线百姓的高铁动脉。
@@ -138,6 +183,11 @@
 
 - 险峻 (xiǎn jùn) — крутой, неприступный (HSK 6)
 - 造福 (zào fú) — приносить благо (HSK 6)
+
+Cutting tunnels and bridging rivers, rail builders pushed a high-speed artery straight through sheer ridges to serve towns along the route.
+
+- 险峻 (xiǎn jùn) — steep, perilous (HSK 6)
+- 造福 (zào fú) — to benefit (HSK 6)
 
 ---
 
@@ -150,6 +200,11 @@
 - 远眺 (yuǎn tiào) — смотреть вдаль (HSK 6)
 - 渺小 (miǎo xiǎo) — крошечный (HSK 6)
 
+Gazing out from the cruise deck across endless sapphire ocean makes you feel humanity's tiny scale in a blink.
+
+- 远眺 (yuǎn tiào) — to look afar (HSK 6)
+- 渺小 (miǎo xiǎo) — tiny (HSK 6)
+
 ---
 
 昨夜那场罕见特大暴雨连续下了六个小时，清晨推开窗一看，低洼街道已经变成了一片汪洋。
@@ -158,6 +213,11 @@
 
 - 暴雨 (bào yǔ) — ливень (HSK 5)
 - 罕见 (hǎn jiàn) — редкий (HSK 6)
+
+After a rare cloudburst pounded six straight hours overnight, opening the window at dawn revealed flooded streets turned into an ocean.
+
+- 暴雨 (bào yǔ) — rainstorm (HSK 5)
+- 罕见 (hǎn jiàn) — rare (HSK 6)
 
 ---
 
@@ -170,6 +230,11 @@
 - 暑假 (shǔ jià) — летние каникулы (HSK 4)
 - 院子 (yuàn zi) — двор (HSK 5)
 
+Every summer break Dad sent me to Grandma's in the countryside for two weeks—picking melons and catching cicadas by day, counting stars at night.
+
+- 暑假 (shǔ jià) — summer break (HSK 4)
+- 院子 (yuàn zi) — courtyard (HSK 5)
+
 ---
 
 随着乡村公路硬化和快递进村，如今乡下不仅空气清静宜人，网购生活用品也跟城里一样方便。
@@ -178,6 +243,11 @@
 
 - 宜人 (yí rén) — приятный (HSK 6)
 - 方便 (fāng biàn) — удобный (HSK 3)
+
+With paved village roads and doorstep couriers, country life now offers quiet fresh air plus city-fast online shopping.
+
+- 宜人 (yí rén) — pleasant (HSK 6)
+- 方便 (fāng biàn) — convenient (HSK 3)
 
 ---
 
@@ -190,6 +260,11 @@
 - 体验 (tǐ yàn) — опыт, переживание (HSK 5)
 - 枯竭 (kū jié) — иссякать (HSK 6)
 
+For fine writers, rich lived experience remains the most precious, inexhaustible wellspring of creative inspiration.
+
+- 体验 (tǐ yàn) — experience (HSK 5)
+- 枯竭 (kū jié) — to run dry (HSK 6)
+
 ---
 
 每当在异乡打拼感到疲惫孤单时，家人的理解和鼓励总能成为支撑我继续前行的力量源泉。
@@ -198,6 +273,11 @@
 
 - 支撑 (zhī chēng) — поддерживать, служить опорой (HSK 6)
 - 孤单 (gū dān) — одинокий (HSK 5)
+
+Whenever city life abroad feels tiring or lonely, family understanding and support always become the wellspring keeping me going.
+
+- 支撑 (zhī chēng) — to support (HSK 6)
+- 孤单 (gū dān) — lonely (HSK 5)
 
 ---
 
@@ -210,6 +290,11 @@
 - 开采 (kāi cǎi) — добывать (HSK 6)
 - 隐患 (yǐn huàn) — скрытая опасность (HSK 6)
 
+Chronic over-pumping drops groundwater tables while sparking serious urban land-subsidence hazards.
+
+- 开采 (kāi cǎi) — to extract, to mine (HSK 6)
+- 隐患 (yǐn huàn) — hidden hazard (HSK 6)
+
 ---
 
 为了保护这片绿洲脆弱的地下水资源，当地农场全面改用滴灌技术并严格限制新打深水井。
@@ -218,6 +303,11 @@
 
 - 脆弱 (cuì ruò) — хрупкий (HSK 6)
 - 限制 (xiàn zhì) — ограничивать (HSK 5)
+
+To protect the oasis's fragile aquifer, local farms switched entirely to drip irrigation and tightly restricted new deep wells.
+
+- 脆弱 (cuì ruò) — fragile (HSK 6)
+- 限制 (xiàn zhì) — to restrict (HSK 5)
 
 ---
 
@@ -230,6 +320,11 @@
 - 景区 (jǐng qū) — туристическая зона (HSK 5)
 - 接待 (jiē dài) — принимать (гостей) (HSK 5)
 
+Over this National Day holiday, domestic tourist attractions posted their highest visitor counts in five years.
+
+- 景区 (jǐng qū) — scenic area (HSK 5)
+- 接待 (jiē dài) — to receive (guests) (HSK 5)
+
 ---
 
 这条全长八百多公里的高铁线路有超过一半路段穿行在山区境内，桥隧比例高达百分之七十。
@@ -238,6 +333,11 @@
 
 - 穿行 (chuān xíng) — проходить сквозь (HSK 6)
 - 比例 (bǐ lì) — доля, пропорция (HSK 5)
+
+Over half of this 800-kilometer high-speed rail crosses mountains—bridges and tunnels make up seventy percent.
+
+- 穿行 (chuān xíng) — to pass through (HSK 6)
+- 比例 (bǐ lì) — proportion, share (HSK 5)
 
 ---
 
@@ -250,6 +350,11 @@
 - 观光 (guān guāng) — осматривать достопримечательности (HSK 6)
 - 激增 (jī zēng) — резко возрасти (HSK 6)
 
+Expanding visa-free policies sent inbound foreign tourist numbers surging, with mobile payments smoother than ever.
+
+- 观光 (guān guāng) — sightseeing (HSK 6)
+- 激增 (jī zēng) — to surge (HSK 6)
+
 ---
 
 出国留学前别忘了先跟银行确认一下信用卡是否已开通境外消费功能，免得刷卡受阻。
@@ -258,6 +363,11 @@
 
 - 确认 (què rèn) — подтвердить, уточнить (HSK 5)
 - 功能 (gōng néng) — функция (HSK 5)
+
+Before studying abroad, check with your bank that overseas card payments are active so you don't get stuck at checkout.
+
+- 确认 (què rèn) — to confirm (HSK 5)
+- 功能 (gōng néng) — function (HSK 5)
 
 ---
 
@@ -270,6 +380,11 @@
 - 储量 (chǔ liàng) — запасы (ископаемых) (HSK 6)
 - 奋战 (fèn zhàn) — самоотверженно трудиться (HSK 6)
 
+Three tough years in Xinjiang's deep basins paid off as geological explorers uncovered a massive oil-and-gas field.
+
+- 储量 (chǔ liàng) — reserves (HSK 6)
+- 奋战 (fèn zhàn) — to work hard (HSK 6)
+
 ---
 
 在修建跨海大桥动工前，工程团队必须先对海底地质断层进行数月的精密钻探与勘探。
@@ -278,6 +393,11 @@
 
 - 精密 (jīng mì) — точный, прецизионный (HSK 6)
 - 海底 (hǎi dǐ) — морское дно (HSK 5)
+
+Before breaking ground on a cross-sea bridge, engineers spend months drilling and surveying subsea fault lines.
+
+- 精密 (jīng mì) — precision (HSK 6)
+- 海底 (hǎi dǐ) — seabed (HSK 5)
 
 ---
 
@@ -290,6 +410,11 @@
 - 拐角 (guǎi jiǎo) — поворот, угол улицы (HSK 6)
 - 放慢 (fàng màn) — замедлять (HSK 5)
 
+After last night's storm left deep puddles, slow your e-bike around corners so you don't hit hidden potholes.
+
+- 拐角 (guǎi jiǎo) — corner (HSK 6)
+- 放慢 (fàng màn) — to slow down (HSK 5)
+
 ---
 
 买二手车前最好找懂行的师傅仔细检查车况，不然图便宜买了事故翻新车就等于踩了个大坑。
@@ -298,6 +423,11 @@
 
 - 检查 (jiǎn chá) — проверять (HSK 4)
 - 二手 (èr shǒu) — подержанный, б/у (HSK 5)
+
+Bring a trusted mechanic to check any used car first—grabbing a cheap rebuilt wreck is stepping straight into a pit.
+
+- 检查 (jiǎn chá) — to inspect (HSK 4)
+- 二手 (èr shǒu) — secondhand (HSK 5)
 
 ---
 
@@ -310,6 +440,11 @@
 - 实施 (shí shī) — вводить, осуществлять (HSK 6)
 - 引导 (yǐn dǎo) — направлять, вести (HSK 6)
 
+After sudden rockfalls hit the mountain road, traffic police locked down the hazardous stretch temporarily and detoured cars.
+
+- 实施 (shí shī) — to enforce (HSK 6)
+- 引导 (yǐn dǎo) — to direct, to guide (HSK 6)
+
 ---
 
 面对外部严密的技术封锁，这家科技企业没有退缩，反而投入全部研发力量实现了关键自主突破。
@@ -318,6 +453,11 @@
 
 - 退缩 (tuì suō) — отступать, пасовать (HSK 6)
 - 自主 (zì zhǔ) — самостоятельный (HSK 6)
+
+Facing tight outside tech blockades, this firm refused to retreat—pouring everything into R&D to achieve homegrown breakthroughs.
+
+- 退缩 (tuì suō) — to shrink back (HSK 6)
+- 自主 (zì zhǔ) — self-reliant (HSK 6)
 
 ---
 
@@ -330,6 +470,11 @@
 - 湍急 (tuān jí) — бурный, стремительный (о потоке) (HSK 6)
 - 蕴藏 (yùn cáng) — таить в себе (HSK 6)
 
+Charging through steep Hengduan gorges with fierce drop and rushing rapids, the upper Yangtze packs rare hydro potential.
+
+- 湍急 (tuān jí) — rapid, rushing (HSK 6)
+- 蕴藏 (yùn cáng) — to hold, to contain (HSK 6)
+
 ---
 
 经过全村坚持不懈的退耕还林，这条河流上游的水质清澈了许多，下游居民的饮水也更安全了。
@@ -338,6 +483,11 @@
 
 - 清澈 (qīng chè) — прозрачный, чистый (HSK 6)
 - 居民 (jū mín) — жители (HSK 5)
+
+Years of returning farmland to forest cleared the upper river dramatically, making drinking water safer downstream.
+
+- 清澈 (qīng chè) — clear, limpid (HSK 6)
+- 居民 (jū mín) — residents (HSK 5)
 
 ---
 
@@ -350,6 +500,11 @@
 - 海拔 (hǎi bá) — высота над уровнем моря (HSK 6)
 - 吓 (xià) — пугать, испугаться (HSK 4)
 
+Peering straight down a sheer cliff from the glass overlook a kilometer up leaves plenty of visitors weak in the knees.
+
+- 海拔 (hǎi bá) — altitude (HSK 6)
+- 吓 (xià) — to frighten (HSK 4)
+
 ---
 
 他早年因轻信损友差点卷入违法骗局，幸亏关键时刻悬崖勒马及时抽身，才保住了清白前程。
@@ -358,6 +513,11 @@
 
 - 骗局 (piàn jú) — афера, мошенничество (HSK 6)
 - 前程 (qián chéng) — будущее, перспективы (HSK 6)
+
+Bad friends nearly pulled him into a scam in youth—thankfully he pulled back at the brink in time to keep his name clean.
+
+- 骗局 (piàn jú) — scam, fraud (HSK 6)
+- 前程 (qián chéng) — future prospects (HSK 6)
 
 ---
 
@@ -370,6 +530,11 @@
 - 漫长 (màn cháng) — долгий, затяжной (HSK 6)
 - 晶莹 (jīng yíng) — прозрачный, искрящийся (HSK 6)
 
+High-latitude Harbin endures long freezing winters, yet its glittering Ice and Snow World draws southern visitors in droves every year.
+
+- 漫长 (màn cháng) — long, protracted (HSK 6)
+- 晶莹 (jīng yíng) — crystal-clear (HSK 6)
+
 ---
 
 尽管两座城市处于几乎相同的纬度，但由于受暖流和地形影响，冬季平均气温却相差十几度。
@@ -378,6 +543,11 @@
 
 - 平均 (píng jūn) — средний (HSK 5)
 - 相差 (xiāng chà) — отличаться, составлять разницу (HSK 6)
+
+Two cities sharing nearly the same latitude can still differ by over ten degrees in winter depending on warm currents and terrain.
+
+- 平均 (píng jūn) — average (HSK 5)
+- 相差 (xiāng chà) — to differ by (HSK 6)
 
 ---
 
@@ -390,6 +560,11 @@
 - 人工 (rén gōng) — искусственный, ручной (HSK 5)
 - 至今 (zhì jīn) — до сих пор (HSK 5)
 
+Nearly 1,800 kilometers long, the Beijing-Hangzhou Grand Canal is the world's oldest and longest artificial canal—still carrying freight today.
+
+- 人工 (rén gōng) — man-made (HSK 5)
+- 至今 (zhì jīn) — to this day (HSK 5)
+
 ---
 
 巴拿马运河的开通极大缩短了大西洋与太平洋之间的海上航程，对全球海运贸易意义重大。
@@ -398,6 +573,11 @@
 
 - 缩短 (suō duǎn) — сокращать (HSK 5)
 - 航程 (háng chéng) — маршрут плавания/полёта (HSK 6)
+
+Opening the Panama Canal slashed voyage times between the Atlantic and Pacific, reshaping global shipping trade.
+
+- 缩短 (suō duǎn) — to shorten (HSK 5)
+- 航程 (háng chéng) — voyage, route (HSK 6)
 
 ---
 
@@ -410,6 +590,11 @@
 - 主权 (zhǔ quán) — суверенитет (HSK 6)
 - 侵犯 (qīn fàn) — нарушать, посягать (HSK 6)
 
+Every sovereign nation's territorial integrity is inviolable; safeguarding border peace is every citizen's duty.
+
+- 主权 (zhǔ quán) — sovereignty (HSK 6)
+- 侵犯 (qīn fàn) — to infringe, to violate (HSK 6)
+
 ---
 
 中国拥有九百六十万平方公里的陆地领土，同时还管辖着辽阔富饶的蓝色海洋国土。
@@ -418,6 +603,11 @@
 
 - 陆地 (lù dì) — суша (HSK 5)
 - 富饶 (fù ráo) — богатый, изобильный (HSK 6)
+
+Alongside 9.6 million square kilometers of land territory, China oversees vast, resource-rich blue maritime territory.
+
+- 陆地 (lù dì) — land (HSK 5)
+- 富饶 (fù ráo) — rich, abundant (HSK 6)
 
 ---
 
@@ -430,6 +620,11 @@
 - 古都 (gǔ dū) — древняя столица (HSK 6)
 - 分布 (fēn bù) — располагаться (HSK 5)
 
+The Yellow River basin birthed Chinese civilization, dotted with ancient capitals like Luoyang, Xi'an, and Kaifeng.
+
+- 古都 (gǔ dū) — ancient capital (HSK 6)
+- 分布 (fēn bù) — to be distributed (HSK 5)
+
 ---
 
 为了保护长江流域的生物多样性，国家正式实施了十年禁渔计划，如今江中鱼群已明显增多。
@@ -438,6 +633,11 @@
 
 - 多样性 (duō yàng xìng) — разнообразие (HSK 6)
 - 明显 (míng xiǎn) — заметно (HSK 5)
+
+China's ten-year fishing ban across the Yangtze basin is visibly restoring fish stocks and biodiversity.
+
+- 多样性 (duō yàng xìng) — diversity (HSK 6)
+- 明显 (míng xiǎn) — noticeably (HSK 5)
 
 ---
 
@@ -450,6 +650,11 @@
 - 闲置 (xián zhì) — пустующий, неиспользуемый (HSK 6)
 - 步行 (bù xíng) — идти пешком (HSK 5)
 
+Turning vacant corner lots into over a hundred pocket parks put green space within a five-minute walk of most homes.
+
+- 闲置 (xián zhì) — vacant, idle (HSK 6)
+- 步行 (bù xíng) — to walk (HSK 5)
+
 ---
 
 城市公共绿地不仅能美化市容、吸收粉尘噪音，还能在炎热的夏天有效缓解城市热岛效应。
@@ -458,6 +663,11 @@
 
 - 吸收 (xī shōu) — поглощать (HSK 5)
 - 缓解 (huǎn jiě) — смягчать, облегчать (HSK 5)
+
+Urban parks beautify streets, trap dust and noise, and cool summer heat islands noticeably.
+
+- 吸收 (xī shōu) — to absorb (HSK 5)
+- 缓解 (huǎn jiě) — to ease, to mitigate (HSK 5)
 
 ---
 
@@ -470,6 +680,11 @@
 - 承包 (chéng bāo) — брать в аренду/подряд (HSK 6)
 - 抢购 (qiǎng gòu) — раскупать наперебой (HSK 6)
 
+Old Li leased fifty mu of hillside exclusively for organic tea—loyal buyers snapped up the entire spring harvest instantly.
+
+- 承包 (chéng bāo) — to contract, to lease (HSK 6)
+- 抢购 (qiǎng gòu) — to snap up (HSK 6)
+
 ---
 
 随着良种推广和农机普及，今年合作社示范田的小麦平均亩产突破了一千两百斤大关。
@@ -478,6 +693,11 @@
 
 - 示范 (shì fàn) — показательный, образцовый (HSK 6)
 - 突破 (tū pò) — преодолеть, превысить (HSK 6)
+
+Better seed and farm gear lifted the co-op's demo wheat field past 1,200 jin per mu on average.
+
+- 示范 (shì fàn) — demonstration (HSK 6)
+- 突破 (tū pò) — to break through (HSK 6)
 
 ---
 
@@ -490,6 +710,11 @@
 - 挣扎 (zhēng zhá) — вырываться, бороться (HSK 6)
 - 平静 (píng jìng) — спокойный (HSK 5)
 
+Rain-soaked marsh mud pools look deceptively calm—step in and struggling only drags you deeper.
+
+- 挣扎 (zhēng zhá) — to struggle (HSK 6)
+- 平静 (píng jìng) — calm (HSK 5)
+
 ---
 
 那家老牌企业因为盲目扩张导致资金链断裂，深陷巨额债务泥潭，至今仍未完全走出危机。
@@ -498,6 +723,11 @@
 
 - 扩张 (kuò zhāng) — расширение, экспансия (HSK 6)
 - 危机 (wēi jī) — кризис (HSK 6)
+
+Blind expansion snapped the veteran firm's cash flow, trapping it deep in crushing debt it still hasn't fully escaped.
+
+- 扩张 (kuò zhāng) — expansion (HSK 6)
+- 危机 (wēi jī) — crisis (HSK 6)
 
 ---
 
@@ -510,6 +740,11 @@
 - 弥漫 (mí màn) — наполнять воздух, расстилаться (HSK 6)
 - 芬芳 (fēn fāng) — благоухание, аромат (HSK 6)
 
+After a refreshing summer rain, forest paths fill with the crisp scent of wet grass and rich earth.
+
+- 弥漫 (mí màn) — to permeate (HSK 6)
+- 芬芳 (fēn fāng) — fragrance (HSK 6)
+
 ---
 
 景德镇的制瓷大师把平凡的白色泥土揉捏塑形、入窑烧制，最终化作薄如蝉翼的精美艺术瓷器。
@@ -518,6 +753,11 @@
 
 - 平凡 (píng fán) — обыкновенный, простой (HSK 6)
 - 塑形 (sù xíng) — придавать форму (HSK 6)
+
+Jingdezhen masters shape plain white clay, fire it in kilns, and turn it into eggshell-thin art porcelain.
+
+- 平凡 (píng fán) — ordinary (HSK 6)
+- 塑形 (sù xíng) — to shape (HSK 6)
 
 ---
 
@@ -530,6 +770,11 @@
 - 倾泻 (qīng xiè) — низвергаться потоком (HSK 6)
 - 奔腾 (bēn téng) — мчаться, бурлить (HSK 6)
 
+At summer flood peak, Huangguoshu Waterfall thunders straight off the cliff—you hear the roar hundreds of meters away.
+
+- 倾泻 (qīng xiè) — to pour down (HSK 6)
+- 奔腾 (bēn téng) — to surge, to rush (HSK 6)
+
 ---
 
 午后阳光穿过瀑布溅起的漫天水雾，在幽绿的深潭上方折射出一道绚丽清晰的七色彩虹。
@@ -538,6 +783,11 @@
 
 - 折射 (zhé shè) — преломлять (свет) (HSK 6)
 - 彩虹 (cǎi hóng) — радуга (HSK 5)
+
+Afternoon sun slices through waterfall mist, refracting a crisp seven-color rainbow over the emerald pool.
+
+- 折射 (zhé shè) — to refract (HSK 6)
+- 彩虹 (cǎi hóng) — rainbow (HSK 5)
 
 ---
 
@@ -550,6 +800,11 @@
 - 排水 (pái shuǐ) — отвод воды, дренаж (HSK 6)
 - 优质 (yōu zhì) — высокого качества (HSK 6)
 
+Jiangnan's gentle rolling hills—misty, damp, and well-drained—make ideal ground for fine green tea.
+
+- 排水 (pái shuǐ) — drainage (HSK 6)
+- 优质 (yōu zhì) — high-quality (HSK 6)
+
 ---
 
 夕阳西下时，金色余晖温柔地洒在起伏的丘陵果园上，远处村落已经升起了袅袅炊烟。
@@ -558,6 +813,11 @@
 
 - 余晖 (yú huī) — отблески заката (HSK 6)
 - 温柔 (wēn róu) — нежный, мягкий (HSK 5)
+
+Golden twilight washes across undulating hillside orchards as thin cooking smoke curls from distant hamlets.
+
+- 余晖 (yú huī) — afterglow (HSK 6)
+- 温柔 (wēn róu) — gentle (HSK 5)
 
 ---
 
@@ -570,6 +830,11 @@
 - 宏伟 (hóng wěi) — величественный (HSK 6)
 - 活力 (huó lì) — энергия, жизнь (HSK 6)
 
+As Tibet's regional capital, Lhasa blends the majestic Potala Palace with lively tree-lined shopping streets.
+
+- 宏伟 (hóng wěi) — grand, majestic (HSK 6)
+- 活力 (huó lì) — vitality (HSK 6)
+
 ---
 
 呼和浩特、南宁、银川和乌鲁木齐都是我国少数民族自治区的首府，各具浓郁的地域风情。
@@ -578,6 +843,11 @@
 
 - 地域 (dì yù) — регион, местность (HSK 6)
 - 风情 (fēng qíng) — местный колорит (HSK 6)
+
+Hohhot, Nanning, Yinchuan, and Urumqi serve as autonomous-region capitals, each bursting with distinct local flavor.
+
+- 地域 (dì yù) — region (HSK 6)
+- 风情 (fēng qíng) — local charm (HSK 6)
 
 ---
 
@@ -590,6 +860,11 @@
 - 露天 (lù tiān) — под открытым небом (HSK 6)
 - 舒服 (shū fu) — удобно, приятно (HSK 3)
 
+Nothing beats soaking in a steaming open-air hot spring in a snowy valley with friends on a crisp winter weekend.
+
+- 露天 (lù tiān) — open-air (HSK 6)
+- 舒服 (shū fu) — comfortable (HSK 3)
+
 ---
 
 这座以天然地热温泉闻名的小镇近年来升级了康养民宿，一到冬季客房就提前一个月被订满。
@@ -598,6 +873,11 @@
 
 - 闻名 (wén míng) — славиться (HSK 6)
 - 升级 (shēng jí) — обновлять, улучшать (HSK 6)
+
+Upgraded wellness inns in this geothermal hot-spring town book out a full month ahead every winter.
+
+- 闻名 (wén míng) — famous (HSK 6)
+- 升级 (shēng jí) — to upgrade (HSK 6)
 
 ---
 
@@ -610,6 +890,11 @@
 - 守候 (shǒu hòu) — ждать, караулить (HSK 6)
 - 欢呼 (huān hū) — ликовать, кричать «ура» (HSK 6)
 
+When dawn's first golden rays lit Meili's main snow peak, photographers who kept vigil all night erupted in cheers.
+
+- 守候 (shǒu hòu) — to keep vigil (HSK 6)
+- 欢呼 (huān hū) — to cheer (HSK 6)
+
 ---
 
 天气格外晴朗通透的日子里，站在成都市区的高楼阳台上，竟然能远远眺望到西边的连绵雪山。
@@ -618,6 +903,11 @@
 
 - 通透 (tōng tòu) — прозрачный, ясный (HSK 6)
 - 眺望 (tiào wàng) — смотреть вдаль (HSK 6)
+
+On razor-clear days, high-rise balconies right in downtown Chengdu command distant views of snow-capped peaks to the west.
+
+- 通透 (tōng tòu) — clear, transparent (HSK 6)
+- 眺望 (tiào wàng) — to gaze far (HSK 6)
 
 ---
 
@@ -630,6 +920,11 @@
 - 净化 (jìng huà) — очищать (HSK 6)
 - 乐园 (lè yuán) — райский уголок (HSK 6)
 
+Hailed as "Earth's kidneys," this vast highland marsh purifies water and shelters black-necked cranes all winter.
+
+- 净化 (jìng huà) — to purify (HSK 6)
+- 乐园 (lè yuán) — paradise (HSK 6)
+
 ---
 
 在野外遇到长满水草的松软沼泽地千万不要冒险贸然穿越，必须沿着有标记的木栈道行走。
@@ -638,6 +933,11 @@
 
 - 贸然 (mào rán) — опрометчиво, сгоряча (HSK 6)
 - 标记 (biāo jì) — метка, указатель (HSK 6)
+
+Never venture off-trail across mossy soft bogs—always stick strictly to marked wooden boardwalks.
+
+- 贸然 (mào rán) — rashly, recklessly (HSK 6)
+- 标记 (biāo jì) — marker (HSK 6)
 
 ---
 
@@ -650,6 +950,11 @@
 - 逆境 (nì jìng) — тяжёлые обстоятельства (HSK 6)
 - 转机 (zhuǎn jī) — перелом к лучшему (HSK 6)
 
+Life swings between peaks and troughs—keep steady and gather strength in low seasons, and a turnaround comes.
+
+- 逆境 (nì jìng) — adversity (HSK 6)
+- 转机 (zhuǎn jī) — turning point (HSK 6)
+
 ---
 
 受季节性旅游淡季影响，当地酒店入住率跌入年内低谷，但商家很快通过推出康养套餐成功回暖。
@@ -658,6 +963,11 @@
 
 - 淡季 (dàn jì) — низкий сезон (HSK 6)
 - 回暖 (huí nuǎn) — потепление, оживление (рынка) (HSK 6)
+
+Seasonal slowdowns dragged hotel occupancy to a yearly low before wellness packages quickly sparked a rebound.
+
+- 淡季 (dàn jì) — off-season (HSK 6)
+- 回暖 (huí nuǎn) — to rebound (HSK 6)
 
 ---
 
@@ -670,6 +980,11 @@
 - 支撑 (zhī chēng) — опора, поддержка (HSK 6)
 - 高端 (gāo duān) — высокотехнологичный, премиальный (HSK 6)
 
+Rich rare-earth and lithium deposits buried beneath this range anchor EV battery and high-end manufacturing.
+
+- 支撑 (zhī chēng) — support, pillar (HSK 6)
+- 高端 (gāo duān) — high-end (HSK 6)
+
 ---
 
 合理有序开发地下矿藏的同时必须同步推进生态复绿，绝不能为了短期利润毁掉青山绿水。
@@ -678,3 +993,10 @@
 
 - 同步 (tóng bù) — одновременно, синхронно (HSK 6)
 - 利润 (lì rùn) — прибыль (HSK 5)
+
+Responsible mining must advance hand in hand with land restoration—never trade green hills for quick profit.
+
+- 同步 (tóng bù) — simultaneously (HSK 6)
+- 利润 (lì rùn) — profit (HSK 5)
+
+---

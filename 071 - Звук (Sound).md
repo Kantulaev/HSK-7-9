@@ -43,6 +43,11 @@
 - 尖锐 (jiān ruì) — резкий, пронзительный (HSK 6)
 - 隔音 (gé yīn) — звукоизоляция (HSK 6)
 
+The piercing drill noise drifting up from the construction site downstairs forced nearby residents to hurry and shut their soundproof windows.
+
+- 尖锐 (jiān ruì) — sharp, piercing (HSK 6)
+- 隔音 (gé yīn) — soundproofing (HSK 6)
+
 ---
 
 虽然老友的这番批评听起来有些刺耳，但细想之下句句都是切中要害的忠言。
@@ -51,6 +56,11 @@
 
 - 忠言 (zhōng yán) — искренний совет (HSK 6)
 - 要害 (yào hài) — суть, уязвимое место (HSK 6)
+
+Although my old friend's criticism stung to hear, thinking it over, every word hit straight at the core.
+
+- 忠言 (zhōng yán) — sincere advice (HSK 6)
+- 要害 (yào hài) — vital point, crux (HSK 6)
 
 ---
 
@@ -63,6 +73,11 @@
 - 幽默 (yōu mò) — остроумный, юмор (HSK 4)
 - 顿时 (dùn shí) — тотчас (HSK 6)
 
+The moment the crosstalk comedian landed his final punchline, hundreds in the audience burst into roaring laughter.
+
+- 幽默 (yōu mò) — humorous, humor (HSK 4)
+- 顿时 (dùn shí) — instantly (HSK 6)
+
 ---
 
 一听说明天放假不用早起，刚才还安静的教室瞬间一哄而散，热闹得不得了。
@@ -71,6 +86,11 @@
 
 - 瞬间 (shùn jiān) — мгновенно (HSK 6)
 - 热闹 (rè nao) — оживлённый, шумный (HSK 4)
+
+Hearing tomorrow was a holiday with no early wake-up, the quiet classroom erupted and scattered in a cheerful commotion.
+
+- 瞬间 (shùn jiān) — instantly, in a flash (HSK 6)
+- 热闹 (rè nao) — lively, noisy (HSK 4)
 
 ---
 
@@ -83,6 +103,11 @@
 - 轻快 (qīng kuài) — лёгкий, весёлый (HSK 5)
 - 流行 (liú xíng) — популярный (HSK 4)
 
+After washing up for work in high spirits that morning, he kept cheerfully humming old pop songs.
+
+- 轻快 (qīng kuài) — lighthearted, upbeat (HSK 5)
+- 流行 (liú xíng) — popular (HSK 4)
+
 ---
 
 听说对手扬言要轻松赢下决赛，队长冷哼了一声，转头带着队员加练了半小时。
@@ -91,6 +116,11 @@
 
 - 扬言 (yáng yán) — грозиться, бахвалиться (HSK 6)
 - 决赛 (jué sài) — финал (HSK 5)
+
+Hearing their rivals boasted they'd win the final easily, the captain let out a cold humph and ran the squad through an extra half-hour drill.
+
+- 扬言 (yáng yán) — threaten, boast (HSK 6)
+- 决赛 (jué sài) — final match (HSK 5)
 
 ---
 
@@ -103,6 +133,11 @@
 - 佩戴 (pèi dài) — носить, надевать (HSK 6)
 - 传遍 (chuán biàn) — разнестись повсюду (HSK 5)
 
+Even without a microphone, the veteran opera singer's booming voice carried clearly across the entire theater.
+
+- 佩戴 (pèi dài) — wear (an accessory) (HSK 6)
+- 传遍 (chuán biàn) — carry everywhere (HSK 5)
+
 ---
 
 队列中的年轻士兵们齐声报数，声音洪亮干脆，展现出昂扬的精神风貌。
@@ -111,6 +146,11 @@
 
 - 干脆 (gān cuì) — чётко, звонко (HSK 5)
 - 风貌 (fēng mào) — облик, настрой (HSK 6)
+
+The young soldiers counted off in unison, voices resonant and crisp, radiating upbeat energy.
+
+- 干脆 (gān cuì) — crisp, decisive (HSK 5)
+- 风貌 (fēng mào) — spirit, demeanor (HSK 6)
 
 ---
 
@@ -123,6 +163,11 @@
 - 雄浑 (xióng hún) — мощный, густой (HSK 6)
 - 颤动 (chàn dòng) — дрожать, вибрировать (HSK 6)
 
+In the zoo's predator zone, an adult male lion threw its head back and roared so powerfully the railings seemed to tremble.
+
+- 雄浑 (xióng hún) — mighty, resonant (HSK 6)
+- 颤动 (chàn dòng) — tremble, vibrate (HSK 6)
+
 ---
 
 遇到孩子做作业磨蹭时，光靠大声吼叫起不到好效果，耐心引导反而更能帮他专注。
@@ -131,6 +176,11 @@
 
 - 耐心 (nài xīn) — терпеливо (HSK 4)
 - 专注 (zhuān zhù) — сосредоточенный (HSK 6)
+
+When kids drag their feet over homework, shouting rarely works—patient guidance helps them focus far better.
+
+- 耐心 (nài xīn) — patiently (HSK 4)
+- 专注 (zhuān zhù) — focused (HSK 6)
 
 ---
 
@@ -143,6 +193,11 @@
 - 延长 (yán cháng) — продлевать (HSK 5)
 - 丰富 (fēng fù) — обогащать (HSK 4)
 
+Public calls to extend museum evening hours and enrich after-work cultural life have grown steadily louder.
+
+- 延长 (yán cháng) — extend (HSK 5)
+- 丰富 (fēng fù) — enrich (HSK 4)
+
 ---
 
 经过深入走访调研，市政部门顺应群众呼声，迅速在这片新建小区增设了两座公交站。
@@ -151,6 +206,11 @@
 
 - 顺应 (shùn yìng) — идти навстречу, соответствовать (HSK 6)
 - 增设 (zēng shè) — дополнительно установить (HSK 6)
+
+After thorough community surveys, city authorities answered public demand by adding two new bus stops in the residential district.
+
+- 顺应 (shùn yìng) — respond to, align with (HSK 6)
+- 增设 (zēng shè) — add additionally (HSK 6)
 
 ---
 
@@ -163,6 +223,11 @@
 - 缩减 (suō jiǎn) — сокращать, урезать (HSK 6)
 - 引发 (yǐn fā) — вызвать (HSK 6)
 
+When this legacy airline suddenly slashed free baggage allowances, passengers erupted in uproar.
+
+- 缩减 (suō jiǎn) — slash, cut back (HSK 6)
+- 引发 (yǐn fā) — spark, trigger (HSK 6)
+
 ---
 
 颁奖典礼现场爆出最大冷门，一位初出茅庐的新人导演摘得大奖，台下顿时舆论哗然。
@@ -171,6 +236,11 @@
 
 - 冷门 (lěng mén) — неожиданный результат, сенсация (HSK 6)
 - 摘得 (zhāi dé) — завоевать (награду) (HSK 6)
+
+The awards ceremony pulled a major upset when a rookie director claimed the top prize, leaving the room buzzing with astonishment.
+
+- 冷门 (lěng mén) — upset, surprise result (HSK 6)
+- 摘得 (zhāi dé) — win (an award) (HSK 6)
 
 ---
 
@@ -183,6 +253,11 @@
 - 险胜 (xiǎn shèng) — выиграть с минимальным перевесом (HSK 6)
 - 夺冠 (duó guàn) — стать чемпионом (HSK 6)
 
+The instant the final whistle blew on our narrow one-goal title win, tens of thousands of fans leaped to their feet cheering wildly.
+
+- 险胜 (xiǎn shèng) — narrow win (HSK 6)
+- 夺冠 (duó guàn) — win the championship (HSK 6)
+
 ---
 
 火箭点火腾空并顺利进入预定轨道后，发射指挥大厅里爆发出一阵经久不息的欢呼声。
@@ -191,6 +266,11 @@
 
 - 轨道 (guǐ dào) — орбита, колея (HSK 6)
 - 爆发 (bào fā) — разразиться, вспыхнуть (HSK 6)
+
+Once the rocket lifted off and settled smoothly into orbit, prolonged cheers erupted across launch control.
+
+- 轨道 (guǐ dào) — orbit, track (HSK 6)
+- 爆发 (bào fā) — erupt, burst out (HSK 6)
 
 ---
 
@@ -203,6 +283,11 @@
 - 陷入 (xiàn rù) — погрузиться (HSK 6)
 - 偶尔 (ǒu'ěr) — изредка (HSK 4)
 
+On a snowy winter night, the entire mountain village fell silent, broken only occasionally by the soft creak of snow-bent pine branches.
+
+- 陷入 (xiàn rù) — sink into, fall into (HSK 6)
+- 偶尔 (ǒu'ěr) — occasionally (HSK 4)
+
 ---
 
 深夜走在空无一人的校园林荫道上，四周万籁俱寂，这份难得的寂静让人思绪格外清晰。
@@ -211,6 +296,11 @@
 
 - 林荫道 (lín yīn dào) — тенистая аллея (HSK 6)
 - 思绪 (sī xù) — ход мыслей (HSK 6)
+
+Walking down the empty tree-lined campus avenue late at night, the rare hush left my thoughts remarkably clear.
+
+- 林荫道 (lín yīn dào) — tree-lined avenue (HSK 6)
+- 思绪 (sī xù) — train of thought (HSK 6)
 
 ---
 
@@ -223,6 +313,11 @@
 - 老化 (lǎo huà) — старение, износ (HSK 6)
 - 刻不容缓 (kè bù róng huǎn) — не терпящий отлагательств (HSK 6)
 
+This mall fire sparked by aging wiring sounded another safety alarm—hazard checks can't wait a moment longer.
+
+- 老化 (lǎo huà) — aging, wear (HSK 6)
+- 刻不容缓 (kè bù róng huǎn) — brooking no delay (HSK 6)
+
 ---
 
 体检报告上多项指标偏高给他敲响了健康警钟，他当天就办了健身卡并戒掉了夜宵。
@@ -231,6 +326,11 @@
 
 - 指标 (zhǐ biāo) — показатель (HSK 6)
 - 戒掉 (jiè diào) — отказаться от (привычки) (HSK 5)
+
+High markers across his checkup report rang an urgent health alarm; that very day he bought a gym pass and quit late-night snacks.
+
+- 指标 (zhǐ biāo) — indicator, metric (HSK 6)
+- 戒掉 (jiè diào) — quit (a habit) (HSK 5)
 
 ---
 
@@ -243,6 +343,11 @@
 - 营造 (yíng zào) — создавать (атмосферу) (HSK 6)
 - 禁止 (jìn zhǐ) — запрещать (HSK 4)
 
+To keep zones around hospitals and schools quiet, core city streets now ban drivers from honking freely.
+
+- 营造 (yíng zào) — create (an atmosphere) (HSK 6)
+- 禁止 (jìn zhǐ) — prohibit, ban (HSK 4)
+
 ---
 
 清晨菜农开着装满新鲜西瓜的小货车进村，车顶的大喇叭循环播报着亲切熟悉的吆喝声。
@@ -251,6 +356,11 @@
 
 - 循环 (xún huán) — по кругу, циклично (HSK 6)
 - 播报 (bō bào) — вещать, передавать (HSK 6)
+
+At dawn, the produce farmer rolled into the village in a pickup stacked with fresh watermelons, his roof loudspeaker looping a familiar friendly call.
+
+- 循环 (xún huán) — loop, cycle (HSK 6)
+- 播报 (bō bào) — broadcast, announce (HSK 6)
 
 ---
 
@@ -263,6 +373,11 @@
 - 饱满 (bǎo mǎn) — насыщенный, выразительный (HSK 6)
 - 角色 (jué sè) — персонаж, роль (HSK 5)
 
+This imported animated film tapped powerhouse actors for its Chinese dubbing, filling every character with seamless emotion.
+
+- 饱满 (bǎo mǎn) — rich, full-bodied (HSK 6)
+- 角色 (jué sè) — character, role (HSK 5)
+
 ---
 
 周末她喜欢用手机软件给经典电影片段趣味配音，既锻炼了口语发音又缓解了工作压力。
@@ -271,6 +386,11 @@
 
 - 趣味 (qù wèi) — занимательный, интерес (HSK 6)
 - 缓解 (huǎn jiě) — смягчать, снимать (HSK 5)
+
+On weekends she enjoys using phone apps to playfully dub classic movie clips—sharpening her speaking skills while unwinding.
+
+- 趣味 (qù wèi) — fun, playful (HSK 6)
+- 缓解 (huǎn jiě) — ease, relieve (HSK 5)
 
 ---
 
@@ -283,6 +403,11 @@
 - 鸣叫 (míng jiào) — петь, щебетать (о птицах) (HSK 6)
 - 木窗 (mù chuāng) — деревянное окно (HSK 5)
 
+Pushing open the wooden window of the mountain guesthouse at dawn, crisp birdsong immediately lifted my mood.
+
+- 鸣叫 (míng jiào) — chirp, sing (of birds) (HSK 6)
+- 木窗 (mù chuāng) — wooden window (HSK 5)
+
 ---
 
 古筝演奏家指尖轻拨琴弦，一串串清脆灵动的乐音宛如山泉叮咚流淌在大厅里。
@@ -291,6 +416,11 @@
 
 - 指尖 (zhǐ jiān) — кончики пальцев (HSK 6)
 - 流淌 (liú tǎng) — течь, литься (HSK 6)
+
+As the guzheng player's fingertips plucked the strings, crisp sparkling notes rippled through the hall like a mountain spring.
+
+- 指尖 (zhǐ jiān) — fingertips (HSK 6)
+- 流淌 (liú tǎng) — flow, pour (HSK 6)
 
 ---
 
@@ -303,6 +433,11 @@
 - 走廊 (zǒu láng) — коридор (HSK 5)
 - 吵醒 (chǎo xǐng) — разбудить шумом (HSK 5)
 
+Everyone was napping at their desks during lunch break until you two started shouting in the hallway and woke the whole floor.
+
+- 走廊 (zǒu láng) — corridor, hallway (HSK 5)
+- 吵醒 (chǎo xǐng) — wake up with noise (HSK 5)
+
 ---
 
 刚走进游乐场大门，弟弟就兴奋地嚷着要第一个去坐最高最大的摩天轮。
@@ -311,6 +446,11 @@
 
 - 兴奋 (xīng fèn) — возбуждённый, радостный (HSK 4)
 - 大门 (dà mén) — главный вход, ворота (HSK 4)
+
+The moment we stepped inside the amusement park gate, my little brother excitedly clamored to ride the biggest Ferris wheel first.
+
+- 兴奋 (xīng fèn) — excited (HSK 4)
+- 大门 (dà mén) — main gate (HSK 4)
 
 ---
 
@@ -323,6 +463,11 @@
 - 隐约 (yǐn yuē) — смутно, едва слышно (HSK 6)
 - 重逢 (chóng féng) — вновь встретиться (HSK 6)
 
+During the moving finale where mother and son reunited after thirty years, soft sobs drifted faintly through the dark theater.
+
+- 隐约 (yǐn yuē) — faintly, dimly (HSK 6)
+- 重逢 (chóng féng) — reunite (HSK 6)
+
 ---
 
 秋夜寒风吹过古老城墙的缝隙，发出如泣如诉的低沉呜咽，平添了几分苍凉意境。
@@ -331,6 +476,11 @@
 
 - 缝隙 (fèng xì) — щель, зазор (HSK 6)
 - 苍凉 (cāng liáng) — суровый, печальный (HSK 6)
+
+Cold autumn wind whistled through cracks in the ancient city wall with a mournful whine that deepened the desolate mood.
+
+- 缝隙 (fèng xì) — crack, crevice (HSK 6)
+- 苍凉 (cāng liáng) — bleak, desolate (HSK 6)
 
 ---
 
@@ -343,6 +493,11 @@
 - 名号 (míng hào) — имя, титул, марка (HSK 6)
 - 海外 (hǎi wài) — за рубежом (HSK 5)
 
+Backed by thirty years of word-of-mouth trust, this domestic appliance brand has built a commanding name overseas as well.
+
+- 名号 (míng hào) — name, reputation (HSK 6)
+- 海外 (hǎi wài) — overseas (HSK 5)
+
 ---
 
 小男孩站在国旗下字正腔圆、声音响亮地朗诵完诗歌，台下顿时掌声雷动。
@@ -351,6 +506,11 @@
 
 - 朗诵 (lǎng sòng) — декламировать (HSK 6)
 - 掌声 (zhǎng shēng) — аплодисменты (HSK 5)
+
+Standing beneath the flag, the boy recited the poem in a crisp, booming voice, drawing thunderous applause.
+
+- 朗诵 (lǎng sòng) — recite aloud (HSK 6)
+- 掌声 (zhǎng shēng) — applause (HSK 5)
 
 ---
 
@@ -363,6 +523,11 @@
 - 阅览室 (yuè lǎn shì) — читальный зал (HSK 5)
 - 静音 (jìng yīn) — беззвучный режим (HSK 6)
 
+A bright notice at the reading-room entrance reminds all visitors to switch phones to silent and avoid loud chatter.
+
+- 阅览室 (yuè lǎn shì) — reading room (HSK 5)
+- 静音 (jìng yīn) — silent mode (HSK 6)
+
 ---
 
 在医院住院部探望病人时，家属们应当放轻脚步、低声交谈，切勿在走廊里喧哗打闹。
@@ -371,6 +536,11 @@
 
 - 家属 (jiā shǔ) — родственники (HSK 6)
 - 交谈 (jiāo tán) — беседовать (HSK 6)
+
+When visiting patients in the inpatient ward, families should step lightly and keep voices low rather than making a racket in the corridor.
+
+- 家属 (jiā shǔ) — family members (HSK 6)
+- 交谈 (jiāo tán) — converse (HSK 6)
 
 ---
 
@@ -383,6 +553,11 @@
 - 逃离 (táo lí) — сбежать, уйти от (HSK 6)
 - 拥挤 (yōng jǐ) — тесный, переполненный (HSK 5)
 
+Escaping the noisy, jammed city center for a weekend in this lakeside town listening to birds and cicadas left me feeling brand new.
+
+- 逃离 (táo lí) — escape, flee (HSK 6)
+- 拥挤 (yōng jǐ) — crowded (HSK 5)
+
 ---
 
 元宵节夜晚的老街夜市灯火辉煌、人声喧闹，处处弥漫着烤串和甜汤的诱人香味。
@@ -391,6 +566,11 @@
 
 - 灯火辉煌 (dēng huǒ huī huáng) — сиять множеством огней (HSK 6)
 - 诱人 (yòu rén) — манящий, соблазнительный (HSK 6)
+
+On Lantern Festival night, the old-street night market blazed with lights and bustling voices, steeped in the tempting scent of skewers and sweet soup.
+
+- 灯火辉煌 (dēng huǒ huī huáng) — aglow with lights (HSK 6)
+- 诱人 (yòu rén) — tempting (HSK 6)
 
 ---
 
@@ -403,6 +583,11 @@
 - 严肃 (yán sù) — серьёзный, строгий (HSK 5)
 - 开口 (kāi kǒu) — заговорить (HSK 5)
 
+Before the stern homeroom teacher had even uttered a word, the chattering classroom snapped into pin-drop silence.
+
+- 严肃 (yán sù) — serious, stern (HSK 5)
+- 开口 (kāi kǒu) — start speaking (HSK 5)
+
 ---
 
 小提琴独奏家拉响最后一个悠长尾音时，音乐厅里鸦雀无声，所有人都屏息沉浸在乐声中。
@@ -411,6 +596,11 @@
 
 - 沉浸 (chén jìn) — погрузиться (HSK 6)
 - 悠长 (yōu cháng) — протяжный, долгий (HSK 6)
+
+As the violin soloist drew out her final lingering note, the hall sat dead silent, every listener spellbound.
+
+- 沉浸 (chén jìn) — immerse oneself (HSK 6)
+- 悠长 (yōu cháng) — lingering, drawn-out (HSK 6)
 
 ---
 
@@ -423,6 +613,11 @@
 - 埋怨 (mán yuàn) — жаловаться, упрекать (HSK 6)
 - 稳住 (wěn zhù) — стабилизировать, удержать (HSK 6)
 
+As teammates started blaming each other after a slip-up, the captain bent down silently to pick up the ball and steadied the whole squad.
+
+- 埋怨 (mán yuàn) — complain, blame (HSK 6)
+- 稳住 (wěn zhù) — steady, stabilize (HSK 6)
+
 ---
 
 他昨晚发烧身体极不舒服，但为了不让远方父母担心，在电话里一声不吭硬是没提半句。
@@ -431,6 +626,11 @@
 
 - 担心 (dān xīn) — беспокоиться (HSK 3)
 - 提 (tí) — упоминать (HSK 4)
+
+He ran a miserable fever last night yet never breathed a word about it on the phone so his distant parents wouldn't worry.
+
+- 担心 (dān xīn) — worry (HSK 3)
+- 提 (tí) — mention (HSK 4)
 
 ---
 
@@ -443,6 +643,11 @@
 - 购置 (gòu zhì) — приобретать (HSK 6)
 - 堪比 (kān bǐ) — сравнимо с (HSK 6)
 
+With deep bass and immersive surround sound, this new home-theater system makes watching blockbusters in the living room rival the cinema.
+
+- 购置 (gòu zhì) — purchase, acquire (HSK 6)
+- 堪比 (kān bǐ) — rival, match (HSK 6)
+
 ---
 
 晚会彩排前，调音师认真调试了舞台两侧主音响的音量，避免出现刺耳的啸叫。
@@ -451,6 +656,11 @@
 
 - 彩排 (cǎi pái) — генеральная репетиция (HSK 6)
 - 音量 (yīn liàng) — громкость звука (HSK 5)
+
+Before dress rehearsal, the sound engineer carefully calibrated both main stage speakers to prevent screeching feedback.
+
+- 彩排 (cǎi pái) — dress rehearsal (HSK 6)
+- 音量 (yīn liàng) — volume (HSK 5)
 
 ---
 
@@ -463,6 +673,11 @@
 - 屋檐 (wū yán) — карниз крыши (HSK 6)
 - 宁静 (níng jìng) — тихий, умиротворённый (HSK 6)
 
+A gentle breeze stirred the copper wind chimes under the eaves, releasing crisp melodic notes that filled the heart with calm.
+
+- 屋檐 (wū yán) — eaves (HSK 6)
+- 宁静 (níng jìng) — serene, peaceful (HSK 6)
+
 ---
 
 这首用古筝与长笛合奏的古典曲目旋律轻柔悦耳，非常适合作睡前放松的伴奏。
@@ -471,6 +686,11 @@
 
 - 合奏 (hé zòu) — совместное исполнение (HSK 6)
 - 轻柔 (qīng róu) — мягкий, нежный (HSK 6)
+
+This gentle classical duet for guzheng and flute flows so pleasantly it's perfect for winding down before sleep.
+
+- 合奏 (hé zòu) — play together, duet (HSK 6)
+- 轻柔 (qīng róu) — soft, gentle (HSK 6)
 
 ---
 
@@ -483,6 +703,11 @@
 - 扭伤 (niǔ shāng) — вывихнуть, растянуть (HSK 6)
 - 脚踝 (jiǎo huái) — лодыжка (HSK 6)
 
+He badly sprained his ankle playing soccer and sat on the grass letting out a low groan of pain.
+
+- 扭伤 (niǔ shāng) — sprain (HSK 6)
+- 脚踝 (jiǎo huái) — ankle (HSK 6)
+
 ---
 
 写文章贵在真情实感，如果脱离现实体验一味无病呻吟，再华丽的词藻也打动不了读者。
@@ -491,6 +716,11 @@
 
 - 脱离 (tuō lí) — отрываться от (HSK 6)
 - 华丽 (huá lì) — пышный, нарядный (HSK 6)
+
+Great writing rests on genuine feeling; empty melodrama cut off from real life won't move readers no matter how ornate the phrasing.
+
+- 脱离 (tuō lí) — detach from (HSK 6)
+- 华丽 (huá lì) — ornate, flowery (HSK 6)
 
 ---
 
@@ -503,6 +733,11 @@
 - 掠过 (lüè guò) — промчаться, скользнуть (HSK 6)
 - 反差 (fǎn chā) — контраст (HSK 6)
 
+Outside, a howling northwest wind swept past the rooftop while hotpot bubbled inside—that contrast between cold and warmth felt deeply cozy.
+
+- 掠过 (lüè guò) — sweep past (HSK 6)
+- 反差 (fǎn chā) — contrast (HSK 6)
+
 ---
 
 站在高架桥下的观景台，一列银白色高速动车组以三百多公里时速呼啸而过，震撼极了。
@@ -511,6 +746,11 @@
 
 - 时速 (shí sù) — скорость в час (HSK 6)
 - 震撼 (zhèn hàn) — потрясать (HSK 6)
+
+From the lookout beneath the viaduct, watching a silvery bullet train roar past at over 300 km/h was breathtaking.
+
+- 时速 (shí sù) — speed per hour (HSK 6)
+- 震撼 (zhèn hàn) — breathtaking, awe (HSK 6)
 
 ---
 
@@ -523,6 +763,11 @@
 - 紧邻 (jǐn lín) — быть вплотную рядом (HSK 6)
 - 十字路口 (shí zì lù kǒu) — перекрёсток (HSK 4)
 
+The café's window seat offers a nice view, yet sitting right beside a noisy intersection makes it poor for focused video calls.
+
+- 紧邻 (jǐn lín) — adjacent to (HSK 6)
+- 十字路口 (shí zì lù kǒu) — intersection (HSK 4)
+
 ---
 
 戴上这款主动降噪耳机后，地铁车厢里原本嘈杂的轰鸣声瞬间安静了大半。
@@ -531,3 +776,8 @@
 
 - 降噪 (jiàng zào) — шумоподавление (HSK 6)
 - 耳机 (ěr jī) — наушники (HSK 4)
+
+Slipping on these active noise-canceling headphones instantly cut most of the subway car's chaotic roar.
+
+- 降噪 (jiàng zào) — noise cancellation (HSK 6)
+- 耳机 (ěr jī) — headphones (HSK 4)

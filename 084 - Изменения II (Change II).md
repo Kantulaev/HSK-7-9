@@ -49,6 +49,11 @@
 - 昼夜 (zhòu yè) — день и ночь (HSK 6)
 - 彻底 (chè dǐ) — полностью (HSK 5)
 
+Pulling flipped day-and-night shifts for two straight weeks wrecked his body clock, leaving him foggy every afternoon.
+
+- 昼夜 (zhòu yè) — day and night (HSK 6)
+- 彻底 (chè dǐ) — completely (HSK 5)
+
 ---
 
 在事实和铁证面前，他竟然还试图颠倒黑白、把责任推给别人，这让在场所有人都很气愤。
@@ -57,6 +62,11 @@
 
 - 试图 (shì tú) — пытаться (HSK 6)
 - 气愤 (qì fèn) — возмущаться, сердиться (HSK 6)
+
+Confronted with hard facts, he still tried flipping black and white to shift blame—infuriating everyone there.
+
+- 试图 (shì tú) — attempt (HSK 6)
+- 气愤 (qì fèn) — angry (HSK 6)
 
 ---
 
@@ -69,6 +79,11 @@
 - 保障 (bǎo zhàng) — гарантировать (HSK 6)
 - 定期 (dìng qī) — регулярно (HSK 5)
 
+To protect online banking funds, support recommends changing your login password every six months.
+
+- 保障 (bǎo zhàng) — safeguard (HSK 6)
+- 定期 (dìng qī) — regularly (HSK 5)
+
 ---
 
 订单提交超过半小时后便会进入仓库打包流程，届时系统将无法再更改收货地址。
@@ -77,6 +92,11 @@
 
 - 提交 (tí jiāo) — отправлять, подавать (HSK 5)
 - 届时 (jiè shí) — к тому времени (HSK 6)
+
+Orders enter packing thirty minutes after checkout—once packed, shipping addresses can no longer change.
+
+- 提交 (tí jiāo) — submit (HSK 5)
+- 届时 (jiè shí) — by then (HSK 6)
 
 ---
 
@@ -89,6 +109,11 @@
 - 刺骨 (cì gǔ) — пронизывающий до костей (HSK 6)
 - 羽绒服 (yǔ róng fú) — пуховик (HSK 5)
 
+Bone-chilling winter mornings send bus riders burying their necks deep inside thick down collars.
+
+- 刺骨 (cì gǔ) — bone-chilling (HSK 6)
+- 羽绒服 (yǔ róng fú) — down jacket (HSK 5)
+
 ---
 
 这件纯羊毛毛衣不小心丢进洗衣机用热水洗了一遍，拿出来后竟然缩成了童装大小。
@@ -97,6 +122,11 @@
 
 - 毛衣 (máo yī) — свитер (HSK 4)
 - 不小心 (bù xiǎo xīn) — нечаянно (HSK 3)
+
+Accidentally tossed into a hot wash cycle, that pure wool sweater shrank straight down to kid size.
+
+- 毛衣 (máo yī) — sweater (HSK 4)
+- 不小心 (bù xiǎo xīn) — accidentally (HSK 3)
 
 ---
 
@@ -109,6 +139,11 @@
 - 区域 (qū yù) — регион (HSK 6)
 - 海外 (hǎi wài) — зарубежный (HSK 5)
 
+Expanding further into Southeast Asia, the firm opened a regional R&D and sales hub in Singapore this year.
+
+- 区域 (qū yù) — region (HSK 6)
+- 海外 (hǎi wài) — overseas (HSK 5)
+
 ---
 
 多去不同国家旅行、多读经典好书，能够极大拓展一个人的眼界和思维格局。
@@ -117,6 +152,11 @@
 
 - 经典 (jīng diǎn) — классический (HSK 5)
 - 眼界 (yǎn jiè) — кругозор (HSK 6)
+
+Traveling widely and reading enduring books stretches both perspective and ambition.
+
+- 经典 (jīng diǎn) — classic (HSK 5)
+- 眼界 (yǎn jiè) — horizons (HSK 6)
 
 ---
 
@@ -129,6 +169,11 @@
 - 事物 (shì wù) — вещи, явления (HSK 5)
 - 迎接 (yíng jiē) — встречать (HSK 5)
 
+Nothing stays frozen forever—greet every new turn with an open mind.
+
+- 事物 (shì wù) — things (HSK 5)
+- 迎接 (yíng jiē) — welcome (HSK 5)
+
 ---
 
 这家餐厅虽然主打传统老菜，但大厨并未一成不变，而是每季都会推出几道时令新菜。
@@ -137,6 +182,11 @@
 
 - 传统 (chuán tǒng) — традиционный (HSK 5)
 - 推出 (tuī chū) — предлагать, выпускать (HSK 5)
+
+Though anchored in classic dishes, the chef refreshes the menu with seasonal specials every quarter.
+
+- 传统 (chuán tǒng) — traditional (HSK 5)
+- 推出 (tuī chū) — launch (HSK 5)
 
 ---
 
@@ -149,6 +199,11 @@
 - 昔日 (xī rì) — былой, прежний (HSK 6)
 - 加快 (jiā kuài) — ускорять (HSK 5)
 
+Under tighter green mandates, this former heavy-industry city is pivoting swiftly toward low-carbon sectors.
+
+- 昔日 (xī rì) — former (HSK 6)
+- 加快 (jiā kuài) — accelerate (HSK 5)
+
 ---
 
 这位演了十年喜剧的演员最近勇敢尝试转型，在一部严肃悬疑片中展现出了惊人的演技。
@@ -157,6 +212,11 @@
 
 - 喜剧 (xǐ jù) — комедия (HSK 5)
 - 展现 (zhǎn xiàn) — проявлять, демонстрировать (HSK 6)
+
+After ten years in comedy, the actor bravely pivoted and stunned viewers in a gritty suspense thriller.
+
+- 喜剧 (xǐ jù) — comedy (HSK 5)
+- 展现 (zhǎn xiàn) — display (HSK 6)
 
 ---
 
@@ -169,6 +229,11 @@
 - 最初 (zuì chū) — первоначально (HSK 5)
 - 实现 (shí xiàn) — достичь, осуществить (HSK 5)
 
+From slow green trains to sleek Fuxing bullet trains, China's rail network made a generational leap in decades.
+
+- 最初 (zuì chū) — initially (HSK 5)
+- 实现 (shí xiàn) — achieve (HSK 5)
+
 ---
 
 经过一整年扎实的基础练习，她的钢琴演奏水平在今年夏天迎来了令人惊喜的飞跃。
@@ -177,6 +242,11 @@
 
 - 扎实 (zhā shi) — основательный, прочный (HSK 6)
 - 演奏 (yǎn zòu) — исполнять (музыку) (HSK 5)
+
+A full year of disciplined fundamentals unlocked a thrilling leap in her piano playing this summer.
+
+- 扎实 (zhā shi) — solid (HSK 6)
+- 演奏 (yǎn zòu) — performance (HSK 5)
 
 ---
 
@@ -189,6 +259,11 @@
 - 稍微 (shāo wēi) — слегка, немного (HSK 4)
 - 天然 (tiān rán) — натуральный, природный (HSK 5)
 
+Size up slightly on pure cotton sheets—natural fibers tend to shrink a bit after a few washes.
+
+- 稍微 (shāo wēi) — slightly (HSK 4)
+- 天然 (tiān rán) — natural (HSK 5)
+
 ---
 
 由于市场持续低迷，他年初买进的那几只热门基金不到半年净值就已经缩水了近三成。
@@ -197,6 +272,11 @@
 
 - 低迷 (dī mí) — в упадке, вялый (HSK 6)
 - 基金 (jī jīn) — инвестиционный фонд (HSK 6)
+
+Dragged down by sluggish markets, those hot funds he bought in January sank nearly thirty percent in six months.
+
+- 低迷 (dī mí) — sluggish (HSK 6)
+- 基金 (jī jīn) — mutual fund (HSK 6)
 
 ---
 
@@ -209,6 +289,11 @@
 - 宣布 (xuān bù) — объявлять (HSK 5)
 - 融资 (róng zī) — привлечение финансирования (HSK 6)
 
+After the reserve-ratio cut freed up liquidity, corporate borrowing costs dropped right alongside.
+
+- 宣布 (xuān bù) — announce (HSK 5)
+- 融资 (róng zī) — financing (HSK 6)
+
 ---
 
 由于国际原材料供应恢复正常，这家车企决定从下个月起将主力车型的指导价下调两万元。
@@ -217,6 +302,11 @@
 
 - 恢复 (huī fù) — восстанавливаться (HSK 5)
 - 主力 (zhǔ lì) — основной, флагманский (HSK 6)
+
+With global parts supply normalizing, the automaker cut guide prices on its flagship lineup by 20,000 yuan next month.
+
+- 恢复 (huī fù) — recover (HSK 5)
+- 主力 (zhǔ lì) — flagship (HSK 6)
 
 ---
 
@@ -229,6 +319,11 @@
 - 勇气 (yǒng qì) — мужество, смелость (HSK 5)
 - 向往 (xiàng wǎng) — стремиться, мечтать о (HSK 6)
 
+Eras shift, yet love, courage, and yearning for freedom stay timeless themes in world literature.
+
+- 勇气 (yǒng qì) — courage (HSK 5)
+- 向往 (xiàng wǎng) — yearn for (HSK 6)
+
 ---
 
 世间没有永恒的顺境，也没有过不去的寒冬，保持一颗平常心才能走得更远。
@@ -237,6 +332,11 @@
 
 - 顺境 (shùn jìng) — благоприятные обстоятельства (HSK 6)
 - 保持 (bǎo chí) — сохранять (HSK 5)
+
+Smooth sailing never lasts forever, nor does winter—keep an even mind to go the distance.
+
+- 顺境 (shùn jìng) — favorable times (HSK 6)
+- 保持 (bǎo chí) — maintain (HSK 5)
 
 ---
 
@@ -249,6 +349,11 @@
 - 黄昏 (huáng hūn) — сумерки, закат (HSK 6)
 - 安宁 (ān níng) — спокойный, безмятежный (HSK 6)
 
+As dusk fell, valley fog thickened, leaving distant village lights glowing warmly in peace.
+
+- 黄昏 (huáng hūn) — dusk (HSK 6)
+- 安宁 (ān níng) — peaceful (HSK 6)
+
 ---
 
 离开家乡在外工作几年以后，他越发体会到当年父母在背后默默付出的艰辛。
@@ -257,6 +362,11 @@
 
 - 体会 (tǐ huì) — прочувствовать, осознать (HSK 5)
 - 艰辛 (jiān xīn) — тяготы, трудности (HSK 6)
+
+Living away from home for years sharpened his sense of all the quiet hardships his parents carried.
+
+- 体会 (tǐ huì) — deeply feel (HSK 5)
+- 艰辛 (jiān xīn) — hardship (HSK 6)
 
 ---
 
@@ -269,6 +379,11 @@
 - 态度 (tài du) — отношение (HSK 4)
 - 命运 (mìng yùn) — судьба (HSK 5)
 
+A sudden serious illness reshaped her outlook and became the turning point where she quit a punishing job to restart.
+
+- 态度 (tài du) — attitude (HSK 4)
+- 命运 (mìng yùn) — destiny (HSK 5)
+
 ---
 
 写议论文时恰当使用表示转折关系的关联词，可以让前后观点的对比显得更加鲜明有力。
@@ -277,6 +392,11 @@
 
 - 恰当 (qià dàng) — уместный, подходящий (HSK 6)
 - 鲜明 (xiān míng) — яркий, отчётливый (HSK 6)
+
+Well-chosen contrast connectors make opposing ideas pop sharply in persuasive essays.
+
+- 恰当 (qià dàng) — apt (HSK 6)
+- 鲜明 (xiān míng) — vivid (HSK 6)
 
 ---
 
@@ -289,6 +409,11 @@
 - 稳健 (wěn jiàn) — взвешенный, устойчивый (HSK 6)
 - 逐步 (zhú bù) — постепенно, шаг за шагом (HSK 5)
 
+Taking a measured approach, the coffee chain anchored core districts first before expanding steadily into smaller cities.
+
+- 稳健 (wěn jiàn) — steady (HSK 6)
+- 逐步 (zhú bù) — step by step (HSK 5)
+
 ---
 
 城市在向周边快速扩张的过程中，必须同步做好交通路网和绿地公园的科学规划。
@@ -297,6 +422,11 @@
 
 - 周边 (zhōu biān) — окрестности (HSK 5)
 - 规划 (guī huà) — планировать, план (HSK 6)
+
+As cities sprawl outward, transit grids and green parks must be mapped right alongside.
+
+- 周边 (zhōu biān) — surrounding (HSK 5)
+- 规划 (guī huà) — plan (HSK 6)
 
 ---
 
@@ -309,6 +439,11 @@
 - 通讯 (tōng xùn) — связь, коммуникации (HSK 6)
 - 娱乐 (yú lè) — развлечения (HSK 5)
 
+Smartphones completely upended how people talk, shop, and unwind—kicking off the mobile era.
+
+- 通讯 (tōng xùn) — communications (HSK 6)
+- 娱乐 (yú lè) — entertainment (HSK 5)
+
 ---
 
 这次实地考察看到的真实景象，完全颠覆了我此前仅凭书本建立起来的刻板印象。
@@ -317,6 +452,11 @@
 
 - 考察 (kǎo chá) — обследовать, изучать на месте (HSK 6)
 - 印象 (yìn xiàng) — впечатление (HSK 4)
+
+What I saw firsthand on the ground completely overturned stereotypes I'd picked up from books.
+
+- 考察 (kǎo chá) — field visit (HSK 6)
+- 印象 (yìn xiàng) — impression (HSK 4)
 
 ---
 
@@ -329,6 +469,11 @@
 - 前途 (qián tú) — будущее, перспективы (HSK 5)
 - 放纵 (fàng zòng) — потакать себе, распускаться (HSK 6)
 
+Once full of bright promise, bad company and unchecked indulgence pulled him step by step into ruin.
+
+- 前途 (qián tú) — future (HSK 5)
+- 放纵 (fàng zòng) — self-indulgence (HSK 6)
+
 ---
 
 面对金钱和权力的双重诱惑，若不能时刻守住内心底线，人就很容易滑向腐败堕落的深渊。
@@ -337,6 +482,11 @@
 
 - 诱惑 (yòu huò) — искушение (HSK 6)
 - 深渊 (shēn yuān) — пропасть, бездна (HSK 6)
+
+Tempted by money and power together, dropping your moral guard makes sliding into corruption frighteningly easy.
+
+- 诱惑 (yòu huò) — temptation (HSK 6)
+- 深渊 (shēn yuān) — abyss (HSK 6)
 
 ---
 
@@ -349,6 +499,11 @@
 - 维修 (wéi xiū) — ремонт (HSK 5)
 - 零件 (líng jiàn) — деталь, запчасть (HSK 5)
 
+Spotting a dead drain pump inside the washer, the tech swapped in a fresh part in thirty minutes flat.
+
+- 维修 (wéi xiū) — repair (HSK 5)
+- 零件 (líng jiàn) — spare part (HSK 5)
+
 ---
 
 下半场六十分钟时，主教练用体能充沛的年轻边锋替换下了已经抽筋的老队长。
@@ -357,6 +512,11 @@
 
 - 充沛 (chōng pèi) — полный (сил), обильный (HSK 6)
 - 队长 (duì zhǎng) — капитан команды (HSK 5)
+
+At minute sixty, the coach subbed in a fresh winger for the cramping veteran captain.
+
+- 充沛 (chōng pèi) — abundant (energy) (HSK 6)
+- 队长 (duì zhǎng) — captain (HSK 5)
 
 ---
 
@@ -369,6 +529,11 @@
 - 思想 (sī xiǎng) — мышление, взгляды (HSK 5)
 - 落后 (luò hòu) — отсталый (HSK 5)
 
+At seventy-five, Grandpa's mindset stays razor-current—he flies drones and handles apps faster than the grandkids.
+
+- 思想 (sī xiǎng) — thinking (HSK 5)
+- 落后 (luò hòu) — outdated (HSK 5)
+
 ---
 
 这条老街经过文创改造后，开了不少设计新潮的独立书店和手工咖啡馆，成了周末热门打卡地。
@@ -377,6 +542,11 @@
 
 - 独立 (dú lì) — независимый (HSK 5)
 - 热门 (rè mén) — популярный (HSK 5)
+
+After a creative makeover, trendy indie bookshops and craft cafés turned the old street into a weekend hotspot.
+
+- 独立 (dú lì) — independent (HSK 5)
+- 热门 (rè mén) — popular (HSK 5)
 
 ---
 
@@ -389,6 +559,11 @@
 - 阳台 (yáng tái) — балкон (HSK 5)
 - 温馨 (wēn xīn) — уютный, душевный (HSK 6)
 
+Setting blooming orchids and pothos across the living-room balcony instantly filled the room with life and warmth.
+
+- 阳台 (yáng tái) — balcony (HSK 5)
+- 温馨 (wēn xīn) — cozy (HSK 6)
+
 ---
 
 过年前社区在主干道两旁挂满红灯笼，一下子给冬日的街头增添了浓浓的节日喜气。
@@ -397,6 +572,11 @@
 
 - 灯笼 (dēng long) — фонарик (HSK 5)
 - 节日 (jié rì) — праздник (HSK 4)
+
+Red lanterns strung down the main avenue ahead of New Year bathed winter streets in festive glow.
+
+- 灯笼 (dēng long) — lantern (HSK 5)
+- 节日 (jié rì) — holiday (HSK 4)
 
 ---
 
@@ -409,6 +589,11 @@
 - 交换 (jiāo huàn) — обмен (HSK 5)
 - 视野 (shì yě) — кругозор, поле зрения (HSK 6)
 
+His junior-year exchange abroad became the pivotal turning point that blew his worldview wide open.
+
+- 交换 (jiāo huàn) — exchange (HSK 5)
+- 视野 (shì yě) — horizons (HSK 6)
+
 ---
 
 专家普遍认为，这项低成本储能技术的突破将成为全球清洁能源普及的关键转折点。
@@ -417,6 +602,11 @@
 
 - 普遍 (pǔ biàn) — повсеместно (HSK 5)
 - 关键 (guān jiàn) — ключевой (HSK 5)
+
+Experts widely see this low-cost energy-storage breakthrough as the tipping point for clean power worldwide.
+
+- 普遍 (pǔ biàn) — widely (HSK 5)
+- 关键 (guān jiàn) — key (HSK 5)
 
 ---
 
@@ -429,6 +619,11 @@
 - 缓解 (huǎn jiě) — смягчать, облегчать (HSK 5)
 - 拥堵 (yōng dǔ) — пробки, загруженный (HSK 6)
 
+Easing rush-hour gridlock, the city plans to widen the jammed highway by one lane each side this summer.
+
+- 缓解 (huǎn jiě) — ease (HSK 5)
+- 拥堵 (yōng dǔ) — congested (HSK 6)
+
 ---
 
 公司业务越做越大，原来的办公区实在挤不下了，老板决定把隔壁那层楼也租下来扩建。
@@ -437,6 +632,11 @@
 
 - 业务 (yè wù) — бизнес, дела (HSK 5)
 - 隔壁 (gé bì) — соседний (HSK 5)
+
+Outgrowing its current office fast, the boss leased the neighboring floor to expand.
+
+- 业务 (yè wù) — business (HSK 5)
+- 隔壁 (gé bì) — next-door (HSK 5)
 
 ---
 
@@ -449,6 +649,11 @@
 - 宁静 (níng jìng) — тихий, безмятежный (HSK 6)
 - 秀美 (xiù měi) — живописный, изящный (HSK 6)
 
+A ferocious mudslide transformed the once-serene mountain hamlet beyond recognition in moments.
+
+- 宁静 (níng jìng) — serene (HSK 6)
+- 秀美 (xiù měi) — scenic (HSK 6)
+
 ---
 
 这篇好文章经过几个人胡乱删改之后，原本的流畅文风和深刻立意早就面目全非了。
@@ -457,6 +662,11 @@
 
 - 流畅 (liú chàng) — плавный, беглый (HSK 6)
 - 深刻 (shēn kè) — глубокий (HSK 5)
+
+After heavy-handed edits from several people, the crisp essay's original flow and depth were unrecognizable.
+
+- 流畅 (liú chàng) — fluent (HSK 6)
+- 深刻 (shēn kè) — profound (HSK 5)
 
 ---
 
@@ -469,6 +679,11 @@
 - 误会 (wù huì) — недоразумение (HSK 4)
 - 淡 (dàn) — блекнуть, слабеть (HSK 5)
 
+Time smoothed out that old grudge until meeting again brought easy smiles from both.
+
+- 误会 (wù huì) — misunderstanding (HSK 4)
+- 淡 (dàn) — fade (HSK 5)
+
 ---
 
 历史经验证明，随着社会发展与岁月推移，许多曾经看似理所当然的旧习俗都会悄然改变。
@@ -477,6 +692,11 @@
 
 - 习俗 (xí sú) — обычай (HSK 6)
 - 悄然 (qiǎo rán) — незаметно, тихо (HSK 6)
+
+History shows plenty of once-unchallengeable customs quietly shift as societies evolve.
+
+- 习俗 (xí sú) — custom (HSK 6)
+- 悄然 (qiǎo rán) — quietly (HSK 6)
 
 ---
 
@@ -489,6 +709,11 @@
 - 影响力 (yǐng xiǎng lì) — влияние (HSK 5)
 - 数量 (shù liàng) — количество (HSK 4)
 
+As Chinese culture spreads globally, international learners picking up Mandarin grow every day.
+
+- 影响力 (yǐng xiǎng lì) — influence (HSK 5)
+- 数量 (shù liàng) — number (HSK 4)
+
 ---
 
 近年来公众对数据隐私保护的关注度与日俱增，促使各大网络平台不断升级加密措施。
@@ -497,6 +722,11 @@
 
 - 隐私 (yǐn sī) — приватность (HSK 6)
 - 促使 (cù shǐ) — побуждать (HSK 6)
+
+Rising public concern over data privacy keeps pushing major platforms to upgrade encryption.
+
+- 隐私 (yǐn sī) — privacy (HSK 6)
+- 促使 (cù shǐ) — spur (HSK 6)
 
 ---
 
@@ -509,6 +739,11 @@
 - 残疾 (cán jí) — инвалидность (HSK 6)
 - 凭借 (píng jiè) — благодаря, опираясь на (HSK 6)
 
+Living with a congenital disability, this young swimmer never bowed to fate—relentless grit carried her to the podium.
+
+- 残疾 (cán jí) — disability (HSK 6)
+- 凭借 (píng jiè) — relying on (HSK 6)
+
 ---
 
 自强不息、厚德载物这八个字，激励了一代又一代青年在逆境中勇敢奋进。
@@ -517,6 +752,11 @@
 
 - 激励 (jī lì) — вдохновлять (HSK 6)
 - 逆境 (nì jìng) — невзгоды, неблагоприятные условия (HSK 6)
+
+The motto of ceaseless self-improvement and broad virtue has inspired generations through adversity.
+
+- 激励 (jī lì) — inspire (HSK 6)
+- 逆境 (nì jìng) — adversity (HSK 6)
 
 ---
 
@@ -529,6 +769,11 @@
 - 志愿者 (zhì yuàn zhě) — волонтёр (HSK 5)
 - 小组 (xiǎo zǔ) — группа (HSK 5)
 
+In five short years, a three-volunteer senior-help squad grew into a network of over two hundred.
+
+- 志愿者 (zhì yuàn zhě) — volunteer (HSK 5)
+- 小组 (xiǎo zǔ) — team, group (HSK 5)
+
 ---
 
 加大对中小型科技企业的政策扶持，有助于进一步壮大本地区的创新产业集群。
@@ -537,6 +782,11 @@
 
 - 扶持 (fú chí) — поддерживать, помогать (HSK 6)
 - 创新 (chuàng xīn) — инновация (HSK 5)
+
+Stepping up policy backing for small tech firms strengthens regional innovation clusters.
+
+- 扶持 (fú chí) — support (HSK 6)
+- 创新 (chuàng xīn) — innovation (HSK 5)
 
 ---
 
@@ -549,6 +799,11 @@
 - 电池 (diàn chí) — батарея, аккумулятор (HSK 5)
 - 明显 (míng xiǎn) — заметно (HSK 5)
 
+Nearly four years old, this phone battery fades visibly—half a day out drops it below twenty percent.
+
+- 电池 (diàn chí) — battery (HSK 5)
+- 明显 (míng xiǎn) — visibly (HSK 5)
+
 ---
 
 无线信号在穿过几堵厚厚的钢筋混凝土墙之后会严重衰减，建议在客厅中间多装一个路由器。
@@ -557,6 +812,11 @@
 
 - 无线 (wú xiàn) — беспроводной (HSK 5)
 - 信号 (xìn hào) — сигнал (HSK 5)
+
+Wi-Fi weakens sharply through thick reinforced concrete walls—drop an extra router in the middle of the living room.
+
+- 无线 (wú xiàn) — wireless (HSK 5)
+- 信号 (xìn hào) — signal (HSK 5)
 
 ---
 
@@ -569,6 +829,11 @@
 - 商铺 (shāng pù) — торговое помещение, лавка (HSK 6)
 - 租金 (zū jīn) — арендная плата (HSK 5)
 
+Once this quiet old lane went viral, storefront rents doubled right along with the crowds.
+
+- 商铺 (shāng pù) — shopfront (HSK 6)
+- 租金 (zū jīn) — rent (HSK 5)
+
 ---
 
 随着人工智能大模型热潮兴起，顶尖算法工程师的行业薪资待遇也随之水涨船高。
@@ -577,6 +842,11 @@
 
 - 热潮 (rè cháo) — бум, волна увлечения (HSK 6)
 - 待遇 (dài yù) — условия оплаты (HSK 5)
+
+As the large-model AI wave surged, pay packages for top algorithm engineers shot up right alongside.
+
+- 热潮 (rè cháo) — boom, craze (HSK 6)
+- 待遇 (dài yù) — compensation (HSK 5)
 
 ---
 
@@ -589,6 +859,11 @@
 - 出资 (chū zī) — финансировать, выделять средства (HSK 6)
 - 安全 (ān quán) — безопасный (HSK 4)
 
+Last autumn the county funded widening and paving the winding dirt track, letting tour coaches roll in safely.
+
+- 出资 (chū zī) — fund (HSK 6)
+- 安全 (ān quán) — safe (HSK 4)
+
 ---
 
 跨学科选修课不仅激发了学生的求知欲，还帮助他们拓宽了解决复杂问题的思路。
@@ -597,6 +872,11 @@
 
 - 激发 (jī fā) — пробуждать, стимулировать (HSK 6)
 - 思路 (sī lù) — ход мыслей (HSK 6)
+
+Cross-disciplinary electives ignite curiosity and widen how students crack messy problems.
+
+- 激发 (jī fā) — spark (HSK 6)
+- 思路 (sī lù) — mindset (HSK 6)
 
 ---
 
@@ -609,6 +889,11 @@
 - 见证 (jiàn zhèng) — быть свидетелем (HSK 6)
 - 文明 (wén míng) — цивилизация (HSK 5)
 
+Chinese characters evolved from oracle bones and bronzeware into modern regular script—witnessing millennia of unbroken civilization.
+
+- 见证 (jiàn zhèng) — witness (HSK 6)
+- 文明 (wén míng) — civilization (HSK 5)
+
 ---
 
 原本只是一场关于小区养狗的小争执，因为双方言语过激，差点演变成肢体冲突。
@@ -617,6 +902,11 @@
 
 - 争执 (zhēng zhí) — спор, перепалка (HSK 6)
 - 冲突 (chōng tū) — столкновение, конфликт (HSK 6)
+
+A minor spat over dog walking escalated sharply until harsh words nearly turned physical.
+
+- 争执 (zhēng zhí) — squabble (HSK 6)
+- 冲突 (chōng tū) — clash (HSK 6)
 
 ---
 
@@ -629,6 +919,11 @@
 - 规范 (guī fàn) — нормы, правила (HSK 6)
 - 补贴 (bǔ tiē) — субсидия, дотация (HSK 6)
 
+Without solid rules, cutthroat subsidy wars among delivery apps kept escalating, squeezing small eateries hard.
+
+- 规范 (guī fàn) — rules (HSK 6)
+- 补贴 (bǔ tiē) — subsidy (HSK 6)
+
 ---
 
 全球变暖导致的极端高温和干旱灾害近年来愈演愈烈，各国加速减排已刻不容缓。
@@ -637,6 +932,11 @@
 
 - 极端 (jí duān) — экстремальный (HSK 6)
 - 灾害 (zāi hài) — стихийное бедствие (HSK 5)
+
+Warming-driven heat waves and droughts worsen every year—faster emissions cuts can't wait.
+
+- 极端 (jí duān) — extreme (HSK 6)
+- 灾害 (zāi hài) — disaster (HSK 5)
 
 ---
 
@@ -649,6 +949,11 @@
 - 基础 (jī chǔ) — основа, база (HSK 4)
 - 引导 (yǐn dǎo) — направлять (HSK 5)
 
+Education must evolve with the times—locking in core math and science while teaching smart digital fluency.
+
+- 基础 (jī chǔ) — foundation (HSK 4)
+- 引导 (yǐn dǎo) — guide (HSK 5)
+
 ---
 
 这位年过六旬的非遗剪纸艺人始终坚持与时俱进，把现代航天和国潮元素巧妙融入了传统剪纸中。
@@ -657,3 +962,8 @@
 
 - 元素 (yuán sù) — элемент (HSK 6)
 - 融入 (róng rù) — вплетать, интегрировать (HSK 6)
+
+Well past sixty, this heritage paper-cut artist keeps innovating, weaving aerospace and modern-trend motifs right into classic cuts.
+
+- 元素 (yuán sù) — element (HSK 6)
+- 融入 (róng rù) — blend into (HSK 6)

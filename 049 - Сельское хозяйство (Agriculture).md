@@ -52,6 +52,11 @@
 - 机灵 (jī ling) — ловкий, сообразительный (HSK 6)
 - 寻找 (xún zhǎo) — искать (HSK 5)
 
+With deep snow sealing the mountains, clever little squirrels frantically paw through snowdrifts beneath pines hunting buried acorns.
+
+- 机灵 (jī ling) — clever, nimble (HSK 6)
+- 寻找 (xún zhǎo) — to search for (HSK 5)
+
 ---
 
 小猫调皮地扒着门框往厨房里张望，一闻到煎鱼的香味就喵喵叫着赖着不肯走。
@@ -60,6 +65,11 @@
 
 - 张望 (zhāng wàng) — выглядывать, озираться (HSK 6)
 - 香味 (xiāng wèi) — аромат (HSK 5)
+
+The cheeky kitten clings to the doorframe peering into the kitchen—the moment it smells fried fish, it meows and refuses to budge.
+
+- 张望 (zhāng wàng) — to peer, to look around (HSK 6)
+- 香味 (xiāng wèi) — aroma (HSK 5)
 
 ---
 
@@ -72,6 +82,11 @@
 - 积雪 (jī xuě) — наметённый снег, сугробы (HSK 6)
 - 清扫 (qīng sǎo) — расчищать, убирать (HSK 6)
 
+After snow raged all night, building staff and helpful neighbors grabbed big iron shovels at dawn to clear every main walkway clean.
+
+- 积雪 (jī xuě) — accumulated snow (HSK 6)
+- 清扫 (qīng sǎo) — to clear away (HSK 6)
+
 ---
 
 奶奶在阳台种菜特别讲究，每次换盆都要用小花铲把板结的旧土松开，再拌上疏松营养土。
@@ -80,6 +95,11 @@
 
 - 讲究 (jiǎng jiu) — придавать значение, тщательно (HSK 5)
 - 营养 (yíng yǎng) — питание, питательный (HSK 5)
+
+Grandma takes balcony gardening seriously—whenever repotting, she loosens compacted soil with a trowel and mixes in airy potting mix.
+
+- 讲究 (jiǎng jiu) — particular, careful (HSK 5)
+- 营养 (yíng yǎng) — nutrition (HSK 5)
 
 ---
 
@@ -92,6 +112,11 @@
 - 有机 (yǒu jī) — органический (HSK 6)
 - 香甜 (xiāng tián) — ароматный и сладкий (HSK 6)
 
+Using only well-composted organic fertilizer, this orchard grows big, fragrant, sweet apples you can eat with complete peace of mind.
+
+- 有机 (yǒu jī) — organic (HSK 6)
+- 香甜 (xiāng tián) — fragrant and sweet (HSK 6)
+
 ---
 
 阳台上的月季花开完一茬后消耗了不少养分，及时追施一点磷钾肥料，下个月又能开满枝头。
@@ -100,6 +125,11 @@
 
 - 养分 (yǎng fèn) — питательные вещества (HSK 6)
 - 及时 (jí shí) — своевременно (HSK 4)
+
+Once balcony roses finish a bloom flush, their nutrients run low—topping up with phosphorus-potassium fertilizer brings them roaring back next month.
+
+- 养分 (yǎng fèn) — nutrients (HSK 6)
+- 及时 (jí shí) — promptly (HSK 4)
 
 ---
 
@@ -112,6 +142,11 @@
 - 肥沃 (féi wò) — плодородный (HSK 6)
 - 土壤 (tǔ rǎng) — почва (HSK 6)
 
+Northern farms traditionally composted livestock manure well before spreading it—enriching soil naturally and sustainably.
+
+- 肥沃 (féi wò) — fertile (HSK 6)
+- 土壤 (tǔ rǎng) — soil (HSK 6)
+
 ---
 
 养花老手都知道，没有彻底发酵好的生鸡粪千万别直接埋进花盆，否则极容易烧坏植物的嫩根。
@@ -120,6 +155,11 @@
 
 - 彻底 (chè dǐ) — полностью (HSK 5)
 - 植物 (zhí wù) — растение (HSK 4)
+
+Seasoned gardeners know raw chicken manure never goes straight into flowerpots—uncomposted, it easily burns tender roots.
+
+- 彻底 (chè dǐ) — thoroughly (HSK 5)
+- 植物 (zhí wù) — plant (HSK 4)
 
 ---
 
@@ -132,6 +172,11 @@
 - 随身 (suí shēn) — при себе (HSK 6)
 - 草坪 (cǎo píng) — газон (HSK 6)
 
+Responsible dog ownership means more than leashing up—carry waste bags and clean up promptly off lawns and sidewalks.
+
+- 随身 (suí shēn) — with you, on hand (HSK 6)
+- 草坪 (cǎo píng) — lawn (HSK 6)
+
 ---
 
 科研人员在无人区通过收集野生雪豹留下的粪便样本，就能在不打扰动物的情况下分析它们的食谱。
@@ -140,6 +185,11 @@
 
 - 样本 (yàng běn) — образец, проба (HSK 6)
 - 打扰 (dǎ rǎo) — беспокоить, тревожить (HSK 4)
+
+By gathering wild snow-leopard scat in uninhabited ranges, researchers analyze diets without disturbing the animals at all.
+
+- 样本 (yàng běn) — sample (HSK 6)
+- 打扰 (dǎ rǎo) — to disturb (HSK 4)
 
 ---
 
@@ -152,6 +202,11 @@
 - 粮食 (liáng shi) — зерно, продовольствие (HSK 5)
 - 允许 (yǔn xǔ) — разрешать (HSK 4)
 
+Food security comes first, so China enforces a strict 1.8-billion-mu farmland redline permitting zero reckless encroachment.
+
+- 粮食 (liáng shi) — grain, food (HSK 5)
+- 允许 (yǔn xǔ) — to allow (HSK 4)
+
 ---
 
 春天一到，广阔的东北黑土地上到处都是轰鸣的大型拖拉机，农民们正忙着抢抓农时翻土耕地。
@@ -160,6 +215,11 @@
 
 - 广阔 (guǎng kuò) — обширный, просторный (HSK 6)
 - 农时 (nóng shí) — сельскохозяйственный сезон (HSK 6)
+
+Come spring, roaring tractors dot the vast northeastern black-soil plains as farmers race the planting window to plow.
+
+- 广阔 (guǎng kuò) — vast, broad (HSK 6)
+- 农时 (nóng shí) — farming season (HSK 6)
 
 ---
 
@@ -172,6 +232,11 @@
 - 徒步 (tú bù) — пеший поход (HSK 6)
 - 一口气 (yī kǒu qì) — одним духом, залпом (HSK 6)
 
+Hiking in blazing summer heat, he chugged both giant bottles of iced mineral water in his pack halfway up the trail.
+
+- 徒步 (tú bù) — hiking (HSK 6)
+- 一口气 (yī kǒu qì) — in one gulp (HSK 6)
+
 ---
 
 大风刮得窗户缝呜呜直响，冷风顺着门缝直往屋里灌，我赶紧找来密封条把缝隙贴严实。
@@ -180,6 +245,11 @@
 
 - 缝隙 (fèng xì) — щель, зазор (HSK 6)
 - 严实 (yán shi) — плотно, герметично (HSK 6)
+
+Gales howled through window cracks while icy drafts poured under the door, so I rushed for weatherstripping to seal every gap tight.
+
+- 缝隙 (fèng xì) — gap, crack (HSK 6)
+- 严实 (yán shi) — tight, sealed (HSK 6)
 
 ---
 
@@ -192,6 +262,11 @@
 - 严寒 (yán hán) — суровый мороз (HSK 6)
 - 荒地 (huāng dì) — целина, пустошь (HSK 6)
 
+In the 1950s, countless builders braved brutal frosts to reclaim the Great Northern Wilderness, turning marshes into a vital breadbasket.
+
+- 严寒 (yán hán) — bitter cold (HSK 6)
+- 荒地 (huāng dì) — wasteland (HSK 6)
+
 ---
 
 生态专家提醒，过度开垦山坡林地容易造成严重水土流失，农业开发必须尊重自然承载规律。
@@ -200,6 +275,11 @@
 
 - 流失 (liú shī) — утечка, вымывание (HSK 6)
 - 规律 (guī lǜ) — закономерность (HSK 5)
+
+Ecologists warn over-clearing sloped forest triggers heavy erosion—farming must respect nature's carrying capacity.
+
+- 流失 (liú shī) — loss, runoff (HSK 6)
+- 规律 (guī lǜ) — law, pattern (HSK 5)
 
 ---
 
@@ -212,6 +292,11 @@
 - 时节 (shí jié) — пора, сезон (HSK 6)
 - 长势 (zhǎng shì) — рост, состояние всходов (HSK 6)
 
+As Grain Rain warms the air, vegetable growers stoop along beds transplanting lush young tomato seedlings from greenhouses outdoors.
+
+- 时节 (shí jié) — season, period (HSK 6)
+- 长势 (zhǎng shì) — growth condition (HSK 6)
+
 ---
 
 春天植树节那天，学校组织全体小学生去郊外荒坡栽下了五百棵挺拔的小松树苗。
@@ -220,6 +305,11 @@
 
 - 郊外 (jiāo wài) — пригород, за городом (HSK 5)
 - 挺拔 (tǐng bá) — стройный, прямой (HSK 6)
+
+On Arbor Day this spring, the school took every elementary pupil to a bare suburban hillside to plant five hundred slender pine saplings.
+
+- 郊外 (jiāo wài) — outskirts, suburb (HSK 5)
+- 挺拔 (tǐng bá) — tall and straight (HSK 6)
 
 ---
 
@@ -232,6 +322,11 @@
 - 采用 (cǎi yòng) — применять, использовать (HSK 5)
 - 新鲜 (xīn xiān) — свежий (HSK 3)
 
+Using soilless cultivation and smart climate controls, this modern demo farm harvests crisp, sweet lettuce even in deep midwinter.
+
+- 采用 (cǎi yòng) — to adopt, to use (HSK 5)
+- 新鲜 (xīn xiān) — fresh (HSK 3)
+
 ---
 
 小周刚入行时是个什么都不懂的职场新人，多亏师父多年悉心栽培，如今已能独当一面。
@@ -240,6 +335,11 @@
 
 - 悉心 (xī xīn) — внимательно, с душой (HSK 6)
 - 如今 (rú jīn) — ныне, теперь (HSK 5)
+
+Xiao Zhou started out green as grass—thanks to years of patient mentoring, he now handles projects entirely on his own.
+
+- 悉心 (xī xīn) — attentively, with care (HSK 6)
+- 如今 (rú jīn) — nowadays (HSK 5)
 
 ---
 
@@ -252,6 +352,11 @@
 - 充沛 (chōng pèi) — обильный, достаточный (HSK 6)
 - 丰收 (fēng shōu) — богатый урожай (HSK 6)
 
+With ample rain and bright sunshine this spring, wheat and rapeseed crops are thriving—a bumper harvest looks certain.
+
+- 充沛 (chōng pèi) — abundant (HSK 6)
+- 丰收 (fēng shōu) — bumper harvest (HSK 6)
+
 ---
 
 农业科学家多年来潜心育种，成功培育出了既耐干旱又抗病虫害的高产水稻新品种作物。
@@ -260,6 +365,11 @@
 
 - 培育 (péi yù) — выводить, выращивать (HSK 6)
 - 品种 (pǐn zhǒng) — сорт, порода (HSK 6)
+
+Years of dedicated breeding let agricultural scientists develop high-yield rice that shrugs off both drought and pests.
+
+- 培育 (péi yù) — to breed (HSK 6)
+- 品种 (pǐn zhǒng) — variety, strain (HSK 6)
 
 ---
 
@@ -272,6 +382,11 @@
 - 推广 (tuī guǎng) — распространять, внедрять (HSK 5)
 - 精准 (jīng zhǔn) — точно (HSK 6)
 
+Arid northwest regions promote drip irrigation, delivering every precious drop of snowmelt straight to orchard roots.
+
+- 推广 (tuī guǎng) — to promote (HSK 5)
+- 精准 (jīng zhǔn) — precisely (HSK 6)
+
 ---
 
 建于两千多年前的都江堰水利工程至今仍在发挥作用，滋润灌溉着富饶的成都平原万亩良田。
@@ -280,6 +395,11 @@
 
 - 滋润 (zī rùn) — питать влагой, увлажнять (HSK 6)
 - 富饶 (fù ráo) — богатый, плодородный (HSK 6)
+
+Built over two millennia ago, the Dujiangyan waterworks still runs today, watering rich fields across the Chengdu Plain.
+
+- 滋润 (zī rùn) — to nourish, to moisten (HSK 6)
+- 富饶 (fù ráo) — fertile, rich (HSK 6)
 
 ---
 
@@ -292,6 +412,11 @@
 - 摇曳 (yáo yè) — колыхаться, покачиваться (HSK 6)
 - 细密 (xì mì) — мелкий и частый (HSK 6)
 
+After a fine spring drizzle, newly planted bright green seedlings drank their fill and swayed delicately in the breeze.
+
+- 摇曳 (yáo yè) — to sway (HSK 6)
+- 细密 (xì mì) — fine and dense (HSK 6)
+
 ---
 
 教育孩子切忌像“拔苗助长”的农夫那样急躁，硬把禾苗往上拔，结果反而会毁了成长的根基。
@@ -300,6 +425,11 @@
 
 - 急躁 (jí zào) — нетерпеливый, вспыльчивый (HSK 6)
 - 根基 (gēn jī) — основа, фундамент (HSK 6)
+
+Never parent like the impatient farmer yanking seedlings upward to "help" them grow—rushing only wrecks healthy roots.
+
+- 急躁 (jí zào) — impatient (HSK 6)
+- 根基 (gēn jī) — foundation (HSK 6)
 
 ---
 
@@ -312,6 +442,11 @@
 - 显著 (xiǎn zhù) — заметно, значительно (HSK 5)
 - 污染 (wū rǎn) — загрязнять, загрязнение (HSK 4)
 
+Moderate chemical fertilizer noticeably boosts yields, yet years of overuse harden soil and pollute groundwater.
+
+- 显著 (xiǎn zhù) — significantly (HSK 5)
+- 污染 (wū rǎn) — pollution (HSK 4)
+
 ---
 
 村里的农技员手把手教大家测土配方施肥，既减少了化肥浪费，又帮农户省下了一大笔成本。
@@ -320,6 +455,11 @@
 
 - 成本 (chéng běn) — себестоимость, издержки (HSK 5)
 - 配方 (pèi fāng) — рецептура, формула (HSK 6)
+
+Village ag techs taught farmers soil-tested custom fertilizing, cutting waste while slashing input costs.
+
+- 成本 (chéng běn) — cost (HSK 5)
+- 配方 (pèi fāng) — formula (HSK 6)
 
 ---
 
@@ -332,6 +472,11 @@
 - 力大无穷 (lì dà wú qióng) — невероятной силы (HSK 6)
 - 费劲 (fèi jìn) — требовать усилий, тяжело (HSK 5)
 
+Old Zhang's giant water buffalo is a powerhouse—plowing flooded paddies steadily without breaking a sweat.
+
+- 力大无穷 (lì dà wú qióng) — immensely strong (HSK 6)
+- 费劲 (fèi jìn) — strenuous (HSK 5)
+
 ---
 
 爸爸从工具箱里翻出全套扳手、钳子和电钻等家伙，没用二十分钟就把摇晃的餐桌修牢了。
@@ -340,6 +485,11 @@
 
 - 工具 (gōng jù) — инструмент (HSK 4)
 - 摇晃 (yáo huàng) — шататься, качаться (HSK 5)
+
+Dad pulled wrenches, pliers, and a power drill from his toolbox and fixed the wobbly dining table rock-solid in twenty minutes.
+
+- 工具 (gōng jù) — tool (HSK 4)
+- 摇晃 (yáo huàng) — to wobble (HSK 5)
 
 ---
 
@@ -352,6 +502,11 @@
 - 散养 (sàn yǎng) — выгульное содержание (HSK 6)
 - 新鲜 (xīn xiān) — свежий (HSK 3)
 
+Grandma's yard keeps a dozen free-range chickens and big white geese, yielding warm fresh eggs every morning.
+
+- 散养 (sàn yǎng) — free-range (HSK 6)
+- 新鲜 (xīn xiān) — fresh (HSK 3)
+
 ---
 
 为严防禽流感疫情传播，畜牧防疫站定期对辖区内的家禽养殖场进行免费抽检和疫苗注射。
@@ -360,6 +515,11 @@
 
 - 传播 (chuán bō) — распространяться (HSK 5)
 - 抽检 (chōu jiǎn) — выборочная проверка (HSK 6)
+
+To block avian flu, livestock vets run regular free spot checks and vaccinations across local poultry farms.
+
+- 传播 (chuán bō) — to spread (HSK 5)
+- 抽检 (chōu jiǎn) — spot check (HSK 6)
 
 ---
 
@@ -372,6 +532,11 @@
 - 点缀 (diǎn zhuì) — украшать, оттенять (HSK 6)
 - 成群 (chéng qún) — стадами, группами (HSK 6)
 
+In July, lush Hulunbuir grasslands stretch endlessly, dotted with bright white yurts and roaming herds of cattle and sheep.
+
+- 点缀 (diǎn zhuì) — to dot, to adorn (HSK 6)
+- 成群 (chéng qún) — in herds/flocks (HSK 6)
+
 ---
 
 这家乳品企业直接在新西兰天然牧场建设奶源基地，保证了每罐奶粉的纯净高品质。
@@ -380,6 +545,11 @@
 
 - 基地 (jī dì) — база (HSK 6)
 - 品质 (pǐn zhì) — качество (HSK 5)
+
+This dairy brand built its milk-source base straight on natural New Zealand pastures to keep every tin pure.
+
+- 基地 (jī dì) — base (HSK 6)
+- 品质 (pǐn zhì) — quality (HSK 5)
 
 ---
 
@@ -392,6 +562,11 @@
 - 好客 (hào kè) — гостеприимный (HSK 6)
 - 款待 (kuǎn dài) — угощать, радушно принимать (HSK 6)
 
+Warm, hospitable herders greet distant guests immediately with steaming salty milk tea and tender boiled mutton.
+
+- 好客 (hào kè) — hospitable (HSK 6)
+- 款待 (kuǎn dài) — to treat warmly (HSK 6)
+
 ---
 
 如今很多年轻牧民学会了用无人机放牧羊群，既不用顶着风雪四处奔波，还能实时掌握牛羊位置。
@@ -400,6 +575,11 @@
 
 - 奔波 (bēn bō) — хлопотать в разъездах (HSK 6)
 - 掌握 (zhǎng wò) — знать, контролировать (HSK 5)
+
+Many young herders now herd sheep by drone—tracking flocks in real time without braving blizzards.
+
+- 奔波 (bēn bō) — to dash about (HSK 6)
+- 掌握 (zhǎng wò) — to monitor, to keep track of (HSK 5)
 
 ---
 
@@ -412,6 +592,11 @@
 - 亲子 (qīn zǐ) — семейный (родители и дети) (HSK 6)
 - 采摘 (cǎi zhāi) — собирать урожай (HSK 6)
 
+Dad took the whole family to a suburban eco-farm this weekend—kids picked strawberries and fed lambs until they beamed.
+
+- 亲子 (qīn zǐ) — parent-child (HSK 6)
+- 采摘 (cǎi zhāi) — to pick, to harvest (HSK 6)
+
 ---
 
 这家智慧农场引入了自动驾驶收割机和土壤湿度传感器，一个人就能轻松管理上千亩农田。
@@ -420,6 +605,11 @@
 
 - 传感器 (chuán gǎn qì) — датчик, сенсор (HSK 6)
 - 轻松 (qīng sōng) — легко (HSK 4)
+
+With self-driving harvesters and soil-moisture sensors, one person easily manages a thousand mu on this smart farm.
+
+- 传感器 (chuán gǎn qì) — sensor (HSK 6)
+- 轻松 (qīng sōng) — easily (HSK 4)
 
 ---
 
@@ -432,6 +622,11 @@
 - 光滑 (guāng huá) — гладкий (HSK 5)
 - 纹理 (wén lǐ) — текстура, узор волокон (HSK 6)
 
+Guiding his hand plane steadily along the redwood grain, the old carpenter sent shavings curling as the board turned mirror-smooth.
+
+- 光滑 (guāng huá) — smooth (HSK 5)
+- 纹理 (wén lǐ) — grain, texture (HSK 6)
+
 ---
 
 秋天红薯成熟时，乡亲们挥动锄头把藏在沙土底下的大红薯一个个刨出来，满载而归。
@@ -440,6 +635,11 @@
 
 - 成熟 (chéng shú) — созревать, спелый (HSK 5)
 - 满载而归 (mǎn zài ér guī) — вернуться с полной добычей (HSK 6)
+
+When sweet potatoes ripen in autumn, villagers swing hoes to dig fat roots from sandy soil, heading home loaded down.
+
+- 成熟 (chéng shú) — ripe, mature (HSK 5)
+- 满载而归 (mǎn zài ér guī) — loaded with bounty (HSK 6)
 
 ---
 
@@ -452,6 +652,11 @@
 - 场景 (chǎng jǐng) — сцена, картина (HSK 6)
 - 热闹 (rè nao) — оживлённый, шумный (HSK 3)
 
+Countryside New Year used to buzz in the twelfth lunar month as households slaughtered hogs, stuffed sausages, and filled the air with cheer.
+
+- 场景 (chǎng jǐng) — scene (HSK 6)
+- 热闹 (rè nao) — bustling (HSK 3)
+
 ---
 
 去热门旅游景点吃海鲜最好先看清菜单标价，提前问明斤两，免得遇到漫天要价的黑店挨宰。
@@ -460,6 +665,11 @@
 
 - 标价 (biāo jià) — ценник, указанная цена (HSK 6)
 - 免得 (miǎn de) — чтобы не (HSK 6)
+
+At hot tourist spots, check posted seafood prices and weights up front so you don't get fleeced by shady stalls.
+
+- 标价 (biāo jià) — marked price (HSK 6)
+- 免得 (miǎn de) — lest, so as not to (HSK 6)
 
 ---
 
@@ -472,6 +682,11 @@
 - 角落 (jiǎo luò) — угол (HSK 5)
 - 利落 (lì luo) — ловкий, проворный (HSK 6)
 
+Before winter hits, mountain homes stack dry firewood—Dad swings the axe cleanly splitting thick logs into kindling.
+
+- 角落 (jiǎo luò) — corner (HSK 5)
+- 利落 (lì luo) — brisk, deft (HSK 6)
+
 ---
 
 盛夏雷雨天在空旷野外千万不要躲在大树底下避雨，因为高大树木非常容易被雷电劈中。
@@ -480,6 +695,11 @@
 
 - 空旷 (kōng kuàng) — открытый, просторный (HSK 6)
 - 雷电 (léi diàn) — гром и молния (HSK 6)
+
+Never shelter under tall trees during summer thunderstorms—lightning strikes them far too easily.
+
+- 空旷 (kōng kuàng) — open, wide (HSK 6)
+- 雷电 (léi diàn) — lightning (HSK 6)
 
 ---
 
@@ -492,6 +712,11 @@
 - 散落 (sàn luò) — быть разбросанным, рассеянным (HSK 6)
 - 温暖 (wēn nuǎn) — тёплый (HSK 4)
 
+Once the blizzard warning hit, herders quickly rounded up scattered cattle and horses from valleys into warm barns before dark.
+
+- 散落 (sàn luò) — scattered (HSK 6)
+- 温暖 (wēn nuǎn) — warm (HSK 4)
+
 ---
 
 在农机尚未普及的年代，耕牛和骡马这类役用牲畜是每个农村家庭最宝贵的生产帮手。
@@ -500,6 +725,11 @@
 
 - 尚未 (shàng wèi) — ещё не (HSK 6)
 - 宝贵 (bǎo guì) — драгоценный (HSK 5)
+
+Before farm machines went mainstream, oxen and mules were every rural family's most prized helpers.
+
+- 尚未 (shàng wèi) — not yet (HSK 6)
+- 宝贵 (bǎo guì) — precious (HSK 5)
 
 ---
 
@@ -512,6 +742,11 @@
 - 枢纽 (shū niǔ) — узел, центр (HSK 6)
 - 灾害 (zāi hài) — стихийное бедствие (HSK 5)
 
+Once completed, this major water hub ended a century of downstream floods while generating abundant clean hydropower.
+
+- 枢纽 (shū niǔ) — hub (HSK 6)
+- 灾害 (zāi hài) — disaster (HSK 5)
+
 ---
 
 兴修农田水利设施是保障粮食稳产高产的命脉，旱季能引水灌溉，雨季则能迅速排涝。
@@ -520,6 +755,11 @@
 
 - 设施 (shè shī) — сооружения, инфраструктура (HSK 5)
 - 保障 (bǎo zhàng) — обеспечивать, гарантировать (HSK 6)
+
+Farm irrigation works are the lifeline of steady harvests—bringing water in droughts and draining fast in heavy rains.
+
+- 设施 (shè shī) — facilities (HSK 5)
+- 保障 (bǎo zhàng) — to safeguard (HSK 6)
 
 ---
 
@@ -532,6 +772,11 @@
 - 调配 (tiáo pèi) — составлять смесь, подбирать (HSK 6)
 - 谷物 (gǔ wù) — зерновые, злаки (HSK 6)
 
+Prioritizing food safety, this modern chicken farm blends natural grain feed free of banned additives.
+
+- 调配 (tiáo pèi) — to formulate, to blend (HSK 6)
+- 谷物 (gǔ wù) — grains (HSK 6)
+
 ---
 
 公园池塘边立着醒目提示牌，提醒游客不要随意向水里投喂面包，因为锦鲤必须吃专用鱼饲料。
@@ -540,6 +785,11 @@
 
 - 醒目 (xǐng mù) — броский, заметный (HSK 6)
 - 随意 (suí yì) — как вздумается, произвольно (HSK 5)
+
+Bright signs by the park pond remind visitors not to toss bread—koi thrive only on specialized fish feed.
+
+- 醒目 (xǐng mù) — eye-catching (HSK 6)
+- 随意 (suí yì) — casually (HSK 5)
 
 ---
 
@@ -552,6 +802,11 @@
 - 科学 (kē xué) — научный (HSK 4)
 - 实现 (shí xiàn) — осуществить, достичь (HSK 5)
 
+Returning home, Xiao Chen launched a scientific rabbit-raising co-op, lifting incomes for dozens of village families in a year.
+
+- 科学 (kē xué) — scientific (HSK 4)
+- 实现 (shí xiàn) — to achieve (HSK 5)
+
 ---
 
 决定在家饲养宠物猫狗之前，一定要先评估好自己的时间和经济条件，做到对小生命负责到底。
@@ -560,6 +815,11 @@
 
 - 评估 (píng gū) — оценивать (HSK 6)
 - 负责 (fù zé) — отвечать, быть ответственным (HSK 4)
+
+Before bringing home a dog or cat, weigh your time and budget honestly so you stay responsible for that small life.
+
+- 评估 (píng gū) — to assess (HSK 6)
+- 负责 (fù zé) — responsible (HSK 4)
 
 ---
 
@@ -572,6 +832,11 @@
 - 封存 (fēng cún) — запечатывать на хранение (HSK 6)
 - 传统 (chuán tǒng) — традиция (HSK 5)
 
+By Shaoxing custom, families brew and seal jars of rice wine underground when a daughter is born, opening them for her wedding guests.
+
+- 封存 (fēng cún) — to seal and store (HSK 6)
+- 传统 (chuán tǒng) — tradition (HSK 5)
+
 ---
 
 外婆亲手腌制的四川泡菜就装在厨房角落那个土陶坛子里，揭开盖子满屋都是酸爽开胃的香气。
@@ -580,6 +845,11 @@
 
 - 腌制 (yān zhì) — мариновать, солить (HSK 6)
 - 揭开 (jiē kāi) — приподнять, открыть (крышку) (HSK 6)
+
+Grandma's homemade Sichuan pickles sit in that clay crock in the kitchen corner—lift the lid and tangy fragrance fills the room.
+
+- 腌制 (yān zhì) — to pickle (HSK 6)
+- 揭开 (jiē kāi) — to lift open (HSK 6)
 
 ---
 
@@ -592,6 +862,11 @@
 - 陡峭 (dǒu qiào) — крутой, отвесный (HSK 6)
 - 沉重 (chén zhòng) — тяжёлый (HSK 6)
 
+Along steep, jagged highland trails, sturdy yaks carry heavy loads of tea and salt steadily over snowy passes.
+
+- 陡峭 (dǒu qiào) — steep (HSK 6)
+- 沉重 (chén zhòng) — heavy (HSK 6)
+
 ---
 
 那匹温顺的蒙古马驮着第一次骑马的小女孩在草地上缓缓散步，把她逗得一路咯咯直笑。
@@ -600,6 +875,11 @@
 
 - 温顺 (wēn shùn) — послушный, кроткий (HSK 6)
 - 缓缓 (huǎn huǎn) — медленно, плавно (HSK 6)
+
+The gentle Mongolian pony strolled slowly across the grass with a first-time rider, making the little girl giggle nonstop.
+
+- 温顺 (wēn shùn) — gentle, docile (HSK 6)
+- 缓缓 (huǎn huǎn) — slowly (HSK 6)
 
 ---
 
@@ -612,6 +892,11 @@
 - 持续 (chí xù) — продолжать (HSK 5)
 - 沉睡 (chén shuì) — крепко спать, покоиться (HSK 6)
 
+Working patiently with fine brushes and bamboo picks, archaeologists unearthed a city wall dormant for three thousand years.
+
+- 持续 (chí xù) — continuously (HSK 5)
+- 沉睡 (chén shuì) — dormant, asleep (HSK 6)
+
 ---
 
 这家老字号茶企深入挖掘传统制茶非遗文化，结合现代审美品味，成功吸引了一大批年轻消费者。
@@ -620,6 +905,11 @@
 
 - 深入 (shēn rù) — глубоко (HSK 5)
 - 品味 (pǐn wèi) — вкус (эстетический) (HSK 6)
+
+Tapping into intangible-heritage tea craft with a modern aesthetic, this legacy brand won over a wave of young buyers.
+
+- 深入 (shēn rù) — deeply (HSK 5)
+- 品味 (pǐn wèi) — taste (HSK 6)
 
 ---
 
@@ -632,6 +922,11 @@
 - 智能 (zhì néng) — интеллектуальный, умный (HSK 5)
 - 温暖 (wēn nuǎn) — тёплый (HSK 4)
 
+Outside lies sub-zero snow and ice; push open the glass door to the smart greenhouse and it's warm as spring, scented with fruit.
+
+- 智能 (zhì néng) — smart (HSK 5)
+- 温暖 (wēn nuǎn) — warm (HSK 4)
+
 ---
 
 减少煤炭燃烧和汽车尾气排放，是人类控制全球温室气体浓度、减缓气候变暖的根本举措。
@@ -640,6 +935,11 @@
 
 - 减缓 (jiǎn huǎn) — замедлять (HSK 6)
 - 根本 (gēn běn) — коренной, основной (HSK 5)
+
+Cutting coal burning and tailpipe emissions is essential to curbing greenhouse gases and slowing climate warming.
+
+- 减缓 (jiǎn huǎn) — to slow down (HSK 6)
+- 根本 (gēn běn) — fundamental (HSK 5)
 
 ---
 
@@ -652,6 +952,11 @@
 - 港口 (gǎng kǒu) — порт (HSK 6)
 - 起航 (qǐ háng) — отправляться в плавание (HSK 6)
 
+After a three-and-a-half-month fishing ban, opening day saw hundreds of smiling fishermen hoist sail from the harbor.
+
+- 港口 (gǎng kǒu) — port, harbor (HSK 6)
+- 起航 (qǐ háng) — to set sail (HSK 6)
+
 ---
 
 为了保护长江脆弱的水生生态，许多世代打鱼的渔民响应号召洗脚上岸，转型当起了护鱼员。
@@ -660,6 +965,11 @@
 
 - 响应 (xiǎng yìng) — откликнуться (на призыв) (HSK 6)
 - 转型 (zhuǎn xíng) — сменить профиль, перестроиться (HSK 6)
+
+To protect fragile Yangtze ecology, generations of fishermen heeded the call, hung up their nets, and became river wardens.
+
+- 响应 (xiǎng yìng) — to respond (to a call) (HSK 6)
+- 转型 (zhuǎn xíng) — to pivot, to transition (HSK 6)
 
 ---
 
@@ -672,6 +982,11 @@
 - 稻谷 (dào gǔ) — необрушенный рис, зерно (HSK 6)
 - 树梢 (shù shāo) — верхушка дерева (HSK 6)
 
+Greedy sparrows swooped into the yard pecking at drying grain until Grandma shooed them gently up into the treetops with a broom.
+
+- 稻谷 (dào gǔ) — unhulled rice, grain (HSK 6)
+- 树梢 (shù shāo) — treetop (HSK 6)
+
 ---
 
 远处工地传来一声低沉的爆破轰鸣，原来是隧道掘进工程又顺利向前打通了关键一截。
@@ -680,6 +995,11 @@
 
 - 爆破 (bào pò) — взрывные работы (HSK 6)
 - 隧道 (suì dào) — тоннель (HSK 6)
+
+A deep blasting boom echoed from the distant worksite—another key tunnel stretch had just broken through.
+
+- 爆破 (bào pò) — blasting (HSK 6)
+- 隧道 (suì dào) — tunnel (HSK 6)
 
 ---
 
@@ -692,6 +1012,11 @@
 - 温差 (wēn chā) — перепад температур (HSK 6)
 - 闻名 (wén míng) — славиться, быть известным (HSK 6)
 
+Blessed with huge day-night temperature swings and endless sunshine, Turpan has long been famous for sweet, juicy grapes and Hami melons.
+
+- 温差 (wēn chā) — temperature swing (HSK 6)
+- 闻名 (wén míng) — famous (HSK 6)
+
 ---
 
 这座江南水乡不仅风景如画，而且河网密布、气候湿润，每年秋天都盛产膏满黄肥的大闸蟹。
@@ -700,6 +1025,11 @@
 
 - 湿润 (shī rùn) — влажный (HSK 5)
 - 密布 (mì bù) — густо покрытый (HSK 6)
+
+This scenic Jiangnan water town, crisscrossed by rivers and humid air, abounds in plump, golden-roed hairy crabs every autumn.
+
+- 湿润 (shī rùn) — humid (HSK 5)
+- 密布 (mì bù) — densely covered (HSK 6)
 
 ---
 
@@ -712,6 +1042,11 @@
 - 辽阔 (liáo kuò) — необъятный, бескрайний (HSK 6)
 - 优质 (yōu zhì) — высококачественный (HSK 6)
 
+Leveraging vast natural grasslands, Inner Mongolia built modern eco-ranching that brings prime beef and mutton to tables nationwide.
+
+- 辽阔 (liáo kuò) — vast, boundless (HSK 6)
+- 优质 (yōu zhì) — high-quality (HSK 6)
+
 ---
 
 为了防止草原退化，当地畜牧部门实行轮牧与草畜平衡制度，既保护了生态又稳定了牧民收入。
@@ -720,3 +1055,10 @@
 
 - 退化 (tuì huà) — деградировать (HSK 6)
 - 平衡 (píng héng) — баланс, равновесие (HSK 5)
+
+To prevent grassland degradation, local officials enforce rotational grazing—protecting ecology while stabilizing herders' incomes.
+
+- 退化 (tuì huà) — to degrade (HSK 6)
+- 平衡 (píng héng) — balance (HSK 5)
+
+---

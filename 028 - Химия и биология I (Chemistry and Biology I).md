@@ -52,6 +52,11 @@
 - 搅拌 (jiǎo bàn) — размешивать (HSK 6)
 - 溶解 (róng jiě) — растворяться (HSK 6)
 
+Keep stirring salt into warm water until no more dissolves at the bottom—that gives you a saturated brine.
+
+- 搅拌 (jiǎo bàn) — to stir (HSK 6)
+- 溶解 (róng jiě) — to dissolve (HSK 6)
+
 ---
 
 这条老街上的奶茶店早就趋于饱和了，现在再开新店很难赚到钱。
@@ -60,6 +65,11 @@
 
 - 趋于 (qū yú) — стремиться к, приближаться (HSK 6)
 - 奶茶 (nǎi chá) — чай с молоком (HSK 4)
+
+Bubble tea shops on this old street hit saturation long ago—opening another one now makes profit tough.
+
+- 趋于 (qū yú) — to approach, to trend toward (HSK 6)
+- 奶茶 (nǎi chá) — milk tea (HSK 4)
 
 ---
 
@@ -72,6 +82,11 @@
 - 海岛 (hǎi dǎo) — остров (HSK 5)
 - 饮水 (yǐn shuǐ) — питьевая вода (HSK 5)
 
+This water-scarce island built a seawater desalination plant, finally solving everyday drinking-water needs for locals.
+
+- 海岛 (hǎi dǎo) — island (HSK 5)
+- 饮水 (yǐn shuǐ) — drinking water (HSK 5)
+
 ---
 
 时间是最好的良药，当年那些刻骨铭心的不愉快，如今早已慢慢淡化了。
@@ -80,6 +95,11 @@
 
 - 良药 (liáng yào) — хорошее лекарство (HSK 6)
 - 刻骨铭心 (kè gǔ míng xīn) — врезаться в память (HSK 6)
+
+Time is the best medicine—the hurts that once cut so deep have long since faded gently away.
+
+- 良药 (liáng yào) — good medicine (HSK 6)
+- 刻骨铭心 (kè gǔ míng xīn) — deeply etched in memory (HSK 6)
 
 ---
 
@@ -92,6 +112,11 @@
 - 原材料 (yuán cái liào) — сырьё (HSK 5)
 - 涨价 (zhǎng jià) — расти в цене (HSK 5)
 
+Though business volume rose noticeably this year, surging raw-material costs nearly offset the extra profit.
+
+- 原材料 (yuán cái liào) — raw materials (HSK 5)
+- 涨价 (zhǎng jià) — price increase (HSK 5)
+
 ---
 
 喝完奶茶又去健身房跑了半小时步，她笑着说正好把刚才的热量抵消掉。
@@ -100,6 +125,11 @@
 
 - 热量 (rè liàng) — калории, тепло (HSK 5)
 - 健身房 (jiàn shēn fáng) — тренажёрный зал (HSK 4)
+
+After finishing her milk tea, she hopped on the treadmill for half an hour—joking it canceled out the calories.
+
+- 热量 (rè liàng) — calories, heat (HSK 5)
+- 健身房 (jiàn shēn fáng) — gym (HSK 4)
 
 ---
 
@@ -112,6 +142,11 @@
 - 嫩滑 (nèn huá) — нежный и сочный (HSK 6)
 - 玉米 (yù mǐ) — кукуруза (HSK 4)
 
+Toss shredded pork with a splash of cooking wine and cornstarch before stir-frying so it turns out extra tender.
+
+- 嫩滑 (nèn huá) — tender and silky (HSK 6)
+- 玉米 (yù mǐ) — corn (HSK 4)
+
 ---
 
 土豆和红薯里富含大量淀粉，平时控制血糖的人吃这类主食要适量。
@@ -120,6 +155,11 @@
 
 - 主食 (zhǔ shí) — основная еда (крупы/хлеб) (HSK 4)
 - 适量 (shì liàng) — в умеренном количестве (HSK 5)
+
+Potatoes and sweet potatoes pack lots of starch—anyone watching blood sugar should eat them in moderation.
+
+- 主食 (zhǔ shí) — staple food (HSK 4)
+- 适量 (shì liàng) — in moderation (HSK 5)
 
 ---
 
@@ -132,6 +172,11 @@
 - 毛茸茸 (máo róng róng) — пушистый (HSK 6)
 - 窝 (wō) — гнездо (HSK 5)
 
+The hen sat quietly in the straw nest for twenty-one full days before finally hatching a brood of fluffy chicks.
+
+- 毛茸茸 (máo róng róng) — fluffy (HSK 6)
+- 窝 (wō) — nest (HSK 5)
+
 ---
 
 这座科技园建起了专门的创业孵化器，为刚起步的大学生团队提供免费工位。
@@ -140,6 +185,11 @@
 
 - 起步 (qǐ bù) — делать первые шаги (HSK 6)
 - 提供 (tí gōng) — предоставлять (HSK 4)
+
+This tech park set up a dedicated startup incubator offering free desks to early-stage college founding teams.
+
+- 起步 (qǐ bù) — to get started (HSK 6)
+- 提供 (tí gōng) — to provide (HSK 4)
 
 ---
 
@@ -152,6 +202,11 @@
 - 紫外线 (zǐ wài xiàn) — ультрафиолет (HSK 6)
 - 涂抹 (tú mǒ) — наносить, мазать (HSK 6)
 
+UV radiation peaks at midday in summer—wear sunscreen and a sun hat whenever heading outdoors.
+
+- 紫外线 (zǐ wài xiàn) — UV rays (HSK 6)
+- 涂抹 (tú mǒ) — to apply (HSK 6)
+
 ---
 
 这条高铁开通以后，省会城市的经济影响力迅速辐射到了周边的十几个县城。
@@ -160,6 +215,11 @@
 
 - 省会 (shěng huì) — столица провинции (HSK 5)
 - 周边 (zhōu biān) — окружающий, прилегающий (HSK 5)
+
+Once this high-speed rail opened, the provincial capital's economic reach quickly radiated to over a dozen surrounding counties.
+
+- 省会 (shěng huì) — provincial capital (HSK 5)
+- 周边 (zhōu biān) — surrounding (HSK 5)
 
 ---
 
@@ -172,6 +232,11 @@
 - 冷藏 (lěng cáng) — хранить в холодильнике (HSK 5)
 - 变质 (biàn zhì) — испортиться (о продуктах) (HSK 6)
 
+In hot summer weather, leftovers spoil quickly overnight if you don't refrigerate them promptly.
+
+- 冷藏 (lěng cáng) — to refrigerate (HSK 5)
+- 变质 (biàn zhì) — to spoil (HSK 6)
+
 ---
 
 只有建立透明公开的监督机制，才能从源头上有效预防权力腐败。
@@ -180,6 +245,11 @@
 
 - 监督 (jiān dū) — контролировать, надзор (HSK 5)
 - 预防 (yù fáng) — предотвращать (HSK 5)
+
+Only open, transparent oversight can effectively stop power corruption at its source.
+
+- 监督 (jiān dū) — oversight, supervision (HSK 5)
+- 预防 (yù fáng) — to prevent (HSK 5)
 
 ---
 
@@ -192,6 +262,11 @@
 - 枯叶 (kū yè) — сухие листья (HSK 5)
 - 肥料 (féi liào) — удобрение (HSK 6)
 
+Fallen leaves blanketing the forest floor decompose with rain and microbes, eventually turning into fertilizer nourishing the trees.
+
+- 枯叶 (kū yè) — dead leaves (HSK 5)
+- 肥料 (féi liào) — fertilizer (HSK 6)
+
 ---
 
 篮子底部压着的两个梨已经开始腐烂发黑，赶紧挑出来扔掉以免传染其他水果。
@@ -200,6 +275,11 @@
 
 - 挑出 (tiāo chū) — выбрать, отобрать (HSK 5)
 - 传染 (chuán rǎn) — заражать (HSK 5)
+
+The two pears pressed at the bottom of the basket have already started rotting black—toss them before they spoil the rest.
+
+- 挑出 (tiāo chū) — to pick out (HSK 5)
+- 传染 (chuán rǎn) — to spread/infect (HSK 5)
 
 ---
 
@@ -212,6 +292,11 @@
 - 栏杆 (lán gān) — перила, ограда (HSK 6)
 - 含盐 (hán yán) — содержать соль (HSK 5)
 
+Damp, salty sea air quickly corrodes outdoor iron railings.
+
+- 栏杆 (lán gān) — railing (HSK 6)
+- 含盐 (hán yán) — salty (HSK 5)
+
 ---
 
 酸雨不仅会危害农作物生长，还会慢慢腐蚀古代露天石雕建筑的表面。
@@ -220,6 +305,11 @@
 
 - 危害 (wēi hài) — наносить вред (HSK 5)
 - 农作物 (nóng zuò wù) — сельхозкультуры (HSK 5)
+
+Acid rain doesn't just harm crops—it also slowly erodes the surfaces of ancient outdoor stone carvings.
+
+- 危害 (wēi hài) — to harm (HSK 5)
+- 农作物 (nóng zuò wù) — crops (HSK 5)
 
 ---
 
@@ -232,6 +322,11 @@
 - 泡 (pào) — мочиться, находиться в воде (HSK 5)
 - 安全 (ān quán) — безопасность (HSK 4)
 
+After decades underwater, several wooden bridge pilings had rotted through—crews replaced them all with stone piers for safety.
+
+- 泡 (pào) — to soak (HSK 5)
+- 安全 (ān quán) — safety (HSK 4)
+
 ---
 
 任何停滞不前、脱离民众的腐朽制度，迟早都会被滚滚向前的历史淘汰。
@@ -240,6 +335,11 @@
 
 - 停滞 (tíng zhì) — застой, остановиться (HSK 6)
 - 淘汰 (táo tài) — отсеять, вытеснить (HSK 6)
+
+Any stagnant, out-of-touch system divorced from ordinary people will sooner or later be swept aside by history.
+
+- 停滞 (tíng zhì) — to stagnate (HSK 6)
+- 淘汰 (táo tài) — to phase out (HSK 6)
 
 ---
 
@@ -252,6 +352,11 @@
 - 门诊 (mén zhěn) — амбулаторный приём (HSK 6)
 - 感染 (gǎn rǎn) — инфекция, заражение (HSK 5)
 
+When you visit the clinic with a fever, doctors usually order a routine blood panel first to check for bacterial infection.
+
+- 门诊 (mén zhěn) — outpatient clinic (HSK 6)
+- 感染 (gǎn rǎn) — infection (HSK 5)
+
 ---
 
 早晨空腹去医院抽血化验前不要吃早饭，只可以喝几口少量白开水。
@@ -260,6 +365,11 @@
 
 - 空腹 (kōng fù) — натощак (HSK 6)
 - 抽血 (chōu xuè) — сдать кровь (HSK 5)
+
+Skip breakfast before a morning fasting blood draw—only a few small sips of plain water are fine.
+
+- 空腹 (kōng fù) — empty stomach (HSK 6)
+- 抽血 (chōu xuè) — to draw blood (HSK 5)
 
 ---
 
@@ -272,6 +382,11 @@
 - 药膏 (yào gāo) — мазь (HSK 5)
 - 见效 (jiàn xiào) — подействовать (HSK 6)
 
+Doctors warn never to slather strong steroid ointments on your own for long stretches just for fast results.
+
+- 药膏 (yào gāo) — ointment (HSK 5)
+- 见效 (jiàn xiào) — to take effect (HSK 6)
+
 ---
 
 长期熬夜和精神压力大会打乱人体正常的激素分泌，容易导致皮肤长痘和脱发。
@@ -280,6 +395,11 @@
 
 - 打乱 (dǎ luàn) — нарушить, сбить (HSK 5)
 - 分泌 (fēn mì) — выделение, секреция (HSK 6)
+
+Chronic late nights and heavy stress throw normal hormone secretion off balance, easily sparking acne and hair loss.
+
+- 打乱 (dǎ luàn) — to disrupt (HSK 5)
+- 分泌 (fēn mì) — secretion (HSK 6)
 
 ---
 
@@ -292,6 +412,11 @@
 - 蜂蜜 (fēng mì) — мёд (HSK 5)
 - 天然 (tiān rán) — натуральный (HSK 5)
 
+In cold winter temperatures, pure raw honey often forms a layer of white natural crystals at the bottom.
+
+- 蜂蜜 (fēng mì) — honey (HSK 5)
+- 天然 (tiān rán) — natural (HSK 5)
+
 ---
 
 这部内容翔实的百科全书，是几十位专家学者耗费十年心血的智慧结晶。
@@ -300,6 +425,11 @@
 
 - 心血 (xīn xuè) — душевные силы, кропотливый труд (HSK 6)
 - 智慧 (zhì huì) — мудрость (HSK 5)
+
+This richly detailed encyclopedia is the crystallized wisdom of dozens of scholars working for a decade.
+
+- 心血 (xīn xuè) — painstaking effort (HSK 6)
+- 智慧 (zhì huì) — wisdom (HSK 5)
 
 ---
 
@@ -312,6 +442,11 @@
 - 发育 (fā yù) — развиваться (биол.) (HSK 6)
 - 蛋壳 (dàn ké) — яичная скорлупа (HSK 5)
 
+A biology lab poster uses crisp photos to walk through a chick's full embryonic development inside the shell.
+
+- 发育 (fā yù) — to develop (HSK 6)
+- 蛋壳 (dàn ké) — eggshell (HSK 5)
+
 ---
 
 怀孕前三个月是胚胎器官形成的关键时期，准妈妈一定要注意休息并避免劳累。
@@ -320,6 +455,11 @@
 
 - 怀孕 (huái yùn) — беременность (HSK 5)
 - 劳累 (láo lèi) — переутомляться (HSK 6)
+
+The first three months of pregnancy are crucial for embryonic organ formation—rest well and avoid overexertion.
+
+- 怀孕 (huái yùn) — pregnancy (HSK 5)
+- 劳累 (láo lèi) — to overwork (HSK 6)
 
 ---
 
@@ -332,6 +472,11 @@
 - 冰镇 (bīng zhèn) — охлаждённый (HSK 5)
 - 细密 (xì mì) — мелкий и частый (HSK 6)
 
+The moment he twisted open the chilled soda cap, countless tiny bubbles hissed upward immediately.
+
+- 冰镇 (bīng zhèn) — chilled (HSK 5)
+- 细密 (xì mì) — fine, dense (HSK 6)
+
 ---
 
 给手机贴保护膜时手别抖，从一侧慢慢往另一侧推平，这样里面才不会留气泡。
@@ -340,6 +485,11 @@
 
 - 抖 (dǒu) — дрожать (HSK 5)
 - 保护膜 (bǎo hù mó) — защитная плёнка (HSK 5)
+
+Keep a steady hand applying a screen protector, smoothing from one edge to the other so no air bubbles get trapped.
+
+- 抖 (dǒu) — to shake (HSK 5)
+- 保护膜 (bǎo hù mó) — screen protector (HSK 5)
 
 ---
 
@@ -352,6 +502,11 @@
 - 兑 (duì) — разбавлять, смешивать (HSK 6)
 - 独立 (dú lì) — отдельный, индивидуальный (HSK 5)
 
+Camping without lugging heavy water? Pack a few single-serve coffee concentrate pods and mix straight with hot water.
+
+- 兑 (duì) — to dilute, to mix (HSK 6)
+- 独立 (dú lì) — individual (HSK 5)
+
 ---
 
 这部三分钟的城市宣传片节奏紧凑，浓缩了这座古都三千年最迷人的历史画卷。
@@ -360,6 +515,11 @@
 
 - 紧凑 (jǐn còu) — плотный, динамичный (HSK 6)
 - 画卷 (huà juàn) — картина, свиток (HSK 6)
+
+This tight three-minute city promo condenses three thousand years of the ancient capital's finest history.
+
+- 紧凑 (jǐn còu) — tight, brisk (HSK 6)
+- 画卷 (huà juàn) — scroll, tableau (HSK 6)
 
 ---
 
@@ -372,6 +532,11 @@
 - 胶卷 (jiāo juǎn) — фотоплёнка (HSK 5)
 - 照相馆 (zhào xiàng guǎn) — фотоателье (HSK 5)
 
+Clearing out an old bookcase, Grandpa turned up a thirty-year-old roll of film and plans to have a photo shop develop it.
+
+- 胶卷 (jiāo juǎn) — film roll (HSK 5)
+- 照相馆 (zhào xiàng guǎn) — photo studio (HSK 5)
+
 ---
 
 厨房不小心切到手出血了，应立刻用干净的流动清水冲洗伤口再贴创可贴。
@@ -380,6 +545,11 @@
 
 - 流动 (liú dòng) — проточный, текущий (HSK 5)
 - 伤口 (shāng kǒu) — рана (HSK 5)
+
+If you nick your hand cooking, rinse the cut under clean running water right away before putting on a bandage.
+
+- 流动 (liú dòng) — running, flowing (HSK 5)
+- 伤口 (shāng kǒu) — wound (HSK 5)
 
 ---
 
@@ -392,6 +562,11 @@
 - 管道 (guǎn dào) — трубопровод (HSK 5)
 - 沉重 (chén zhòng) — тяжёлый (HSK 5)
 
+Our old neighborhood finally got piped natural gas this year—no more hauling heavy gas tanks up the stairs.
+
+- 管道 (guǎn dào) — pipeline (HSK 5)
+- 沉重 (chén zhòng) — heavy (HSK 5)
+
 ---
 
 燃气公司每半年都会派工作人员上门免费安检，确保老旧软管没有老化漏气。
@@ -400,6 +575,11 @@
 
 - 安检 (ān jiǎn) — проверка безопасности (HSK 5)
 - 确保 (què bǎo) — гарантировать (HSK 5)
+
+The gas company sends technicians every six months for free safety checks to ensure old hoses aren't cracking or leaking.
+
+- 安检 (ān jiǎn) — safety check (HSK 5)
+- 确保 (què bǎo) — to ensure (HSK 5)
 
 ---
 
@@ -412,6 +592,11 @@
 - 防水 (fáng shuǐ) — гидроизоляция, водонепроницаемый (HSK 5)
 - 墙角 (qiáng jiǎo) — угол стены (HSK 5)
 
+After three straight days of heavy rain, poor exterior waterproofing let water slowly seep through the corner into the bedroom.
+
+- 防水 (fáng shuǐ) — waterproofing (HSK 5)
+- 墙角 (qiáng jiǎo) — corner of a wall (HSK 5)
+
 ---
 
 如今智能手机和移动支付早已渗透到衣食住行的方方面面，改变了大家的生活习惯。
@@ -420,6 +605,11 @@
 
 - 衣食住行 (yī shí zhù xíng) — основные нужды жизни (HSK 5)
 - 方面 (fāng miàn) — сторона, сфера (HSK 4)
+
+Smartphones and mobile payments have long permeated every corner of daily life, reshaping how everyone lives.
+
+- 衣食住行 (yī shí zhù xíng) — basic daily necessities (HSK 5)
+- 方面 (fāng miàn) — aspect (HSK 4)
 
 ---
 
@@ -432,6 +622,11 @@
 - 挑食 (tiāo shí) — быть привередливым в еде (HSK 5)
 - 缺乏 (quē fá) — испытывать недостаток (HSK 5)
 
+Being picky and eating only meat without fruits or veggies easily leaves you short on vitamins and trace minerals.
+
+- 挑食 (tiāo shí) — picky eater (HSK 5)
+- 缺乏 (quē fá) — to lack (HSK 5)
+
 ---
 
 这家素食餐厅虽然一道荤菜都没有，但做出来的豆腐和菌菇却鲜美极了。
@@ -440,6 +635,11 @@
 
 - 素食 (sù shí) — вегетарианская еда (HSK 5)
 - 鲜美 (xiān měi) — вкусный, сочный (HSK 5)
+
+Even without a single meat dish, this vegetarian spot makes tofu and mushrooms taste astonishingly savory.
+
+- 素食 (sù shí) — vegetarian food (HSK 5)
+- 鲜美 (xiān měi) — delicious (HSK 5)
 
 ---
 
@@ -452,6 +652,11 @@
 - 恭喜 (gōng xǐ) — поздравлять (HSK 4)
 - 双胞胎 (shuāng bāo tāi) — близнецы (HSK 5)
 
+Congratulations to my older sister on giving birth to healthy twins—the whole family can't stop grinning.
+
+- 恭喜 (gōng xǐ) — congratulations (HSK 4)
+- 双胞胎 (shuāng bāo tāi) — twins (HSK 5)
+
 ---
 
 骑车出门前按一下车胎气足不足，要是半路爆胎附近又没修车铺就麻烦了。
@@ -460,6 +665,11 @@
 
 - 爆胎 (bào tāi) — лопнуть (о шине) (HSK 6)
 - 麻烦 (má fan) — хлопоты, проблема (HSK 4)
+
+Check your tire pressure before riding out—a blowout halfway with no repair shop nearby is a real hassle.
+
+- 爆胎 (bào tāi) — flat tire, blowout (HSK 6)
+- 麻烦 (má fan) — hassle (HSK 4)
 
 ---
 
@@ -472,6 +682,11 @@
 - 璀璨 (cuǐ càn) — сверкающий, блистательный (HSK 6)
 - 巨型 (jù xíng) — гигантский (HSK 6)
 
+A massive, intricate crystal chandelier hangs above this old theater's lobby, blazing brilliantly when lit.
+
+- 璀璨 (cuǐ càn) — dazzling (HSK 6)
+- 巨型 (jù xíng) — giant (HSK 6)
+
 ---
 
 山涧里的溪水清澈透明得像水晶一样，连水底圆润的小鹅卵石都看得一清二楚。
@@ -480,6 +695,11 @@
 
 - 清澈 (qīng chè) — прозрачный (HSK 6)
 - 溪水 (xī shuǐ) — вода ручья (HSK 5)
+
+The mountain stream runs crystal clear—you can even count every smooth little pebble resting on the bottom.
+
+- 清澈 (qīng chè) — clear, transparent (HSK 6)
+- 溪水 (xī shuǐ) — stream water (HSK 5)
 
 ---
 
@@ -492,6 +712,11 @@
 - 求婚 (qiú hūn) — делать предложение руки и сердца (HSK 5)
 - 戒指 (jiè zhi) — кольцо (HSK 5)
 
+Dropping to one knee on the day he proposed, he offered a modest yet exquisitely sparkling diamond ring.
+
+- 求婚 (qiú hūn) — to propose marriage (HSK 5)
+- 戒指 (jiè zhi) — ring (HSK 5)
+
 ---
 
 金刚石是自然界中硬度最高的矿物，经过精密切割打磨后就成了耀眼的钻石。
@@ -500,6 +725,11 @@
 
 - 硬度 (yìng dù) — твёрдость (HSK 6)
 - 耀眼 (yào yǎn) — ослепительный (HSK 6)
+
+Diamond is nature's hardest mineral; precision cutting and polishing turn it into dazzling jewelry.
+
+- 硬度 (yìng dù) — hardness (HSK 6)
+- 耀眼 (yào yǎn) — dazzling (HSK 6)
 
 ---
 
@@ -512,6 +742,11 @@
 - 保鲜膜 (bǎo xiān mó) — пищевая плёнка (HSK 5)
 - 卫生 (wèi shēng) — гигиеничный (HSK 4)
 
+Wrap leftover cut watermelon tightly in plastic wrap before refrigerating so it stays hygienic and doesn't absorb odors.
+
+- 保鲜膜 (bǎo xiān mó) — plastic wrap (HSK 5)
+- 卫生 (wèi shēng) — hygienic (HSK 4)
+
 ---
 
 熬好的鲜牛奶稍微放凉一会儿，表面就会自然结出一层香浓的奶皮薄膜。
@@ -520,6 +755,11 @@
 
 - 香浓 (xiāng nóng) — насыщенно-ароматный (HSK 5)
 - 放凉 (fàng liáng) — дать остыть (HSK 5)
+
+Let freshly boiled whole milk cool slightly and a rich thin film of milk skin forms naturally across the top.
+
+- 香浓 (xiāng nóng) — rich and fragrant (HSK 5)
+- 放凉 (fàng liáng) — to cool down (HSK 5)
 
 ---
 
@@ -532,6 +772,11 @@
 - 豆浆 (dòu jiāng) — соевое молоко (HSK 4)
 - 煎 (jiān) — жарить на сковороде (HSK 5)
 
+After blending morning soy milk, Mom mixed the fine leftover soybean pulp with flour to pan-fry crisp little pancakes.
+
+- 豆浆 (dòu jiāng) — soy milk (HSK 4)
+- 煎 (jiān) — to pan-fry (HSK 5)
+
 ---
 
 弟弟坐在沙发上吃酥脆的曲奇饼干，吃得满身和地毯上掉的都是饼干渣。
@@ -540,6 +785,11 @@
 
 - 地毯 (dì tǎn) — ковёр (HSK 5)
 - 饼干 (bǐng gān) — печенье (HSK 4)
+
+My little brother crunched butter cookies on the sofa, scattering crumbs all over himself and the rug.
+
+- 地毯 (dì tǎn) — carpet, rug (HSK 5)
+- 饼干 (bǐng gān) — cookie (HSK 4)
 
 ---
 
@@ -552,6 +802,11 @@
 - 蕴藏 (yùn cáng) — таить в недрах, содержать (HSK 6)
 - 丰富 (fēng fù) — богатый, обильный (HSK 4)
 
+Rich iron ore deposits lie hidden beneath these mountains—several large mines once operated here.
+
+- 蕴藏 (yùn cáng) — to hold in reserve (HSK 6)
+- 丰富 (fēng fù) — abundant (HSK 4)
+
 ---
 
 夏天爬山出汗多，随身多带两瓶富含电解质的天然矿泉水最解渴。
@@ -560,6 +815,11 @@
 
 - 解渴 (jiě kě) — утолять жажду (HSK 5)
 - 随身 (suí shēn) — с собой (HSK 5)
+
+You sweat heavily hiking in summer—carry a couple extra bottles of electrolyte-rich natural mineral water to quench thirst.
+
+- 解渴 (jiě kě) — to quench thirst (HSK 5)
+- 随身 (suí shēn) — on one's person (HSK 5)
 
 ---
 
@@ -572,6 +832,11 @@
 - 产检 (chǎn jiǎn) — дородовой осмотр (HSK 6)
 - 感动 (gǎn dòng) — растрогаться (HSK 4)
 
+During her regular prenatal checkup, the expectant mother was deeply moved hearing her baby's strong little heartbeat.
+
+- 产检 (chǎn jiǎn) — prenatal checkup (HSK 6)
+- 感动 (gǎn dòng) — moved, touched (HSK 4)
+
 ---
 
 医生叮嘱孕期一定要保持均衡饮食与愉快心情，这对腹中胎儿的健康发育至关重要。
@@ -580,6 +845,11 @@
 
 - 至关重要 (zhì guān zhòng yào) — жизненно важный (HSK 6)
 - 均衡 (jūn héng) — сбалансированный (HSK 6)
+
+Doctors stress keeping a balanced diet and upbeat mood during pregnancy—vital for the baby's healthy growth.
+
+- 至关重要 (zhì guān zhòng yào) — crucial, vital (HSK 6)
+- 均衡 (jūn héng) — balanced (HSK 6)
 
 ---
 
@@ -592,6 +862,11 @@
 - 尽量 (jìn liàng) — по возможности (HSK 4)
 - 塑料袋 (sù liào dài) — пластиковый пакет (HSK 4)
 
+Regular plastic bags buried in soil take centuries to decompose fully, so we bring reusable cloth bags for groceries.
+
+- 尽量 (jìn liàng) — as much as possible (HSK 4)
+- 塑料袋 (sù liào dài) — plastic bag (HSK 4)
+
 ---
 
 面对一个庞大的工作目标，把它分解成每天可执行的小步骤，焦虑感立马少了一半。
@@ -600,6 +875,11 @@
 
 - 庞大 (páng dà) — огромный (HSK 6)
 - 步骤 (bù zhòu) — шаг, этап (HSK 5)
+
+Break a daunting goal down into small daily steps and half the anxiety melts away immediately.
+
+- 庞大 (páng dà) — huge, massive (HSK 6)
+- 步骤 (bù zhòu) — step (HSK 5)
 
 ---
 
@@ -612,6 +892,11 @@
 - 抗拒 (kàng jù) — сопротивляться, отказываться (HSK 6)
 - 温水 (wēn shuǐ) — тёплая вода (HSK 4)
 
+This kids' cold medicine comes in lightly orange-flavored granules that dissolve in warm water—kids don't fight taking it.
+
+- 抗拒 (kàng jù) — to resist (HSK 6)
+- 温水 (wēn shuǐ) — warm water (HSK 4)
+
 ---
 
 秋收的玉米棒子金灿灿的，每一根上面的玉米颗粒都长得又大又饱满。
@@ -620,6 +905,11 @@
 
 - 饱满 (bǎo mǎn) — налитой, полный (HSK 6)
 - 秋收 (qiū shōu) — осенний сбор урожая (HSK 5)
+
+The autumn corn cobs glowed bright gold, every ear packed with plump, juicy kernels.
+
+- 饱满 (bǎo mǎn) — plump (HSK 6)
+- 秋收 (qiū shōu) — autumn harvest (HSK 5)
 
 ---
 
@@ -632,6 +922,11 @@
 - 烘烤 (hōng kǎo) — обжаривать, запекать (HSK 6)
 - 细腻 (xì nì) — тонкий, мелкого помола (HSK 6)
 
+Grind toasted black sesame seeds into a fine powder for an impossibly fragrant morning porridge.
+
+- 烘烤 (hōng kǎo) — to roast, to bake (HSK 6)
+- 细腻 (xì nì) — fine, silky (HSK 6)
+
 ---
 
 这盒抹茶粉末颜色翠绿，无论是拿来做蛋糕还是冲拿铁都非常解腻。
@@ -640,6 +935,11 @@
 
 - 抹茶 (mǒ chá) — матча (HSK 5)
 - 解腻 (jiě nì) — снимать жирность/приторность (HSK 6)
+
+This vivid green matcha powder shines whether baked into cakes or whisked into a palate-cleansing latte.
+
+- 抹茶 (mǒ chá) — matcha (HSK 5)
+- 解腻 (jiě nì) — to cut richness (HSK 6)
 
 ---
 
@@ -652,6 +952,11 @@
 - 猕猴桃 (mí hóu táo) — киви (HSK 5)
 - 换季 (huàn jì) — смена сезона (HSK 5)
 
+Kiwis and fresh oranges are loaded with vitamin C—great to eat more of during seasonal cold spikes.
+
+- 猕猴桃 (mí hóu táo) — kiwi (HSK 5)
+- 换季 (huàn jì) — change of seasons (HSK 5)
+
 ---
 
 深海三文鱼不仅肉质鲜美，还富含对大脑和心血管非常有益的优质脂肪酸。
@@ -660,6 +965,11 @@
 
 - 肉质 (ròu zhì) — текстура мяса (HSK 6)
 - 有益 (yǒu yì) — полезный (HSK 5)
+
+Deep-sea salmon doesn't just taste delicious—it's packed with quality fatty acids great for brain and heart health.
+
+- 肉质 (ròu zhì) — meat texture (HSK 6)
+- 有益 (yǒu yì) — beneficial (HSK 5)
 
 ---
 
@@ -672,6 +982,11 @@
 - 海豚 (hǎi tún) — дельфин (HSK 5)
 - 呼吸 (hū xī) — дышать (HSK 5)
 
+Even though whales and dolphins spend their entire lives in the ocean, they're air-breathing marine mammals.
+
+- 海豚 (hǎi tún) — dolphin (HSK 5)
+- 呼吸 (hū xī) — to breathe (HSK 5)
+
 ---
 
 如今各大商场和火车站都增设了干净私密的母婴室，极大方便了哺乳期的妈妈。
@@ -680,6 +995,11 @@
 
 - 私密 (sī mì) — уединённый, приватный (HSK 6)
 - 增设 (zēng shè) — дополнительно оборудовать (HSK 6)
+
+Most malls and train stations now feature clean, private nursing rooms that make life way easier for breastfeeding moms.
+
+- 私密 (sī mì) — private (HSK 6)
+- 增设 (zēng shè) — to add (HSK 6)
 
 ---
 
@@ -692,6 +1012,11 @@
 - 遵循 (zūn xún) — следовать (закону) (HSK 6)
 - 物种 (wù zhǒng) — биологический вид (HSK 6)
 
+Nature follows the objective rule of survival of the fittest—only species able to adapt endure.
+
+- 遵循 (zūn xún) — to follow (HSK 6)
+- 物种 (wù zhǒng) — species (HSK 6)
+
 ---
 
 市场竞争同样是优胜劣汰的过程，不注重品质与创新的企业终究会被淘汰。
@@ -700,6 +1025,11 @@
 
 - 创新 (chuàng xīn) — инновация (HSK 5)
 - 终究 (zhōng jiū) — в конце концов (HSK 6)
+
+Market competition works the same way—companies that neglect quality and innovation get phased out eventually.
+
+- 创新 (chuàng xīn) — innovation (HSK 5)
+- 终究 (zhōng jiū) — eventually (HSK 6)
 
 ---
 
@@ -712,6 +1042,11 @@
 - 焦点 (jiāo diǎn) — фокус, центр внимания (HSK 6)
 - 剖析 (pōu xī) — глубоко анализировать (HSK 6)
 
+This concise commentary nails the core of a tangled debate crystal clearly in under five hundred characters.
+
+- 焦点 (jiāo diǎn) — focus (HSK 6)
+- 剖析 (pōu xī) — to dissect, to analyze (HSK 6)
+
 ---
 
 丝绸原料在染色之前需要经过温和的精练工序，去除杂质后布面才会柔软有光泽。
@@ -720,3 +1055,8 @@
 
 - 工序 (gōng xù) — технологический этап (HSK 6)
 - 杂质 (zá zhì) — примесь (HSK 6)
+
+Before dyeing, raw silk undergoes a gentle scouring step to strip impurities so the fabric turns soft and lustrous.
+
+- 工序 (gōng xù) — production step (HSK 6)
+- 杂质 (zá zhì) — impurity (HSK 6)

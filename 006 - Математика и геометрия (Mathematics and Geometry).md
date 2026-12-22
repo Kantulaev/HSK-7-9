@@ -61,6 +61,12 @@
 - 支出 (zhī chū) — расходы (HSK 6)
 - 具体 (jù tǐ) — конкретный, точный (HSK 4)
 
+This survey report uses clear charts to lay out the exact percentages of each expense.
+
+- 图表 (tú biǎo) — chart, diagram (HSK 5)
+- 支出 (zhī chū) — expenditure, expense (HSK 6)
+- 具体 (jù tǐ) — specific, exact (HSK 4)
+
 ---
 
 把小数改写成百分比其实很简单，只要将小数点向右移动两位即可。
@@ -69,6 +75,11 @@
 
 - 移动 (yí dòng) — перемещать (HSK 4)
 - 即可 (jí kě) — и этого достаточно (HSK 6)
+
+Converting a decimal into a percentage is actually very simple—just move the decimal point two places to the right.
+
+- 移动 (yí dòng) — to move, to shift (HSK 4)
+- 即可 (jí kě) — and that suffices (HSK 6)
 
 ---
 
@@ -81,6 +92,11 @@
 - 受访者 (shòu fǎng zhě) — респондент (HSK 6)
 - 倾向于 (qīng xiàng yú) — склоняться к (HSK 6)
 
+Survey results show that over half of respondents prefer resting at home on weekends.
+
+- 受访者 (shòu fǎng zhě) — respondent (HSK 6)
+- 倾向于 (qīng xiàng yú) — to tend to, to lean toward (HSK 6)
+
 ---
 
 由于这场突如其来的大雪，今天上午机场将近半数的航班都延误了。
@@ -89,6 +105,11 @@
 
 - 航班 (háng bān) — авиарейс (HSK 4)
 - 延误 (yán wù) — задержаться (о рейсе) (HSK 5)
+
+Due to the sudden heavy snow, nearly half of the flights at the airport were delayed this morning.
+
+- 航班 (háng bān) — flight (HSK 4)
+- 延误 (yán wù) — to be delayed (of a flight) (HSK 5)
 
 ---
 
@@ -102,6 +123,12 @@
 - 绩效 (jì xiào) — эффективность, показатели (HSK 6)
 - 评定 (píng dìng) — оценивать, аттестовать (HSK 6)
 
+The company carefully evaluated employees' annual performance across three grades: A, B, and C.
+
+- 等级 (děng jí) — grade, level (HSK 5)
+- 绩效 (jì xiào) — performance, metrics (HSK 6)
+- 评定 (píng dìng) — to evaluate, to rate (HSK 6)
+
 ---
 
 在这份三方合作协议中，丙方负责提供后续的技术维护与培训服务。
@@ -111,6 +138,12 @@
 - 协议 (xié yì) — соглашение (HSK 5)
 - 后续 (hòu xù) — последующий (HSK 6)
 - 维护 (wéi hù) — поддерживать, обслуживать (HSK 5)
+
+Under this tripartite cooperation agreement, Party C is responsible for ongoing technical maintenance and training services.
+
+- 协议 (xié yì) — agreement (HSK 5)
+- 后续 (hòu xù) — subsequent, follow-up (HSK 6)
+- 维护 (wéi hù) — to maintain, to service (HSK 5)
 
 ---
 
@@ -124,6 +157,12 @@
 - 原料 (yuán liào) — сырьё (HSK 5)
 - 预期 (yù qī) — ожидаемый (HSK 6)
 
+The finance department is recalculating next year's raw material costs and projected profits for the new factory.
+
+- 财务 (cái wù) — financial, finance (HSK 5)
+- 原料 (yuán liào) — raw material (HSK 5)
+- 预期 (yù qī) — expected, projected (HSK 6)
+
 ---
 
 经过工程师反复测算，这座跨海大桥至少可以安全使用一百年。
@@ -132,6 +171,11 @@
 
 - 反复 (fǎn fù) — снова и снова (HSK 5)
 - 至少 (zhì shǎo) — по крайней мере (HSK 4)
+
+After repeated calculations by engineers, this cross-sea bridge can safely remain in service for at least a century.
+
+- 反复 (fǎn fù) — repeatedly (HSK 5)
+- 至少 (zhì shǎo) — at least (HSK 4)
 
 ---
 
@@ -144,6 +188,11 @@
 - 顺序 (shùn xù) — порядок (HSK 4)
 - 装订 (zhuāng dìng) — переплетать, подшивать (HSK 6)
 
+These old archives are neatly bound in A-B-C-D order, making them very easy to look up.
+
+- 顺序 (shùn xù) — order, sequence (HSK 4)
+- 装订 (zhuāng dìng) — to bind (a book or file) (HSK 6)
+
 ---
 
 演话剧的时候，就算是只有两句台词的丁角，他也练得一丝不苟。
@@ -152,6 +201,11 @@
 
 - 台词 (tái cí) — реплика, текст роли (HSK 6)
 - 一丝不苟 (yì sī bù gǒu) — предельно добросовестно (HSK 6)
+
+When acting in a play, even for a minor fourth-tier role with only two lines, he rehearses with meticulous care.
+
+- 台词 (tái cí) — lines, dialogue (HSK 6)
+- 一丝不苟 (yì sī bù gǒu) — meticulously, down to the last detail (HSK 6)
 
 ---
 
@@ -164,6 +218,11 @@
 - 发射 (fā shè) — запускать (ракету) (HSK 5)
 - 指挥 (zhǐ huī) — командовать, управлять (HSK 5)
 
+As the rocket launch entered its final ten seconds, everyone in the command center counted down aloud.
+
+- 发射 (fā shè) — to launch (a rocket) (HSK 5)
+- 指挥 (zhǐ huī) — to command, to direct (HSK 5)
+
 ---
 
 她这次考试考了全班倒数第三，心里难过得一整天都没怎么说话。
@@ -171,6 +230,10 @@
 На этом экзамене она оказалась третьей с конца в классе и весь день почти не разговаривала от расстройства.
 
 - 难过 (nán guò) — расстроенный (HSK 3)
+
+She ranked third from the bottom in the class on this exam and was so upset she barely spoke all day.
+
+- 难过 (nán guò) — upset, sad (HSK 3)
 
 ---
 
@@ -183,6 +246,11 @@
 - 迅速 (xùn sù) — стремительно (HSK 5)
 - 抢占 (qiǎng zhàn) — захватить (долю рынка) (HSK 6)
 
+Thanks to strong value for money, this domestic smartphone brand quickly captured a substantial share of the market.
+
+- 迅速 (xùn sù) — rapidly, swiftly (HSK 5)
+- 抢占 (qiǎng zhàn) — to seize, to capture (market share) (HSK 6)
+
 ---
 
 几位合伙人在创业初期就白纸黑字写清楚了各自的股份份额。
@@ -191,6 +259,11 @@
 
 - 合伙人 (hé huǒ rén) — партнёр по бизнесу (HSK 6)
 - 股份 (gǔ fèn) — доля, акции (HSK 6)
+
+In the early days of the startup, the partners clearly documented each person's equity share in black and white.
+
+- 合伙人 (hé huǒ rén) — business partner (HSK 6)
+- 股份 (gǔ fèn) — shares, equity (HSK 6)
 
 ---
 
@@ -203,6 +276,11 @@
 - 提案 (tí àn) — предложение, проект (HSK 6)
 - 支持 (zhī chí) — поддерживать (HSK 4)
 
+The proposal won the support of more than half the board members, immediately drawing applause across the meeting room.
+
+- 提案 (tí àn) — proposal, motion (HSK 6)
+- 支持 (zhī chí) — to support (HSK 4)
+
 ---
 
 时间已经过半，可我们的实验数据还没有采集完整，得加快速度了。
@@ -211,6 +289,11 @@
 
 - 采集 (cǎi jí) — собирать (данные) (HSK 6)
 - 完整 (wán zhěng) — полный, целостный (HSK 5)
+
+More than half the time is already gone, yet we still haven't finished collecting the experimental data—we need to pick up the pace.
+
+- 采集 (cǎi jí) — to collect, to gather (data) (HSK 6)
+- 完整 (wán zhěng) — complete, intact (HSK 5)
 
 ---
 
@@ -223,6 +306,11 @@
 - 会计 (kuài jì) — бухгалтер (HSK 5)
 - 依然 (yī rán) — по-прежнему (HSK 5)
 
+Even though computers make accounting effortless nowadays, this veteran accountant still loves keeping an old abacus by his desk.
+
+- 会计 (kuài jì) — accountant (HSK 5)
+- 依然 (yī rán) — still, as before (HSK 5)
+
 ---
 
 你心里那点小算盘我早就看透了，还是老老实实按规矩办事吧。
@@ -231,6 +319,11 @@
 
 - 看透 (kàn tòu) — раскусить, видеть насквозь (HSK 6)
 - 规矩 (guī ju) — правила, нормы (HSK 5)
+
+I saw right through that little scheme of yours long ago—better just play by the rules honestly.
+
+- 看透 (kàn tòu) — to see right through (HSK 6)
+- 规矩 (guī ju) — rules, conventions (HSK 5)
 
 ---
 
@@ -243,6 +336,11 @@
 - 平均 (píng jūn) — средний (HSK 4)
 - 自动 (zì dòng) — автоматически (HSK 4)
 
+When calculating average scores, if the result has a decimal, the system automatically rounds it to a whole number.
+
+- 平均 (píng jūn) — average (HSK 4)
+- 自动 (zì dòng) — automatically (HSK 4)
+
 ---
 
 为了凑个整数方便结算，老板干脆把零头给我免掉了。
@@ -251,6 +349,11 @@
 
 - 结算 (jié suàn) — рассчитываться, сводить итог (HSK 6)
 - 干脆 (gān cuì) — просто, без лишних слов (HSK 5)
+
+To make it a neat round number for easy checkout, the owner simply waived the loose change for me.
+
+- 结算 (jié suàn) — to settle accounts, to check out (HSK 6)
+- 干脆 (gān cuì) — simply, outright (HSK 5)
 
 ---
 
@@ -263,6 +366,11 @@
 - 投入 (tóu rù) — вложения, вкладывать (HSK 5)
 - 超过 (chāo guò) — превышать (HSK 4)
 
+This new project required massive investment; all told, the billed costs have already topped two million yuan.
+
+- 投入 (tóu rù) — investment, to invest (HSK 5)
+- 超过 (chāo guò) — to exceed, to surpass (HSK 4)
+
 ---
 
 报名参加本次志愿者活动的人数，预计将在本周末突破五千人。
@@ -271,6 +379,11 @@
 
 - 报名 (bào míng) — записаться (HSK 4)
 - 预计 (yù jì) — прогнозировать, ожидать (HSK 5)
+
+The number of sign-ups for this volunteer event is expected to break five thousand by this weekend.
+
+- 报名 (bào míng) — to sign up, to register (HSK 4)
+- 预计 (yù jì) — to expect, to project (HSK 5)
 
 ---
 
@@ -283,6 +396,11 @@
 - 深入浅出 (shēn rù qiǎn chū) — сложное простыми словами (HSK 6)
 - 困扰 (kùn rǎo) — беспокоить, озадачивать (HSK 6)
 
+The professor explained this geometry problem that had puzzled students for years in a profound yet accessible way.
+
+- 深入浅出 (shēn rù qiǎn chū) — to explain deep concepts simply (HSK 6)
+- 困扰 (kùn rǎo) — to trouble, to puzzle (HSK 6)
+
 ---
 
 这份软件正在后台自动解析上传的数据文件，请耐心等待几秒。
@@ -291,6 +409,11 @@
 
 - 后台 (hòu tái) — фоновый режим, бэкенд (HSK 5)
 - 上传 (shàng chuán) — загружать (в сеть) (HSK 5)
+
+This software is automatically parsing the uploaded data file in the background—please wait a few seconds.
+
+- 后台 (hòu tái) — background, backend (HSK 5)
+- 上传 (shàng chuán) — to upload (HSK 5)
 
 ---
 
@@ -303,6 +426,11 @@
 - 营养 (yíng yǎng) — питание, питательные вещества (HSK 5)
 - 日常 (rì cháng) — повседневный (HSK 5)
 
+Experts recommend keeping daily meals nutritionally balanced, eating more fruits and vegetables with less oil and salt.
+
+- 营养 (yíng yǎng) — nutrition, nutrients (HSK 5)
+- 日常 (rì cháng) — daily, everyday (HSK 5)
+
 ---
 
 要实现区域经济的均衡发展，必须加大对偏远地区的教育投入。
@@ -311,6 +439,11 @@
 
 - 区域 (qū yù) — регион, зона (HSK 5)
 - 偏远 (piān yuǎn) — отдалённый (HSK 6)
+
+To achieve balanced regional economic development, investment in education for remote areas must be increased.
+
+- 区域 (qū yù) — region, zone (HSK 5)
+- 偏远 (piān yuǎn) — remote, far-flung (HSK 6)
 
 ---
 
@@ -323,6 +456,11 @@
 - 截至 (jié zhì) — по состоянию на (HSK 6)
 - 突破 (tū pò) — превысить, пробить отметку (HSK 6)
 
+As of eight o'clock last night, cumulative views of this popular-science video across all platforms had surpassed one million.
+
+- 截至 (jié zhì) — as of, up to (HSK 6)
+- 突破 (tū pò) — to break through, to exceed (HSK 6)
+
 ---
 
 因为连续几个月累计加班太久，医生强烈建议他赶紧休假调整。
@@ -331,6 +469,11 @@
 
 - 连续 (lián xù) — подряд (HSK 5)
 - 强烈 (qiáng liè) — настоятельно, сильно (HSK 5)
+
+Because he had accumulated too much overtime over several consecutive months, the doctor strongly urged him to take leave and recover.
+
+- 连续 (lián xù) — consecutive, in a row (HSK 5)
+- 强烈 (qiáng liè) — strongly, forcefully (HSK 5)
 
 ---
 
@@ -343,6 +486,11 @@
 - 测量 (cè liáng) — измерять (HSK 5)
 - 容积 (róng jī) — объём, вместимость (HSK 6)
 
+After measuring carefully, the worker said this water storage tank holds roughly 120 cubic meters.
+
+- 测量 (cè liáng) — to measure (HSK 5)
+- 容积 (róng jī) — capacity, volume (HSK 6)
+
 ---
 
 搬家公司会根据家具的总体积收费，通常按每立方米计算运费。
@@ -351,6 +499,11 @@
 
 - 体积 (tǐ jī) — объём (HSK 5)
 - 运费 (yùn fèi) — стоимость перевозки (HSK 5)
+
+Moving companies charge based on the total volume of your furniture, usually calculating shipping fees per cubic meter.
+
+- 体积 (tǐ jī) — volume, bulk (HSK 5)
+- 运费 (yùn fèi) — freight cost, shipping fee (HSK 5)
 
 ---
 
@@ -363,6 +516,11 @@
 - 牢记 (láo jì) — крепко запомнить (HSK 6)
 - 常识 (cháng shí) — элементарные знания (HSK 5)
 
+The math teacher told us to memorize one basic rule: raising two to the third power, or cubing it, is easy to calculate.
+
+- 牢记 (láo jì) — to keep firmly in mind (HSK 6)
+- 常识 (cháng shí) — common knowledge, basics (HSK 5)
+
 ---
 
 设计师把这些木块拼成一个规则的立方体，摆在展厅中央显得很有立体感。
@@ -371,6 +529,11 @@
 
 - 展厅 (zhǎn tīng) — выставочный зал (HSK 5)
 - 立体 (lì tǐ) — объёмный, трёхмерный (HSK 5)
+
+The designer assembled these wooden blocks into a regular cube; placed in the center of the gallery, it looks strikingly three-dimensional.
+
+- 展厅 (zhǎn tīng) — exhibition hall (HSK 5)
+- 立体 (lì tǐ) — three-dimensional (HSK 5)
 
 ---
 
@@ -383,6 +546,11 @@
 - 模型 (mó xíng) — модель, макет (HSK 5)
 - 详尽 (xiáng jìn) — подробный, исчерпывающий (HSK 6)
 
+Before building an architectural model, an architect must first draft a detailed floor plan on the computer.
+
+- 模型 (mó xíng) — model, mockup (HSK 5)
+- 详尽 (xiáng jìn) — detailed, exhaustive (HSK 6)
+
 ---
 
 几何公理告诉我们，不在同一条直线上的三个点可以确定一个平面。
@@ -391,6 +559,11 @@
 
 - 确定 (què dìng) — определять (HSK 4)
 - 公理 (gōng lǐ) — аксиома (HSK 6)
+
+Geometric axioms tell us that three points not on the same straight line uniquely determine a plane.
+
+- 确定 (què dìng) — to determine (HSK 4)
+- 公理 (gōng lǐ) — axiom (HSK 6)
 
 ---
 
@@ -403,6 +576,11 @@
 - 方程 (fāng chéng) — уравнение (HSK 5)
 - 条件 (tiáo jiàn) — условие (HSK 4)
 
+There are two unknowns in this equation problem, so we need one more condition to solve it.
+
+- 方程 (fāng chéng) — equation (HSK 5)
+- 条件 (tiáo jiàn) — condition (HSK 4)
+
 ---
 
 明年行业会怎么变化还是个未知数，所以我们做预算时要留出余地。
@@ -411,6 +589,11 @@
 
 - 预算 (yù suàn) — бюджет (HSK 5)
 - 余地 (yú dì) — запас, пространство для манёвра (HSK 6)
+
+How the industry will shift next year is still an unknown, so we should leave some buffer in our budget.
+
+- 预算 (yù suàn) — budget (HSK 5)
+- 余地 (yú dì) — leeway, room to maneuver (HSK 6)
 
 ---
 
@@ -424,6 +607,12 @@
 - 呈现 (chéng xiàn) — показывать, принимать вид (HSK 6)
 - 稳步 (wěn bù) — устойчиво, уверенно (HSK 6)
 
+Over the past six months, the company's sales curve has maintained a steady upward trend.
+
+- 销售额 (xiāo shòu é) — sales volume (HSK 5)
+- 呈现 (chéng xiàn) — to display, to take shape (HSK 6)
+- 稳步 (wěn bù) — steadily (HSK 6)
+
 ---
 
 那座现代博物馆的外墙由流畅的白色曲线组成，远看像一朵白云。
@@ -432,6 +621,11 @@
 
 - 流畅 (liú chàng) — плавный, гладкий (HSK 6)
 - 组成 (zǔ chéng) — составлять, образовывать (HSK 4)
+
+The exterior wall of this modern museum is formed of flowing white curves, looking from afar like a white cloud.
+
+- 流畅 (liú chàng) — smooth, flowing (HSK 6)
+- 组成 (zǔ chéng) — to constitute, to compose (HSK 4)
 
 ---
 
@@ -445,6 +639,12 @@
 - 核心 (hé xīn) — ядро, суть (HSK 6)
 - 一致 (yī zhì) — единый, согласованный (HSK 5)
 
+After several rounds of heated debate, all parties at the meeting finally converged on the core issues.
+
+- 争论 (zhēng lùn) — debate, argument (HSK 5)
+- 核心 (hé xīn) — core, essence (HSK 6)
+- 一致 (yī zhì) — consistent, aligned (HSK 5)
+
 ---
 
 随着冬季消费高峰结束，这一带水果的市场价格正慢慢趋于平稳。
@@ -453,6 +653,11 @@
 
 - 高峰 (gāo fēng) — пик (HSK 5)
 - 平稳 (píng wěn) — ровный, стабильный (HSK 6)
+
+With the winter consumption peak over, local market prices for fruit are gradually stabilizing.
+
+- 高峰 (gāo fēng) — peak (HSK 5)
+- 平稳 (píng wěn) — steady, stable (HSK 6)
 
 ---
 
@@ -466,6 +671,12 @@
 - 偶尔 (ǒu ěr) — изредка (HSK 4)
 - 孤单 (gū dān) — одинокий (HSK 5)
 
+Having just transferred to a new city for work, he hasn't yet integrated into the local social circle and occasionally feels lonely.
+
+- 融入 (róng rù) — to integrate, to blend into (HSK 6)
+- 偶尔 (ǒu ěr) — occasionally (HSK 4)
+- 孤单 (gū dān) — lonely (HSK 5)
+
 ---
 
 下班后走出熟悉的圈子去结识不同行业的新朋友，往往会收获不少灵感。
@@ -474,6 +685,11 @@
 
 - 结识 (jié shí) — познакомиться, завязать знакомство (HSK 6)
 - 灵感 (líng gǎn) — вдохновение (HSK 5)
+
+Stepping outside your familiar circle after work to meet friends from different fields often yields fresh inspiration.
+
+- 结识 (jié shí) — to get to know, to befriend (HSK 6)
+- 灵感 (líng gǎn) — inspiration (HSK 5)
 
 ---
 
@@ -486,6 +702,11 @@
 - 稳定 (wěn dìng) — стабильный, устойчивый (HSK 5)
 - 采用 (cǎi yòng) — применять, использовать (HSK 5)
 
+Because triangles offer structural stability, engineers frequently use triangular trusses when building bridges.
+
+- 稳定 (wěn dìng) — stable (HSK 5)
+- 采用 (cǎi yòng) — to adopt, to use (HSK 5)
+
 ---
 
 他在纸上画了一个标准的直角三角，仔细标注出三条边的长度比例。
@@ -494,6 +715,11 @@
 
 - 标准 (biāo zhǔn) — стандартный, точный (HSK 4)
 - 比例 (bǐ lì) — пропорция, соотношение (HSK 5)
+
+He drew a neat right triangle on paper and carefully labeled the length ratios of its three sides.
+
+- 标准 (biāo zhǔn) — standard, precise (HSK 4)
+- 比例 (bǐ lì) — ratio, proportion (HSK 5)
 
 ---
 
@@ -506,6 +732,11 @@
 - 角度 (jiǎo dù) — угол, точка зрения (HSK 5)
 - 效果 (xiào guǒ) — эффект, результат (HSK 4)
 
+This 3D design software is remarkably powerful—it lets you preview a room's renovation results from every angle.
+
+- 角度 (jiǎo dù) — angle, perspective (HSK 5)
+- 效果 (xiào guǒ) — effect, result (HSK 4)
+
 ---
 
 科学家利用三维扫描技术完整复制了那座濒临风化的古代雕塑。
@@ -514,6 +745,11 @@
 
 - 扫描 (sǎo miáo) — сканировать (HSK 5)
 - 雕塑 (diāo sù) — скульптура (HSK 5)
+
+Scientists used 3D scanning technology to fully replicate the ancient sculpture on the verge of weathering away.
+
+- 扫描 (sǎo miáo) — to scan (HSK 5)
+- 雕塑 (diāo sù) — sculpture (HSK 5)
 
 ---
 
@@ -526,6 +762,11 @@
 - 停留 (tíng liú) — останавливаться (HSK 5)
 - 表面 (biǎo miàn) — поверхность (HSK 5)
 
+Rather than stopping at surface statistics, this report recounts the city's transformation from the perspective of ordinary people.
+
+- 停留 (tíng liú) — to stay, to remain (HSK 5)
+- 表面 (biǎo miàn) — surface (HSK 5)
+
 ---
 
 换一个全新的视角去审视老问题，往往能找到意想不到的解决办法。
@@ -534,6 +775,11 @@
 
 - 审视 (shěn shì) — внимательно рассматривать (HSK 6)
 - 意想不到 (yì xiǎng bù dào) — неожиданный (HSK 5)
+
+Looking at an old problem from a brand-new angle often uncovers unexpected solutions.
+
+- 审视 (shěn shì) — to examine closely (HSK 6)
+- 意想不到 (yì xiǎng bù dào) — unexpected (HSK 5)
 
 ---
 
@@ -546,6 +792,11 @@
 - 向来 (xiàng lái) — всегда, издавна (HSK 6)
 - 胸怀 (xiōng huái) — душа, широта взглядов (HSK 6)
 
+He has always been open and aboveboard, never scheming behind the backs of colleagues or friends.
+
+- 向来 (xiàng lái) — always, all along (HSK 6)
+- 胸怀 (xiōng huái) — mind, breadth of vision (HSK 6)
+
 ---
 
 出门前他仔细算计了一下路费和住宿，决定坐晚上的卧铺列车更划算。
@@ -554,6 +805,11 @@
 
 - 住宿 (zhù sù) — проживание (HSK 5)
 - 划算 (huá suàn) — выгодный (HSK 5)
+
+Before leaving, he carefully tallied up the fare and lodging and decided taking the overnight sleeper train was a better deal.
+
+- 住宿 (zhù sù) — lodging, accommodation (HSK 5)
+- 划算 (huá suàn) — cost-effective, worthwhile (HSK 5)
 
 ---
 
@@ -566,6 +822,11 @@
 - 慈祥 (cí xiáng) — добродушный, ласковый (HSK 6)
 - 活灵活现 (huó líng huó xiàn) — как живой (HSK 6)
 
+This sketch uses only a handful of lines yet captures the old man's kindly expression vividly.
+
+- 慈祥 (cí xiáng) — kindly, benevolent (HSK 6)
+- 活灵活现 (huó líng huó xiàn) — lifelike, vivid (HSK 6)
+
 ---
 
 这辆跑车的车身线条格外优雅，开在马路上瞬间就吸引了大家的目光。
@@ -574,6 +835,11 @@
 
 - 优雅 (yōu yǎ) — элегантный (HSK 6)
 - 目光 (mù guāng) — взгляд (HSK 5)
+
+The sports car's body lines are extraordinarily sleek, catching everyone's eye the moment it drives down the street.
+
+- 优雅 (yōu yǎ) — elegant (HSK 6)
+- 目光 (mù guāng) — gaze, eyes (HSK 5)
 
 ---
 
@@ -586,6 +852,11 @@
 - 惊人 (jīng rén) — поразительный (HSK 6)
 - 将近 (jiāng jìn) — почти (HSK 5)
 
+The trunk of this thousand-year-old tree is astonishingly thick, measuring nearly three meters in diameter.
+
+- 惊人 (jīng rén) — astonishing (HSK 6)
+- 将近 (jiāng jìn) — nearly, almost (HSK 5)
+
 ---
 
 画圆的时候，圆规两脚之间的距离是半径，而不是整条直径。
@@ -594,6 +865,11 @@
 
 - 距离 (jù lí) — расстояние (HSK 4)
 - 半径 (bàn jìng) — радиус (HSK 5)
+
+When drawing a circle, the distance between the two legs of the compass is the radius, not the full diameter.
+
+- 距离 (jù lí) — distance (HSK 4)
+- 半径 (bàn jìng) — radius (HSK 5)
 
 ---
 
@@ -607,6 +883,12 @@
 - 真理 (zhēn lǐ) — истина (HSK 6)
 - 探索 (tàn suǒ) — исследовать, искать (HSK 6)
 
+Though human life is finite, the quest for knowledge and truth is boundless.
+
+- 有限 (yǒu xiàn) — limited, finite (HSK 5)
+- 真理 (zhēn lǐ) — truth (HSK 6)
+- 探索 (tàn suǒ) — to explore, to seek (HSK 6)
+
 ---
 
 一次小小的鼓励，有时能给陷入迷茫的年轻人带来无穷的勇气。
@@ -615,6 +897,11 @@
 
 - 迷茫 (mí máng) — растерянность, неопределённость (HSK 6)
 - 勇气 (yǒng qì) — смелость (HSK 5)
+
+A single small word of encouragement can sometimes give a confused young person endless courage.
+
+- 迷茫 (mí máng) — lost, perplexed (HSK 6)
+- 勇气 (yǒng qì) — courage (HSK 5)
 
 ---
 
@@ -627,6 +914,11 @@
 - 严重 (yán zhòng) — серьёзный, тяжёлый (HSK 4)
 - 承受 (chéng shòu) — выдерживать, нести (HSK 6)
 
+This serious traffic accident inflicted a negative impact on both families that is hard to bear.
+
+- 严重 (yán zhòng) — serious, severe (HSK 4)
+- 承受 (chéng shòu) — to bear, to endure (HSK 6)
+
 ---
 
 冬天的北方非常寒冷，室外气温经常一下子降到零下二十度，也就是负二十度。
@@ -635,6 +927,11 @@
 
 - 气温 (qì wēn) — температура воздуха (HSK 4)
 - 寒冷 (hán lěng) — холодный, студёный (HSK 5)
+
+Winters in the north are bitterly cold, with outdoor temperatures frequently plunging to minus twenty degrees.
+
+- 气温 (qì wēn) — air temperature (HSK 4)
+- 寒冷 (hán lěng) — freezing cold (HSK 5)
 
 ---
 
@@ -647,6 +944,11 @@
 - 悬崖 (xuán yá) — обрыв, утёс (HSK 6)
 - 千万 (qiān wàn) — непременно, ни в коем случае (HSK 4)
 
+This trail hugs the very edge of the cliff, so be sure not to lean too far out when taking photos.
+
+- 悬崖 (xuán yá) — cliff, precipice (HSK 6)
+- 千万 (qiān wàn) — be sure to, by all means (HSK 4)
+
 ---
 
 在大家齐心协力的帮助下，这家老字号终于走出了破产边缘。
@@ -655,6 +957,11 @@
 
 - 齐心协力 (qí xīn xié lì) — единодушными усилиями (HSK 6)
 - 破产 (pò chǎn) — банкротство (HSK 6)
+
+With everyone pulling together, this time-honored shop finally stepped back from the brink of bankruptcy.
+
+- 齐心协力 (qí xīn xié lì) — working together with one heart (HSK 6)
+- 破产 (pò chǎn) — bankruptcy (HSK 6)
 
 ---
 
@@ -667,6 +974,11 @@
 - 适宜 (shì yí) — подходящий, благоприятный (HSK 6)
 - 跑步 (pǎo bù) — бегать (HSK 2)
 
+Today's air quality index is only in the twenties—ideal for heading out to the park for a run.
+
+- 适宜 (shì yí) — suitable, favorable (HSK 6)
+- 跑步 (pǎo bù) — to jog, to run (HSK 2)
+
 ---
 
 这项新的幸福指数调查覆盖了全国三十多个城市的上万户家庭。
@@ -675,6 +987,11 @@
 
 - 覆盖 (fù gài) — охватывать, покрывать (HSK 6)
 - 调查 (diào chá) — исследование, опрос (HSK 4)
+
+This new happiness index survey covered over ten thousand households across more than thirty cities nationwide.
+
+- 覆盖 (fù gài) — to cover (HSK 6)
+- 调查 (diào chá) — survey, investigation (HSK 4)
 
 ---
 
@@ -687,6 +1004,11 @@
 - 不小心 (bù xiǎo xīn) — по неосторожности (HSK 4)
 - 师傅 (shī fu) — мастер (HSK 4)
 
+Someone accidentally drilled one extra small hole in the wall, and the handyman quickly patched it smooth with white putty.
+
+- 不小心 (bù xiǎo xīn) — carelessly, by accident (HSK 4)
+- 师傅 (shī fu) — master craftsman, worker (HSK 4)
+
 ---
 
 这把皮带用久了有些松，我想再找个工具在里面多打一个孔。
@@ -695,6 +1017,11 @@
 
 - 皮带 (pí dài) — кожаный ремень (HSK 5)
 - 工具 (gōng jù) — инструмент (HSK 5)
+
+This leather belt has stretched a bit over time; I want to find a tool and punch one more hole in it.
+
+- 皮带 (pí dài) — leather belt (HSK 5)
+- 工具 (gōng jù) — tool (HSK 5)
 
 ---
 
@@ -707,6 +1034,11 @@
 - 地图 (dì tú) — карта (HSK 3)
 - 绕过 (rào guò) — обогнуть (HSK 5)
 
+On the map the two points look connected by a straight line, but actually walking there means going around two mountains.
+
+- 地图 (dì tú) — map (HSK 3)
+- 绕过 (rào guò) — to go around, to bypass (HSK 5)
+
 ---
 
 受到假期旅游旺季的带动，酒店预订量在这个月直线上升。
@@ -715,6 +1047,11 @@
 
 - 带动 (dài dòng) — стимулировать, тянуть за собой (HSK 6)
 - 预订 (yù dìng) — бронировать (HSK 5)
+
+Driven by the peak holiday travel season, hotel bookings shot straight up this month.
+
+- 带动 (dài dòng) — to spur, to drive (HSK 6)
+- 预订 (yù dìng) — to reserve, to book (HSK 5)
 
 ---
 
@@ -727,6 +1064,11 @@
 - 相交 (xiāng jiāo) — пересекаться (HSK 6)
 - 彼此 (bǐ cǐ) — друг друга (HSK 5)
 
+On the same plane, two straight lines that never intersect are parallel to each other.
+
+- 相交 (xiāng jiāo) — to intersect (HSK 6)
+- 彼此 (bǐ cǐ) — each other (HSK 5)
+
 ---
 
 虽然我们生活在同一座城市，但工作节奏却像两条平行线一样少有交集。
@@ -735,6 +1077,11 @@
 
 - 节奏 (jié zòu) — ритм (HSK 5)
 - 交集 (jiāo jí) — пересечение, общие точки (HSK 6)
+
+Even though we live in the same city, our work schedules run like two parallel lines that rarely cross.
+
+- 节奏 (jié zòu) — rhythm, pace (HSK 5)
+- 交集 (jiāo jí) — intersection, overlap (HSK 6)
 
 ---
 
@@ -747,6 +1094,11 @@
 - 死记硬背 (sǐ jì yìng bèi) — тупо зубрить (HSK 6)
 - 推导 (tuī dǎo) — выводить (формулу, следствие) (HSK 6)
 
+In physics, rote memorization of formulas alone is useless; the key is understanding the logic behind how they are derived.
+
+- 死记硬背 (sǐ jì yìng bèi) — to memorize by rote (HSK 6)
+- 推导 (tuī dǎo) — to derive, to deduce (HSK 6)
+
 ---
 
 艺术创作从来没有固定的成功公式，真诚往往比技巧更能打动人心。
@@ -755,6 +1107,11 @@
 
 - 固定 (gù dìng) — фиксированный (HSK 5)
 - 技巧 (jì qiǎo) — мастерство, техника (HSK 5)
+
+Artistic creation has never had a fixed formula for success—sincerity often moves hearts more than technique.
+
+- 固定 (gù dìng) — fixed (HSK 5)
+- 技巧 (jì qiǎo) — technique, craft (HSK 5)
 
 ---
 
@@ -767,6 +1124,11 @@
 - 建议 (jiàn yì) — совет, предложение (HSK 4)
 - 采纳 (cǎi nà) — принять (мнение, план) (HSK 6)
 
+Professor Wang's voice carries great weight in the industry, so his suggestions are usually taken seriously by project teams.
+
+- 建议 (jiàn yì) — suggestion, advice (HSK 4)
+- 采纳 (cǎi nà) — to adopt (an idea or plan) (HSK 6)
+
 ---
 
 这家餐厅的菜品不仅味道地道，而且分量非常足，性价比很高。
@@ -775,6 +1137,11 @@
 
 - 地道 (dì dao) — настоящий, аутентичный (HSK 5)
 - 足 (zú) — достаточный, обильный (HSK 5)
+
+Not only are this restaurant's dishes authentic, the portions are very generous too—great value for the price.
+
+- 地道 (dì dao) — authentic, genuine (HSK 5)
+- 足 (zú) — ample, sufficient (HSK 5)
 
 ---
 
@@ -787,6 +1154,11 @@
 - 准确 (zhǔn què) — точный (HSK 4)
 - 性能 (xìng néng) — характеристика, свойства (HSK 6)
 
+Through repeated experiments, scientists finally determined the thermal conductivity of this new material accurately.
+
+- 准确 (zhǔn què) — accurate (HSK 4)
+- 性能 (xìng néng) — property, performance (HSK 6)
+
 ---
 
 每次出厂前，质检员都会利用专业仪器逐一测定产品的各项指标。
@@ -795,6 +1167,11 @@
 
 - 仪器 (yí qì) — прибор (HSK 6)
 - 指标 (zhǐ biāo) — показатель, индекс (HSK 6)
+
+Before any batch leaves the factory, quality inspectors use specialized instruments to measure every indicator one by one.
+
+- 仪器 (yí qì) — instrument, apparatus (HSK 6)
+- 指标 (zhǐ biāo) — indicator, metric (HSK 6)
 
 ---
 
@@ -807,6 +1184,11 @@
 - 偶然 (ǒu rán) — случайный (HSK 5)
 - 长期 (cháng qī) — долгосрочный (HSK 5)
 
+A person's success is rarely accidental; it is the sum of long-term effort and countless small habits.
+
+- 偶然 (ǒu rán) — accidental, by chance (HSK 5)
+- 长期 (cháng qī) — long-term (HSK 5)
+
 ---
 
 把四个季度的营业额加起来，总和正好达到了一亿元的目标。
@@ -815,6 +1197,11 @@
 
 - 季度 (jì dù) — квартал (HSK 6)
 - 达到 (dá dào) — достигать (HSK 4)
+
+Adding up the revenue across all four quarters, the total hit the target of one hundred million yuan on the nose.
+
+- 季度 (jì dù) — quarter (of a year) (HSK 6)
+- 达到 (dá dào) — to reach, to achieve (HSK 4)
 
 ---
 
@@ -827,6 +1214,11 @@
 - 约定 (yuē dìng) — договорённость (HSK 5)
 - 盖章 (gài zhāng) — ставить печать (HSK 5)
 
+This verbal agreement is neither signed nor stamped; if a dispute actually arises, it probably won't count.
+
+- 约定 (yuē dìng) — agreement, pact (HSK 5)
+- 盖章 (gài zhāng) — to stamp, to seal (HSK 5)
+
 ---
 
 君子一言，既然我们说好了周末一起去爬山，那说话可一定要算数！
@@ -835,6 +1227,11 @@
 
 - 说好 (shuō hǎo) — договориться (HSK 4)
 - 一定 (yí dìng) — обязательно (HSK 3)
+
+A promise is a promise—since we agreed to go hiking this weekend, you have to keep your word!
+
+- 说好 (shuō hǎo) — to agree upon (HSK 4)
+- 一定 (yí dìng) — definitely, surely (HSK 3)
 
 ---
 
@@ -847,6 +1244,11 @@
 - 海量 (hǎi liàng) — огромный массив (HSK 6)
 - 完成 (wán chéng) — выполнять, завершать (HSK 3)
 
+This new supercomputer can perform an astonishing volume of data calculations every single second.
+
+- 海量 (hǎi liàng) — massive volume (HSK 6)
+- 完成 (wán chéng) — to complete (HSK 3)
+
 ---
 
 小学低年级学生需要先打好基础，把加减乘除四则运算练熟练。
@@ -855,6 +1257,11 @@
 
 - 基础 (jī chǔ) — основа, фундамент (HSK 4)
 - 熟练 (shú liàn) — умелый, натренированный (HSK 5)
+
+Lower-grade elementary students need to build a solid foundation first by mastering the four basic arithmetic operations.
+
+- 基础 (jī chǔ) — foundation, basis (HSK 4)
+- 熟练 (shú liàn) — proficient, skilled (HSK 5)
 
 ---
 
@@ -867,6 +1274,11 @@
 - 轨道 (guǐ dào) — орбита (HSK 6)
 - 略微 (lüè wēi) — слегка (HSK 6)
 
+A planet's orbit around the sun isn't a perfect circle, but a slightly flattened ellipse.
+
+- 轨道 (guǐ dào) — orbit (HSK 6)
+- 略微 (lüè wēi) — slightly (HSK 6)
+
 ---
 
 客厅里摆了一张浅木色的椭圆餐桌，既省空间又不会显得太拥挤。
@@ -875,6 +1287,11 @@
 
 - 空间 (kōng jiān) — пространство (HSK 4)
 - 拥挤 (yōng jǐ) — тесный, переполненный (HSK 5)
+
+A light-wood oval dining table stands in the living room, saving space without feeling cramped.
+
+- 空间 (kōng jiān) — space (HSK 4)
+- 拥挤 (yōng jǐ) — crowded, cramped (HSK 5)
 
 ---
 
@@ -888,6 +1305,12 @@
 - 逐年 (zhú nián) — год от года (HSK 6)
 - 态势 (tài shì) — тенденция, обстановка (HSK 6)
 
+Over the past five years, annual tourist numbers in this port city have shown healthy year-by-year growth.
+
+- 港口 (gǎng kǒu) — port, harbor (HSK 5)
+- 逐年 (zhú nián) — year by year (HSK 6)
+- 态势 (tài shì) — trend, momentum (HSK 6)
+
 ---
 
 随着工龄和经验的增加，公司给技术人员发放的月薪也会按比例递增。
@@ -896,3 +1319,8 @@
 
 - 工龄 (gōng líng) — трудовой стаж (HSK 6)
 - 发放 (fā fàng) — выплачивать (HSK 6)
+
+As seniority and experience grow, the monthly salaries paid to technical staff also increase proportionally.
+
+- 工龄 (gōng líng) — length of service, seniority (HSK 6)
+- 发放 (fā fàng) — to disburse, to issue (HSK 6)

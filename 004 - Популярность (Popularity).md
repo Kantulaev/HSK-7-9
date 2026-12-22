@@ -53,6 +53,12 @@
 - 社区 (shè qū) — микрорайон, община (HSK 5)
 - 核对 (hé duì) — сверять (HSK 6)
 
+During the census, community volunteers went door to door verifying residents' basic information.
+
+- 普查 (pǔ chá) — census, general survey (HSK 6)
+- 社区 (shè qū) — community, neighborhood (HSK 5)
+- 核对 (hé duì) — to verify, to cross-check (HSK 6)
+
 ---
 
 暴雨预警发布后，村干部挨家挨户敲门通知大家注意防范。
@@ -62,6 +68,12 @@
 - 预警 (yù jǐng) — раннее предупреждение (HSK 6)
 - 通知 (tōng zhī) — уведомлять (HSK 4)
 - 防范 (fáng fàn) — предотвращать, остерегаться (HSK 6)
+
+After the rainstorm warning was issued, village officials knocked on every door to remind everyone to take precautions.
+
+- 预警 (yù jǐng) — early warning (HSK 6)
+- 通知 (tōng zhī) — to notify (HSK 4)
+- 防范 (fáng fàn) — to take precautions, to guard against (HSK 6)
 
 ---
 
@@ -75,6 +87,12 @@
 - 创意 (chuàng yì) — креативная идея (HSK 5)
 - 久远 (jiǔ yuǎn) — давний, отдалённый во времени (HSK 6)
 
+Who first came up with this idea is now lost to the distant past and impossible to know.
+
+- 究竟 (jiū jìng) — after all, actually (HSK 4)
+- 创意 (chuàng yì) — creative idea (HSK 5)
+- 久远 (jiǔ yuǎn) — distant in time, ancient (HSK 6)
+
 ---
 
 在官方正式公布结果之前，案件的具体细节外界根本不得而知。
@@ -84,6 +102,12 @@
 - 官方 (guān fāng) — официальный (HSK 5)
 - 细节 (xì jié) — деталь, подробность (HSK 5)
 - 外界 (wài jiè) — внешний мир (HSK 6)
+
+Before the authorities officially announce the results, the outside world has no way of knowing the specifics of the case.
+
+- 官方 (guān fāng) — official (HSK 5)
+- 细节 (xì jié) — detail (HSK 5)
+- 外界 (wài jiè) — the outside world (HSK 6)
 
 ---
 
@@ -97,6 +121,12 @@
 - 游客 (yóu kè) — турист (HSK 4)
 - 参观 (cān guān) — посещать, осматривать (HSK 4)
 
+Jingdezhen is famous at home and abroad for its exquisite blue-and-white porcelain, attracting countless tourists to visit and buy.
+
+- 精美 (jīng měi) — exquisite (HSK 6)
+- 游客 (yóu kè) — tourist (HSK 4)
+- 参观 (cān guān) — to visit, to tour (HSK 4)
+
 ---
 
 这家老品牌凭借过硬的产品质量，在国际市场上也早已驰名。
@@ -106,6 +136,12 @@
 - 品牌 (pǐn pái) — бренд, марка (HSK 5)
 - 凭借 (píng jiè) — опираясь на, благодаря (HSK 6)
 - 过硬 (guò yìng) — высококлассный, безупречный (HSK 6)
+
+Backed by superior product quality, this long-established brand has long been renowned on the international market as well.
+
+- 品牌 (pǐn pái) — brand (HSK 5)
+- 凭借 (píng jiè) — relying on, thanks to (HSK 6)
+- 过硬 (guò yìng) — top-notch, rock-solid (HSK 6)
 
 ---
 
@@ -118,6 +154,11 @@
 - 移动支付 (yí dòng zhī fù) — мобильный платёж (HSK 5)
 - 扫码 (sǎo mǎ) — сканировать QR-код (HSK 5)
 
+Mobile payment is now found throughout every street and alley—even small stalls in the wet market accept QR-code payments.
+
+- 移动支付 (yí dòng zhī fù) — mobile payment (HSK 5)
+- 扫码 (sǎo mǎ) — to scan a QR code (HSK 5)
+
 ---
 
 那座古城的周围遍布着大大小小的茶馆，是当地人休闲的好去处。
@@ -126,6 +167,11 @@
 
 - 周围 (zhōu wéi) — вокруг, окрестности (HSK 4)
 - 休闲 (xiū xián) — отдых, досуг (HSK 5)
+
+Teahouses large and small are scattered all around the ancient city, making it a favorite hangout for locals to relax.
+
+- 周围 (zhōu wéi) — surroundings, around (HSK 4)
+- 休闲 (xiū xián) — leisure, relaxation (HSK 5)
 
 ---
 
@@ -139,6 +185,12 @@
 - 纯天然 (chún tiān rán) — чисто натуральный (HSK 5)
 - 其实 (qí shí) — на самом деле (HSK 3)
 
+Some sellers constantly boast that their products are all-natural with no additives, when the ingredient list is actually full of flavorings.
+
+- 商家 (shāng jiā) — merchant, seller (HSK 5)
+- 纯天然 (chún tiān rán) — all-natural (HSK 5)
+- 其实 (qí shí) — actually, in fact (HSK 3)
+
 ---
 
 真正有实力的人从不刻意标榜自己，而是用实实在在的成绩说话。
@@ -148,6 +200,12 @@
 - 实力 (shí lì) — сила, потенциал (HSK 5)
 - 刻意 (kè yì) — нарочно, специально (HSK 6)
 - 实实在在 (shí shí zài zài) — реальный, конкретный (HSK 5)
+
+Truly capable people never deliberately hype themselves up; they let tangible results speak for them.
+
+- 实力 (shí lì) — strength, capability (HSK 5)
+- 刻意 (kè yì) — deliberately, intentionally (HSK 6)
+- 实实在在 (shí shí zài zài) — concrete, genuine (HSK 5)
 
 ---
 
@@ -161,6 +219,12 @@
 - 活力 (huó lì) — энергия, жизненная сила (HSK 5)
 - 独立 (dú lì) — независимый (HSK 5)
 
+In this vibrant city, creative independent cafés are everywhere you look.
+
+- 充满 (chōng mǎn) — full of (HSK 4)
+- 活力 (huó lì) — vitality, energy (HSK 5)
+- 独立 (dú lì) — independent (HSK 5)
+
 ---
 
 类似的抄袭现象在过去比比皆是，直到版权法规完善后才明显减少。
@@ -170,6 +234,12 @@
 - 抄袭 (chāo xí) — плагиат, списывание (HSK 6)
 - 版权 (bǎn quán) — авторское право (HSK 6)
 - 完善 (wán shàn) — совершенствовать (HSK 6)
+
+Similar cases of plagiarism used to be commonplace and only declined noticeably after copyright laws improved.
+
+- 抄袭 (chāo xí) — plagiarism (HSK 6)
+- 版权 (bǎn quán) — copyright (HSK 6)
+- 完善 (wán shàn) — to improve, to refine (HSK 6)
 
 ---
 
@@ -183,6 +253,12 @@
 - 破坏 (pò huài) — разрушать (HSK 5)
 - 原本 (yuán běn) — изначально, раньше (HSK 5)
 
+Because its habitat has been damaged, this once-common bird species has now become extremely rare.
+
+- 生态 (shēng tài) — ecology, ecosystem (HSK 5)
+- 破坏 (pò huài) — to damage, to destroy (HSK 5)
+- 原本 (yuán běn) — originally, formerly (HSK 5)
+
 ---
 
 深山里人烟稀少，到了夜晚只能听见山风吹过松林的沙沙声。
@@ -191,6 +267,11 @@
 
 - 人烟 (rén yān) — следы человеческого жилья (HSK 6)
 - 松林 (sōng lín) — сосновый лес (HSK 5)
+
+Signs of human life are sparse deep in the mountains; at night you can only hear the wind rustling through the pine forest.
+
+- 人烟 (rén yān) — traces of human habitation (HSK 6)
+- 松林 (sōng lín) — pine forest (HSK 5)
 
 ---
 
@@ -203,6 +284,11 @@
 - 小巷 (xiǎo xiàng) — переулок (HSK 5)
 - 当地 (dāng dì) — местный (HSK 4)
 
+Tucked away in a narrow lane, this little noodle shop serves such delicious broth that it has long been famous far and wide.
+
+- 小巷 (xiǎo xiàng) — alley, lane (HSK 5)
+- 当地 (dāng dì) — local (HSK 4)
+
 ---
 
 他不仅医术高明，而且待人耐心温和，是这一带远近闻名的好医生。
@@ -212,6 +298,12 @@
 - 医术 (yī shù) — врачебное искусство (HSK 6)
 - 高明 (gāo míng) — искусный, мудрый (HSK 6)
 - 耐心 (nài xīn) — терпение (HSK 4)
+
+He is not only a brilliant physician, but also patient and gentle—a well-known good doctor throughout the area.
+
+- 医术 (yī shù) — medical skill (HSK 6)
+- 高明 (gāo míng) — brilliant, skillful (HSK 6)
+- 耐心 (nài xīn) — patience (HSK 4)
 
 ---
 
@@ -224,6 +316,11 @@
 - 早已 (zǎo yǐ) — давно уже (HSK 5)
 - 传统 (chuán tǒng) — традиция (HSK 4)
 
+Eating glutinous rice balls and admiring lanterns have long become established customs of the Lantern Festival for Chinese people.
+
+- 早已 (zǎo yǐ) — long since, already (HSK 5)
+- 传统 (chuán tǒng) — tradition (HSK 4)
+
 ---
 
 很多网络新词用的人多了，慢慢也就成了大家约定俗成的表达。
@@ -232,6 +329,11 @@
 
 - 表达 (biǎo dá) — выражение (HSK 4)
 - 慢慢 (màn màn) — постепенно (HSK 3)
+
+As more people use certain internet slang terms, they gradually become widely accepted expressions.
+
+- 表达 (biǎo dá) — expression (HSK 4)
+- 慢慢 (màn màn) — gradually (HSK 3)
 
 ---
 
@@ -245,6 +347,12 @@
 - 建筑师 (jiàn zhù shī) — архитектор (HSK 5)
 - 作品 (zuò pǐn) — произведение, работа (HSK 5)
 
+This is the industry's renowned architect—that landmark tower downtown is his work.
+
+- 业界 (yè jiè) — industry, professional circles (HSK 6)
+- 建筑师 (jiàn zhù shī) — architect (HSK 5)
+- 作品 (zuò pǐn) — work, creation (HSK 5)
+
 ---
 
 谁能想到，这个平时穿着朴素的老头竟是那位大名鼎鼎的画家。
@@ -253,6 +361,11 @@
 
 - 朴素 (pǔ sù) — скромный, простой (HSK 5)
 - 画家 (huà jiā) — художник (HSK 4)
+
+Who would have guessed that this plainly dressed old man is actually that world-famous painter?
+
+- 朴素 (pǔ sù) — plain, modest (HSK 5)
+- 画家 (huà jiā) — painter (HSK 4)
 
 ---
 
@@ -266,6 +379,12 @@
 - 自尊 (zì zūn) — самоуважение (HSK 6)
 - 私下 (sī xià) — наедине, в частном порядке (HSK 6)
 
+Pointing out a subordinate's mistake in public can easily hurt their pride; it's better to bring it up privately.
+
+- 下属 (xià shǔ) — subordinate (HSK 6)
+- 自尊 (zì zūn) — self-esteem, pride (HSK 6)
+- 私下 (sī xià) — privately, in private (HSK 6)
+
 ---
 
 他在毕业典礼上当众向多年来一直支持自己的父母深深鞠了一躬。
@@ -274,6 +393,11 @@
 
 - 典礼 (diǎn lǐ) — торжественная церемония (HSK 6)
 - 鞠躬 (jū gōng) — поклониться (HSK 6)
+
+At the graduation ceremony, he bowed deeply in front of everyone to his parents who had supported him for so many years.
+
+- 典礼 (diǎn lǐ) — formal ceremony (HSK 6)
+- 鞠躬 (jū gōng) — to bow (HSK 6)
 
 ---
 
@@ -287,6 +411,12 @@
 - 动听 (dòng tīng) — приятный на слух (HSK 5)
 - 曲目 (qǔ mù) — музыкальный номер, песня (HSK 6)
 
+This classic old song has such a pleasant melody that it's familiar to almost every generation.
+
+- 旋律 (xuán lǜ) — melody (HSK 6)
+- 动听 (dòng tīng) — pleasant to listen to (HSK 5)
+- 曲目 (qǔ mù) — song, musical piece (HSK 6)
+
 ---
 
 这些成语听起来虽然简短，却是每个中国人从小就耳熟能详的故事。
@@ -295,6 +425,11 @@
 
 - 成语 (chéng yǔ) — идиома, чэнъюй (HSK 5)
 - 简短 (jiǎn duǎn) — короткий, лаконичный (HSK 5)
+
+Although these idioms sound brief, they are stories every Chinese person knows by heart from childhood.
+
+- 成语 (chéng yǔ) — idiom, chengyu (HSK 5)
+- 简短 (jiǎn duǎn) — brief, concise (HSK 5)
 
 ---
 
@@ -308,6 +443,12 @@
 - 虚假 (xū jiǎ) — ложный, фальшивый (HSK 6)
 - 防止 (fáng zhǐ) — предотвращать (HSK 5)
 
+Relevant authorities are stepping up oversight to keep false advertising from running rampant on online platforms.
+
+- 监管 (jiān guǎn) — supervision, regulation (HSK 6)
+- 虚假 (xū jiǎ) — false, fraudulent (HSK 6)
+- 防止 (fáng zhǐ) — to prevent (HSK 5)
+
 ---
 
 由于缺乏有效的管理，盗版光盘当年曾在街头巷尾一度泛滥成灾。
@@ -317,6 +458,12 @@
 - 缺乏 (quē fá) — не хватать, испытывать недостаток (HSK 5)
 - 有效 (yǒu xiào) — эффективный (HSK 4)
 - 一度 (yí dù) — одно время (HSK 6)
+
+Due to a lack of effective oversight, pirated discs once flooded the streets back in the day.
+
+- 缺乏 (quē fá) — to lack (HSK 5)
+- 有效 (yǒu xiào) — effective (HSK 4)
+- 一度 (yí dù) — for a time, once (HSK 6)
 
 ---
 
@@ -330,6 +477,12 @@
 - 裁员 (cái yuán) — сокращать штат (HSK 6)
 - 传开 (chuán kāi) — разойтись (о слухах) (HSK 5)
 
+Once word got out that the company was about to lay off staff, the office instantly buzzed with rumors.
+
+- 即将 (jí jiāng) — about to, soon (HSK 5)
+- 裁员 (cái yuán) — to lay off staff (HSK 6)
+- 传开 (chuán kāi) — to spread (of news or rumors) (HSK 5)
+
 ---
 
 对于网上沸沸扬扬的猜测，当事人最终发表声明澄清了事实。
@@ -339,6 +492,12 @@
 - 猜测 (cāi cè) — догадка, предположение (HSK 5)
 - 声明 (shēng míng) — заявление (HSK 5)
 - 澄清 (chéng qīng) — прояснять, опровергать (HSK 6)
+
+In response to the swirl of online speculation, the person involved eventually issued a statement to set the record straight.
+
+- 猜测 (cāi cè) — guess, speculation (HSK 5)
+- 声明 (shēng míng) — statement (HSK 5)
+- 澄清 (chéng qīng) — to clarify, to refute (HSK 6)
 
 ---
 
@@ -352,6 +511,12 @@
 - 连接 (lián jiē) — соединять (HSK 5)
 - 通车 (tōng chē) — открыть движение (HSK 5)
 
+Reporters learned at the press conference that the high-speed rail linking the two cities will officially open next month.
+
+- 发布会 (fā bù huì) — press conference (HSK 5)
+- 连接 (lián jiē) — to connect (HSK 5)
+- 通车 (tōng chē) — to open to traffic (HSK 5)
+
 ---
 
 据知情人士透露，我们已获悉该科研团队即将公布一项新突破。
@@ -361,6 +526,12 @@
 - 透露 (tòu lù) — сообщать, раскрывать (HSK 6)
 - 科研 (kē yán) — научные исследования (HSK 5)
 - 突破 (tū pò) — прорыв (HSK 6)
+
+According to informed sources, we have learned that the research team is about to announce a major breakthrough.
+
+- 透露 (tòu lù) — to disclose, to reveal (HSK 6)
+- 科研 (kē yán) — scientific research (HSK 5)
+- 突破 (tū pò) — breakthrough (HSK 6)
 
 ---
 
@@ -374,6 +545,12 @@
 - 主角 (zhǔ jué) — главный герой (HSK 5)
 - 明星 (míng xīng) — звезда, знаменитость (HSK 4)
 
+After this humorous and heartwarming TV drama aired, the male lead quickly became a household name.
+
+- 播出 (bō chū) — to broadcast, to air (HSK 5)
+- 主角 (zhǔ jué) — protagonist, lead (HSK 5)
+- 明星 (míng xīng) — celebrity, star (HSK 4)
+
 ---
 
 “西游记”在中国几乎家喻户晓，就连小孩子也能讲上几段孙悟空的故事。
@@ -382,6 +559,11 @@
 
 - 几乎 (jī hū) — почти (HSK 4)
 - 就连 (jiù lián) — даже (HSK 5)
+
+Journey to the West is practically a household story in China—even little kids can tell a few tales about the Monkey King.
+
+- 几乎 (jī hū) — almost (HSK 4)
+- 就连 (jiù lián) — even (HSK 5)
 
 ---
 
@@ -395,6 +577,12 @@
 - 观众 (guān zhòng) — зритель (HSK 4)
 - 收看 (shōu kàn) — смотреть (передачу) (HSK 5)
 
+The Olympic opening ceremony has always been a globally watched spectacle, viewed simultaneously by billions around the world.
+
+- 历来 (lì lái) — always, historically (HSK 6)
+- 观众 (guān zhòng) — viewer, audience (HSK 4)
+- 收看 (shōu kàn) — to watch (a broadcast) (HSK 5)
+
 ---
 
 近十年来，中国在高速铁路建设领域取得了举世瞩目的巨大成就。
@@ -404,6 +592,12 @@
 - 领域 (lǐng yù) — область, сфера (HSK 5)
 - 取得 (qǔ dé) — добиться, получить (HSK 4)
 - 成就 (chéng jiù) — достижение (HSK 5)
+
+Over the past decade, China has achieved world-renowned success in high-speed rail construction.
+
+- 领域 (lǐng yù) — field, domain (HSK 5)
+- 取得 (qǔ dé) — to achieve, to obtain (HSK 4)
+- 成就 (chéng jiù) — achievement (HSK 5)
 
 ---
 
@@ -416,6 +610,11 @@
 - 消息 (xiāo xi) — новость, известие (HSK 4)
 - 发布 (fā bù) — публиковать, объявлять (HSK 5)
 
+You're so well-informed—you already knew about the company's new notice before it was even posted!
+
+- 消息 (xiāo xi) — news, information (HSK 4)
+- 发布 (fā bù) — to issue, to publish (HSK 5)
+
 ---
 
 做新闻记者不仅需要敏锐的观察力，还得拥有广泛而灵通的消息来源。
@@ -425,6 +624,12 @@
 - 敏锐 (mǐn ruì) — острый, чуткий (HSK 6)
 - 广泛 (guǎng fàn) — широкий, обширный (HSK 5)
 - 来源 (lái yuán) — источник (HSK 5)
+
+Being a journalist requires not only sharp powers of observation, but also broad and well-connected sources.
+
+- 敏锐 (mǐn ruì) — keen, sharp (HSK 6)
+- 广泛 (guǎng fàn) — broad, extensive (HSK 5)
+- 来源 (lái yuán) — source (HSK 5)
 
 ---
 
@@ -438,6 +643,12 @@
 - 出版 (chū bǎn) — издавать, публиковать (HSK 5)
 - 公开 (gōng kāi) — публично, открыто (HSK 5)
 
+Since his latest book was published, the author has rarely appeared in public, staying in the countryside to write in peace.
+
+- 自从 (zì cóng) — since (HSK 4)
+- 出版 (chū bǎn) — to publish (HSK 5)
+- 公开 (gōng kāi) — publicly, openly (HSK 5)
+
 ---
 
 躲了半个多月后，他终于今天上午在项目会议上露面解释了情况。
@@ -446,6 +657,11 @@
 
 - 躲 (duǒ) — прятаться, скрываться (HSK 5)
 - 解释 (jiě shì) — объяснять (HSK 4)
+
+After lying low for over half a month, he finally showed up at this morning's project meeting to explain the situation.
+
+- 躲 (duǒ) — to hide (HSK 5)
+- 解释 (jiě shì) — to explain (HSK 4)
 
 ---
 
@@ -458,6 +674,11 @@
 - 剧团 (jù tuán) — театральная труппа (HSK 6)
 - 将近 (jiāng jìn) — почти, около (HSK 5)
 
+Before becoming famous, he spent nearly ten years playing uncredited bit parts in obscurity at a small theater troupe.
+
+- 剧团 (jù tuán) — theater troupe (HSK 6)
+- 将近 (jiāng jìn) — nearly, almost (HSK 5)
+
 ---
 
 很多默默无闻的基层工作者，日复一日地在背后保障着城市的运转。
@@ -467,6 +688,12 @@
 - 基层 (jī céng) — низовой уровень (HSK 6)
 - 保障 (bǎo zhàng) — обеспечивать, гарантировать (HSK 6)
 - 运转 (yùn zhuǎn) — работать, функционировать (HSK 6)
+
+Countless unsung frontline workers quietly keep the city running day after day behind the scenes.
+
+- 基层 (jī céng) — grassroots level (HSK 6)
+- 保障 (bǎo zhàng) — to ensure, to guarantee (HSK 6)
+- 运转 (yùn zhuǎn) — to operate, to function (HSK 6)
 
 ---
 
@@ -480,6 +707,12 @@
 - 极光 (jí guāng) — полярное сияние (HSK 6)
 - 奇观 (qí guān) — удивительное зрелище (HSK 6)
 
+Capturing both a meteor shower and an aurora on camera in the same night is truly a rare natural wonder.
+
+- 流星 (liú xīng) — meteor (HSK 6)
+- 极光 (jí guāng) — aurora (HSK 6)
+- 奇观 (qí guān) — natural wonder (HSK 6)
+
 ---
 
 几位老教授能同时出席这场讲座，对在座的学生来说简直难得一见。
@@ -489,6 +722,12 @@
 - 讲座 (jiǎng zuò) — лекция (HSK 5)
 - 在座 (zài zuò) — присутствующие (HSK 6)
 - 简直 (jiǎn zhí) — просто, прямо (HSK 4)
+
+Having several senior professors attend the lecture together was a once-in-a-blue-moon sight for the students in the room.
+
+- 讲座 (jiǎng zuò) — lecture (HSK 5)
+- 在座 (zài zuò) — present (in the audience) (HSK 6)
+- 简直 (jiǎn zhí) — simply, downright (HSK 4)
 
 ---
 
@@ -502,6 +741,12 @@
 - 不起眼 (bù qǐ yǎn) — неприметный (HSK 6)
 - 瞬间 (shùn jiān) — в один миг (HSK 6)
 
+Ever since a food blogger recommended it, this unassuming little noodle shop has surged in popularity overnight.
+
+- 推荐 (tuī jiàn) — to recommend (HSK 4)
+- 不起眼 (bù qǐ yǎn) — unremarkable, inconspicuous (HSK 6)
+- 瞬间 (shùn jiān) — in an instant (HSK 6)
+
 ---
 
 虽然店面装修很简单，但这家的蛋糕凭着真材实料积攒了很高的人气。
@@ -511,6 +756,12 @@
 - 装修 (zhuāng xiū) — ремонт, отделка (HSK 5)
 - 真材实料 (zhēn cái shí liào) — настоящие качественные продукты (HSK 6)
 - 积攒 (jī zǎn) — накапливать (HSK 6)
+
+Although the decor is very simple, this bakery has built a huge following thanks to its genuine, quality ingredients.
+
+- 装修 (zhuāng xiū) — renovation, decor (HSK 5)
+- 真材实料 (zhēn cái shí liào) — genuine, quality ingredients (HSK 6)
+- 积攒 (jī zǎn) — to accumulate (HSK 6)
 
 ---
 
@@ -524,6 +775,12 @@
 - 环保 (huán bǎo) — охрана окружающей среды (HSK 5)
 - 理念 (lǐ niàn) — концепция, идея (HSK 6)
 
+After years of promotion, the eco-friendly concept of waste sorting has taken deeper and deeper root in people's minds.
+
+- 宣传 (xuān chuán) — to promote, to publicize (HSK 5)
+- 环保 (huán bǎo) — environmental protection (HSK 5)
+- 理念 (lǐ niàn) — concept, idea (HSK 6)
+
 ---
 
 他塑造的那个正义警察形象实在太逼真了，早已深入人心。
@@ -533,6 +790,12 @@
 - 塑造 (sù zào) — создавать (образ) (HSK 6)
 - 正义 (zhèng yì) — справедливость (HSK 6)
 - 逼真 (bī zhēn) — правдоподобный (HSK 6)
+
+His portrayal of that upright police officer was so lifelike that it has long remained etched in audiences' hearts.
+
+- 塑造 (sù zào) — to craft, to portray (a character) (HSK 6)
+- 正义 (zhèng yì) — justice, righteous (HSK 6)
+- 逼真 (bī zhēn) — lifelike, vivid (HSK 6)
 
 ---
 
@@ -546,6 +809,12 @@
 - 学徒 (xué tú) — ученик, подмастерье (HSK 6)
 - 手艺 (shǒu yì) — ремесло, мастерство (HSK 5)
 
+If we don't hurry to train young apprentices, this ancient craft will probably die out soon.
+
+- 抓紧 (zhuā jǐn) — to hurry, to prioritize (HSK 5)
+- 学徒 (xué tú) — apprentice (HSK 6)
+- 手艺 (shǒu yì) — craft, workmanship (HSK 5)
+
 ---
 
 学者们正在整理濒临失传的民间歌谣，希望能为后人保存下来。
@@ -555,6 +824,12 @@
 - 整理 (zhěng lǐ) — упорядочивать (HSK 4)
 - 濒临 (bīn lín) — быть на грани (HSK 6)
 - 保存 (bǎo cún) — сохранять (HSK 4)
+
+Scholars are compiling folk ballads on the verge of vanishing in hopes of preserving them for future generations.
+
+- 整理 (zhěng lǐ) — to compile, to sort out (HSK 4)
+- 濒临 (bīn lín) — on the brink of (HSK 6)
+- 保存 (bǎo cún) — to preserve (HSK 4)
 
 ---
 
@@ -567,6 +842,11 @@
 - 车厢 (chē xiāng) — вагон (HSK 5)
 - 低头 (dī tóu) — опустить голову (HSK 4)
 
+On today's subway cars, young people scrolling through their phones with heads bowed are practically everywhere.
+
+- 车厢 (chē xiāng) — train car (HSK 5)
+- 低头 (dī tóu) — to lower one's head (HSK 4)
+
 ---
 
 到了春天，这座江南公园里开满鲜花的小路随处可见，景色格外迷人。
@@ -575,6 +855,11 @@
 
 - 景色 (jǐng sè) — пейзаж, вид (HSK 4)
 - 迷人 (mí rén) — очаровательный (HSK 5)
+
+When spring arrives, flower-lined paths can be seen everywhere in this Jiangnan park, creating an especially charming scene.
+
+- 景色 (jǐng sè) — scenery, view (HSK 4)
+- 迷人 (mí rén) — charming, enchanting (HSK 5)
 
 ---
 
@@ -588,6 +873,12 @@
 - 复杂 (fù zá) — сложный (HSK 4)
 - 一清二楚 (yì qīng èr chǔ) — предельно ясно (HSK 6)
 
+Teacher Wang always manages to explain complex physics formulas crystal clearly using plain, accessible language.
+
+- 易懂 (yì dǒng) — easy to understand (HSK 5)
+- 复杂 (fù zá) — complex (HSK 4)
+- 一清二楚 (yì qīng èr chǔ) — crystal clear (HSK 6)
+
 ---
 
 这本书专门为普通读者编写，风格轻松通俗，读起来毫不费力。
@@ -597,6 +888,12 @@
 - 专门 (zhuān mén) — специально (HSK 4)
 - 编写 (biān xiě) — составлять, писать (книгу) (HSK 5)
 - 费力 (fèi lì) — требовать усилий (HSK 5)
+
+This book was written specifically for general readers in a relaxed, approachable style that is effortless to read.
+
+- 专门 (zhuān mén) — specifically (HSK 4)
+- 编写 (biān xiě) — to compile, to write (HSK 5)
+- 费力 (fèi lì) — effortful, strenuous (HSK 5)
 
 ---
 
@@ -610,6 +907,12 @@
 - 草丛 (cǎo cóng) — заросли травы (HSK 6)
 - 飞舞 (fēi wǔ) — порхать, кружиться (HSK 6)
 
+In modern cities, seeing fireflies dancing in the summer grass with your own eyes is quite a rare sight.
+
+- 亲眼 (qīn yǎn) — with one's own eyes (HSK 5)
+- 草丛 (cǎo cóng) — patch of grass (HSK 6)
+- 飞舞 (fēi wǔ) — to flutter, to dance in the air (HSK 6)
+
 ---
 
 她平时舍不得花钱，今天居然大方地请全办公室喝咖啡，真是稀罕！
@@ -619,6 +922,12 @@
 - 舍不得 (shě bu dé) — жалко (тратить, расставаться) (HSK 5)
 - 居然 (jū rán) — неожиданно, вдруг (HSK 4)
 - 大方 (dà fāng) — щедрый (HSK 5)
+
+She's usually reluctant to spend money, yet today she generously treated the entire office to coffee—how unusual!
+
+- 舍不得 (shě bu dé) — to be reluctant to spend or part with (HSK 5)
+- 居然 (jū rán) — unexpectedly (HSK 4)
+- 大方 (dà fāng) — generous (HSK 5)
 
 ---
 
@@ -632,6 +941,12 @@
 - 发表 (fā biǎo) — публиковать (HSK 5)
 - 学术界 (xué shù jiè) — научные круги (HSK 6)
 
+As soon as this new research finding was published, it immediately caused a huge sensation in the international academic community.
+
+- 成果 (chéng guǒ) — result, achievement (HSK 5)
+- 发表 (fā biǎo) — to publish (HSK 5)
+- 学术界 (xué shù jiè) — academic circles (HSK 6)
+
 ---
 
 电影首映那天，剧组全体主创现身街头，瞬间轰动了整个商场。
@@ -641,6 +956,12 @@
 - 首映 (shǒu yìng) — премьера фильма (HSK 6)
 - 现身 (xiàn shēn) — появиться лично (HSK 6)
 - 商场 (shāng chǎng) — торговый центр (HSK 3)
+
+On the film's premiere day, the entire main cast appeared on the street, instantly whipping the whole mall into a frenzy.
+
+- 首映 (shǒu yìng) — film premiere (HSK 6)
+- 现身 (xiàn shēn) — to appear in person (HSK 6)
+- 商场 (shāng chǎng) — shopping mall (HSK 3)
 
 ---
 
@@ -654,6 +975,12 @@
 - 节奏 (jié zòu) — ритм (HSK 5)
 - 榜首 (bǎng shǒu) — первое место в рейтинге (HSK 6)
 
+Within three days of release, the new song's upbeat rhythm propelled it to the top of major music charts.
+
+- 上线 (shàng xiàn) — to launch online (HSK 5)
+- 节奏 (jié zòu) — rhythm, beat (HSK 5)
+- 榜首 (bǎng shǒu) — number one on a chart (HSK 6)
+
 ---
 
 买书之前，她习惯先翻看年度畅销书排行榜，从中挑选感兴趣的作品。
@@ -663,6 +990,12 @@
 - 年度 (nián dù) — годовой, ежегодный (HSK 5)
 - 畅销 (chàng xiāo) — хорошо продаваемый (HSK 6)
 - 挑选 (tiāo xuǎn) — выбирать, отбирать (HSK 5)
+
+Before buying a book, she likes to browse the annual bestseller list and pick out titles that catch her eye.
+
+- 年度 (nián dù) — annual (HSK 5)
+- 畅销 (chàng xiāo) — bestselling (HSK 6)
+- 挑选 (tiāo xuǎn) — to select, to pick out (HSK 5)
 
 ---
 
@@ -676,6 +1009,12 @@
 - 精巧 (jīng qiǎo) — искусный, изящный (HSK 6)
 - 适合 (shì hé) — подходить (HSK 4)
 
+The museum's cultural gift shop has plenty of cleverly designed, top-quality items that make great gifts for friends.
+
+- 设计 (shè jì) — design, to design (HSK 4)
+- 精巧 (jīng qiǎo) — exquisite, ingenious (HSK 6)
+- 适合 (shì hé) — to suit, suitable (HSK 4)
+
 ---
 
 宁可一年只打磨出一部精品，也绝不为了赶进度而粗制滥造。
@@ -685,6 +1024,12 @@
 - 宁可 (nìng kě) — лучше уж, предпочитаю (HSK 5)
 - 打磨 (dǎ mó) — оттачивать, шлифовать (HSK 6)
 - 粗制滥造 (cū zhì làn zào) — делать кое-как, халтурить (HSK 6)
+
+It is better to spend a whole year polishing a single masterpiece than to rush production and turn out shoddy work.
+
+- 宁可 (nìng kě) — would rather (HSK 5)
+- 打磨 (dǎ mó) — to polish, to refine (HSK 6)
+- 粗制滥造 (cū zhì làn zào) — to produce shoddy work (HSK 6)
 
 ---
 
@@ -698,6 +1043,12 @@
 - 饮品 (yǐn pǐn) — напиток (HSK 5)
 - 上班族 (shàng bān zú) — офисные служащие (HSK 5)
 
+In recent years, light salads and low-sugar beverages have become very popular among young office workers.
+
+- 近年 (jìn nián) — in recent years (HSK 5)
+- 饮品 (yǐn pǐn) — beverage, drink (HSK 5)
+- 上班族 (shàng bān zú) — office workers (HSK 5)
+
 ---
 
 随着环保意识的增强，骑自行车上下班的方式在欧洲许多城市盛行起来。
@@ -707,6 +1058,12 @@
 - 意识 (yì shí) — сознание, осознание (HSK 5)
 - 增强 (zēng qiáng) — усиливать, укреплять (HSK 5)
 - 方式 (fāng shì) — способ, образ (HSK 4)
+
+As environmental awareness has grown, commuting by bicycle has caught on in many European cities.
+
+- 意识 (yì shí) — awareness (HSK 5)
+- 增强 (zēng qiáng) — to strengthen, to increase (HSK 5)
+- 方式 (fāng shì) — method, way (HSK 4)
 
 ---
 
@@ -720,6 +1077,12 @@
 - 发挥 (fā huī) — проявлять, играть (роль) (HSK 5)
 - 促成 (cù chéng) — способствовать осуществлению (HSK 6)
 
+He played a pivotal role in the cross-border negotiations and ultimately helped both sides sign the deal.
+
+- 谈判 (tán pàn) — negotiations (HSK 5)
+- 发挥 (fā huī) — to play (a role), to exert (HSK 5)
+- 促成 (cù chéng) — to bring about, to facilitate (HSK 6)
+
 ---
 
 芯片制造技术在当今科技竞争中占有举足轻重的战略地位。
@@ -729,6 +1092,12 @@
 - 竞争 (jìng zhēng) — конкуренция (HSK 4)
 - 战略 (zhàn lüè) — стратегия (HSK 6)
 - 地位 (dì wèi) — положение, статус (HSK 5)
+
+Chip manufacturing technology holds a decisive strategic position in today's tech competition.
+
+- 竞争 (jìng zhēng) — competition (HSK 4)
+- 战略 (zhàn lüè) — strategy (HSK 6)
+- 地位 (dì wèi) — position, status (HSK 5)
 
 ---
 
@@ -742,6 +1111,12 @@
 - 传递 (chuán dì) — передавать (HSK 5)
 - 形式 (xíng shì) — форма (HSK 4)
 
+Great works should convey positive, uplifting energy in forms that ordinary people genuinely enjoy.
+
+- 老百姓 (lǎo bǎi xìng) — ordinary people (HSK 5)
+- 传递 (chuán dì) — to convey, to pass on (HSK 5)
+- 形式 (xíng shì) — form (HSK 4)
+
 ---
 
 这档科普节目风趣幽默，很快成了家长和孩子们都喜闻乐见的栏目。
@@ -751,6 +1126,12 @@
 - 科普 (kē pǔ) — научно-популярный (HSK 6)
 - 风趣 (fēng qù) — остроумный, забавный (HSK 6)
 - 栏目 (lán mù) — рубрика, передача (HSK 5)
+
+This witty popular-science show quickly became a favorite program for both parents and children.
+
+- 科普 (kē pǔ) — popular science (HSK 6)
+- 风趣 (fēng qù) — witty, humorous (HSK 6)
+- 栏目 (lán mù) — program, column (HSK 5)
 
 ---
 
@@ -763,6 +1144,11 @@
 - 直爽 (zhí shuǎng) — прямодушный, искренний (HSK 6)
 - 部门 (bù mén) — отдел (HSK 5)
 
+She's straightforward and always eager to help others, so she's remarkably well-liked no matter which department she goes to.
+
+- 直爽 (zhí shuǎng) — straightforward, frank (HSK 6)
+- 部门 (bù mén) — department (HSK 5)
+
 ---
 
 想在职场上攒下好人缘儿，光会说漂亮话不够，还得学会真诚待人。
@@ -771,3 +1157,8 @@
 
 - 职场 (zhí chǎng) — рабочая среда, карьера (HSK 5)
 - 真诚 (zhēn chéng) — искренний (HSK 5)
+
+To build good rapport in the workplace, sweet talk alone isn't enough—you also have to treat people sincerely.
+
+- 职场 (zhí chǎng) — workplace (HSK 5)
+- 真诚 (zhēn chéng) — sincere (HSK 5)

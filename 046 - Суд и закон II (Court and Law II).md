@@ -46,6 +46,11 @@
 - 慎重 (shèn zhòng) — взвешенно, осторожно (HSK 6)
 - 转移 (zhuǎn yí) — переводить, перемещать (HSK 6)
 
+After careful review, the court issued a ruling upholding the plaintiff's property-preservation request to stop the defendant from moving assets during trial.
+
+- 慎重 (shèn zhòng) — carefully, cautiously (HSK 6)
+- 转移 (zhuǎn yí) — to transfer, to move (HSK 6)
+
 ---
 
 这份最高法院的司法裁定明确了同类网络侵权案的赔偿计算方式，为各地审理提供了重要参考。
@@ -54,6 +59,11 @@
 
 - 参考 (cān kǎo) — ориентир, справочный пример (HSK 5)
 - 明确 (míng què) — чётко определить (HSK 5)
+
+This Supreme Court judicial ruling clarifies how damages are calculated in similar online infringement cases, offering key guidance for courts nationwide.
+
+- 参考 (cān kǎo) — reference, benchmark (HSK 5)
+- 明确 (míng què) — to clearly define (HSK 5)
 
 ---
 
@@ -66,6 +76,11 @@
 - 欺负 (qī fu) — обижать, задирать (HSK 5)
 - 弱小 (ruò xiǎo) — слабый, беззащитный (HSK 6)
 
+Seeing a smaller classmate bullied by older kids on the field, ever-chivalrous Xiao Lin immediately stepped up to defend him against the injustice.
+
+- 欺负 (qī fu) — to bully (HSK 5)
+- 弱小 (ruò xiǎo) — weak, defenseless (HSK 6)
+
 ---
 
 明明大家加班付出的辛苦一样多，奖金分配却悬殊太大，难怪团队里不少人心里愤愤不平。
@@ -74,6 +89,11 @@
 
 - 悬殊 (xuán shū) — резкий разрыв, огромная разница (HSK 6)
 - 分配 (fēn pèi) — распределение (HSK 5)
+
+Everyone worked just as much overtime, yet bonuses differed wildly—no wonder plenty of people on the team feel deeply resentful.
+
+- 悬殊 (xuán shū) — wide gap, disparity (HSK 6)
+- 分配 (fēn pèi) — distribution (HSK 5)
 
 ---
 
@@ -86,6 +106,11 @@
 - 虚假 (xū jiǎ) — ложный (HSK 6)
 - 调查 (diào chá) — расследовать (HSK 4)
 
+Because this trendy milk-tea shop allegedly used expired creamer and ran false ads, market regulators formally opened an investigation.
+
+- 虚假 (xū jiǎ) — false, bogus (HSK 6)
+- 调查 (diào chá) — to investigate (HSK 4)
+
 ---
 
 民警提醒广大市民，凡是电话里自称公检法人员并说你涉嫌洗钱要求转账的，全都是电信诈骗。
@@ -94,6 +119,11 @@
 
 - 转账 (zhuǎn zhàng) — переводить деньги (HSK 5)
 - 提醒 (tí xǐng) — предупреждать, напоминать (HSK 4)
+
+Police remind citizens that anyone calling claiming to be law enforcement, accusing you of money laundering, and demanding transfers is a scammer.
+
+- 转账 (zhuǎn zhàng) — to transfer money (HSK 5)
+- 提醒 (tí xǐng) — to remind, to warn (HSK 4)
 
 ---
 
@@ -106,6 +136,11 @@
 - 预算 (yù suàn) — бюджет (HSK 6)
 - 节点 (jié diǎn) — контрольная точка, узел (HSK 6)
 
+The draft proposal is in the work group chat; if you have any objections to the milestones or budget split, please raise them anytime.
+
+- 预算 (yù suàn) — budget (HSK 6)
+- 节点 (jié diǎn) — milestone, node (HSK 6)
+
 ---
 
 经过充分民主讨论，所有与会代表对这份修改后的小区停车公约均无异议，当场举手通过。
@@ -114,6 +149,11 @@
 
 - 通过 (tōng guò) — утвердить, принять (HSK 4)
 - 民主 (mín zhǔ) — демократичный (HSK 6)
+
+After full open discussion, all delegates had no objections to the revised neighborhood parking charter and passed it on the spot by a show of hands.
+
+- 通过 (tōng guò) — to approve, to pass (HSK 4)
+- 民主 (mín zhǔ) — democratic (HSK 6)
 
 ---
 
@@ -126,6 +166,11 @@
 - 崩溃 (bēng kuì) — рухнуть, сломаться (HSK 6)
 - 泄密 (xiè mì) — разгласить тайну (HSK 6)
 
+This labyrinthine trade-secret case ran two straight days; faced with mountains of objective evidence, the suspect's defenses finally collapsed.
+
+- 崩溃 (bēng kuì) — to collapse (HSK 6)
+- 泄密 (xiè mì) — to leak secrets (HSK 6)
+
 ---
 
 做语文阅读理解题一定要先仔细审题，看清题目问的是原因还是结果，千万别答非所问。
@@ -134,6 +179,11 @@
 
 - 仔细 (zǐ xì) — внимательно (HSK 4)
 - 理解 (lǐ jiě) — понимать (HSK 4)
+
+On Chinese reading tests, read the prompt carefully first—check whether it asks for cause or effect so you never miss the point.
+
+- 仔细 (zǐ xì) — carefully (HSK 4)
+- 理解 (lǐ jiě) — to understand (HSK 4)
 
 ---
 
@@ -146,6 +196,11 @@
 - 目击 (mù jī) — быть очевидцем (HSK 6)
 - 勇敢 (yǒng gǎn) — смелый (HSK 4)
 
+The cab driver who witnessed the entire crash stepped up bravely, left his contact info, and testified in court as a key witness.
+
+- 目击 (mù jī) — to witness (HSK 6)
+- 勇敢 (yǒng gǎn) — brave (HSK 4)
+
 ---
 
 法律对证人的人身安全提供严密保护，任何威胁或报复证人的行为都将受到从重处罚。
@@ -154,6 +209,11 @@
 
 - 威胁 (wēi xié) — угрожать (HSK 5)
 - 报复 (bào fù) — мстить (HSK 6)
+
+The law strictly protects witnesses' personal safety—anyone threatening or retaliating against a witness faces harsher punishment.
+
+- 威胁 (wēi xié) — to threaten (HSK 5)
+- 报复 (bào fù) — to retaliate (HSK 6)
 
 ---
 
@@ -166,6 +226,11 @@
 - 强制 (qiáng zhì) — принудительный (HSK 6)
 - 联合 (lián hé) — совместный, объединяться (HSK 5)
 
+Targeting rampant forced shopping on tours, tourism officials teamed up with police to crack down hard and shut down several shady agencies.
+
+- 强制 (qiáng zhì) — forced, mandatory (HSK 6)
+- 联合 (lián hé) — joint, to team up (HSK 5)
+
 ---
 
 环保督察组在夜间突击检查中，当场查处了一家偷偷直排未处理工业污水的印染小厂。
@@ -174,6 +239,11 @@
 
 - 突击 (tū jī) — внезапный, рейд (HSK 6)
 - 污水 (wū shuǐ) — сточные воды (HSK 5)
+
+During a surprise night inspection, environmental inspectors caught a small dyeing mill secretly discharging untreated industrial wastewater.
+
+- 突击 (tū jī) — surprise, raid (HSK 6)
+- 污水 (wū shuǐ) — wastewater (HSK 5)
 
 ---
 
@@ -186,6 +256,11 @@
 - 推销 (tuī xiāo) — сбывать, навязывать товар (HSK 6)
 - 受骗 (shòu piàn) — быть обманутым (HSK 5)
 
+Multiple defrauded seniors jointly filed suit in court, demanding damages from the firm that used free checkups as bait to push pricey fake medicine.
+
+- 推销 (tuī xiāo) — to push/promote sales (HSK 6)
+- 受骗 (shòu piàn) — to be scammed (HSK 5)
+
 ---
 
 这名环保律师多年来一直无偿代理污染受害村落的控告案件，帮乡亲们讨回了不少公道。
@@ -194,6 +269,11 @@
 
 - 代理 (dài lǐ) — представлять интересы (HSK 6)
 - 公道 (gōng dào) — справедливость (HSK 6)
+
+This environmental lawyer has represented polluted villages pro bono for years, helping locals win back real justice.
+
+- 代理 (dài lǐ) — to represent (legally) (HSK 6)
+- 公道 (gōng dào) — justice, fairness (HSK 6)
 
 ---
 
@@ -206,6 +286,11 @@
 - 盗窃 (dào qiè) — красть, воровство (HSK 6)
 - 宣判 (xuān pàn) — оглашать приговор (HSK 6)
 
+In its public first-instance verdict, the court sentenced the repeat tomb raider to twelve years in prison plus a 100,000-yuan fine.
+
+- 盗窃 (dào qiè) — to steal, theft (HSK 6)
+- 宣判 (xuān pàn) — to pronounce verdict (HSK 6)
+
 ---
 
 因为案发后主动退赔全部赃款并取得被害人谅解，法官综合考量后依法判处其缓刑。
@@ -214,6 +299,11 @@
 
 - 谅解 (liàng jiě) — прощать, проявлять понимание (HSK 6)
 - 考量 (kǎo liáng) — взвешивать, учитывать (HSK 6)
+
+Because he voluntarily repaid all stolen funds and won the victim's forgiveness, the judge weighed the facts and granted probation.
+
+- 谅解 (liàng jiě) — to forgive, understanding (HSK 6)
+- 考量 (kǎo liáng) — to weigh, to consider (HSK 6)
 
 ---
 
@@ -226,6 +316,11 @@
 - 公平 (gōng píng) — справедливый (HSK 5)
 - 正义 (zhèng yì) — справедливость, правда (HSK 6)
 
+Judicial fairness is society's final line of defense for justice—every case should let citizens see fairness and transparency.
+
+- 公平 (gōng píng) — fair, equitable (HSK 5)
+- 正义 (zhèng yì) — justice (HSK 6)
+
 ---
 
 如今全国各地大力推行智慧法院和在线司法服务，当事人足不出户就能完成网上立案和开庭。
@@ -234,6 +329,11 @@
 
 - 推行 (tuī xíng) — внедрять (HSK 6)
 - 在线 (zài xiàn) — онлайн (HSK 5)
+
+Courts nationwide are rolling out smart online judicial services, letting parties file cases and attend hearings from home.
+
+- 推行 (tuī xíng) — to roll out, to promote (HSK 6)
+- 在线 (zài xiàn) — online (HSK 5)
 
 ---
 
@@ -246,6 +346,11 @@
 - 调皮 (tiáo pí) — озорной, шаловливый (HSK 5)
 - 心爱 (xīn ài) — любимый, дорогой (HSK 6)
 
+My older brother accidentally shattered Mom's prized blue-and-white bowl, and my mischievous little brother dashed straight to the living room to tattle.
+
+- 调皮 (tiáo pí) — mischievous (HSK 5)
+- 心爱 (xīn ài) — beloved, prized (HSK 6)
+
 ---
 
 同事之间有小摩擦最好当面坦诚沟通解决，动不动跑到领导办公室背后告状最伤感情。
@@ -254,6 +359,11 @@
 
 - 摩擦 (mó cā) — трения, конфликт (HSK 6)
 - 坦诚 (tǎn chéng) — откровенный, искренний (HSK 6)
+
+Minor friction among coworkers is best worked out honestly face-to-face—running behind backs to tattle to the boss poisons trust fastest.
+
+- 摩擦 (mó cā) — friction, clash (HSK 6)
+- 坦诚 (tǎn chéng) — candid, honest (HSK 6)
 
 ---
 
@@ -266,6 +376,11 @@
 - 违禁 (wéi jìn) — запрещённый (HSK 6)
 - 携带 (xié dài) — везти при себе (HSK 6)
 
+The tourist brought in undeclared banned plant seeds and was lawfully detained by customs at the airport security lane.
+
+- 违禁 (wéi jìn) — prohibited, banned (HSK 6)
+- 携带 (xié dài) — to carry along (HSK 6)
+
 ---
 
 交警在例行夜查时发现这辆面包车涉嫌无证套牌行驶，当即依法对车辆进行了暂扣扣留。
@@ -274,6 +389,11 @@
 
 - 例行 (lì xíng) — плановый, обычный (HSK 6)
 - 行驶 (xíng shǐ) — ехать (о транспорте) (HSK 5)
+
+During a routine night stop, traffic police suspected the van ran unlicensed cloned plates and immediately impounded the vehicle.
+
+- 例行 (lì xíng) — routine (HSK 6)
+- 行驶 (xíng shǐ) — to drive (of vehicles) (HSK 5)
 
 ---
 
@@ -286,6 +406,11 @@
 - 鉴定 (jiàn dìng) — экспертиза, определять подлинность (HSK 6)
 - 年代 (nián dài) — эпоха, годы (HSK 5)
 
+After forensic labs compared handwriting and paper age closely, experts ruled this antique scroll an authentic late-Qing original.
+
+- 鉴定 (jiàn dìng) — appraisal, authentication (HSK 6)
+- 年代 (nián dài) — era, period (HSK 5)
+
 ---
 
 交警调看十字路口的高清监控后，很快判定这起追尾事故由后车未保持安全车距负全责。
@@ -294,6 +419,11 @@
 
 - 追尾 (zhuī wěi) — въехать сзади (ДТП) (HSK 6)
 - 距离 (jù lí) — дистанция, расстояние (HSK 4)
+
+Reviewing crisp intersection camera footage, traffic police quickly ruled the rear-end crash wholly the trailing driver's fault for tailgating.
+
+- 追尾 (zhuī wěi) — to rear-end (collision) (HSK 6)
+- 距离 (jù lí) — distance (HSK 4)
 
 ---
 
@@ -306,6 +436,11 @@
 - 全面 (quán miàn) — всесторонний, полный (HSK 5)
 - 仓库 (cāng kù) — склад (HSK 6)
 
+Armed with a formal court search warrant, police conducted a thorough, meticulous search of the suspect's home and basement storage.
+
+- 全面 (quán miàn) — comprehensive, full (HSK 5)
+- 仓库 (cāng kù) — warehouse (HSK 6)
+
 ---
 
 保安没有执法权，在超市出口怀疑顾客忘结账时绝不能强行搜查对方的随身背包。
@@ -314,6 +449,11 @@
 
 - 怀疑 (huái yí) — подозревать (HSK 4)
 - 强行 (qiáng xíng) — силой, принудительно (HSK 6)
+
+Store security guards lack police powers—even suspecting unpaid items at checkout, they can never forcibly search a shopper's bag.
+
+- 怀疑 (huái yí) — to suspect (HSK 4)
+- 强行 (qiáng xíng) — forcibly (HSK 6)
 
 ---
 
@@ -326,6 +466,11 @@
 - 霸占 (bà zhàn) — самовольно захватить (HSK 6)
 - 辱骂 (rǔ mà) — оскорблять, ругать (HSK 6)
 
+For hogging another passenger's seat on the high-speed train and abusing train police, the man received five days' administrative detention.
+
+- 霸占 (bà zhàn) — to hog, to occupy forcibly (HSK 6)
+- 辱骂 (rǔ mà) — to verbally abuse (HSK 6)
+
 ---
 
 为了博取网络流量而故意编造地震谣言引发社会恐慌，造谣者很快被公安机关依法拘留。
@@ -334,6 +479,11 @@
 
 - 编造 (biān zào) — выдумывать, сочинять (HSK 6)
 - 恐慌 (kǒng huāng) — паника (HSK 6)
+
+Fabricating earthquake rumors to chase online clicks and spark panic quickly landed the hoaxer in police detention.
+
+- 编造 (biān zào) — to fabricate (HSK 6)
+- 恐慌 (kǒng huāng) — panic (HSK 6)
 
 ---
 
@@ -346,6 +496,11 @@
 - 多数 (duō shù) — большинство (HSK 5)
 - 加强 (jiā qiáng) — усиливать, укреплять (HSK 5)
 
+Yesterday the UN General Assembly overwhelmingly passed a major resolution strengthening global marine conservation.
+
+- 多数 (duō shù) — majority (HSK 5)
+- 加强 (jiā qiáng) — to strengthen (HSK 5)
+
 ---
 
 经过全体股东充分协商，本次年度股东大会最终形成了扩建海外研发中心的正式决议。
@@ -354,6 +509,11 @@
 
 - 股东 (gǔ dōng) — акционер (HSK 6)
 - 扩建 (kuò jiàn) — расширять (здание/объект) (HSK 6)
+
+Following full consultation among all shareholders, the annual meeting formally resolved to expand the overseas R&D center.
+
+- 股东 (gǔ dōng) — shareholder (HSK 6)
+- 扩建 (kuò jiàn) — to expand (facilities) (HSK 6)
 
 ---
 
@@ -366,6 +526,11 @@
 - 假冒 (jiǎ mào) — поддельный, фальшивый (HSK 6)
 - 设备 (shè bèi) — оборудование (HSK 5)
 
+Raiding the counterfeit workshop, police lawfully seized every fake designer handbag, ledger, and machine on site.
+
+- 假冒 (jiǎ mào) — counterfeit, fake (HSK 6)
+- 设备 (shè bèi) — equipment (HSK 5)
+
 ---
 
 因船东长期拖欠港口停泊费和船员工资，海事法院根据申请依法扣押了这艘外籍货轮。
@@ -374,6 +539,11 @@
 
 - 港口 (gǎng kǒu) — порт (HSK 6)
 - 货轮 (huò lún) — грузовое судно (HSK 6)
+
+Because the owner racked up overdue port fees and crew wages, the maritime court legally seized the foreign cargo ship.
+
+- 港口 (gǎng kǒu) — port, harbor (HSK 6)
+- 货轮 (huò lún) — cargo ship (HSK 6)
 
 ---
 
@@ -386,6 +556,11 @@
 - 庄严 (zhuāng yán) — торжественно (HSK 6)
 - 仿冒 (fǎng mào) — подделывать, копировать (HSK 6)
 
+After a three-month open trial, the judge solemnly delivered the final verdict, ordering the infringer to stop copying and pay damages.
+
+- 庄严 (zhuāng yán) — solemnly (HSK 6)
+- 仿冒 (fǎng mào) — to imitate illegally (HSK 6)
+
 ---
 
 这份公正透明的判决书在网上公布后，赢得了法律界人士和普通市民的一致点赞。
@@ -394,6 +569,11 @@
 
 - 透明 (tòu míng) — прозрачный (HSK 5)
 - 公布 (gōng bù) — публиковать, обнародовать (HSK 5)
+
+Posted online, this fair and transparent ruling won unanimous praise from legal professionals and everyday citizens alike.
+
+- 透明 (tòu míng) — transparent (HSK 5)
+- 公布 (gōng bù) — to publish, to release (HSK 5)
 
 ---
 
@@ -406,6 +586,11 @@
 - 专利 (zhuān lì) — патент (HSK 6)
 - 程序 (chéng xù) — процедура, порядок (HSK 5)
 
+After repeated talks failed to settle patent licensing fees, the business dispute finally headed into litigation.
+
+- 专利 (zhuān lì) — patent (HSK 6)
+- 程序 (chéng xù) — procedure, process (HSK 5)
+
 ---
 
 对普通消费者而言，小额诉讼程序费用低廉、周期短，大大降低了依法维权的时间成本。
@@ -414,6 +599,11 @@
 
 - 低廉 (dī lián) — низкий, недорогой (HSK 6)
 - 周期 (zhōu qī) — срок, цикл (HSK 6)
+
+For everyday consumers, small-claims procedures are cheap and fast, dramatically cutting the time cost of defending rights.
+
+- 低廉 (dī lián) — inexpensive, low (HSK 6)
+- 周期 (zhōu qī) — cycle, duration (HSK 6)
 
 ---
 
@@ -426,6 +616,11 @@
 - 隐藏 (yǐn cáng) — прятаться, скрываться (HSK 6)
 - 最终 (zuì zhōng) — в конечном счёте (HSK 5)
 
+No matter how far a criminal flees or how deep they hide, justice catches up—eventually putting them in the dock to face judgment.
+
+- 隐藏 (yǐn cáng) — to hide (HSK 6)
+- 最终 (zuì zhōng) — ultimately, finally (HSK 5)
+
 ---
 
 二战结束后举行的纽伦堡审判，在人类历史上首次以国际法追究了战争罪犯的个人责任。
@@ -434,6 +629,11 @@
 
 - 首次 (shǒu cì) — впервые (HSK 6)
 - 责任 (zé rèn) — ответственность (HSK 4)
+
+Held after World War II, the Nuremberg Trials marked the first time international law held war criminals individually accountable.
+
+- 首次 (shǒu cì) — for the first time (HSK 6)
+- 责任 (zé rèn) — responsibility (HSK 4)
 
 ---
 
@@ -446,6 +646,11 @@
 - 政策 (zhèng cè) — политика, меры (HSK 5)
 - 正式 (zhèng shì) — официально (HSK 4)
 
+Updated personal income-tax deduction rules take formal effect January 1 next year, benefiting tens of millions of working families.
+
+- 政策 (zhèng cè) — policy (HSK 5)
+- 正式 (zhèng shì) — officially, formally (HSK 4)
+
 ---
 
 这份合作协议自双方法人代表签字并加盖公章之日起立即生效，有效期为三年。
@@ -454,6 +659,11 @@
 
 - 合作 (hé zuò) — сотрудничество (HSK 5)
 - 签字 (qiān zì) — подписываться (HSK 5)
+
+This partnership agreement takes immediate effect for three years once both legal representatives sign and stamp it.
+
+- 合作 (hé zuò) — cooperation (HSK 5)
+- 签字 (qiān zì) — to sign (HSK 5)
 
 ---
 
@@ -466,6 +676,11 @@
 - 隐私 (yǐn sī) — личная тайна, приватность (HSK 6)
 - 避免 (bì miǎn) — избегать (HSK 5)
 
+While pursuing the suspect all out, police carefully shielded the victim's privacy to prevent secondary harm.
+
+- 隐私 (yǐn sī) — privacy (HSK 6)
+- 避免 (bì miǎn) — to avoid (HSK 5)
+
 ---
 
 面对电信诈骗受害人焦急自责的情绪，社区志愿者一边耐心安抚，一边帮她整理银行流水报案。
@@ -474,6 +689,11 @@
 
 - 焦急 (jiāo jí) — взволнованный, встревоженный (HSK 5)
 - 自责 (zì zé) — винить себя (HSK 6)
+
+As the scam victim wept with panic and guilt, a community volunteer gently calmed her while organizing bank logs to report it.
+
+- 焦急 (jiāo jí) — anxious, frantic (HSK 5)
+- 自责 (zì zé) — to blame oneself (HSK 6)
 
 ---
 
@@ -486,6 +706,11 @@
 - 运输 (yùn shū) — перевозка, транспортировка (HSK 5)
 - 申请 (shēn qǐng) — подавать заявку (HSK 4)
 
+Crushed hard in transit, every piece of porcelain arrived shattered; I filmed the unboxing and filed a damage claim with the courier.
+
+- 运输 (yùn shū) — transport, shipping (HSK 5)
+- 申请 (shēn qǐng) — to apply for (HSK 4)
+
 ---
 
 因航空公司在没有恶劣天气的情况下单方超售取消航班，乘客们依法向其提出了合理索赔。
@@ -494,6 +719,11 @@
 
 - 合理 (hé lǐ) — разумный, обоснованный (HSK 5)
 - 取消 (qǔ xiāo) — отменять (HSK 5)
+
+When the airline canceled an overbooked flight despite clear skies, passengers lawfully filed reasonable compensation claims.
+
+- 合理 (hé lǐ) — reasonable (HSK 5)
+- 取消 (qǔ xiāo) — to cancel (HSK 5)
 
 ---
 
@@ -506,6 +736,11 @@
 - 劝导 (quàn dǎo) — увещевать, разъяснять (HSK 6)
 - 普遍 (pǔ biàn) — всеобщий, повсеместный (HSK 5)
 
+Traffic officers enforce violation rules strictly and fairly while explaining calmly and politely, winning wide public respect.
+
+- 劝导 (quàn dǎo) — to counsel, to guide (HSK 6)
+- 普遍 (pǔ biàn) — widespread (HSK 5)
+
 ---
 
 如今城管和民警在外出巡查时都会全程开启执法记录仪，让每一个处理环节都公开透明、有据可查。
@@ -514,6 +749,11 @@
 
 - 全程 (quán chéng) — на всём протяжении (HSK 6)
 - 环节 (huán jié) — этап, звено (HSK 6)
+
+City inspectors and police now wear body cameras throughout patrols, keeping every step open, transparent, and auditable.
+
+- 全程 (quán chéng) — throughout (HSK 6)
+- 环节 (huán jié) — step, link (HSK 6)
 
 ---
 
@@ -526,6 +766,11 @@
 - 收集 (shōu jí) — собирать (HSK 5)
 - 果断 (guǒ duàn) — решительно (HSK 6)
 
+When the firm underpaid severance, he gathered timecards and payslips and decisively filed for labor arbitration.
+
+- 收集 (shōu jí) — to collect (HSK 5)
+- 果断 (guǒ duàn) — decisively (HSK 6)
+
 ---
 
 相比耗时较长的跨国法院诉讼，许多国际贸易合同更倾向于约定由权威商事仲裁机构解决争议。
@@ -534,6 +779,11 @@
 
 - 倾向 (qīng xiàng) — склоняться к (HSK 6)
 - 争议 (zhēng yì) — спор, разногласие (HSK 6)
+
+Compared to lengthy cross-border lawsuits, many international trade contracts favor authoritative commercial arbitration to settle disputes.
+
+- 倾向 (qīng xiàng) — to lean toward (HSK 6)
+- 争议 (zhēng yì) — dispute (HSK 6)
 
 ---
 
@@ -546,6 +796,11 @@
 - 经过 (jīng guò) — ход событий (HSK 4)
 - 愿意 (yuàn yì) — быть готовым, хотеть (HSK 3)
 
+I stood right by the bus stop and saw everything clearly—if police need to reconstruct the crash, I'm happy to testify anytime.
+
+- 经过 (jīng guò) — course of events (HSK 4)
+- 愿意 (yuàn yì) — willing (HSK 3)
+
 ---
 
 邻居张大爷为人诚实正直，看到小伙子被误会偷东西，立刻站出来大声替他做证澄清事实。
@@ -554,6 +809,11 @@
 
 - 正直 (zhèng zhí) — честный, прямой (HSK 6)
 - 澄清 (chéng qīng) — прояснять, развеивать (HSK 6)
+
+Honest, upright Uncle Zhang saw the young man wrongly accused of theft and immediately stepped up to testify and clear his name.
+
+- 正直 (zhèng zhí) — upright, honest (HSK 6)
+- 澄清 (chéng qīng) — to clarify (HSK 6)
 
 ---
 
@@ -566,6 +826,11 @@
 - 责令 (zé lìng) — обязать, предписать (HSK 6)
 - 委员会 (wěi yuán huì) — комитет, комиссия (HSK 6)
 
+After two months of gathering evidence, the labor arbitration panel issued its formal award ordering full payment of unpaid wages.
+
+- 责令 (zé lìng) — to order, to mandate (HSK 6)
+- 委员会 (wěi yuán huì) — committee (HSK 6)
+
 ---
 
 国际体育仲裁法庭就这起兴奋剂申诉案作出了最终裁决，维持了原判禁赛两年的处罚决定。
@@ -574,6 +839,11 @@
 
 - 申诉 (shēn sù) — подавать апелляцию, жалобу (HSK 6)
 - 维持 (wéi chí) — оставлять в силе, поддерживать (HSK 5)
+
+The Court of Arbitration for Sport issued a final ruling on the doping appeal, upholding the original two-year ban.
+
+- 申诉 (shēn sù) — to appeal (HSK 6)
+- 维持 (wéi chí) — to uphold (HSK 5)
 
 ---
 
@@ -586,6 +856,11 @@
 - 抄袭 (chāo xí) — плагиатить, списывать (HSK 6)
 - 恶意 (è yì) — злонамеренный (HSK 6)
 
+Fed up with clickbait accounts repeatedly plagiarizing her essays, the writer filed suit to drag them into court.
+
+- 抄袭 (chāo xí) — to plagiarize (HSK 6)
+- 恶意 (è yì) — malicious (HSK 6)
+
 ---
 
 楼上住户半夜频繁装修严重扰民，物业多次劝阻无效后，几位邻居商量着去社区反映告他一状。
@@ -594,3 +869,10 @@
 
 - 劝阻 (quàn zǔ) — отговаривать, пытаться остановить (HSK 6)
 - 频繁 (pín fán) — часто (HSK 6)
+
+When upstairs neighbors kept renovating noisily past midnight despite repeated warnings, several residents talked about reporting them to the committee.
+
+- 劝阻 (quàn zǔ) — to dissuade (HSK 6)
+- 频繁 (pín fán) — frequently (HSK 6)
+
+---

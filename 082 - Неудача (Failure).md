@@ -46,6 +46,11 @@
 - 论文 (lùn wén) — диссертация, дипломная работа (HSK 5)
 - 保存 (bǎo cún) — сохранять (HSK 5)
 
+When her laptop froze and wiped an unsaved week of late-night thesis work, she nearly broke down.
+
+- 论文 (lùn wén) — thesis (HSK 5)
+- 保存 (bǎo cún) — save (HSK 5)
+
 ---
 
 由于盲目扩张加上资金链断裂，这家曾经风光无限的连锁企业短短半年就彻底崩溃了。
@@ -54,6 +59,11 @@
 
 - 扩张 (kuò zhāng) — расширение, экспансия (HSK 6)
 - 断裂 (duàn liè) — разрываться (HSK 6)
+
+Reckless expansion plus a snapped credit line sank the once-glittering chain in six short months.
+
+- 扩张 (kuò zhāng) — expansion (HSK 6)
+- 断裂 (duàn liè) — snap, break (HSK 6)
 
 ---
 
@@ -66,6 +76,11 @@
 - 投诉 (tóu sù) — подавать жалобу (HSK 6)
 - 频繁 (pín fán) — частый (HSK 6)
 
+Homeowners complained loudly about glitchy elevators—we can't let this fizzle out unresolved like last time.
+
+- 投诉 (tóu sù) — complain (HSK 6)
+- 频繁 (pín fán) — frequent (HSK 6)
+
 ---
 
 他们年初兴致勃勃地制定了健身打卡计划，结果坚持不到两周就不了了之了。
@@ -74,6 +89,11 @@
 
 - 制定 (zhì dìng) — составлять, разрабатывать (HSK 5)
 - 坚持 (jiān chí) — упорно держаться (HSK 4)
+
+They kicked off the year firing up a daily gym tracker—then quietly dropped it inside two weeks.
+
+- 制定 (zhì dìng) — draw up (HSK 5)
+- 坚持 (jiān chí) — stick with (HSK 4)
 
 ---
 
@@ -86,6 +106,11 @@
 - 明明 (míng míng) — явно, точно (HSK 5)
 - 居然 (jū rán) — неожиданно, вдруг (HSK 4)
 
+I know for a fact I dropped my keys in the entryway tray last night—how did they vanish into thin air?
+
+- 明明 (míng míng) — clearly (HSK 5)
+- 居然 (jū rán) — unexpectedly (HSK 4)
+
 ---
 
 仓库管理员早上巡查时大吃一惊，头天刚入库的三箱贵重仪器竟然在一夜之间不翼而飞。
@@ -94,6 +119,11 @@
 
 - 贵重 (guì zhòng) — ценный, дорогостоящий (HSK 6)
 - 竟然 (jìng rán) — неожиданно, надо же (HSK 4)
+
+Morning inventory stunned the warehouse clerk: three crates of costly instruments checked in yesterday vanished overnight.
+
+- 贵重 (guì zhòng) — valuable (HSK 6)
+- 竟然 (jìng rán) — shockingly (HSK 4)
 
 ---
 
@@ -106,6 +136,11 @@
 - 功夫 (gōng fu) — усилия, труд (HSK 5)
 - 白费 (bái fèi) — пропасть впустую (HSK 6)
 
+Short bursts ruin language learning—quit halfway at the first plateau and all earlier work evaporates.
+
+- 功夫 (gōng fu) — effort (HSK 5)
+- 白费 (bái fèi) — go to waste (HSK 6)
+
 ---
 
 既然已经决定考取这个专业资格证，就要咬牙坚持到底，千万不要半途而废。
@@ -114,6 +149,11 @@
 
 - 既然 (jì rán) — раз уж (HSK 4)
 - 资格 (zī gé) — квалификация (HSK 5)
+
+Once you decide to pursue that credential, grit your teeth through to the finish instead of quitting halfway.
+
+- 既然 (jì rán) — since (HSK 4)
+- 资格 (zī gé) — qualification (HSK 5)
 
 ---
 
@@ -126,6 +166,11 @@
 - 接待 (jiē dài) — принимать (гостей) (HSK 5)
 - 严谨 (yán jǐn) — строгий, скрупулёзный (HSK 6)
 
+Protocol for this foreign-affairs reception stayed airtight—every post rehearsed three times with zero margin for error.
+
+- 接待 (jiē dài) — host, receive (HSK 5)
+- 严谨 (yán jǐn) — rigorous (HSK 6)
+
 ---
 
 发货前麻烦你再对照清单把数量清点一遍，免得装错了货给客户造成不必要的差错。
@@ -134,6 +179,11 @@
 
 - 清单 (qīng dān) — список, накладная (HSK 6)
 - 免得 (miǎn de) — чтобы не (HSK 6)
+
+Double-check counts against the packing list before shipping so mix-ups don't frustrate clients.
+
+- 清单 (qīng dān) — list, manifest (HSK 6)
+- 免得 (miǎn de) — lest, to avoid (HSK 6)
 
 ---
 
@@ -146,6 +196,11 @@
 - 作弊 (zuò bì) — жульничать, списывать (HSK 6)
 - 奖牌 (jiǎng pái) — медаль (HSK 5)
 
+Losing squarely to a stronger rival hurts less than living with a medal tainted by cheating.
+
+- 作弊 (zuò bì) — cheat (HSK 6)
+- 奖牌 (jiǎng pái) — medal (HSK 5)
+
 ---
 
 那场惨败让全队上下深感耻辱，回到基地后大家卧薪尝胆，誓要在下个赛季把冠军夺回来。
@@ -154,6 +209,11 @@
 
 - 基地 (jī dì) — база (HSK 6)
 - 冠军 (guàn jūn) — чемпион (HSK 5)
+
+That crushing defeat stung deeply, driving the squad to train ruthlessly back at base for next season's rematch.
+
+- 基地 (jī dì) — base (HSK 6)
+- 冠军 (guàn jūn) — champion (HSK 5)
 
 ---
 
@@ -166,6 +226,11 @@
 - 演讲 (yǎn jiǎng) — выступать с речью (HSK 5)
 - 当众 (dāng zhòng) — прилюдно (HSK 6)
 
+Rehearse your script well beforehand so stage fright won't make you freeze in front of hundreds.
+
+- 演讲 (yǎn jiǎng) — speech (HSK 5)
+- 当众 (dāng zhòng) — in public (HSK 6)
+
 ---
 
 不懂装懂迟早会出丑，虚心向行家请教不仅不会丢面子，反而能学到真本事。
@@ -174,6 +239,11 @@
 
 - 虚心 (xū xīn) — скромный, открытый к советам (HSK 5)
 - 请教 (qǐng jiào) — обращаться за советом (HSK 5)
+
+Faking expertise always backfires—asking pros humbly saves face and actually teaches you.
+
+- 虚心 (xū xīn) — humble (HSK 5)
+- 请教 (qǐng jiào) — seek advice (HSK 5)
 
 ---
 
@@ -186,6 +256,11 @@
 - 致命 (zhì mìng) — роковой, смертельный (HSK 6)
 - 失误 (shī wù) — ошибка, промах (HSK 6)
 
+A fatal blunder in the final two minutes sent the defending champs crashing out in overtime.
+
+- 致命 (zhì mìng) — fatal (HSK 6)
+- 失误 (shī wù) — mistake (HSK 6)
+
 ---
 
 市场竞争残酷而现实，任何不重视产品质量和用户体验的品牌，迟早都会被淘汰出局。
@@ -194,6 +269,11 @@
 
 - 残酷 (cán kù) — жестокий, суровый (HSK 6)
 - 淘汰 (táo tài) — отсеивать, вытеснять (HSK 6)
+
+Markets stay ruthless—any brand neglecting quality or users gets pushed out sooner or later.
+
+- 残酷 (cán kù) — brutal (HSK 6)
+- 淘汰 (táo tài) — eliminate (HSK 6)
 
 ---
 
@@ -206,6 +286,11 @@
 - 方案 (fāng àn) — план, проект (HSK 5)
 - 于事无补 (yú shì wú bǔ) — делу не поможет (HSK 6)
 
+Silent while we shaped the plan, now playing Monday-morning quarterback after things broke helps nobody.
+
+- 方案 (fāng àn) — plan (HSK 5)
+- 于事无补 (yú shì wú bǔ) — of no help (HSK 6)
+
 ---
 
 老张最讨厌那种事前不给建议、事后专爱指责别人放马后炮的人。
@@ -214,6 +299,11 @@
 
 - 讨厌 (tǎo yàn) — терпеть не мочь (HSK 4)
 - 指责 (zhǐ zé) — упрекать, обвинять (HSK 5)
+
+Old Zhang can't stand people who skip offering ideas upfront yet leap in to blame afterward.
+
+- 讨厌 (tǎo yàn) — dislike, hate (HSK 4)
+- 指责 (zhǐ zé) — blame, criticize (HSK 5)
 
 ---
 
@@ -226,6 +316,11 @@
 - 决赛 (jué sài) — финал (HSK 5)
 - 防守 (fáng shǒu) — защита (HSK 6)
 
+In round four of the title bout, the challenger caught an opening and dropped the defending champ flat.
+
+- 决赛 (jué sài) — final (HSK 5)
+- 防守 (fáng shǒu) — defense (HSK 6)
+
 ---
 
 那些暂时的病痛和挫折并没有把乐观的她打倒，反而让她更加珍惜生命中的每一天。
@@ -234,6 +329,11 @@
 
 - 乐观 (lè guān) — оптимистичный (HSK 5)
 - 珍惜 (zhēn xī) — ценить, беречь (HSK 5)
+
+Temporary illness and setbacks never broke her sunny spirit—they only sharpened her gratitude for each day.
+
+- 乐观 (lè guān) — optimistic (HSK 5)
+- 珍惜 (zhēn xī) — cherish (HSK 5)
 
 ---
 
@@ -246,6 +346,11 @@
 - 错过 (cuò guò) — упустить, опоздать на (HSK 5)
 - 紧接着 (jǐn jiē zhe) — сразу вслед за этим (HSK 5)
 
+Pure rotten luck today—first I missed the early bus by seconds, then down poured a wall of rain.
+
+- 错过 (cuò guò) — miss (HSK 5)
+- 紧接着 (jǐn jiē zhe) — immediately after (HSK 5)
+
 ---
 
 他每次跟我们一起爬山总碰上阴雨天，大家笑着调侃说以后出门得提前避开他的倒霉运气。
@@ -254,6 +359,11 @@
 
 - 运气 (yùn qi) — удача, везение (HSK 4)
 - 避开 (bì kāi) — избегать (HSK 5)
+
+Every hike he joins hits rain, so friends tease that we should dodge his cursed weather luck.
+
+- 运气 (yùn qi) — luck (HSK 4)
+- 避开 (bì kāi) — avoid (HSK 5)
 
 ---
 
@@ -266,6 +376,11 @@
 - 车祸 (chē huò) — автокатастрофа (HSK 5)
 - 万一 (wàn yī) — а вдруг, на случай если (HSK 5)
 
+Running a red light to shave a few seconds isn't remotely worth risking a wreck.
+
+- 车祸 (chē huò) — car crash (HSK 5)
+- 万一 (wàn yī) — in case (HSK 5)
+
 ---
 
 如果一家工厂为了省一点环保处理费而污染整条河流，遭到重罚和停产整顿实在得不偿失。
@@ -274,6 +389,11 @@
 
 - 污染 (wū rǎn) — загрязнять (HSK 4)
 - 整顿 (zhěng dùn) — наводить порядок (HSK 6)
+
+Saving a bit on waste treatment only to foul a whole river, draw heavy fines, and get shut down never pays.
+
+- 污染 (wū rǎn) — pollute (HSK 4)
+- 整顿 (zhěng dùn) — rectify (HSK 6)
 
 ---
 
@@ -286,6 +406,11 @@
 - 承认 (chéng rèn) — признавать (HSK 5)
 - 教训 (jiào xun) — урок, вывод (HSK 5)
 
+Mistakes happen—owning them squarely, drawing the lesson, and not repeating them is what counts.
+
+- 承认 (chéng rèn) — admit (HSK 5)
+- 教训 (jiào xun) — lesson (HSK 5)
+
 ---
 
 这次项目延期主要是我沟通协调不到位造成的，所有的过错都由我一个人承担。
@@ -294,6 +419,11 @@
 
 - 延期 (yán qī) — отсрочка, задержка (HSK 6)
 - 协调 (xié tiáo) — координировать (HSK 5)
+
+This delay came from my shaky coordination—I'm taking full responsibility.
+
+- 延期 (yán qī) — delay (HSK 6)
+- 协调 (xié tiáo) — coordinate (HSK 5)
 
 ---
 
@@ -306,6 +436,11 @@
 - 诚实 (chéng shí) — честный (HSK 4)
 - 看不起 (kàn bu qǐ) — смотреть свысока (HSK 5)
 
+Honest labor carries zero shame—freeloading and laziness are what truly lose respect.
+
+- 诚实 (chéng shí) — honest (HSK 4)
+- 看不起 (kàn bu qǐ) — look down on (HSK 5)
+
 ---
 
 刚才在众人面前把这么简单的一道常识题答错了，小周顿时红着脸觉得特别丢脸。
@@ -314,6 +449,11 @@
 
 - 常识 (cháng shí) — общеизвестные знания (HSK 5)
 - 顿时 (dùn shí) — мгновенно (HSK 6)
+
+Missing such an easy trivia question in front of everyone left Xiao Zhou blushing crimson.
+
+- 常识 (cháng shí) — common knowledge (HSK 5)
+- 顿时 (dùn shí) — instantly (HSK 6)
 
 ---
 
@@ -326,6 +466,11 @@
 - 遵守 (zūn shǒu) — соблюдать (HSK 4)
 - 喧哗 (xuān huá) — шуметь, галдеть (HSK 6)
 
+Respect local etiquette abroad—littering and shouting publicly reflect badly on everyone.
+
+- 遵守 (zūn shǒu) — abide by (HSK 4)
+- 喧哗 (xuān huá) — make a racket (HSK 6)
+
 ---
 
 不会就虚心问老师，这根本不算丢人，真正遗憾的是怕丢人一直藏着问题不去弄懂。
@@ -334,6 +479,11 @@
 
 - 根本 (gēn běn) — вовсе, в корне (HSK 5)
 - 遗憾 (yí hàn) — досадный, сожаление (HSK 5)
+
+Asking a teacher when stuck isn't shameful—hiding confusion out of pride is the real pity.
+
+- 根本 (gēn běn) — at all (HSK 5)
+- 遗憾 (yí hàn) — pity, regret (HSK 5)
 
 ---
 
@@ -346,6 +496,11 @@
 - 现场 (xiàn chǎng) — место происшествия (HSK 5)
 - 引起 (yǐn qǐ) — вызывать (HSK 4)
 
+After inspecting the crash site, traffic police ruled the rear-end wreck stemmed entirely from the trailing driver glancing at his phone.
+
+- 现场 (xiàn chǎng) — scene (HSK 5)
+- 引起 (yǐn qǐ) — cause (HSK 4)
+
 ---
 
 由于工作人员核对名单时的重大过失，导致两位获奖嘉宾的名字被漏印在了手册上。
@@ -354,6 +509,11 @@
 
 - 嘉宾 (jiā bīn) — почётный гость (HSK 5)
 - 手册 (shǒu cè) — буклет, справочник (HSK 6)
+
+A sloppy name-check left two honored guests' names missing from the printed booklet.
+
+- 嘉宾 (jiā bīn) — honored guest (HSK 5)
+- 手册 (shǒu cè) — booklet (HSK 6)
 
 ---
 
@@ -366,6 +526,11 @@
 - 销售 (xiāo shòu) — продажи (HSK 5)
 - 拜访 (bài fǎng) — наносить визит (HSK 5)
 
+Early in sales, getting doors slammed shut ten times a day felt routine—yet he never thought of quitting.
+
+- 销售 (xiāo shòu) — sales (HSK 5)
+- 拜访 (bài fǎng) — visit, call on (HSK 5)
+
 ---
 
 办事如果不先弄清楚人家的规定就贸然上门请求通融，十有八九会在门外碰钉子。
@@ -374,6 +539,11 @@
 
 - 贸然 (mào rán) — опрометчиво, с бухты-барахты (HSK 6)
 - 请求 (qǐng qiú) — просить (HSK 5)
+
+Barging in asking favors without checking rules first almost always gets a cold shoulder.
+
+- 贸然 (mào rán) — rashly (HSK 6)
+- 请求 (qǐng qiú) — request (HSK 5)
 
 ---
 
@@ -386,6 +556,11 @@
 - 空想 (kōng xiǎng) — пустые мечтания (HSK 6)
 - 行动 (xíng dòng) — действовать (HSK 5)
 
+Daydreaming without rolling up your sleeves leaves even the sharpest minds empty-handed.
+
+- 空想 (kōng xiǎng) — idle daydreaming (HSK 6)
+- 行动 (xíng dòng) — take action (HSK 5)
+
 ---
 
 他大学毕业后换了五六份工作却总嫌苦嫌累，眼看快三十岁了依然一事无成，心里十分焦虑。
@@ -394,6 +569,11 @@
 
 - 焦虑 (jiāo lǜ) — тревога, беспокойство (HSK 6)
 - 依然 (yī rán) — по-прежнему (HSK 5)
+
+Hopping through five or six jobs since college whenever things got tough left him anxious nearing thirty with little to show.
+
+- 焦虑 (jiāo lǜ) — anxious (HSK 6)
+- 依然 (yī rán) — still (HSK 5)
 
 ---
 
@@ -406,6 +586,11 @@
 - 晴空 (qíng kōng) — ясное небо (HSK 5)
 - 下班 (xià bān) — заканчивать работу (HSK 4)
 
+I pack an umbrella every day—of course the one clear morning I leave it home, work ends in a downpour.
+
+- 晴空 (qíng kōng) — clear sky (HSK 5)
+- 下班 (xià bān) — get off work (HSK 4)
+
 ---
 
 大家都劝他别在股市最高点盲目加仓，可他偏偏不听劝，结果没过一周就被套牢了。
@@ -414,6 +599,11 @@
 
 - 劝 (quàn) — уговаривать, советовать (HSK 5)
 - 盲目 (máng mù) — слепо (HSK 6)
+
+Everyone begged him not to buy more at the market peak, yet he refused to listen and got stuck underwater inside a week.
+
+- 劝 (quàn) — advise, urge (HSK 5)
+- 盲目 (máng mù) — blindly (HSK 6)
 
 ---
 
@@ -426,6 +616,11 @@
 - 沉迷 (chén mí) — погрязнуть, чрезмерно увлечься (HSK 6)
 - 下场 (xià chǎng) — участь, печальный финал (HSK 6)
 
+Hooked on online gambling, he burned through years of savings in two years flat and ended up wiped out.
+
+- 沉迷 (chén mí) — addicted to (HSK 6)
+- 下场 (xià chǎng) — sorry end (HSK 6)
+
 ---
 
 千万别轻信所谓稳赚不赔的地下非法集资，不少受害人把全部身家押进去，最后倾家荡产。
@@ -434,6 +629,11 @@
 
 - 轻信 (qīng xìn) — легкомысленно верить (HSK 6)
 - 非法 (fēi fǎ) — незаконный (HSK 6)
+
+Never fall for 'guaranteed-profit' underground schemes—plenty of victims bet everything and lost the farm.
+
+- 轻信 (qīng xìn) — gullibly believe (HSK 6)
+- 非法 (fēi fǎ) — illegal (HSK 6)
 
 ---
 
@@ -446,6 +646,11 @@
 - 条款 (tiáo kuǎn) — пункт, условие договора (HSK 6)
 - 仔细 (zǐ xì) — внимательно (HSK 4)
 
+Read every line of fine print before signing, or signing blindly leaves you eating the loss.
+
+- 条款 (tiáo kuǎn) — clause (HSK 6)
+- 仔细 (zǐ xì) — carefully (HSK 4)
+
 ---
 
 常言道吃亏是福，和亲戚朋友相处时偶尔多付出一点，没必要事事都算得那么精明。
@@ -454,6 +659,11 @@
 
 - 相处 (xiāng chǔ) — ладить, общаться (HSK 5)
 - 付出 (fù chū) — отдавать, вкладывать (HSK 5)
+
+Taking the occasional small hit with friends and family isn't a loss—no need to nickel-and-dime everything.
+
+- 相处 (xiāng chǔ) — get along (HSK 5)
+- 付出 (fù chū) — give, contribute (HSK 5)
 
 ---
 
@@ -466,6 +676,11 @@
 - 转账 (zhuǎn zhàng) — переводить деньги (HSK 5)
 - 诈骗 (zhà piàn) — мошенничество (HSK 6)
 
+Police warn residents never to trust calls claiming to be authorities demanding transfers to 'verify funds'—every one is a trap.
+
+- 转账 (zhuǎn zhàng) — transfer money (HSK 5)
+- 诈骗 (zhà piàn) — fraud (HSK 6)
+
 ---
 
 老王一眼就识破了推销员免费送礼物的营销圈套，礼貌地谢绝后便转身离开了。
@@ -474,6 +689,11 @@
 
 - 识破 (shí pò) — раскусить, разоблачить (HSK 6)
 - 礼貌 (lǐ mào) — вежливый (HSK 4)
+
+Old Wang saw straight through the 'free gift' sales trap, politely declined, and walked away.
+
+- 识破 (shí pò) — see through (HSK 6)
+- 礼貌 (lǐ mào) — polite (HSK 4)
 
 ---
 
@@ -486,6 +706,11 @@
 - 意外 (yì wài) — неожиданный (HSK 5)
 - 调整 (tiáo zhěng) — перестраивать, корректировать (HSK 5)
 
+Shaking off a surprise round-one loss, the young volleyball squad reset and ripped off three straight wins to advance.
+
+- 意外 (yì wài) — unexpected (HSK 5)
+- 调整 (tiáo zhěng) — adjust (HSK 5)
+
 ---
 
 一次考研失利并不足以定义你的人生，只要认真复盘薄弱环节，明年完全可以卷土重来。
@@ -494,6 +719,11 @@
 
 - 薄弱 (bó ruò) — слабый, уязвимый (HSK 6)
 - 环节 (huán jié) — звено, участок (HSK 6)
+
+One missed grad-school shot doesn't define you—shore up weak spots and come back swinging next year.
+
+- 薄弱 (bó ruò) — weak (HSK 6)
+- 环节 (huán jié) — link, area (HSK 6)
 
 ---
 
@@ -506,6 +736,11 @@
 - 推销 (tuī xiāo) — навязывать товар, продавать (HSK 6)
 - 幸好 (xìng hǎo) — к счастью (HSK 5)
 
+Grandma nearly fell for the supplement pitch—thankfully her grandson stepped in right before the transfer went through.
+
+- 推销 (tuī xiāo) — push, sell (HSK 6)
+- 幸好 (xìng hǎo) — thankfully (HSK 5)
+
 ---
 
 网购时尽量选择信誉良好的正规官方旗舰店，切莫因为贪图过低价格而上当受骗。
@@ -514,6 +749,11 @@
 
 - 信誉 (xìn yù) — репутация, доверие (HSK 6)
 - 正规 (zhèng guī) — официальный, надёжный (HSK 5)
+
+Stick to official flagship stores online instead of risking scams over suspiciously low prices.
+
+- 信誉 (xìn yù) — reputation (HSK 6)
+- 正规 (zhèng guī) — official (HSK 5)
 
 ---
 
@@ -526,6 +766,11 @@
 - 精密 (jīng mì) — высокоточный (HSK 6)
 - 尺寸 (chǐ cun) — размер (HSK 5)
 
+Machining precision aerospace parts, even a 0.01 mm error scraps the entire batch.
+
+- 精密 (jīng mì) — high-precision (HSK 6)
+- 尺寸 (chǐ cun) — size (HSK 5)
+
 ---
 
 为了把实验数据的测量误差降到最低，课题组反复校准了所有传感器并做了十组平行测试。
@@ -534,6 +779,11 @@
 
 - 测量 (cè liáng) — измерять (HSK 6)
 - 测试 (cè shì) — тест, испытание (HSK 5)
+
+To squeeze measurement error down to zero, the lab recalibrated every sensor across ten parallel runs.
+
+- 测量 (cè liáng) — measure (HSK 6)
+- 测试 (cè shì) — test (HSK 5)
 
 ---
 
@@ -546,6 +796,11 @@
 - 原料 (yuán liào) — сырьё (HSK 5)
 - 期限 (qī xiàn) — срок (HSK 6)
 
+Three days from delivery, a key supplier suddenly halted production, leaving the plant chief thoroughly stuck.
+
+- 原料 (yuán liào) — raw materials (HSK 5)
+- 期限 (qī xiàn) — deadline (HSK 6)
+
 ---
 
 正当大家面对这道棘手的技术故障一筹莫展时，刚出差回来的老工程师一眼就找出了症结所在。
@@ -554,6 +809,11 @@
 
 - 故障 (gù zhàng) — неисправность, сбой (HSK 6)
 - 工程师 (gōng chéng shī) — инженер (HSK 5)
+
+Just as everyone stared helplessly at the stubborn fault, the veteran engineer back from travel spotted the root cause in seconds.
+
+- 故障 (gù zhàng) — malfunction (HSK 6)
+- 工程师 (gōng chéng shī) — engineer (HSK 5)
 
 ---
 
@@ -566,6 +826,11 @@
 - 恶习 (è xí) — дурная привычка (HSK 6)
 - 和睦 (hé mù) — мир, согласие (HSK 6)
 
+Nine gamblers out of ten lose—getting hooked wrecks both savings and family peace.
+
+- 恶习 (è xí) — bad habit (HSK 6)
+- 和睦 (hé mù) — harmony (HSK 6)
+
 ---
 
 投资理财讲究的是理性分析和分散风险，千万不要抱着孤注一掷的心态去盲目赌一把。
@@ -574,6 +839,11 @@
 
 - 理性 (lǐ xìng) — рациональный (HSK 6)
 - 分散 (fēn sàn) — распределять, рассредоточивать (HSK 6)
+
+Smart investing relies on calm analysis and spreading risk—never reckless all-in gambles.
+
+- 理性 (lǐ xìng) — rational (HSK 6)
+- 分散 (fēn sàn) — spread, diversify (HSK 6)
 
 ---
 
@@ -586,6 +856,11 @@
 - 集中 (jí zhōng) — концентрироваться (HSK 5)
 - 明显 (míng xiǎn) — заметно (HSK 5)
 
+Since getting hooked on late-night short videos, Xiao Ming struggles to focus and his math grades slipped noticeably.
+
+- 集中 (jí zhōng) — focus (HSK 5)
+- 明显 (míng xiǎn) — noticeably (HSK 5)
+
 ---
 
 学如逆水行舟，不进则退，哪怕拿到了不错的成绩也不能骄傲松懈，否则很快就会退步。
@@ -594,3 +869,8 @@
 
 - 骄傲 (jiāo ào) — зазнаваться, гордый (HSK 4)
 - 松懈 (sōng xiè) — расслабляться (HSK 6)
+
+Learning is rowing upstream—stop moving forward and even top scorers slide backward fast.
+
+- 骄傲 (jiāo ào) — arrogant (HSK 4)
+- 松懈 (sōng xiè) — slack off (HSK 6)

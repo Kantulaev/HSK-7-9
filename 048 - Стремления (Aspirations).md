@@ -78,6 +78,11 @@
 - 加班 (jiā bān) — работать сверхурочно (HSK 4)
 - 休息 (xiū xi) — отдыхать (HSK 2)
 
+After several straight days of overtime, his eyelids were fighting to stay open—he couldn't wait for 6 PM Friday to race home and rest.
+
+- 加班 (jiā bān) — to work overtime (HSK 4)
+- 休息 (xiū xi) — to rest (HSK 2)
+
 ---
 
 天气闷热了好几天，农田里的庄稼都快蔫了，农民伯伯巴不得今晚赶紧下一场透雨。
@@ -86,6 +91,11 @@
 
 - 闷热 (mēn rè) — душный и жаркий (HSK 6)
 - 庄稼 (zhuāng jia) — посевы, хлеба (HSK 6)
+
+After days of stifling heat leaving crops drooping, farmers can't wait for a soaking rainstorm tonight.
+
+- 闷热 (mēn rè) — stuffy and hot (HSK 6)
+- 庄稼 (zhuāng jia) — crops (HSK 6)
 
 ---
 
@@ -98,6 +108,11 @@
 - 远大 (yuǎn dà) — грандиозный, далёкий (HSK 6)
 - 耐心 (nài xīn) — терпение (HSK 4)
 
+Young people need both lofty ambitions reaching for the stars and grounded patience to start with small steps.
+
+- 远大 (yuǎn dà) — lofty, far-reaching (HSK 6)
+- 耐心 (nài xīn) — patience (HSK 4)
+
 ---
 
 这家新成立的实验室科研经费充足、氛围开放，吸引了大批怀揣抱负的青年才俊前来施展才华。
@@ -106,6 +121,11 @@
 
 - 经费 (jīng fèi) — финансирование, средства (HSK 6)
 - 才华 (cái huá) — талант, дарование (HSK 6)
+
+Well-funded and open in spirit, this new lab drew plenty of ambitious young talents eager to showcase their gifts.
+
+- 经费 (jīng fèi) — funding (HSK 6)
+- 才华 (cái huá) — talent (HSK 6)
 
 ---
 
@@ -118,6 +138,11 @@
 - 严厉 (yán lì) — строгий, суровый (HSK 6)
 - 误会 (wù huì) — неправильно понять (HSK 4)
 
+His words just now sounded harsh, yet his real intent was warning you away from a trap—don't misread his goodwill.
+
+- 严厉 (yán lì) — strict, harsh (HSK 6)
+- 误会 (wù huì) — to misunderstand (HSK 4)
+
 ---
 
 断章取义地截取一句话放在网上炒作，往往会彻底歪曲发言者原本的本意。
@@ -126,6 +151,11 @@
 
 - 歪曲 (wāi qū) — искажать (HSK 6)
 - 炒作 (chǎo zuò) — раздувать шумиху, хайпить (HSK 6)
+
+Ripping a single line out of context for online hype completely twists the speaker's original meaning.
+
+- 歪曲 (wāi qū) — to distort (HSK 6)
+- 炒作 (chǎo zuò) — to hype (HSK 6)
 
 ---
 
@@ -138,6 +168,11 @@
 - 识别 (shí bié) — распознавать (HSK 6)
 - 屏蔽 (píng bì) — блокировать, скрывать (HSK 6)
 
+Platform algorithm updates now swiftly detect and block rule-breaking shops hiring troll armies to drop malicious one-star reviews on rivals.
+
+- 识别 (shí bié) — to identify, to detect (HSK 6)
+- 屏蔽 (píng bì) — to block, to hide (HSK 6)
+
 ---
 
 善意提醒与恶意中伤有着本质区别，发表评论前不妨先换位思考，多留几分口德。
@@ -146,6 +181,11 @@
 
 - 本质 (běn zhì) — суть, природа (HSK 5)
 - 评论 (píng lùn) — комментировать, комментарий (HSK 5)
+
+Well-meaning reminders differ fundamentally from vicious slander—pause to walk in the other person's shoes before posting a comment.
+
+- 本质 (běn zhì) — essence, nature (HSK 5)
+- 评论 (píng lùn) — to comment (HSK 5)
 
 ---
 
@@ -158,6 +198,11 @@
 - 清醒 (qīng xǐng) — трезвый, ясный (ум) (HSK 6)
 - 幻想 (huàn xiǎng) — фантазировать, иллюзия (HSK 5)
 
+Facing a relationship beyond saving, she finally woke up to reality and stopped clinging to one-sided wishful fantasies.
+
+- 清醒 (qīng xǐng) — clear-headed, sober (HSK 6)
+- 幻想 (huàn xiǎng) — fantasy (HSK 5)
+
 ---
 
 别看老陈平时话不多，但他对修复古书画却是一片痴心，常常在工作室里一坐就是一整天。
@@ -166,6 +211,11 @@
 
 - 修复 (xiū fù) — реставрировать (HSK 6)
 - 平时 (píng shí) — обычно, в будни (HSK 4)
+
+Quiet as Old Chen usually is, he is utterly devoted to restoring antique scrolls—often sitting all day at his workbench.
+
+- 修复 (xiū fù) — to restore (HSK 6)
+- 平时 (píng shí) — usually, ordinarily (HSK 4)
 
 ---
 
@@ -178,6 +228,11 @@
 - 规模 (guī mó) — масштаб (HSK 5)
 - 良心 (liáng xīn) — совесть (HSK 6)
 
+No matter how huge a company grows or how much profit it makes, it must never forget its founding purpose: honest, quality products.
+
+- 规模 (guī mó) — scale (HSK 5)
+- 良心 (liáng xīn) — conscience (HSK 6)
+
 ---
 
 设立这项青少年科技奖的初衷，是鼓励孩子们敢于提出奇思妙想，而不是只为了应付升学加分。
@@ -186,6 +241,11 @@
 
 - 鼓励 (gǔ lì) — поощрять (HSK 4)
 - 应付 (yìng fu) — отделываться, справляться формально (HSK 5)
+
+This youth science prize was founded to spark wild, original ideas—not just pad college admissions points.
+
+- 鼓励 (gǔ lì) — to encourage (HSK 4)
+- 应付 (yìng fu) — to go through the motions (HSK 5)
 
 ---
 
@@ -198,6 +258,11 @@
 - 调皮 (tiáo pí) — озорной (HSK 5)
 - 作对 (zuò duì) — идти наперекор (HSK 6)
 
+Before the freshly mopped floor even dried, the cheeky puppy trotted right in with muddy paws as if trying to spite me on purpose.
+
+- 调皮 (tiáo pí) — mischievous (HSK 5)
+- 作对 (zuò duì) — to oppose, to act against (HSK 6)
+
 ---
 
 他不是存心隐瞒这件事，只是怕你刚出院身体还虚弱，听了以后平白无故替家里着急上火。
@@ -206,6 +271,11 @@
 
 - 隐瞒 (yǐn mán) — скрывать (HSK 6)
 - 虚弱 (xū ruò) — слабый (HSK 6)
+
+He didn't hide the news on purpose—he just worried you'd stress unnecessarily right after leaving the hospital.
+
+- 隐瞒 (yǐn mán) — to conceal (HSK 6)
+- 虚弱 (xū ruò) — weak (HSK 6)
 
 ---
 
@@ -218,6 +288,11 @@
 - 预报 (yù bào) — прогноз (HSK 5)
 - 凉爽 (liáng shuǎng) — прохладный (HSK 5)
 
+The city marathon kicks off tomorrow; forecasts mention possible showers, so here's hoping morning turns cool and clear.
+
+- 预报 (yù bào) — forecast (HSK 5)
+- 凉爽 (liáng shuǎng) — cool and pleasant (HSK 5)
+
 ---
 
 苏轼那句“但愿人长久，千里共婵娟”道尽了游子思念亲人的深情，流传千年至今依然动人。
@@ -226,6 +301,11 @@
 
 - 思念 (sī niàn) — скучать, тосковать (HSK 5)
 - 动人 (dòng rén) — трогательный (HSK 6)
+
+Su Shi's line—"May we live long and share the moon across a thousand miles"—captures longing across distance and still moves readers centuries on.
+
+- 思念 (sī niàn) — to miss, to long for (HSK 5)
+- 动人 (dòng rén) — touching, moving (HSK 6)
 
 ---
 
@@ -238,6 +318,11 @@
 - 临近 (lín jìn) — приближаться (HSK 6)
 - 堆积 (duī jī) — накапливаться (HSK 6)
 
+With exam-week assignments piling sky-high, he's so swamped he wishes he could split himself into two people working at once.
+
+- 临近 (lín jìn) — to approach (HSK 6)
+- 堆积 (duī jī) — to pile up (HSK 6)
+
 ---
 
 听说失散多年的儿时发小今天要来家里做客，她兴奋得恨不得马上冲去车站接人。
@@ -246,6 +331,11 @@
 
 - 兴奋 (xīng fèn) — взволнованный, радостный (HSK 4)
 - 做客 (zuò kè) — быть в гостях (HSK 5)
+
+Hearing her long-lost childhood best friend was visiting today, she was so thrilled she could barely resist racing straight to the station.
+
+- 兴奋 (xīng fèn) — excited (HSK 4)
+- 做客 (zuò kè) — to visit as a guest (HSK 5)
 
 ---
 
@@ -258,6 +348,11 @@
 - 毫无 (háo wú) — совершенно не иметь (HSK 6)
 - 务实 (wù shí) — прагматичный (HSK 6)
 
+Daydreaming in bed about overnight riches gets nowhere—improving life takes a grounded plan executed one steady step at a time.
+
+- 毫无 (háo wú) — not have at all (HSK 6)
+- 务实 (wù shí) — pragmatic (HSK 6)
+
 ---
 
 很多当年被视为天方夜谭的科幻空想，随着人工智能与航天技术的飞跃，如今竟然都变成了现实。
@@ -266,6 +361,11 @@
 
 - 飞跃 (fēi yuè) — скачок, стремительный рост (HSK 6)
 - 现实 (xiàn shí) — реальность (HSK 5)
+
+Plenty of sci-fi daydreams once mocked as fantasy have actually come true thanks to leaps in AI and aerospace.
+
+- 飞跃 (fēi yuè) — leap, jump (HSK 6)
+- 现实 (xiàn shí) — reality (HSK 5)
 
 ---
 
@@ -278,6 +378,11 @@
 - 专辑 (zhuān jí) — музыкальный альбом (HSK 6)
 - 专门 (zhuān mén) — специально (HSK 4)
 
+A diehard classical vinyl fan, he actually flew all the way to London just to hunt down one out-of-print album.
+
+- 专辑 (zhuān jí) — album (HSK 6)
+- 专门 (zhuān mén) — specially (HSK 4)
+
 ---
 
 市场进入狂热炒作阶段时，理性投资者更应该保持冷静头脑，千万不要盲目追高接盘。
@@ -286,6 +391,11 @@
 
 - 理性 (lǐ xìng) — рациональный (HSK 6)
 - 盲目 (máng mù) — слепо, бездумно (HSK 6)
+
+When hype whips markets into a frenzy, level-headed investors keep cool heads and refuse to blindly chase peaks.
+
+- 理性 (lǐ xìng) — rational (HSK 6)
+- 盲目 (máng mù) — blindly (HSK 6)
 
 ---
 
@@ -298,6 +408,11 @@
 - 降温 (jiàng wēn) — похолодание (HSK 5)
 - 沙发 (shā fā) — диван (HSK 4)
 
+Windy and chilly outside this weekend, I curled up on the sofa under a blanket with a book—way too lazy to dress and head out.
+
+- 降温 (jiàng wēn) — temperature drop (HSK 5)
+- 沙发 (shā fā) — sofa (HSK 4)
+
 ---
 
 跟这种只认死理、完全听不进别人意见的人争辩太耗神了，我干脆闭嘴懒得再搭理他。
@@ -306,6 +421,11 @@
 
 - 争辩 (zhēng biàn) — спорить, препираться (HSK 6)
 - 意见 (yì jiàn) — мнение (HSK 4)
+
+Arguing with someone this pigheaded who refuses to listen just drains energy—I shut up and stopped bothering.
+
+- 争辩 (zhēng biàn) — to argue (HSK 6)
+- 意见 (yì jiàn) — opinion (HSK 4)
 
 ---
 
@@ -318,6 +438,11 @@
 - 热爱 (rè ài) — горячо любить (HSK 5)
 - 加班 (jiā bān) — работать сверхурочно (HSK 4)
 
+Because he genuinely loves photography and editing, Xiao Wu happily stays late on weekends tweaking photos.
+
+- 热爱 (rè ài) — to love passionately (HSK 5)
+- 加班 (jiā bān) — to work overtime (HSK 4)
+
 ---
 
 陈阿姨热心肠在小区里出了名，不管谁家有困难开口求助，她总是满口答应、非常乐意帮忙。
@@ -326,6 +451,11 @@
 
 - 求助 (qiú zhù) — просить о помощи (HSK 6)
 - 答应 (dā ying) — соглашаться, обещать (HSK 5)
+
+Known across the block for her warm heart, Aunt Chen always agrees eagerly to lend a hand whenever anyone asks.
+
+- 求助 (qiú zhù) — to ask for help (HSK 6)
+- 答应 (dā ying) — to agree (HSK 5)
 
 ---
 
@@ -338,6 +468,11 @@
 - 放缓 (fàng huǎn) — замедляться (HSK 6)
 - 转型 (zhuǎn xíng) — трансформация (HSK 6)
 
+Facing slowing gas-car sales, the veteran automaker is investing heavily in EV R&D to pivot and break through.
+
+- 放缓 (fàng huǎn) — to slow down (HSK 6)
+- 转型 (zhuǎn xíng) — transformation (HSK 6)
+
 ---
 
 国与国之间只有坚持平等协商、互利共赢，才能在复杂的全球经济环境中共同谋求长远发展。
@@ -346,6 +481,11 @@
 
 - 长远 (cháng yuǎn) — долгосрочный (HSK 6)
 - 平等 (píng děng) — равный (HSK 5)
+
+Only through equal dialogue and mutual gain can nations pursue lasting growth together in a complex global economy.
+
+- 长远 (cháng yuǎn) — long-term (HSK 6)
+- 平等 (píng děng) — equal (HSK 5)
 
 ---
 
@@ -358,6 +498,11 @@
 - 还原 (huán yuán) — воссоздавать (HSK 6)
 - 细节 (xì jié) — деталь (HSK 5)
 
+Striving for historical accuracy, the crew dug through a hundred archives, polishing everything from palace sets down to teacup motifs.
+
+- 还原 (huán yuán) — to restore, to recreate (HSK 6)
+- 细节 (xì jié) — detail (HSK 5)
+
 ---
 
 写工作邮件给客户时，语言应力求简洁明了、重点突出，避免大段晦涩难懂的冗长表述。
@@ -366,6 +511,11 @@
 
 - 简洁 (jiǎn jié) — лаконичный (HSK 6)
 - 突出 (tū chū) — выделяться, заметный (HSK 5)
+
+When emailing clients, aim for crisp, clear phrasing that highlights key points instead of dense, rambling walls of text.
+
+- 简洁 (jiǎn jié) — concise (HSK 6)
+- 突出 (tū chū) — prominent, clear (HSK 5)
 
 ---
 
@@ -378,6 +528,11 @@
 - 基地 (jī dì) — база (HSK 6)
 - 刻苦 (kè kǔ) — упорно, старательно (HSK 5)
 
+Ahead of the Asian Games, China's track-and-field squad is training hard at high-altitude camp, aiming to shine across key events.
+
+- 基地 (jī dì) — base, camp (HSK 6)
+- 刻苦 (kè kǔ) — hard, diligently (HSK 5)
+
 ---
 
 施工团队科学优化了工序安排，在严守工程质量底线的前提下，力争提前半个月完工交付。
@@ -386,6 +541,11 @@
 
 - 前提 (qián tí) — условие, предпосылка (HSK 6)
 - 优化 (yōu huà) — оптимизировать (HSK 6)
+
+Streamlining work steps without compromising quality, the builders are pushing to finish half a month early.
+
+- 前提 (qián tí) — premise, condition (HSK 6)
+- 优化 (yōu huà) — to optimize (HSK 6)
 
 ---
 
@@ -398,6 +558,11 @@
 - 留学 (liú xué) — учиться за рубежом (HSK 4)
 - 除夕 (chú xī) — канун Нового года (HSK 5)
 
+After two full years studying abroad without coming home, watching glowing city windows on New Year's Eve made me ache to see my parents.
+
+- 留学 (liú xué) — to study abroad (HSK 4)
+- 除夕 (chú xī) — New Year's Eve (HSK 5)
+
 ---
 
 孩子盼了整整一个学期，终于等到了暑假去海边看蓝鲸和赶海拾贝壳的日子。
@@ -406,6 +571,11 @@
 
 - 学期 (xué qī) — семестр (HSK 4)
 - 暑假 (shǔ jià) — летние каникулы (HSK 4)
+
+After waiting a full semester, the child finally reached summer vacation and the trip to spot blue whales and collect shells by the sea.
+
+- 学期 (xué qī) — semester (HSK 4)
+- 暑假 (shǔ jià) — summer break (HSK 4)
 
 ---
 
@@ -418,6 +588,11 @@
 - 归来 (guī lái) — возвращаться (HSK 6)
 - 满心 (mǎn xīn) — всем сердцем (HSK 6)
 
+As Spring Festival nears, the silver-haired couple prepare cured pork early by the courtyard gate, eagerly awaiting their distant children's return.
+
+- 归来 (guī lái) — to return (HSK 6)
+- 满心 (mǎn xīn) — wholeheartedly (HSK 6)
+
 ---
 
 广大影迷苦苦期盼了五年的科幻电影续集昨晚终于定档，预告片一上线播放量就破了千万。
@@ -426,6 +601,11 @@
 
 - 续集 (xù jí) — сиквел, продолжение (HSK 6)
 - 预告 (yù gào) — трейлер, анонс (HSK 6)
+
+The sci-fi sequel fans waited five long years for finally locked a release date last night, its trailer racking up ten million views overnight.
+
+- 续集 (xù jí) — sequel (HSK 6)
+- 预告 (yù gào) — trailer, preview (HSK 6)
 
 ---
 
@@ -438,6 +618,11 @@
 - 喧嚣 (xuān xiāo) — шум, суета (HSK 6)
 - 露营 (lù yíng) — кемпинг (HSK 6)
 
+Friends around me have become hooked on weekend hiking and camping lately, escaping city noise completely in nature.
+
+- 喧嚣 (xuān xiāo) — noise, bustle (HSK 6)
+- 露营 (lù yíng) — camping (HSK 6)
+
 ---
 
 他从小就热衷于公益慈善事业，大学还没毕业就发起过三次帮扶山区儿童的捐书活动。
@@ -446,6 +631,11 @@
 
 - 公益 (gōng yì) — общественное благо (HSK 6)
 - 发起 (fā qǐ) — инициировать (HSK 6)
+
+Passionate about charity since childhood, he organized three book drives for mountain kids before even graduating college.
+
+- 公益 (gōng yì) — public welfare, charity (HSK 6)
+- 发起 (fā qǐ) — to initiate (HSK 6)
 
 ---
 
@@ -458,6 +648,11 @@
 - 挫折 (cuò zhé) — неудача, препятствие (HSK 6)
 - 转机 (zhuǎn jī) — перелом к лучшему (HSK 6)
 
+Most things in life don't go smoothly—don't lose heart over temporary setbacks; viewed from another angle, they may be turning points.
+
+- 挫折 (cuò zhé) — setback (HSK 6)
+- 转机 (zhuǎn jī) — turning point (HSK 6)
+
 ---
 
 新年钟声敲响之际，我们一家人举杯互致祝福，祝愿长辈身体健康、全家万事如意。
@@ -466,6 +661,11 @@
 
 - 祝福 (zhù fú) — благословение, пожелание (HSK 5)
 - 长辈 (zhǎng bèi) — старшие (HSK 5)
+
+As the New Year bells rang out, our family raised glasses wishing our elders good health and everyone smooth sailing.
+
+- 祝福 (zhù fú) — blessing, good wish (HSK 5)
+- 长辈 (zhǎng bèi) — elders (HSK 5)
 
 ---
 
@@ -478,6 +678,11 @@
 - 心仪 (xīn yí) — желанный, полюбившийся (HSK 6)
 - 录取 (lù qǔ) — зачислить (в вуз) (HSK 5)
 
+After two full years of dawn study sessions and practice tests, Xiao Su finally got her wish and received an offer from her dream university.
+
+- 心仪 (xīn yí) — desired, favorite (HSK 6)
+- 录取 (lù qǔ) — to admit (to a school) (HSK 5)
+
 ---
 
 爸爸年轻时一直梦想拥有一间临街的小木工坊，退休后终于如愿以偿，每天乐在其中。
@@ -486,6 +691,11 @@
 
 - 退休 (tuì xiū) — выйти на пенсию (HSK 5)
 - 梦想 (mèng xiǎng) — мечта (HSK 5)
+
+Dad dreamed since youth of running a tiny street-facing woodshop—retired now, he finally got his wish and beams every day.
+
+- 退休 (tuì xiū) — to retire (HSK 5)
+- 梦想 (mèng xiǎng) — dream (HSK 5)
 
 ---
 
@@ -498,6 +708,11 @@
 - 惊慌 (jīng huāng) — испуг, паника (HSK 6)
 - 谎言 (huǎng yán) — ложь (HSK 6)
 
+Worried the diagnosis would terrify the elderly man, the doctor and family crafted a white lie to keep his spirits steady first.
+
+- 惊慌 (jīng huāng) — panic, fright (HSK 6)
+- 谎言 (huǎng yán) — lie (HSK 6)
+
 ---
 
 在异国他乡人生地不熟时，陌生路人一个善意的微笑和热心指路，就能让人倍感温暖。
@@ -506,6 +721,11 @@
 
 - 陌生 (mò shēng) — незнакомый (HSK 5)
 - 指路 (zhǐ lù) — показать дорогу (HSK 4)
+
+When you're lost in a foreign land, one warm smile and helpful directions from a stranger mean the world.
+
+- 陌生 (mò shēng) — unfamiliar (HSK 5)
+- 指路 (zhǐ lù) — to give directions (HSK 4)
 
 ---
 
@@ -518,6 +738,11 @@
 - 高峰期 (gāo fēng qī) — период пиковой нагрузки (HSK 5)
 - 安静 (ān jìng) — спокойный, тихий (HSK 3)
 
+For couriers sprinting nonstop during Singles' Day rush, even sitting down quietly for a hot lunch feels like an unreachable luxury.
+
+- 高峰期 (gāo fēng qī) — peak period (HSK 5)
+- 安静 (ān jìng) — quiet (HSK 3)
+
 ---
 
 平时上课从来不听讲也不做笔记，临考前却奢望靠熬一夜通宵拿满分，这显然不切实际。
@@ -526,6 +751,11 @@
 
 - 笔记 (bǐ jì) — конспект, заметки (HSK 5)
 - 显然 (xiǎn rán) — очевидно (HSK 5)
+
+Ignoring lectures and skipping notes all term yet hoping one all-nighter yields a perfect score is blatantly unrealistic.
+
+- 笔记 (bǐ jì) — notes (HSK 5)
+- 显然 (xiǎn rán) — obviously (HSK 5)
 
 ---
 
@@ -538,6 +768,11 @@
 - 神圣 (shén shèng) — священный, высокий (HSK 6)
 - 传递 (chuán dì) — передавать (HSK 5)
 
+Teaching isn't merely earning a living—it's a sacred mission lighting young minds and passing on the spark of knowledge.
+
+- 神圣 (shén shèng) — sacred (HSK 6)
+- 传递 (chuán dì) — to pass on (HSK 5)
+
 ---
 
 肩负着拯救生命的庄严使命，中国医疗援助队不远万里奔赴非洲，赢得了当地民众由衷敬佩。
@@ -546,6 +781,11 @@
 
 - 拯救 (zhěng jiù) — спасать (HSK 6)
 - 敬佩 (jìng pèi) — уважать, преклоняться (HSK 6)
+
+Carrying a solemn lifesaving mission, China's medical aid team traveled thousands of miles to Africa, winning locals' heartfelt admiration.
+
+- 拯救 (zhěng jiù) — to save, to rescue (HSK 6)
+- 敬佩 (jìng pèi) — to admire, to respect (HSK 6)
 
 ---
 
@@ -558,6 +798,11 @@
 - 利用 (lì yòng) — использовать (HSK 5)
 - 心理 (xīn lǐ) — психология (HSK 5)
 
+Anti-fraud officers warn repeatedly that free lunches don't exist—most telecom scams prey on people chasing easy bargains.
+
+- 利用 (lì yòng) — to exploit, to use (HSK 5)
+- 心理 (xīn lǐ) — psychology (HSK 5)
+
 ---
 
 学外语切忌贪多嚼不烂，每天扎扎实实掌握十个高频短语，比一口气背一百个生词有效得多。
@@ -566,6 +811,11 @@
 
 - 掌握 (zhǎng wò) — освоить (HSK 5)
 - 短语 (duǎn yǔ) — словосочетание, фраза (HSK 6)
+
+Don't bite off more than you can chew learning languages—solidly mastering ten everyday phrases beats skimming a hundred new words.
+
+- 掌握 (zhǎng wò) — to master (HSK 5)
+- 短语 (duǎn yǔ) — phrase (HSK 6)
 
 ---
 
@@ -578,6 +828,11 @@
 - 付出 (fù chū) — вкладывать (силы), отдавать (HSK 5)
 - 迟早 (chí zǎo) — рано или поздно (HSK 6)
 
+Expecting luck alone to launch you to the top without honest work is a shortcut mindset bound to trip you up sooner or later.
+
+- 付出 (fù chū) — to put in (effort) (HSK 5)
+- 迟早 (chí zǎo) — sooner or later (HSK 6)
+
 ---
 
 那伙不法分子妄想通过伪造票据逃避海关稽查，结果刚一申报就被智能风控系统当场识破。
@@ -586,6 +841,11 @@
 
 - 伪造 (wěi zào) — подделывать (HSK 6)
 - 逃避 (táo bì) — уклоняться, избегать (HSK 5)
+
+The smugglers hoped forged invoices would slip past customs—instead smart risk controls flagged them on the spot.
+
+- 伪造 (wěi zào) — to forge (HSK 6)
+- 逃避 (táo bì) — to evade (HSK 5)
 
 ---
 
@@ -598,6 +858,11 @@
 - 提案 (tí àn) — предложение, законопроект (HSK 6)
 - 负担 (fù dān) — бремя, нагрузка (HSK 5)
 
+This proposal to trim primary and middle school homework voiced the shared wish parents and kids had bottled up for ages.
+
+- 提案 (tí àn) — proposal (HSK 6)
+- 负担 (fù dān) — burden (HSK 5)
+
 ---
 
 社区设立了“居民议事厅”，街道干部每月定期坐下来倾听群众心声，现场商议解决办法。
@@ -606,6 +871,11 @@
 
 - 倾听 (qīng tīng) — внимательно слушать (HSK 6)
 - 商议 (shāng yì) — обсуждать, совещаться (HSK 6)
+
+Setting up a residents' forum, neighborhood officials sit down monthly to hear locals' voices and brainstorm fixes on the spot.
+
+- 倾听 (qīng tīng) — to listen closely (HSK 6)
+- 商议 (shāng yì) — to discuss (HSK 6)
 
 ---
 
@@ -618,6 +888,11 @@
 - 叹气 (tàn qì) — вздыхать (HSK 5)
 - 陪 (péi) — сопровождать, побыть рядом (HSK 4)
 
+Seeing him stare out the window sighing alone all week means something's weighing on him—let's find time to chat.
+
+- 叹气 (tàn qì) — to sigh (HSK 5)
+- 陪 (péi) — to accompany (HSK 4)
+
 ---
 
 把积压在心底的烦恼和心事向信赖的好友倾诉出来以后，她感觉压在胸口的大石头瞬间落了地。
@@ -626,6 +901,11 @@
 
 - 倾诉 (qīng sù) — излить душу, высказаться (HSK 6)
 - 信赖 (xìn lài) — доверять (HSK 6)
+
+Pouring out pent-up worries to a trusted friend instantly lifted a heavy stone off her chest.
+
+- 倾诉 (qīng sù) — to pour out one's heart (HSK 6)
+- 信赖 (xìn lài) — to trust (HSK 6)
 
 ---
 
@@ -638,6 +918,11 @@
 - 察觉 (chá jué) — заметить, ощутить (HSK 6)
 - 偏好 (piān hào) — предпочтение (HSK 6)
 
+Young as she is, she's remarkably observant—quietly remembering everyone's food preferences before anyone even notices.
+
+- 察觉 (chá jué) — to notice (HSK 6)
+- 偏好 (piān hào) — preference (HSK 6)
+
 ---
 
 既然决定备战下半年公务员考试，接下来这半年就别再胡思乱想，把全部心思都收回来放在复习上。
@@ -646,6 +931,11 @@
 
 - 备战 (bèi zhàn) — готовиться к испытанию (HSK 6)
 - 复习 (fù xí) — повторять (материал) (HSK 3)
+
+Now that you've decided to sit for the civil-service exam this fall, stop overthinking and pour your entire focus into review.
+
+- 备战 (bèi zhàn) — to prepare for a test (HSK 6)
+- 复习 (fù xí) — to review (HSK 3)
 
 ---
 
@@ -658,6 +948,11 @@
 - 点亮 (diǎn liàng) — зажигать (HSK 6)
 - 祝愿 (zhù yuàn) — желать, поздравлять (HSK 5)
 
+As the birthday candles lit up, everyone sang together, wishing her safety, smooth days, and every wish fulfilled in the year ahead.
+
+- 点亮 (diǎn liàng) — to light (HSK 6)
+- 祝愿 (zhù yuàn) — to wish well (HSK 5)
+
 ---
 
 光靠逢年过节许愿可不能自动心想事成，唯有把梦想拆解成每日行动，好运才会向你靠近。
@@ -666,6 +961,11 @@
 
 - 拆解 (chāi jiě) — разбивать на части (HSK 6)
 - 靠近 (kào jìn) — приближаться (HSK 5)
+
+Wishing on holidays alone won't magically bring dreams to life—break them into daily steps and luck starts leaning your way.
+
+- 拆解 (chāi jiě) — to break down (HSK 6)
+- 靠近 (kào jìn) — to approach (HSK 5)
 
 ---
 
@@ -678,6 +978,11 @@
 - 宽广 (kuān guǎng) — широкий (HSK 6)
 - 豁达 (huò dá) — великодушный, открытый (HSK 6)
 
+A wise person has a heart wide enough to sail a boat—stay generous and open-minded instead of stewing over careless remarks.
+
+- 宽广 (kuān guǎng) — broad, wide (HSK 6)
+- 豁达 (huò dá) — open-minded, magnanimous (HSK 6)
+
 ---
 
 登上泰山之巅俯瞰脚下翻涌的云海，人的心胸仿佛一下子被打开了，所有日常烦恼都显得渺小。
@@ -686,6 +991,11 @@
 
 - 俯瞰 (fǔ kàn) — смотреть сверху вниз (HSK 6)
 - 渺小 (miǎo xiǎo) — крошечный, ничтожный (HSK 6)
+
+Gazing down from Mount Tai across billowing clouds feels like flinging your chest wide open, shrinking every daily worry.
+
+- 俯瞰 (fǔ kàn) — to look down upon (HSK 6)
+- 渺小 (miǎo xiǎo) — tiny, insignificant (HSK 6)
 
 ---
 
@@ -698,6 +1008,11 @@
 - 昂贵 (áng guì) — дорогостоящий (HSK 6)
 - 真挚 (zhēn zhì) — искренний, сердечный (HSK 6)
 
+This hand-knitted scarf isn't expensive, yet it holds the heartfelt love my sister stitched in thread by thread—I treasure it deeply.
+
+- 昂贵 (áng guì) — expensive (HSK 6)
+- 真挚 (zhēn zhì) — sincere, heartfelt (HSK 6)
+
 ---
 
 去长辈家里拜年不用买过于铺张的礼盒，带上一篮新鲜水果和真诚祝福，长辈明白你的心意就会很开心。
@@ -706,6 +1021,11 @@
 
 - 拜年 (bài nián) — поздравлять с Новым годом (HSK 5)
 - 真诚 (zhēn chéng) — искренний (HSK 5)
+
+Skip lavish gift boxes when visiting elders for New Year—a basket of fresh fruit and honest wishes delight them just as much.
+
+- 拜年 (bài nián) — to pay New Year visits (HSK 5)
+- 真诚 (zhēn chéng) — sincere (HSK 5)
 
 ---
 
@@ -718,6 +1038,11 @@
 - 进军 (jìn jūn) — наступать, выходить (на рынок) (HSK 6)
 - 高端 (gāo duān) — премиальный, высокого класса (HSK 6)
 
+This ambitious young tech firm aims not only to lead domestically within three years, but also to storm Europe's premium market.
+
+- 进军 (jìn jūn) — to push into (a market) (HSK 6)
+- 高端 (gāo duān) — high-end (HSK 6)
+
 ---
 
 历史上那些被贪婪野心蒙蔽双眼的侵略者，最终无一例外都遭到了世界爱好和平人民的痛击。
@@ -726,6 +1051,11 @@
 
 - 贪婪 (tān lán) — жадный, алчный (HSK 6)
 - 侵略 (qīn lüè) — агрессия, вторжение (HSK 6)
+
+History shows every aggressor blinded by greedy ambition eventually met fierce defeat from peace-loving people.
+
+- 贪婪 (tān lán) — greedy (HSK 6)
+- 侵略 (qīn lüè) — aggression (HSK 6)
 
 ---
 
@@ -738,6 +1068,11 @@
 - 修订 (xiū dìng) — редактировать, пересматривать (HSK 6)
 - 征集 (zhēng jí) — собирать (мнения/материалы) (HSK 6)
 
+The NPC website released the revised draft bill, inviting feedback openly from citizens and experts nationwide.
+
+- 修订 (xiū dìng) — to revise (HSK 6)
+- 征集 (zhēng jí) — to solicit, to collect (HSK 6)
+
 ---
 
 在正式提交董事会表决之前，法务和财务团队已经对这份合作协议草案反复推敲了整整五遍。
@@ -746,6 +1081,11 @@
 
 - 推敲 (tuī qiāo) — взвешивать, оттачивать детали (HSK 6)
 - 提交 (tí jiāo) — подавать, представлять (HSK 6)
+
+Before submitting the deal to the board for a vote, legal and finance combed through every line of the draft five full times.
+
+- 推敲 (tuī qiāo) — to polish, to weigh (HSK 6)
+- 提交 (tí jiāo) — to submit (HSK 6)
 
 ---
 
@@ -758,6 +1098,11 @@
 - 危机 (wēi jī) — кризис (HSK 6)
 - 替代 (tì dài) — альтернативный, заменять (HSK 6)
 
+Hit by soaring freight rates and supply shortages, the whole company felt stuck until the new director quickly rolled out a backup plan.
+
+- 危机 (wēi jī) — crisis (HSK 6)
+- 替代 (tì dài) — alternative (HSK 6)
+
 ---
 
 为了帮山区小学建起一座温暖明亮的新图书馆，校友会仅用一周就在网上筹集到了全部善款。
@@ -766,6 +1111,11 @@
 
 - 明亮 (míng liàng) — светлый, яркий (HSK 5)
 - 校友 (xiào yǒu) — выпускник того же вуза (HSK 6)
+
+To build a bright, cozy library for a mountain school, the alumni association raised the full donation online in just one week.
+
+- 明亮 (míng liàng) — bright (HSK 5)
+- 校友 (xiào yǒu) — alumnus (HSK 6)
 
 ---
 
@@ -778,6 +1128,11 @@
 - 纪念日 (jì niàn rì) — годовщина, памятная дата (HSK 5)
 - 瞒 (mán) — скрывать, утаивать (HSK 6)
 
+For our parents' unforgettable golden anniversary, my sibling and I secretly planned a family concert for two full months.
+
+- 纪念日 (jì niàn rì) — anniversary (HSK 5)
+- 瞒 (mán) — to hide from (HSK 6)
+
 ---
 
 在正式辞职创业之前，她仔细筹划了启动资金、客源渠道和风险预案，每一步都走得十分稳健。
@@ -786,6 +1141,11 @@
 
 - 渠道 (qú dào) — канал (HSK 6)
 - 稳健 (wěn jiàn) — устойчивый, взвешенный (HSK 6)
+
+Before quitting to launch her business, she mapped out seed funding, customer channels, and contingency plans step by step.
+
+- 渠道 (qú dào) — channel (HSK 6)
+- 稳健 (wěn jiàn) — steady, prudent (HSK 6)
 
 ---
 
@@ -798,6 +1158,11 @@
 - 荒废 (huāng fèi) — запустить, потратить впустую (HSK 6)
 - 目标 (mù biāo) — цель (HSK 5)
 
+The year's plan begins in spring—set clear goals right as the semester starts so the months don't slip away wasted.
+
+- 荒废 (huāng fèi) — to waste, to neglect (HSK 6)
+- 目标 (mù biāo) — goal (HSK 5)
+
 ---
 
 为了保护珍稀野生动物栖息地，当地政府不计短期财政收益，果断关停了保护区周边的全部矿场。
@@ -806,6 +1171,11 @@
 
 - 收益 (shōu yì) — доход, выгода (HSK 6)
 - 果断 (guǒ duàn) — решительно (HSK 6)
+
+To safeguard rare wildlife habitat, local officials disregarded short-term tax gains and decisively shuttered mines around the reserve.
+
+- 收益 (shōu yì) — revenue, return (HSK 6)
+- 果断 (guǒ duàn) — decisively (HSK 6)
 
 ---
 
@@ -818,6 +1188,11 @@
 - 化险为夷 (huà xiǎn wéi yí) — превратить опасность в успех (HSK 6)
 - 读者 (dú zhě) — читатель (HSK 5)
 
+In "Romance of the Three Kingdoms," Zhuge Liang's brilliant ploys—borrowing arrows with straw boats, the Empty Fort Strategy—thrill readers.
+
+- 化险为夷 (huà xiǎn wéi yí) — to turn peril into safety (HSK 6)
+- 读者 (dú zhě) — reader (HSK 5)
+
 ---
 
 面对人手短缺又工期紧迫的双重难题，项目组连夜开会集思广益，终于想出了一个两全其美的计策。
@@ -826,6 +1201,11 @@
 
 - 紧迫 (jǐn pò) — срочный, напряжённый (HSK 6)
 - 短缺 (duǎn quē) — дефицит, нехватка (HSK 6)
+
+Short on hands and staring down a tight deadline, the project team huddled overnight and cooked up a win-win plan.
+
+- 紧迫 (jǐn pò) — urgent, tight (HSK 6)
+- 短缺 (duǎn quē) — shortage (HSK 6)
 
 ---
 
@@ -838,6 +1218,11 @@
 - 通告 (tōng gào) — уведомление, объявление (HSK 6)
 - 一体 (yī tǐ) — единое целое (HSK 6)
 
+City hall announced plans to build a major civic hub in east town blending a wetland park, stadium, and library.
+
+- 通告 (tōng gào) — notice, announcement (HSK 6)
+- 一体 (yī tǐ) — integrated whole (HSK 6)
+
 ---
 
 这份合作备忘录的初稿已经由法务同事拟好了，麻烦您今天下班前审阅一下有没有需要补充的地方。
@@ -846,6 +1231,11 @@
 
 - 审阅 (shěn yuè) — просматривать, рецензировать (HSK 6)
 - 补充 (bǔ chōng) — дополнять (HSK 5)
+
+Legal has drafted the memorandum of understanding—could you review it before leaving today for anything we should add?
+
+- 审阅 (shěn yuè) — to review (HSK 6)
+- 补充 (bǔ chōng) — to supplement (HSK 5)
 
 ---
 
@@ -858,6 +1248,11 @@
 - 初步 (chū bù) — предварительный (HSK 5)
 - 标准 (biāo zhǔn) — стандарт (HSK 4)
 
+After consulting teachers and parents widely, the education bureau drafted preliminary fees and class standards for after-school care.
+
+- 初步 (chū bù) — preliminary (HSK 5)
+- 标准 (biāo zhǔn) — standard (HSK 4)
+
 ---
 
 我们部门已经拟定好了明年春季海外参展的详细预算和人员名单，就等总经理签字批准了。
@@ -866,6 +1261,11 @@
 
 - 参展 (cān zhǎn) — участвовать в выставке (HSK 6)
 - 批准 (pī zhǔn) — утверждать (HSK 5)
+
+Our department finalized the budget and attendee list for next spring's overseas trade show—just waiting on the GM's signature.
+
+- 参展 (cān zhǎn) — to exhibit (HSK 6)
+- 批准 (pī zhǔn) — to approve (HSK 5)
 
 ---
 
@@ -878,6 +1278,11 @@
 - 全局 (quán jú) — общая картина, ситуация в целом (HSK 6)
 - 流程 (liú chéng) — процесс, порядок (HSK 6)
 
+Staging a festival for ten thousand fans takes a seasoned director coordinating security, traffic, and stage flow as one big picture.
+
+- 全局 (quán jú) — overall situation (HSK 6)
+- 流程 (liú chéng) — workflow (HSK 6)
+
 ---
 
 城市规划需要统筹考虑经济发展与生态环境保护，绝不能为了眼前增速而透支未来的绿水青山。
@@ -886,6 +1291,11 @@
 
 - 生态 (shēng tài) — экология (HSK 6)
 - 规划 (guī huà) — планирование (HSK 6)
+
+Urban planning must balance economic growth with ecology—never mortgage future green hills and clean water for quick GDP spikes.
+
+- 生态 (shēng tài) — ecology (HSK 6)
+- 规划 (guī huà) — planning (HSK 6)
 
 ---
 
@@ -898,6 +1308,11 @@
 - 论据 (lùn jù) — аргумент, довод (HSK 6)
 - 从容 (cóng róng) — спокойный, неторопливый (HSK 6)
 
+Heading into the national debate final, he knew every core argument cold, stepping onstage calm and completely confident.
+
+- 论据 (lùn jù) — argument, evidence (HSK 6)
+- 从容 (cóng róng) — composed, unhurried (HSK 6)
+
 ---
 
 只要平时打牢基础、考前把历年真题研究透彻，走进考场的那一刻你自然就能胸有成竹。
@@ -906,6 +1321,11 @@
 
 - 透彻 (tòu chè) — глубоко, досконально (HSK 6)
 - 基础 (jī chǔ) — основа, база (HSK 4)
+
+Build solid fundamentals daily and dissect past exams thoroughly, and you'll walk into the test hall fully assured.
+
+- 透彻 (tòu chè) — thoroughly (HSK 6)
+- 基础 (jī chǔ) — foundation (HSK 4)
 
 ---
 
@@ -918,6 +1338,11 @@
 - 诱人 (yòu rén) — заманчивый, соблазнительный (HSK 6)
 - 拖延 (tuō yán) — затягивать (HSK 6)
 
+When the other side abruptly dangled a tempting new term, the sharp negotiator spotted their stalling tactic instantly.
+
+- 诱人 (yòu rén) — tempting (HSK 6)
+- 拖延 (tuō yán) — to stall, to delay (HSK 6)
+
 ---
 
 导演在映后交流会上坦诚分享了自己这样设计开放式结局的创作意图，让观众豁然开朗。
@@ -926,6 +1351,11 @@
 
 - 结局 (jié jú) — финал, развязка (HSK 6)
 - 创作 (chuàng zuò) — творчество, создавать (HSK 5)
+
+During the post-screening Q&A, the director honestly shared his creative intent behind the open ending, leaving viewers nodding.
+
+- 结局 (jié jú) — ending (HSK 6)
+- 创作 (chuàng zuò) — creation, to create (HSK 5)
 
 ---
 
@@ -938,6 +1368,11 @@
 - 考察 (kǎo chá) — осматривать, изучать (HSK 6)
 - 前景 (qián jǐng) — перспектива (HSK 6)
 
+After two days of site visits, both sides liked the outlook enough to sign a 50-million-yuan letter of intent right on the spot.
+
+- 考察 (kǎo chá) — to inspect, to visit (HSK 6)
+- 前景 (qián jǐng) — prospect (HSK 6)
+
 ---
 
 校招宣讲会刚一结束，就有二十多位计算机专业应届生上前递交简历，表达了强烈的求职意向。
@@ -946,6 +1381,11 @@
 
 - 宣讲 (xuān jiǎng) — выступать с презентацией (HSK 6)
 - 强烈 (qiáng liè) — сильный, горячий (HSK 5)
+
+Right after the campus talk ended, twenty-odd CS seniors stepped up with résumés expressing strong interest in applying.
+
+- 宣讲 (xuān jiǎng) — to give a briefing (HSK 6)
+- 强烈 (qiáng liè) — strong, intense (HSK 5)
 
 ---
 
@@ -958,6 +1398,11 @@
 - 陷阱 (xiàn jǐng) — ловушка, подвох (HSK 6)
 - 细心 (xì xīn) — внимательный (HSK 4)
 
+The teacher tucked a sneaky trap into the sample problem specifically to remind everyone to read exam prompts closely.
+
+- 陷阱 (xiàn jǐng) — trap (HSK 6)
+- 细心 (xì xīn) — careful (HSK 4)
+
 ---
 
 小时候觉得父亲总让我自己查字典太严格，长大后才慢慢体会到他当年培养我独立习惯的良苦用意。
@@ -966,6 +1411,11 @@
 
 - 体会 (tǐ huì) — осознать, прочувствовать (HSK 5)
 - 字典 (zì diǎn) — словарь (HSK 3)
+
+As a kid I thought Dad was strict making me look up words myself; grown up, I appreciate how deeply he wanted to build my independence.
+
+- 体会 (tǐ huì) — to appreciate, to realize (HSK 5)
+- 字典 (zì diǎn) — dictionary (HSK 3)
 
 ---
 
@@ -978,6 +1428,11 @@
 - 冲刺 (chōng cì) — финишный рывок (HSK 6)
 - 薄弱 (bó ruò) — слабый, уязвимый (HSK 6)
 
+During final review sprints, skip blind endless drills—build an error log, pinpoint weak spots, and target them precisely.
+
+- 冲刺 (chōng cì) — final sprint (HSK 6)
+- 薄弱 (bó ruò) — weak (HSK 6)
+
 ---
 
 调研团队先走访了两百户社区居民摸清真实痛点，随后才有的放矢地推出了精准便民服务。
@@ -986,6 +1441,11 @@
 
 - 调研 (diào yán) — исследование, изучение (HSK 6)
 - 推出 (tuī chū) — запускать, выводить (продукт) (HSK 5)
+
+Researchers surveyed two hundred households first to nail real pain points before rolling out targeted neighborhood services.
+
+- 调研 (diào yán) — research, survey (HSK 6)
+- 推出 (tuī chū) — to launch (HSK 5)
 
 ---
 
@@ -998,6 +1458,11 @@
 - 激发 (jī fā) — пробуждать, стимулировать (HSK 6)
 - 环保 (huán bǎo) — экология, защита среды (HSK 5)
 
+This joint university green-innovation contest aims to inspire students to tackle eco challenges through tech.
+
+- 激发 (jī fā) — to spark, to inspire (HSK 6)
+- 环保 (huán bǎo) — environmental protection (HSK 5)
+
 ---
 
 这项新出台的税收减免政策旨在切实降低小微企业运营成本，为实体经济注入更强活力。
@@ -1006,6 +1471,11 @@
 
 - 减免 (jiǎn miǎn) — снижать или отменять (налог) (HSK 6)
 - 活力 (huó lì) — энергия, жизненные силы (HSK 6)
+
+These new tax cuts aim to genuinely lower small-business operating costs and inject fresh vitality into the real economy.
+
+- 减免 (jiǎn miǎn) — to reduce or exempt (HSK 6)
+- 活力 (huó lì) — vitality (HSK 6)
 
 ---
 
@@ -1018,6 +1488,11 @@
 - 体面 (tǐ miàn) — достойный, приличный (HSK 6)
 - 本领 (běn lǐng) — мастерство, навык (HSK 5)
 
+To live decently and freely, stop waiting for someone to pull you up—in the end, sharpening your own real skills carries you.
+
+- 体面 (tǐ miàn) — decent, respectable (HSK 6)
+- 本领 (běn lǐng) — skill, ability (HSK 5)
+
 ---
 
 家里老小全指望着地里这十几亩苹果树过活，今年风调雨顺喜获丰收，爸爸心里终于踏实了。
@@ -1026,6 +1501,11 @@
 
 - 丰收 (fēng shōu) — богатый урожай (HSK 6)
 - 踏实 (tā shi) — спокойный, уверенный (HSK 5)
+
+The whole family counts on those dozen mu of apple trees; with fine weather and a bumper harvest this year, Dad can finally relax.
+
+- 丰收 (fēng shōu) — bumper harvest (HSK 6)
+- 踏实 (tā shi) — at ease (HSK 5)
 
 ---
 
@@ -1038,6 +1518,11 @@
 - 困境 (kùn jìng) — трудное положение (HSK 6)
 - 可怕 (kě pà) — страшный (HSK 5)
 
+Being broke isn't frightening—losing ambition is. Keep fighting spirit in your heart and you'll eventually climb out of hardship.
+
+- 困境 (kùn jìng) — predicament (HSK 6)
+- 可怕 (kě pà) — scary, frightening (HSK 5)
+
 ---
 
 她年纪虽小却很有志气，比赛落败后擦干眼泪独自加练，第二年就强势夺回了全国冠军。
@@ -1046,6 +1531,11 @@
 
 - 落败 (luò bài) — проиграть (HSK 6)
 - 冠军 (guàn jūn) — чемпион (HSK 5)
+
+Young as she is, she has real grit—after a painful loss she wiped away tears, drilled solo, and stormed back for the national title next year.
+
+- 落败 (luò bài) — to lose (a match) (HSK 6)
+- 冠军 (guàn jūn) — champion (HSK 5)
 
 ---
 
@@ -1058,6 +1548,11 @@
 - 创办 (chuàng bàn) — основать (HSK 6)
 - 共享 (gòng xiǎng) — совместно пользоваться (HSK 6)
 
+Since day one, this neighborhood library has lived by "free borrowing, shared among neighbors," warming countless book lovers.
+
+- 创办 (chuàng bàn) — to found (HSK 6)
+- 共享 (gòng xiǎng) — to share (HSK 6)
+
 ---
 
 “以患者为中心，用仁心守护健康”不仅是这家百年医院的办院宗旨，更是每位医生的行动指南。
@@ -1066,6 +1561,11 @@
 
 - 患者 (huàn zhě) — пациент (HSK 6)
 - 指南 (zhǐ nán) — руководство, ориентир (HSK 6)
+
+"Patients first, care with compassion" is both this century-old hospital's mission and every doctor's daily compass.
+
+- 患者 (huàn zhě) — patient (HSK 6)
+- 指南 (zhǐ nán) — guide, compass (HSK 6)
 
 ---
 
@@ -1078,6 +1578,11 @@
 - 逆转 (nì zhuǎn) — переломить ход игры (HSK 6)
 - 赛季 (sài jì) — спортивный сезон (HSK 6)
 
+Burned by a buzzer-beater comeback with ten seconds left, forty thousand home fans watched a season-long title dream shatter instantly.
+
+- 逆转 (nì zhuǎn) — comeback, turnaround (HSK 6)
+- 赛季 (sài jì) — season (HSK 6)
+
 ---
 
 投资切忌轻信高息理财的虚假承诺，一旦资金链断裂，发财美梦就会像肥皂泡一样彻底破灭。
@@ -1086,6 +1591,11 @@
 
 - 承诺 (chéng nuò) — обещание (HSK 6)
 - 断裂 (duàn liè) — порваться, рухнуть (HSK 6)
+
+Never fall for bogus high-yield pitches—the moment cash flow snaps, get-rich-quick dreams pop like soap bubbles.
+
+- 承诺 (chéng nuò) — promise (HSK 6)
+- 断裂 (duàn liè) — to snap, to break (HSK 6)
 
 ---
 
@@ -1098,6 +1608,11 @@
 - 触碰 (chù pèng) — коснуться, задеть (HSK 6)
 - 制服 (zhì fú) — обезвредить, скрутить (HSK 6)
 
+Two thieves scaled the museum wall at midnight hoping to steal, only to trip an infrared alarm and get tackled on the spot.
+
+- 触碰 (chù pèng) — to touch, to trip (HSK 6)
+- 制服 (zhì fú) — to subdue (HSK 6)
+
 ---
 
 任何企图通过篡改实验数据来骗取科研经费的学术不端行为，最终都必将遭到严厉查处。
@@ -1106,6 +1621,11 @@
 
 - 篡改 (cuàn gǎi) — подделывать, искажать (HSK 6)
 - 欺骗 (qī piàn) — обманывать (HSK 5)
+
+Any attempt to doctor lab data to snag research grants will eventually meet strict investigation.
+
+- 篡改 (cuàn gǎi) — to tamper with (HSK 6)
+- 欺骗 (qī piàn) — to defraud, to cheat (HSK 5)
 
 ---
 
@@ -1118,6 +1638,11 @@
 - 征询 (zhēng xún) — опрашивать, запрашивать мнение (HSK 6)
 - 住户 (zhù hù) — жилец (HSK 6)
 
+Before adding elevators to old buildings, neighborhood staff knocked door to door asking every resident's honest preference.
+
+- 征询 (zhēng xún) — to consult, to survey (HSK 6)
+- 住户 (zhù hù) — resident (HSK 6)
+
 ---
 
 选报大学专业时，父母可以提供参考建议，但最终还是应该充分尊重孩子本人的兴趣与意愿。
@@ -1126,6 +1651,11 @@
 
 - 尊重 (zūn zhòng) — уважать (HSK 4)
 - 兴趣 (xìng qù) — интерес (HSK 3)
+
+Parents can offer advice when picking a college major, yet ultimately a child's own interests and wishes deserve full respect.
+
+- 尊重 (zūn zhòng) — to respect (HSK 4)
+- 兴趣 (xìng qù) — interest (HSK 3)
 
 ---
 
@@ -1138,6 +1668,11 @@
 - 冲击 (chōng jī) — удар, давление (HSK 6)
 - 下滑 (xià huá) — снижаться, падать (HSK 6)
 
+Short videos hammered print circulation, yet plenty of legacy magazines found new paths via deep podcasts and paid courses.
+
+- 冲击 (chōng jī) — blow, impact (HSK 6)
+- 下滑 (xià huá) — to decline (HSK 6)
+
 ---
 
 遇到绝境千万别轻易绝望，只要冷静下来重新盘点手头的资源，往往能柳暗花明找到一条出路。
@@ -1146,6 +1681,11 @@
 
 - 绝望 (jué wàng) — отчаяться (HSK 5)
 - 资源 (zī yuán) — ресурсы (HSK 5)
+
+Never despair lightly in a tight corner—calm down, take stock of what you have, and a way forward often opens unexpectedly.
+
+- 绝望 (jué wàng) — to despair (HSK 5)
+- 资源 (zī yuán) — resources (HSK 5)
 
 ---
 
@@ -1158,6 +1698,11 @@
 - 稳妥 (wěn tuǒ) — надёжный, безопасный (HSK 6)
 - 研究 (yán jiū) — изучать (HSK 4)
 
+The night gaokao scores dropped, the whole family huddled around the PC reviewing past cutoffs to pick the safest applications for my cousin.
+
+- 稳妥 (wěn tuǒ) — safe, reliable (HSK 6)
+- 研究 (yán jiū) — to study, to research (HSK 4)
+
 ---
 
 大三暑假，她主动报名参加了西部公益志愿服务队，去贵州山村支教了整整两个月。
@@ -1166,6 +1711,11 @@
 
 - 报名 (bào míng) — записываться (HSK 4)
 - 公益 (gōng yì) — благотворительный, общественный (HSK 6)
+
+During junior-year summer, she joined a western volunteer corps and taught in a Guizhou mountain village for two full months.
+
+- 报名 (bào míng) — to sign up (HSK 4)
+- 公益 (gōng yì) — public welfare (HSK 6)
 
 ---
 
@@ -1178,6 +1728,11 @@
 - 活跃 (huó yuè) — активный, живой (HSK 5)
 - 思维 (sī wéi) — мышление (HSK 6)
 
+With the new project underway, everyone on the team buzzes with drive—brainstorms feel twice as lively as before.
+
+- 活跃 (huó yuè) — lively, active (HSK 5)
+- 思维 (sī wéi) — thinking (HSK 6)
+
 ---
 
 看见自己种下的果树今年结满了沉甸甸的橙子，老周越干越有干劲，打算明年再扩种五亩地。
@@ -1186,6 +1741,11 @@
 
 - 沉甸甸 (chén diān diān) — тяжёлый, увесистый (HSK 6)
 - 打算 (dǎ suàn) — планировать (HSK 3)
+
+Seeing his orchard heavy with oranges this year only fired Old Zhou up more—he plans to plant five more mu next year.
+
+- 沉甸甸 (chén diān diān) — heavy, laden (HSK 6)
+- 打算 (dǎ suàn) — to plan (HSK 3)
 
 ---
 
@@ -1198,6 +1758,11 @@
 - 短期 (duǎn qī) — краткосрочный (HSK 5)
 - 数量 (shù liàng) — количество (HSK 4)
 
+Fundamental research often takes decades on the bench—the worst trap is chasing quick wins and counting short-term papers.
+
+- 短期 (duǎn qī) — short-term (HSK 5)
+- 数量 (shù liàng) — quantity (HSK 4)
+
 ---
 
 有些培训机构急功近利，打着“七天速成流利外语”的夸张旗号骗取学费，其实毫无科学依据。
@@ -1206,6 +1771,11 @@
 
 - 夸张 (kuā zhāng) — преувеличенный (HSK 5)
 - 依据 (yī jù) — основание (HSK 6)
+
+Some cram schools chase quick cash with flashy "fluent in seven days" slogans completely detached from science.
+
+- 夸张 (kuā zhāng) — exaggerated (HSK 5)
+- 依据 (yī jù) — basis (HSK 6)
 
 ---
 
@@ -1218,6 +1788,11 @@
 - 领先 (lǐng xiān) — лидировать, идти впереди (HSK 6)
 - 优势 (yōu shì) — преимущество (HSK 5)
 
+China holds a strong lead in EVs now, yet staying ahead globally over the long haul remains a long, tough road.
+
+- 领先 (lǐng xiān) — to lead (HSK 6)
+- 优势 (yōu shì) — advantage (HSK 5)
+
 ---
 
 彻底扭转全球气候变暖趋势并非一朝一夕之事，需要世界各国携手努力，可谓任重道远。
@@ -1226,6 +1801,11 @@
 
 - 趋势 (qū shì) — тенденция (HSK 5)
 - 携手 (xié shǒu) — рука об руку (HSK 6)
+
+Reversing global warming won't happen overnight—it calls for every nation working together on a long, demanding journey.
+
+- 趋势 (qū shì) — trend (HSK 5)
+- 携手 (xié shǒu) — hand in hand (HSK 6)
 
 ---
 
@@ -1238,6 +1818,11 @@
 - 提炼 (tí liàn) — выделять, очищать (вещество) (HSK 6)
 - 艰难 (jiān nán) — трудный, тяжёлый (HSK 6)
 
+Through relentless curiosity, Marie Curie painstakingly extracted precious radium from tons of pitchblende ore.
+
+- 提炼 (tí liàn) — to extract, to refine (HSK 6)
+- 艰难 (jiān nán) — arduous, tough (HSK 6)
+
 ---
 
 水滴石穿靠的不是一时的爆发力，而是日复一日、锲而不舍的坚持与积累。
@@ -1246,6 +1831,11 @@
 
 - 坚持 (jiān chí) — упорно продолжать (HSK 4)
 - 积累 (jī lěi) — накапливать (HSK 5)
+
+Water wears through stone not by sudden force, but through steady, unyielding persistence day after day.
+
+- 坚持 (jiān chí) — to persist (HSK 4)
+- 积累 (jī lěi) — to accumulate (HSK 5)
 
 ---
 
@@ -1258,6 +1848,11 @@
 - 极端 (jí duān) — экстремальный, крайний (HSK 6)
 - 过程 (guò chéng) — процесс (HSK 4)
 
+Fat loss is a gradual process—crash dieting for quick fixes only triggers rebounds and harms your health.
+
+- 极端 (jí duān) — extreme (HSK 6)
+- 过程 (guò chéng) — process (HSK 4)
+
 ---
 
 学钢琴最考验定力，初学阶段如果急于求成直接练高难度曲子，手型和节奏基础就会全乱套。
@@ -1266,3 +1861,10 @@
 
 - 考验 (kǎo yàn) — испытывать, испытание (HSK 6)
 - 节奏 (jié zòu) — ритм (HSK 6)
+
+Piano truly tests patience—rushing straight into tough pieces as a beginner wrecks your hand posture and rhythm foundation.
+
+- 考验 (kǎo yàn) — to test (HSK 6)
+- 节奏 (jié zòu) — rhythm (HSK 6)
+
+---

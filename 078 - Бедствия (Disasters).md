@@ -52,6 +52,11 @@
 - 干燥 (gān zào) — сухой (HSK 5)
 - 森林 (sēn lín) — лес (HSK 4)
 
+Never bring ignition sources into the mountains in dry weather—one stray cigarette butt can spark a wildfire.
+
+- 干燥 (gān zào) — dry (HSK 5)
+- 森林 (sēn lín) — forest (HSK 4)
+
 ---
 
 刚才厨房的旧电路突然短路发火，幸亏爸爸反应快，立刻拉断电闸用灭火器扑灭了。
@@ -60,6 +65,11 @@
 
 - 反应 (fǎn yìng) — реакция, реагировать (HSK 5)
 - 立刻 (lì kè) — немедленно (HSK 4)
+
+An old kitchen circuit suddenly shorted and caught fire—luckily Dad killed the breaker fast and hit it with the extinguisher.
+
+- 反应 (fǎn yìng) — reaction (HSK 5)
+- 立刻 (lì kè) — immediately (HSK 4)
 
 ---
 
@@ -73,6 +83,12 @@
 - 平静 (píng jìng) — спокойный (HSK 5)
 - 淹没 (yān mò) — затоплять (HSK 6)
 
+After two straight weeks of storms, the normally gentle river finally flooded its banks and submerged wide farmland.
+
+- 连续 (lián xù) — continuously (HSK 5)
+- 平静 (píng jìng) — calm (HSK 5)
+- 淹没 (yān mò) — submerge (HSK 6)
+
 ---
 
 如果任由盗版软件和虚假广告在网上泛滥，不仅损害消费者权益，还会破坏整个行业生态。
@@ -81,6 +97,11 @@
 
 - 损害 (sǔn hài) — наносить ущерб (HSK 6)
 - 权益 (quán yì) — права и интересы (HSK 6)
+
+Letting pirated software and fake ads flood the web hurts both buyers and the entire industry.
+
+- 损害 (sǔn hài) — damage, harm (HSK 6)
+- 权益 (quán yì) — rights & interests (HSK 6)
 
 ---
 
@@ -94,6 +115,12 @@
 - 提前 (tí qián) — заранее (HSK 4)
 - 检查 (jiǎn chá) — проверять (HSK 3)
 
+Ahead of every rainy season, water crews inspect levees and drains early for full flood readiness.
+
+- 来临 (lái lín) — arrive, approach (HSK 5)
+- 提前 (tí qián) — ahead of time (HSK 4)
+- 检查 (jiǎn chá) — inspect (HSK 3)
+
 ---
 
 连日大雨导致河水水位逼近警戒线，值班人员整夜坚守在防汛一线密切监测水情。
@@ -102,6 +129,11 @@
 
 - 导致 (dǎo zhì) — приводить к (HSK 5)
 - 坚守 (jiān shǒu) — стойко держаться, нести вахту (HSK 6)
+
+Days of rain pushed the river near flood stage, keeping duty crews on the levee all night watching water levels.
+
+- 导致 (dǎo zhì) — lead to (HSK 5)
+- 坚守 (jiān shǒu) — hold one's post (HSK 6)
 
 ---
 
@@ -115,6 +147,12 @@
 - 逐渐 (zhú jiàn) — постепенно (HSK 5)
 - 信任 (xìn rèn) — доверие (HSK 5)
 
+The recall sparked a major public stir, taking the company months to rebuild trust.
+
+- 引发 (yǐn fā) — trigger, spark (HSK 6)
+- 逐渐 (zhú jiàn) — gradually (HSK 5)
+- 信任 (xìn rèn) — trust (HSK 5)
+
 ---
 
 好在误会很快解释清楚了，这场突如其来的家庭风波总算平息了下来。
@@ -123,6 +161,11 @@
 
 - 解释 (jiě shì) — объяснять (HSK 4)
 - 平息 (píng xī) — утихать, улечься (HSK 6)
+
+Thankfully the misunderstanding cleared up quickly and the sudden family storm blew over.
+
+- 解释 (jiě shì) — explain (HSK 4)
+- 平息 (píng xī) — subside (HSK 6)
 
 ---
 
@@ -135,6 +178,11 @@
 - 北方 (běi fāng) — север (HSK 3)
 - 常常 (cháng cháng) — часто (HSK 3)
 
+Years ago, spring across northern cities often brought swirling dust storms so thick you could barely open your eyes.
+
+- 北方 (běi fāng) — the north (HSK 3)
+- 常常 (cháng cháng) — often (HSK 3)
+
 ---
 
 经过几代人坚持不懈地植树造林，这片曾经荒凉的沙漠边缘如今大大挡住了风沙的侵袭。
@@ -144,6 +192,12 @@
 - 沙漠 (shā mò) — пустыня (HSK 5)
 - 边缘 (biān yuán) — край, окраина (HSK 6)
 - 侵袭 (qīn xí) — натиск, вторжение (HSK 6)
+
+Generations of tireless tree planting turned this once-bleak desert edge into a sturdy shield against blowing sand.
+
+- 沙漠 (shā mò) — desert (HSK 5)
+- 边缘 (biān yuán) — edge, rim (HSK 6)
+- 侵袭 (qīn xí) — onslaught, invasion (HSK 6)
 
 ---
 
@@ -157,6 +211,12 @@
 - 收获 (shōu huò) — собирать урожай (HSK 5)
 - 损失 (sǔn shī) — ущерб, потери (HSK 5)
 
+The freak hailstorm pounded down for over twenty minutes, inflicting brutal losses on unharvested orchards.
+
+- 罕见 (hǎn jiàn) — rare (HSK 6)
+- 收获 (shōu huò) — harvest (HSK 5)
+- 损失 (sǔn shī) — loss (HSK 5)
+
 ---
 
 安全规范容不得半点马虎，历史上许多惨重的工业事故都是由一时疏忽酿成的。
@@ -166,6 +226,12 @@
 - 规范 (guī fàn) — нормы, правила (HSK 6)
 - 事故 (shì gù) — авария, несчастный случай (HSK 5)
 - 疏忽 (shū hu) — халатность, недосмотр (HSK 6)
+
+Safety rules leave zero room for sloppiness—many devastating industrial disasters stemmed from one careless lapse.
+
+- 规范 (guī fàn) — standard, rule (HSK 6)
+- 事故 (shì gù) — accident (HSK 5)
+- 疏忽 (shū hu) — oversight (HSK 6)
 
 ---
 
@@ -178,6 +244,11 @@
 - 预防 (yù fáng) — предотвращать (HSK 5)
 - 禁止 (jìn zhǐ) — запрещать (HSK 4)
 
+To protect air quality and stop fires, burning crop straw openly after autumn harvest is strictly banned.
+
+- 预防 (yù fáng) — prevent (HSK 5)
+- 禁止 (jìn zhǐ) — prohibit (HSK 4)
+
 ---
 
 这座现代化的垃圾处理厂采用高温焚烧技术，把城市生活垃圾转化成了清洁电能。
@@ -187,6 +258,12 @@
 - 垃圾 (lā jī) — мусор (HSK 4)
 - 采用 (cǎi yòng) — применять, использовать (HSK 5)
 - 清洁 (qīng jié) — чистый (HSK 6)
+
+This modern waste plant uses high-heat incineration to turn household trash into clean electricity.
+
+- 垃圾 (lā jī) — garbage, waste (HSK 4)
+- 采用 (cǎi yòng) — adopt, use (HSK 5)
+- 清洁 (qīng jié) — clean (HSK 6)
 
 ---
 
@@ -200,6 +277,12 @@
 - 立即 (lì jí) — немедленно (HSK 5)
 - 沿海 (yán hǎi) — прибрежный (HSK 6)
 
+Right after the strong undersea quake, forecasters issued a tsunami alert urging coastal residents to high ground.
+
+- 地震 (dì zhèn) — earthquake (HSK 5)
+- 立即 (lì jí) — immediately (HSK 5)
+- 沿海 (yán hǎi) — coastal (HSK 6)
+
 ---
 
 海啸掀起的巨浪拥有惊人的破坏力，短短几分钟就能冲毁岸边的码头和房屋。
@@ -208,6 +291,11 @@
 
 - 惊人 (jīng rén) — поразительный, потрясающий (HSK 6)
 - 码头 (mǎ tóu) — причал, пристань (HSK 6)
+
+The monstrous waves of a tsunami pack astonishing force—wiping out piers and homes in minutes.
+
+- 惊人 (jīng rén) — astonishing (HSK 6)
+- 码头 (mǎ tóu) — pier, dock (HSK 6)
 
 ---
 
@@ -220,6 +308,11 @@
 - 过度 (guò dù) — чрезмерно (HSK 6)
 - 砍伐 (kǎn fá) — вырубать (лес) (HSK 6)
 
+Over-logging hillsides leads straight to severe soil erosion once the rains arrive.
+
+- 过度 (guò dù) — excessively (HSK 6)
+- 砍伐 (kǎn fá) — log, fell (trees) (HSK 6)
+
 ---
 
 由于待遇偏低且缺乏晋升空间，这家老牌企业近两年面临着核心技术人才不断流失的困境。
@@ -228,6 +321,11 @@
 
 - 待遇 (dài yù) — условия оплаты, обращение (HSK 5)
 - 困境 (kùn jìng) — затруднительное положение (HSK 6)
+
+Low pay and thin growth paths have left this legacy firm struggling with constant brain drain.
+
+- 待遇 (dài yù) — pay & perks (HSK 5)
+- 困境 (kùn jìng) — predicament (HSK 6)
 
 ---
 
@@ -240,6 +338,11 @@
 - 辉煌 (huī huáng) — блистательный, величественный (HSK 6)
 - 腐败 (fǔ bài) — коррупция, разложение (HSK 6)
 
+Many once-glorious ancient empires ultimately crumbled from inner corruption and endless wars.
+
+- 辉煌 (huī huáng) — glorious (HSK 6)
+- 腐败 (fǔ bài) — corruption (HSK 6)
+
 ---
 
 在自然界残酷的生存法则下，无法适应环境剧烈变化的物种往往很快就会灭亡。
@@ -249,6 +352,12 @@
 - 残酷 (cán kù) — жестокий, суровый (HSK 6)
 - 适应 (shì yìng) — приспосабливаться (HSK 4)
 - 剧烈 (jù liè) — резкий, сильный (HSK 6)
+
+Under nature's unforgiving law, species unable to adapt to sudden shifts often vanish fast.
+
+- 残酷 (cán kù) — cruel, harsh (HSK 6)
+- 适应 (shì yìng) — adapt (HSK 4)
+- 剧烈 (jù liè) — sharp, drastic (HSK 6)
 
 ---
 
@@ -261,6 +370,11 @@
 - 台风 (tái fēng) — тайфун (HSK 5)
 - 不幸 (bù xìng) — к несчастью (HSK 5)
 
+Caught in a fierce typhoon offshore, the trawler hit grave danger until nearby rescuers pulled every crew member clear.
+
+- 台风 (tái fēng) — typhoon (HSK 5)
+- 不幸 (bù xìng) — unfortunately (HSK 5)
+
 ---
 
 野外徒步探险一定要结伴同行并带好通讯设备，万一在深山里遇险也能第一时间发出求救信号。
@@ -270,6 +384,12 @@
 - 探险 (tàn xiǎn) — отправляться в экспедицию (HSK 6)
 - 万一 (wàn yī) — на случай если, вдруг (HSK 5)
 - 信号 (xìn hào) — сигнал (HSK 5)
+
+Always hike in pairs with working comms so you can send a distress call right away if trouble strikes deep in the hills.
+
+- 探险 (tàn xiǎn) — explore, expedition (HSK 6)
+- 万一 (wàn yī) — in case (HSK 5)
+- 信号 (xìn hào) — signal (HSK 5)
 
 ---
 
@@ -282,6 +402,11 @@
 - 转眼 (zhuǎn yǎn) — в мгновение ока (HSK 6)
 - 突如其来 (tū rú qí lái) — внезапный, неожиданный (HSK 6)
 
+Clear blue skies turned dark in an instant before a ferocious storm slammed straight down.
+
+- 转眼 (zhuǎn yǎn) — in the blink of an eye (HSK 6)
+- 突如其来 (tū rú qí lái) — sudden (HSK 6)
+
 ---
 
 人生不可能永远风平浪静，经历过暴风骤雨的洗礼后，人往往会变得更加坚强。
@@ -290,6 +415,11 @@
 
 - 经历 (jīng lì) — переживать, опыт (HSK 4)
 - 坚强 (jiān qiáng) — сильный, стойкий (HSK 5)
+
+Life isn't endlessly calm seas—weathering fierce storms tends to leave you stronger.
+
+- 经历 (jīng lì) — experience (HSK 4)
+- 坚强 (jiān qiáng) — resilient, strong (HSK 5)
 
 ---
 
@@ -303,6 +433,12 @@
 - 战争 (zhàn zhēng) — война (HSK 5)
 - 无数 (wú shù) — бесчисленный (HSK 5)
 
+Old photos displayed at the history museum silently bear witness to the devastating toll that war inflicted on ordinary families.
+
+- 陈列 (chén liè) — display, exhibit (HSK 6)
+- 战争 (zhàn zhēng) — war (HSK 5)
+- 无数 (wú shù) — countless (HSK 5)
+
 ---
 
 持续数周的森林大火烧毁了大片原始林区，对当地脆弱的生态系统来说无疑是一场浩劫。
@@ -312,6 +448,12 @@
 - 原始 (yuán shǐ) — первозданный, первобытный (HSK 6)
 - 脆弱 (cuì ruò) — хрупкий, уязвимый (HSK 6)
 - 无疑 (wú yí) — несомненно (HSK 6)
+
+Weeks of wildfire tore through old-growth forest, spelling sheer catastrophe for fragile local ecosystems.
+
+- 原始 (yuán shǐ) — primeval, original (HSK 6)
+- 脆弱 (cuì ruò) — fragile (HSK 6)
+- 无疑 (wú yí) — undoubtedly (HSK 6)
 
 ---
 
@@ -324,6 +466,11 @@
 - 登陆 (dēng lù) — выйти на сушу (о тайфуне) (HSK 6)
 - 设施 (shè shī) — сооружения, инфраструктура (HSK 5)
 
+Coming ashore, the super typhoon uprooted roadside trees and damaged roofs and power lines across coastal villages.
+
+- 登陆 (dēng lù) — make landfall (HSK 6)
+- 设施 (shè shī) — facilities (HSK 5)
+
 ---
 
 公园里的健身器材是供大家免费使用的公共财物，请自觉爱护，不要随意毁坏。
@@ -333,6 +480,12 @@
 - 免费 (miǎn fèi) — бесплатно (HSK 4)
 - 自觉 (zì jué) — сознательно (HSK 5)
 - 爱护 (ài hù) — беречь (HSK 5)
+
+Park fitness gear is free for everyone—please treat it with care and never vandalize it.
+
+- 免费 (miǎn fèi) — free (HSK 4)
+- 自觉 (zì jué) — conscientiously (HSK 5)
+- 爱护 (ài hù) — cherish, care for (HSK 5)
 
 ---
 
@@ -345,6 +498,11 @@
 - 火山 (huǒ shān) — вулкан (HSK 6)
 - 废墟 (fèi xū) — руины, развалины (HSK 6)
 
+That sudden volcanic eruption wiped out the ancient town at the foot in moments, leaving silent ruins.
+
+- 火山 (huǒ shān) — volcano (HSK 6)
+- 废墟 (fèi xū) — ruins (HSK 6)
+
 ---
 
 一次侥幸的酒后驾车事故，不仅毁灭了受害者的家庭，也让他自己的大好前途化为泡影。
@@ -353,6 +511,11 @@
 
 - 侥幸 (jiǎo xìng) — на авось, по счастливой случайности (HSK 6)
 - 前途 (qián tú) — будущее, перспективы (HSK 5)
+
+One reckless drunk-driving crash shattered the victim's family and burned his own bright future to ash.
+
+- 侥幸 (jiǎo xìng) — chancing luck (HSK 6)
+- 前途 (qián tú) — future prospects (HSK 5)
 
 ---
 
@@ -366,6 +529,12 @@
 - 治理 (zhì lǐ) — бороться с, регулировать (HSK 6)
 - 农作物 (nóng zuò wù) — сельхозкультуры (HSK 6)
 
+This invasive pest multiplies fast—left unchecked, it will soon become a scourge for local crops.
+
+- 繁殖 (fán zhí) — breed, multiply (HSK 6)
+- 治理 (zhì lǐ) — control, manage (HSK 6)
+- 农作物 (nóng zuò wù) — crops (HSK 6)
+
 ---
 
 电信诈骗和网络谣言就像社会里的祸害，必须依靠法律严惩才能彻底铲除。
@@ -374,6 +543,11 @@
 
 - 谣言 (yáo yán) — слухи, сплетни (HSK 6)
 - 依靠 (yī kào) — опираться на (HSK 5)
+
+Telecom scams and online rumors act like a social scourge that only firm legal punishment can uproot.
+
+- 谣言 (yáo yán) — rumors (HSK 6)
+- 依靠 (yī kào) — rely on (HSK 5)
 
 ---
 
@@ -386,6 +560,11 @@
 - 凌晨 (líng chén) — предрассветный час (HSK 5)
 - 现场 (xiàn chǎng) — место происшествия (HSK 5)
 
+A predawn 7.0 quake flattened nearly half the town's older homes—thankfully rescue teams arrived fast.
+
+- 凌晨 (líng chén) — predawn (HSK 5)
+- 现场 (xiàn chǎng) — scene (HSK 5)
+
 ---
 
 几次小小的失利并不足以摧毁他的信心，反而激起了他更强烈的斗志。
@@ -394,6 +573,11 @@
 
 - 信心 (xìn xīn) — уверенность (HSK 4)
 - 反而 (fǎn ér) — наоборот (HSK 4)
+
+A couple minor setbacks couldn't break his confidence—they only sharpened his fighting spirit.
+
+- 信心 (xìn xīn) — confidence (HSK 4)
+- 反而 (fǎn ér) — instead, on the contrary (HSK 4)
 
 ---
 
@@ -406,6 +590,11 @@
 - 开采 (kāi cǎi) — добывать (полезные ископаемые) (HSK 6)
 - 严密 (yán mì) — строгий, тщательный (HSK 6)
 
+Deep coal-mining crews closely monitor strata pressure to prevent deadly rock bursts.
+
+- 开采 (kāi cǎi) — mine, extract (HSK 6)
+- 严密 (yán mì) — strict, close (HSK 6)
+
 ---
 
 山洪裹挟着泥沙和巨石猛烈冲撞着桥墩，抢险人员赶紧封锁了这座老桥。
@@ -414,6 +603,11 @@
 
 - 猛烈 (měng liè) — яростный, сильный (HSK 6)
 - 封锁 (fēng suǒ) — блокировать, перекрывать (HSK 6)
+
+Flash-flood waters loaded with mud and boulders slammed against the bridge piers, forcing crews to close the old crossing.
+
+- 猛烈 (měng liè) — violent, fierce (HSK 6)
+- 封锁 (fēng suǒ) — seal off, close (HSK 6)
 
 ---
 
@@ -426,6 +620,11 @@
 - 雨水 (yǔ shuǐ) — дождевая вода, осадки (HSK 5)
 - 玉米 (yù mǐ) — кукуруза (HSK 5)
 
+Heavy summer rains drowned hundreds of acres of low-lying cornfields in standing water.
+
+- 雨水 (yǔ shuǐ) — rainwater (HSK 5)
+- 玉米 (yù mǐ) — corn (HSK 5)
+
 ---
 
 村里新修好了配套的排水渠以后，这片农田再也不用担心大雨过后受涝减产了。
@@ -434,6 +633,11 @@
 
 - 配套 (pèi tào) — комплектный, вспомогательный (HSK 6)
 - 担心 (dān xīn) — беспокоиться (HSK 4)
+
+Once the village built proper drainage ditches, those fields never feared storm flooding again.
+
+- 配套 (pèi tào) — supporting, matching (HSK 6)
+- 担心 (dān xīn) — worry (HSK 4)
 
 ---
 
@@ -447,6 +651,12 @@
 - 透明 (tòu míng) — прозрачный (HSK 5)
 - 人才 (rén cái) — талант, ценный специалист (HSK 5)
 
+Fair, transparent promotion tracks keep talented frontline staff from getting buried and overlooked.
+
+- 公平 (gōng píng) — fair (HSK 5)
+- 透明 (tòu míng) — transparent (HSK 5)
+- 人才 (rén cái) — talent (HSK 5)
+
 ---
 
 他明明很有绘画天赋，却整天忙于琐碎杂事，时间一长难免会埋没了自己的才华。
@@ -456,6 +666,12 @@
 - 天赋 (tiān fù) — природный дар, талант (HSK 6)
 - 难免 (nán miǎn) — неизбежно (HSK 5)
 - 才华 (cái huá) — талант, дарование (HSK 6)
+
+Clearly gifted in painting, staying buried in petty errands risks letting his talent go to waste.
+
+- 天赋 (tiān fù) — natural gift (HSK 6)
+- 难免 (nán miǎn) — inevitably (HSK 5)
+- 才华 (cái huá) — talent (HSK 6)
 
 ---
 
@@ -468,6 +684,11 @@
 - 考古 (kǎo gǔ) — археология (HSK 6)
 - 遗址 (yí zhǐ) — руины, древнее городище (HSK 6)
 
+Archaeologists uncovered several thousand-year-old ruined cities deep in the desert, long swallowed by thick sand.
+
+- 考古 (kǎo gǔ) — archaeology (HSK 6)
+- 遗址 (yí zhǐ) — ruins, site (HSK 6)
+
 ---
 
 一场罕见的雪崩呼啸而下，瞬间将半山腰的几间木屋深深地埋没在积雪之下。
@@ -476,6 +697,11 @@
 
 - 呼啸 (hū xiào) — выть, свистеть (о ветре, лавине) (HSK 6)
 - 积雪 (jī xuě) — снежный покров, сугробы (HSK 6)
+
+A rare avalanche roared down, instantly burying several mountainside cabins deep beneath snow.
+
+- 呼啸 (hū xiào) — roar, howl (HSK 6)
+- 积雪 (jī xuě) — snowpack, snow (HSK 6)
 
 ---
 
@@ -488,6 +714,11 @@
 - 普遍 (pǔ biàn) — повсеместно, общепринято (HSK 5)
 - 彻底 (chè dǐ) — полностью (HSK 5)
 
+Scientists widely hold that an asteroid impact over 60 million years ago drove the dinosaurs to extinction.
+
+- 普遍 (pǔ biàn) — widely (HSK 5)
+- 彻底 (chè dǐ) — completely (HSK 5)
+
 ---
 
 由于栖息地遭到破坏和非法捕猎，不少珍稀野生动物正面临着灭绝的严重威胁。
@@ -496,6 +727,11 @@
 
 - 珍稀 (zhēn xī) — редкий и ценный (HSK 6)
 - 威胁 (wēi xié) — угроза (HSK 5)
+
+Habitat loss and poaching push many rare wild species straight toward extinction.
+
+- 珍稀 (zhēn xī) — rare & precious (HSK 6)
+- 威胁 (wēi xié) — threat (HSK 5)
 
 ---
 
@@ -508,6 +744,11 @@
 - 相继 (xiāng jì) — один за другим (HSK 6)
 - 繁华 (fán huá) — оживлённый, процветающий (HSK 5)
 
+Once highways and rail opened, this once-booming river port gradually quieted and slipped into decline.
+
+- 相继 (xiāng jì) — one after another (HSK 6)
+- 繁华 (fán huá) — bustling, prosperous (HSK 5)
+
 ---
 
 如果一家传统企业固步自封、拒绝跟上时代脚步，再辉煌的品牌也难免走向没落。
@@ -516,6 +757,11 @@
 
 - 拒绝 (jù jué) — отказываться (HSK 4)
 - 时代 (shí dài) — эпоха, время (HSK 5)
+
+Any legacy brand that clings to old ways and refuses to evolve inevitably fades into decline.
+
+- 拒绝 (jù jué) — refuse (HSK 4)
+- 时代 (shí dài) — era, times (HSK 5)
 
 ---
 
@@ -528,6 +774,11 @@
 - 气温 (qì wēn) — температура воздуха (HSK 5)
 - 处理 (chǔ lǐ) — обрабатывать (HSK 5)
 
+Overnight temps plunged to minus ten, freezing and splitting uninsulated courtyard pipes wide open.
+
+- 气温 (qì wēn) — air temperature (HSK 5)
+- 处理 (chǔ lǐ) — treat, handle (HSK 5)
+
 ---
 
 由于双方在关键条款上互不相让，这场备受关注的收购谈判最终遗憾破裂。
@@ -536,6 +787,11 @@
 
 - 条款 (tiáo kuǎn) — пункт договора, статья (HSK 6)
 - 遗憾 (yí hàn) — к сожалению, досадно (HSK 5)
+
+With neither side budging on key clauses, the closely watched acquisition talks sadly collapsed.
+
+- 条款 (tiáo kuǎn) — contract clause (HSK 6)
+- 遗憾 (yí hàn) — regrettably (HSK 5)
 
 ---
 
@@ -548,6 +804,11 @@
 - 矿产 (kuàng chǎn) — полезные ископаемые (HSK 6)
 - 分布 (fēn bù) — распределение (HSK 5)
 
+Mapping mineral deposits deep in the desert, geologists routinely camp outdoors for months in uninhabited zones.
+
+- 矿产 (kuàng chǎn) — minerals (HSK 6)
+- 分布 (fēn bù) — distribution (HSK 5)
+
 ---
 
 老一辈筑路工人当年在高原上风餐露宿、顶风冒雪，硬是靠双手修通了这条天路。
@@ -556,6 +817,11 @@
 
 - 高原 (gāo yuán) — высокогорье, плато (HSK 6)
 - 当年 (dāng nián) — в те годы (HSK 5)
+
+Pioneer rail builders braved wind, snow, and rough outdoor camps on the plateau to carve this sky-high line by hand.
+
+- 高原 (gāo yuán) — plateau (HSK 6)
+- 当年 (dāng nián) — back in those days (HSK 5)
 
 ---
 
@@ -568,6 +834,11 @@
 - 浸泡 (jìn pào) — вымачивать, пропитываться водой (HSK 6)
 - 终于 (zhōng yú) — наконец (HSK 3)
 
+Waterlogged by days of nonstop rain, the long-neglected mud wall finally thundered down last night.
+
+- 浸泡 (jìn pào) — soak (HSK 6)
+- 终于 (zhōng yú) — finally (HSK 3)
+
 ---
 
 工作再忙也要记得按时吃饭休息，万一累得把身体熬垮了，赚再多钱又有什么用呢？
@@ -576,6 +847,11 @@
 
 - 休息 (xiū xi) — отдыхать (HSK 2)
 - 万一 (wàn yī) — а вдруг, на случай если (HSK 5)
+
+No matter how hectic work gets, eat and sleep on time—if exhaustion breaks your health, what good is money?
+
+- 休息 (xiū xi) — rest (HSK 2)
+- 万一 (wàn yī) — in case (HSK 5)
 
 ---
 
@@ -588,6 +864,11 @@
 - 心爱 (xīn ài) — любимый, дорогой сердцу (HSK 6)
 - 花瓶 (huā píng) — ваза (HSK 5)
 
+Leaping onto the table, the kitten knocked Mom's prized blue-and-white porcelain vase to the floor in shards.
+
+- 心爱 (xīn ài) — beloved, prized (HSK 6)
+- 花瓶 (huā píng) — vase (HSK 5)
+
 ---
 
 突如其来的车祸夺走了家中顶梁柱的生命，让原本幸福美满的一家人变得支离破碎。
@@ -597,6 +878,12 @@
 - 车祸 (chē huò) — автокатастрофа (HSK 5)
 - 生命 (shēng mìng) — жизнь (HSK 4)
 - 美满 (měi mǎn) — счастливый, благополучный (HSK 6)
+
+A sudden crash claimed the family's sole breadwinner, shattering an otherwise happy home.
+
+- 车祸 (chē huò) — car crash (HSK 5)
+- 生命 (shēng mìng) — life (HSK 4)
+- 美满 (měi mǎn) — happy, blissful (HSK 6)
 
 ---
 
@@ -609,6 +896,11 @@
 - 焦急 (jiāo jí) — встревоженный, беспокойный (HSK 6)
 - 报警 (bào jǐng) — обращаться в полицию (HSK 5)
 
+When the forgetful elderly man didn't return from his walk, frantic relatives called police right away to search for him.
+
+- 焦急 (jiāo jí) — anxious, frantic (HSK 6)
+- 报警 (bào jǐng) — call police (HSK 5)
+
 ---
 
 山体滑坡发生后，消防官兵连续奋战了三十个小时，仍在全力搜寻两名失踪人员。
@@ -617,6 +909,11 @@
 
 - 奋战 (fèn zhàn) — упорно бороться, трудиться (HSK 6)
 - 全力 (quán lì) — всеми силами (HSK 5)
+
+After the landslide, firefighters battled for thirty straight hours still searching hard for two missing people.
+
+- 奋战 (fèn zhàn) — battle hard (HSK 6)
+- 全力 (quán lì) — all-out (HSK 5)
 
 ---
 
@@ -630,6 +927,12 @@
 - 引导 (yǐn dǎo) — направлять, вести (HSK 5)
 - 通道 (tōng dào) — проход, выход (HSK 6)
 
+When the fire alarm tripped, composed mall staff smoothly guided shoppers out the safety exits.
+
+- 警报 (jǐng bào) — alarm (HSK 6)
+- 引导 (yǐn dǎo) — guide (HSK 5)
+- 通道 (tōng dào) — corridor, exit (HSK 6)
+
 ---
 
 演唱会散场时人流十分密集，交警和志愿者们在出口处耐心疏散人群，防止发生拥挤。
@@ -638,6 +941,11 @@
 
 - 密集 (mì jí) — плотный, густой (HSK 6)
 - 拥挤 (yōng jǐ) — толкучка, давка (HSK 5)
+
+With crowds pouring out after the concert, police and volunteers patiently cleared exits to prevent crushing.
+
+- 密集 (mì jí) — dense (HSK 6)
+- 拥挤 (yōng jǐ) — crowding (HSK 5)
 
 ---
 
@@ -650,6 +958,11 @@
 - 迷路 (mí lù) — заблудиться (HSK 4)
 - 连夜 (lián yè) — той же ночью, не дожидаясь утра (HSK 6)
 
+Answering a distress call from lost hikers, mountain rescue teams moved in that very night for a grid search.
+
+- 迷路 (mí lù) — get lost (HSK 4)
+- 连夜 (lián yè) — that very night (HSK 6)
+
 ---
 
 地震灾区的黄金七十二小时内，多支救援队伍带着生命探测仪和搜救犬昼夜不停地开展搜救。
@@ -658,6 +971,11 @@
 
 - 探测 (tàn cè) — обнаруживать, зондировать (HSK 6)
 - 昼夜 (zhòu yè) — день и ночь, круглосуточно (HSK 6)
+
+During the golden 72 hours post-quake, rescue squads worked day and night with life detectors and search dogs.
+
+- 探测 (tàn cè) — detect (HSK 6)
+- 昼夜 (zhòu yè) — day and night (HSK 6)
 
 ---
 
@@ -670,6 +988,11 @@
 - 半夜 (bàn yè) — полночь (HSK 5)
 - 蔬菜 (shū cài) — овощи (HSK 4)
 
+Weighed down by successive blizzards, half of the aging greenhouse on the east side of the village caved in overnight.
+
+- 半夜 (bàn yè) — midnight (HSK 5)
+- 蔬菜 (shū cài) — vegetables (HSK 4)
+
 ---
 
 别因为一次考试没考好就垂头丧气，这点小挫折算不了什么，天又不会塌下来。
@@ -678,6 +1001,11 @@
 
 - 垂头丧气 (chuí tóu sàng qì) — повесить нос, пасть духом (HSK 6)
 - 挫折 (cuò zhé) — неудача, препятствие (HSK 6)
+
+Don't mope over one rough test—the sky isn't falling over a tiny bump.
+
+- 垂头丧气 (chuí tóu sàng qì) — downcast (HSK 6)
+- 挫折 (cuò zhé) — setback (HSK 6)
 
 ---
 
@@ -690,6 +1018,11 @@
 - 狂风 (kuáng fēng) — ураганный ветер (HSK 6)
 - 海浪 (hǎi làng) — морские волны (HSK 5)
 
+Gale-driven waves hammered the reef again and again, tossing white spray meters high.
+
+- 狂风 (kuáng fēng) — fierce wind (HSK 6)
+- 海浪 (hǎi làng) — ocean waves (HSK 5)
+
 ---
 
 汽车在出厂前都要经过严格的安全碰撞测试，以确保在受到强烈撞击时能最大程度保护乘客。
@@ -699,6 +1032,12 @@
 - 严格 (yán gé) — строгий (HSK 4)
 - 测试 (cè shì) — тестирование, испытание (HSK 5)
 - 乘客 (chéng kè) — пассажир (HSK 4)
+
+Every car goes through strict crash tests before leaving the plant to maximize occupant safety.
+
+- 严格 (yán gé) — strict (HSK 4)
+- 测试 (cè shì) — testing (HSK 5)
+- 乘客 (chéng kè) — passenger (HSK 4)
 
 ---
 
@@ -711,6 +1050,11 @@
 - 震惊 (zhèn jīng) — потрясать, шокировать (HSK 6)
 - 航空 (háng kōng) — авиация (HSK 6)
 
+After the shocking plane crash, investigators moved fast onto the site racing to find the black box.
+
+- 震惊 (zhèn jīng) — shocking (HSK 6)
+- 航空 (háng kōng) — aviation (HSK 6)
+
 ---
 
 尽管每一次空难都会引发公众的担忧，但从统计数据来看，飞机依然是最安全的交通工具之一。
@@ -720,6 +1064,12 @@
 - 尽管 (jǐn guǎn) — хотя, несмотря на (HSK 4)
 - 统计 (tǒng jì) — статистика (HSK 5)
 - 交通工具 (jiāo tōng gōng jù) — транспортное средство (HSK 4)
+
+Although every air disaster draws alarm, statistics show flying remains one of the safest ways to travel.
+
+- 尽管 (jǐn guǎn) — although (HSK 4)
+- 统计 (tǒng jì) — statistics (HSK 5)
+- 交通工具 (jiāo tōng gōng jù) — mode of transport (HSK 4)
 
 ---
 
@@ -733,6 +1083,12 @@
 - 成熟 (chéng shú) — зрелый, повзрослевший (HSK 5)
 - 勇敢 (yǒng gǎn) — смелый (HSK 4)
 
+After sudden family upheaval, the college student matured overnight and bravely shouldered life's weight.
+
+- 遭遇 (zāo yù) — encounter (misfortune) (HSK 6)
+- 成熟 (chéng shú) — mature (HSK 5)
+- 勇敢 (yǒng gǎn) — brave (HSK 4)
+
 ---
 
 世事难料，我们平时除了做好本职工作，也应该留出一笔应急存款，以防不测变故。
@@ -741,3 +1097,8 @@
 
 - 存款 (cún kuǎn) — сбережения, вклад (HSK 5)
 - 应急 (yìng jí) — на экстренный случай (HSK 6)
+
+Life stays unpredictable—beyond your day job, keep an emergency fund ready for sudden turns.
+
+- 存款 (cún kuǎn) — savings (HSK 5)
+- 应急 (yìng jí) — emergency (HSK 6)

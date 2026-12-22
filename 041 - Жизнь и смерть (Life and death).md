@@ -58,6 +58,11 @@
 - 去世 (qù shì) — скончаться (HSK 5)
 - 山坡 (shān pō) — склон горы (HSK 6)
 
+Every Qingming Festival, Dad takes the whole family back to the hillside back home to sweep and tend the grave of Grandpa, who passed away years ago.
+
+- 去世 (qù shì) — to pass away (HSK 5)
+- 山坡 (shān pō) — hillside (HSK 6)
+
 ---
 
 村口那座长满野草的孤坟年代久远，如今连村里最年长的老人都说不清墓主是谁。
@@ -66,6 +71,11 @@
 
 - 久远 (jiǔ yuǎn) — давний, древний (HSK 6)
 - 年长 (nián zhǎng) — старший по возрасту (HSK 6)
+
+That lonely weed-covered grave at the village entrance is so old that even the eldest villager can no longer say who lies beneath it.
+
+- 久远 (jiǔ yuǎn) — ancient, distant in time (HSK 6)
+- 年长 (nián zhǎng) — elderly, older (HSK 6)
 
 ---
 
@@ -78,6 +88,11 @@
 - 完好 (wán hǎo) — целый, неповреждённый (HSK 6)
 - 珍贵 (zhēn guì) — ценный, драгоценный (HSK 5)
 
+Archaeologists uncovered a well-preserved Han Dynasty tomb beneath the barren plain, excavating a trove of precious lacquerware.
+
+- 完好 (wán hǎo) — intact, well-preserved (HSK 6)
+- 珍贵 (zhēn guì) — precious (HSK 5)
+
 ---
 
 秋风吹过静谧的山谷，墓地里的松柏依然翠绿，守护着安眠在此的先人坟墓。
@@ -86,6 +101,11 @@
 
 - 静谧 (jìng mì) — тихий, безмятежный (HSK 6)
 - 守护 (shǒu hù) — охранять, оберегать (HSK 6)
+
+Autumn winds whisper through the tranquil valley where evergreens stay lush, watching over ancestors resting peacefully in their tombs.
+
+- 静谧 (jìng mì) — tranquil, serene (HSK 6)
+- 守护 (shǒu hù) — to guard, to watch over (HSK 6)
 
 ---
 
@@ -98,6 +118,11 @@
 - 郊区 (jiāo qū) — пригород (HSK 5)
 - 疏导 (shū dǎo) — разгружать, направлять (поток) (HSK 6)
 
+With crowds visiting suburban cemeteries during Qingming, traffic police stationed extra officers along the route ahead of time to keep traffic flowing.
+
+- 郊区 (jiāo qū) — suburb (HSK 5)
+- 疏导 (shū dǎo) — to ease, to direct (traffic) (HSK 6)
+
 ---
 
 现在许多城市公墓开始提倡树葬和花坛葬，既庄重环保，又能节约宝贵的土地资源。
@@ -106,6 +131,11 @@
 
 - 庄重 (zhuāng zhòng) — торжественный, достойный (HSK 6)
 - 节约 (jié yuē) — экономить (HSK 4)
+
+Many urban cemeteries now encourage tree and flower-bed burials—dignified, eco-friendly, and sparing precious land.
+
+- 庄重 (zhuāng zhòng) — solemn, dignified (HSK 6)
+- 节约 (jié yuē) — to save, to conserve (HSK 4)
 
 ---
 
@@ -118,6 +148,11 @@
 - 风俗 (fēng sú) — обычай, традиция (HSK 5)
 - 富裕 (fù yù) — зажиточный, богатый (HSK 6)
 
+By old custom, wealthier elders often prepared a sturdy coffin of fine cypress wood for themselves well in advance.
+
+- 风俗 (fēng sú) — custom (HSK 5)
+- 富裕 (fù yù) — wealthy, well-off (HSK 6)
+
 ---
 
 博物馆展厅里陈列着一副绘满精美神话图案的古代漆木棺材，令人惊叹古人的工艺。
@@ -126,6 +161,11 @@
 
 - 精美 (jīng měi) — изысканный, прекрасный (HSK 6)
 - 惊叹 (jīng tàn) — поражаться, восхищаться (HSK 6)
+
+The museum gallery displays an ancient lacquered wooden coffin covered in exquisite mythological motifs, inspiring awe at ancient craftsmanship.
+
+- 精美 (jīng měi) — exquisite (HSK 6)
+- 惊叹 (jīng tàn) — to marvel at (HSK 6)
 
 ---
 
@@ -138,6 +178,11 @@
 - 自发 (zì fā) — спонтанно, добровольно (HSK 6)
 - 深切 (shēn qiè) — глубокий, искренний (HSK 6)
 
+Every Martyrs' Day, citizens voluntarily bring fresh flowers to the monument to deeply honor fallen revolutionary heroes.
+
+- 自发 (zì fā) — spontaneously, voluntarily (HSK 6)
+- 深切 (shēn qiè) — deeply, earnestly (HSK 6)
+
 ---
 
 现在很多离家较远的游子会选择在网上点亮电子蜡烛，以绿色文明的方式祭奠故人。
@@ -146,6 +191,11 @@
 
 - 方式 (fāng shì) — способ (HSK 5)
 - 点亮 (diǎn liàng) — зажигать, освещать (HSK 6)
+
+Many travelers living far from home now choose to light digital candles online, honoring departed loved ones in a green, modern way.
+
+- 方式 (fāng shì) — way, method (HSK 5)
+- 点亮 (diǎn liàng) — to light up (HSK 6)
 
 ---
 
@@ -158,6 +208,11 @@
 - 轻轻 (qīng qīng) — легонько, бережно (HSK 5)
 - 许久 (xǔ jiǔ) — долгое время (HSK 6)
 
+She gently brushed the dust from the tombstone, placed a bouquet of her mother's favorite white lilies, and stood silently for a long while.
+
+- 轻轻 (qīng qīng) — gently, softly (HSK 5)
+- 许久 (xǔ jiǔ) — a long time (HSK 6)
+
 ---
 
 那块风化严重的石质墓碑上镌刻着清晰的碑文，为地方史学者提供了珍贵的一手线索。
@@ -166,6 +221,11 @@
 
 - 清晰 (qīng xī) — чёткий, ясный (HSK 5)
 - 线索 (xiàn suǒ) — подсказка, зацепка (HSK 6)
+
+The weathered stone tombstone bears clear inscriptions that offer local historians precious firsthand clues.
+
+- 清晰 (qīng xī) — clear, legible (HSK 5)
+- 线索 (xiàn suǒ) — clue, lead (HSK 6)
 
 ---
 
@@ -178,6 +238,11 @@
 - 四周 (sì zhōu) — вокруг, со всех сторон (HSK 5)
 - 微风 (wēi fēng) — лёгкий ветерок (HSK 5)
 
+Early-morning mist shrouded the graveyard in dead silence, with only pine needles rustling softly in the breeze.
+
+- 四周 (sì zhōu) — all around (HSK 5)
+- 微风 (wēi fēng) — gentle breeze (HSK 5)
+
 ---
 
 按照老人临终前的遗愿，家人将他安葬在了依山傍水、风景清幽的家族墓地里。
@@ -186,6 +251,11 @@
 
 - 临终 (lín zhōng) — перед смертью (HSK 6)
 - 清幽 (qīng yōu) — тихий и уединённый (HSK 6)
+
+Following his dying wish, the family laid him to rest in a quiet, scenic family burial ground backed by hills and facing water.
+
+- 临终 (lín zhōng) — on one's deathbed (HSK 6)
+- 清幽 (qīng yōu) — quiet and secluded (HSK 6)
 
 ---
 
@@ -198,6 +268,11 @@
 - 感慨 (gǎn kǎi) — вздыхать с волнением (HSK 6)
 - 高楼大厦 (gāo lóu dà shà) — высотные здания (HSK 6)
 
+Returning to this old city twenty years later, the low tiled houses of old have vanished beneath skyscrapers—time really turns the world upside down.
+
+- 感慨 (gǎn kǎi) — to sigh with emotion (HSK 6)
+- 高楼大厦 (gāo lóu dà shà) — skyscrapers (HSK 6)
+
 ---
 
 老渔民饱经风霜的脸上刻满皱纹，那双深邃的眼睛里藏着半辈子大海上的沧桑故事。
@@ -206,6 +281,11 @@
 
 - 皱纹 (zhòu wén) — морщины (HSK 5)
 - 深邃 (shēn suì) — глубокий (HSK 6)
+
+The old fisherman's weathered face is etched with wrinkles, his deep eyes holding half a lifetime of sea-worn stories.
+
+- 皱纹 (zhòu wén) — wrinkles (HSK 5)
+- 深邃 (shēn suì) — deep, profound (HSK 6)
 
 ---
 
@@ -218,6 +298,11 @@
 - 神话 (shén huà) — миф, легенда (HSK 5)
 - 传说 (chuán shuō) — предание (HSK 5)
 
+In ancient Chinese mythology, Pangu wielded a giant axe to split heaven from earth, turning his body into mountains, rivers, sun, and moon.
+
+- 神话 (shén huà) — myth, mythology (HSK 5)
+- 传说 (chuán shuō) — legend (HSK 5)
+
 ---
 
 人类首次成功登月是一项开天辟地的壮举，彻底打开了探索深空宇宙的新纪元。
@@ -226,6 +311,11 @@
 
 - 壮举 (zhuàng jǔ) — великий подвиг (HSK 6)
 - 宇宙 (yǔ zhòu) — Вселенная (HSK 5)
+
+Humanity's first moon landing was an epoch-making feat that threw open the era of deep-space exploration.
+
+- 壮举 (zhuàng jǔ) — great feat (HSK 6)
+- 宇宙 (yǔ zhòu) — universe, cosmos (HSK 5)
 
 ---
 
@@ -238,6 +328,11 @@
 - 照顾 (zhào gu) — заботиться (HSK 3)
 - 高薪 (gāo xīn) — высокая зарплата (HSK 6)
 
+To care for her aging, frail parents, she politely declined a high-paying job out of town and resolutely returned home.
+
+- 照顾 (zhào gu) — to take care of (HSK 3)
+- 高薪 (gāo xīn) — high salary (HSK 6)
+
 ---
 
 那位年迈的老工匠虽然双鬓斑白，但拿起雕刻刀时手腕依然稳如泰山。
@@ -246,6 +341,11 @@
 
 - 工匠 (gōng jiàng) — ремесленник, мастер (HSK 6)
 - 雕刻 (diāo kè) — вырезать, гравировать (HSK 6)
+
+Though the elderly craftsman's temples have turned silver, his wrist stays steady as rock the moment he picks up his carving knife.
+
+- 工匠 (gōng jiàng) — craftsman (HSK 6)
+- 雕刻 (diāo kè) — to carve (HSK 6)
 
 ---
 
@@ -258,6 +358,11 @@
 - 心血 (xīn xuè) — душевные силы, труд (HSK 6)
 - 难忘 (nán wàng) — незабываемый (HSK 5)
 
+That rural elementary school teacher poured his entire youth and heart into mountain children—something I will never forget my whole life.
+
+- 心血 (xīn xuè) — heart's blood, painstaking effort (HSK 6)
+- 难忘 (nán wàng) — unforgettable (HSK 5)
+
 ---
 
 养成每天阅读和独立思考的好习惯，是一笔能让你终生受益的宝贵财富。
@@ -266,6 +371,11 @@
 
 - 养成 (yǎng chéng) — выработать (привычку) (HSK 4)
 - 财富 (cái fù) — богатство (HSK 5)
+
+Building daily habits of reading and independent thinking is precious wealth that will reward you for life.
+
+- 养成 (yǎng chéng) — to form (a habit) (HSK 4)
+- 财富 (cái fù) — wealth (HSK 5)
 
 ---
 
@@ -278,6 +388,11 @@
 - 周年 (zhōu nián) — годовщина (HSK 6)
 - 纪念 (jì niàn) — память, отмечать память (HSK 5)
 
+This year marks the centennial of the great writer's birth, and major libraries and theaters held special commemorative exhibitions.
+
+- 周年 (zhōu nián) — anniversary (HSK 6)
+- 纪念 (jì niàn) — to commemorate (HSK 5)
+
 ---
 
 为了纪念音乐大师贝多芬诞辰，市交响乐团今晚在音乐厅倾情演出了他的第九交响曲。
@@ -286,6 +401,11 @@
 
 - 演出 (yǎn chū) — выступать, исполнять (HSK 4)
 - 倾情 (qīng qíng) — с полной душой (HSK 6)
+
+Marking Beethoven's birth anniversary, the city symphony passionately performed his Ninth Symphony tonight at the concert hall.
+
+- 演出 (yǎn chū) — to perform (HSK 4)
+- 倾情 (qīng qíng) — with full passion (HSK 6)
 
 ---
 
@@ -298,6 +418,11 @@
 - 海外 (hǎi wài) — за границей (HSK 5)
 - 温暖 (wēn nuǎn) — тёплый (HSK 4)
 
+After more than a decade studying and working overseas, the couple finally returned to China and settled in a warm coastal city.
+
+- 海外 (hǎi wài) — overseas (HSK 5)
+- 温暖 (wēn nuǎn) — warm (HSK 4)
+
 ---
 
 随着高铁网络不断延伸，越来越多在一线城市打拼的年轻人选择去周边宜居小城定居。
@@ -306,6 +431,11 @@
 
 - 延伸 (yán shēn) — простираться, расширяться (HSK 6)
 - 周边 (zhōu biān) — окрестности, соседний (HSK 6)
+
+As high-speed rail networks spread outward, growing numbers of young workers from megacities are choosing to settle in livable nearby towns.
+
+- 延伸 (yán shēn) — to extend, to expand (HSK 6)
+- 周边 (zhōu biān) — surrounding area (HSK 6)
 
 ---
 
@@ -318,6 +448,11 @@
 - 遭遇 (zāo yù) — столкнуться с (бедой) (HSK 6)
 - 扭转 (niǔ zhuǎn) — переломить, развернуть (HSK 6)
 
+Even after suffering back-to-back misfortune from bankruptcy and grave illness in youth, he gradually turned his life around through sheer willpower.
+
+- 遭遇 (zāo yù) — to encounter (misfortune) (HSK 6)
+- 扭转 (niǔ zhuǎn) — to reverse, to turn around (HSK 6)
+
 ---
 
 多亏当地护林员及时赶到现场，这只误踩捕兽夹的野生小鹿才侥幸逃脱了厄运。
@@ -326,6 +461,11 @@
 
 - 侥幸 (jiǎo xìng) — по счастливой случайности (HSK 6)
 - 逃脱 (táo tuō) — спастись, ускользнуть (HSK 6)
+
+Thanks to local forest rangers arriving just in time, the wild fawn that stepped into a trap narrowly escaped a grim fate.
+
+- 侥幸 (jiǎo xìng) — by sheer luck (HSK 6)
+- 逃脱 (táo tuō) — to escape (HSK 6)
 
 ---
 
@@ -338,6 +478,11 @@
 - 孝顺 (xiào shùn) — почтительный к родителям (HSK 5)
 - 体贴 (tǐ tiē) — заботливый, чуткий (HSK 5)
 
+Neighbors say Aunt Wang is truly blessed—her son and daughter-in-law are both devoted and thoughtful, taking her out for meals and trips every weekend.
+
+- 孝顺 (xiào shùn) — filial (HSK 5)
+- 体贴 (tǐ tiē) — thoughtful, considerate (HSK 5)
+
 ---
 
 常言道吃亏是福，一个人心胸宽广不斤斤计较，往往才能留住真正的福气与好运。
@@ -346,6 +491,11 @@
 
 - 宽广 (kuān guǎng) — широкий, просторный (HSK 6)
 - 计较 (jì jiào) — мелочиться, придираться (HSK 6)
+
+As the saying goes, taking a loss can be a blessing; a generous spirit who never sweats tiny slights often keeps true good fortune close.
+
+- 宽广 (kuān guǎng) — broad, generous (HSK 6)
+- 计较 (jì jiào) — to haggle, to fuss over (HSK 6)
 
 ---
 
@@ -358,6 +508,11 @@
 - 佩服 (pèi fu) — восхищаться, уважать (HSK 5)
 - 精神 (jīng shén) — бодрый; дух (HSK 4)
 
+Even at the advanced age of ninety-two, this calligrapher copies classic models every day, impressively vibrant and sharp.
+
+- 佩服 (pèi fu) — to admire (HSK 5)
+- 精神 (jīng shén) — vigorous; spirit (HSK 4)
+
 ---
 
 爷爷以九十八岁高龄安详离世，生前儿孙满堂，街坊邻里都称赞这是难得的喜丧。
@@ -366,6 +521,11 @@
 
 - 安详 (ān xiáng) — спокойный, умиротворённый (HSK 6)
 - 离世 (lí shì) — уйти из жизни (HSK 6)
+
+Grandpa passed away peacefully at ninety-eight, surrounded by children and grandchildren—neighbors called it a rare blessing of longevity.
+
+- 安详 (ān xiáng) — peaceful, serene (HSK 6)
+- 离世 (lí shì) — to pass away (HSK 6)
 
 ---
 
@@ -378,6 +538,11 @@
 - 复苏 (fù sū) — оживать, возрождаться (HSK 6)
 - 象征 (xiàng zhēng) — символизировать (HSK 5)
 
+In Western culture, Easter symbolizes spring's return and life renewing itself; children especially love hunting for hidden painted eggs.
+
+- 复苏 (fù sū) — to revive, to awaken (HSK 6)
+- 象征 (xiàng zhēng) — to symbolize (HSK 5)
+
 ---
 
 依靠最新的人工智能修复技术，许多残缺模糊的百年老电影得以在银幕上重获复活。
@@ -386,6 +551,11 @@
 
 - 修复 (xiū fù) — восстанавливать, реставрировать (HSK 6)
 - 模糊 (mó hu) — размытый, нечёткий (HSK 5)
+
+Thanks to new AI restoration tech, many damaged, blurry century-old films have been brought vividly back to life on the big screen.
+
+- 修复 (xiū fù) — to restore (HSK 6)
+- 模糊 (mó hu) — blurry (HSK 5)
 
 ---
 
@@ -398,6 +568,11 @@
 - 科幻 (kē huàn) — научная фантастика (HSK 6)
 - 震撼 (zhèn hàn) — потрясать (HSK 6)
 
+This sci-fi disaster epic tells a gripping story of humanity setting aside differences before doomsday to build underground cities to survive.
+
+- 科幻 (kē huàn) — sci-fi (HSK 6)
+- 震撼 (zhèn hàn) — to shake, to awe (HSK 6)
+
 ---
 
 一次考试失利根本算不上世界末日，总结错题、调整状态，下次完全可以卷土重来。
@@ -406,6 +581,11 @@
 
 - 失利 (shī lì) — потерпеть неудачу (HSK 6)
 - 状态 (zhuàng tài) — состояние (HSK 5)
+
+Failing one exam is hardly the end of the world—review your mistakes, reset your mindset, and you can bounce right back next time.
+
+- 失利 (shī lì) — to fail, setback (HSK 6)
+- 状态 (zhuàng tài) — state, condition (HSK 5)
 
 ---
 
@@ -418,6 +598,11 @@
 - 沉痛 (chén tòng) — глубоко скорбный (HSK 6)
 - 留言 (liú yán) — оставлять сообщение (HSK 5)
 
+Learning of the beloved old scientist's passing, countless netizens left heartfelt messages online expressing deep mourning.
+
+- 沉痛 (chén tòng) — deeply grieving (HSK 6)
+- 留言 (liú yán) — to leave a message (HSK 5)
+
 ---
 
 哀悼日当天，全市降半旗志哀，市民们默哀三分钟以悼念在地震中遇难的同胞。
@@ -426,6 +611,11 @@
 
 - 同胞 (tóng bāo) — соотечественник (HSK 6)
 - 默哀 (mò āi) — почтить минутой молчания (HSK 6)
+
+On the day of mourning, flags across the city flew at half-mast while residents stood in three minutes of silence for earthquake victims.
+
+- 同胞 (tóng bāo) — compatriot (HSK 6)
+- 默哀 (mò āi) — to stand in silent tribute (HSK 6)
 
 ---
 
@@ -438,6 +628,11 @@
 - 救援 (jiù yuán) — спасение, спасательный (HSK 6)
 - 全力 (quán lì) — всеми силами (HSK 5)
 
+The sudden landslide tragically claimed the lives of several passing drivers, and rescue teams are still searching flat out for the missing.
+
+- 救援 (jiù yuán) — rescue (HSK 6)
+- 全力 (quán lì) — all-out, full effort (HSK 5)
+
 ---
 
 统计显示，酒后超速驾驶是导致夜间重大交通事故和人员丧生的最主要诱因之一。
@@ -446,6 +641,11 @@
 
 - 统计 (tǒng jì) — статистика (HSK 5)
 - 事故 (shì gù) — авария, происшествие (HSK 5)
+
+Statistics show drunk speeding is one of the leading causes of fatal nighttime traffic accidents.
+
+- 统计 (tǒng jì) — statistics (HSK 5)
+- 事故 (shì gù) — accident (HSK 5)
 
 ---
 
@@ -458,6 +658,11 @@
 - 焕发 (huàn fā) — излучать, расцветать (HSK 6)
 - 嫩绿 (nèn lǜ) — нежно-зелёный (HSK 6)
 
+After a spring rain, fields that slept all winter burst instantly with vibrant life as tender green shoots broke through the soil.
+
+- 焕发 (huàn fā) — to radiate, to burst forth (HSK 6)
+- 嫩绿 (nèn lǜ) — tender green (HSK 6)
+
 ---
 
 新团队接手后大胆引入文创和咖啡体验，让这座一度冷清的老书店重新充满了生机。
@@ -466,6 +671,11 @@
 
 - 冷清 (lěng qīng) — пустынный, безлюдный (HSK 6)
 - 引入 (yǐn rù) — внедрять, привносить (HSK 6)
+
+After a new team boldly added crafts and coffee, this once quiet old bookstore sprang back to lively vitality.
+
+- 冷清 (lěng qīng) — deserted, quiet (HSK 6)
+- 引入 (yǐn rù) — to introduce (HSK 6)
 
 ---
 
@@ -478,6 +688,11 @@
 - 传记 (zhuàn jì) — биография (HSK 6)
 - 详尽 (xiáng jìn) — подробный, исчерпывающий (HSK 6)
 
+This hefty biography thoroughly chronicles the architecture master's dramatic life story and design philosophy.
+
+- 传记 (zhuàn jì) — biography (HSK 6)
+- 详尽 (xiáng jìn) — detailed, thorough (HSK 6)
+
 ---
 
 走进鲁迅纪念馆，一幅幅泛黄的老照片和手稿静静诉说着先生波澜壮阔的生平。
@@ -486,6 +701,11 @@
 
 - 手稿 (shǒu gǎo) — рукопись (HSK 6)
 - 诉说 (sù shuō) — рассказывать, повествовать (HSK 6)
+
+Inside the Lu Xun Memorial Hall, yellowed old photos and manuscripts quietly recount his sweeping life.
+
+- 手稿 (shǒu gǎo) — manuscript (HSK 6)
+- 诉说 (sù shuō) — to recount, to tell (HSK 6)
 
 ---
 
@@ -498,6 +718,11 @@
 - 忌日 (jì rì) — годовщина смерти (HSK 6)
 - 泡茶 (pào chá) — заваривать чай (HSK 5)
 
+Grandma loved Longjing tea most in life; on every anniversary of her passing, we brew a fresh cup and place it before her portrait.
+
+- 忌日 (jì rì) — death anniversary (HSK 6)
+- 泡茶 (pào chá) — to brew tea (HSK 5)
+
 ---
 
 按照这位老画家生前立下的遗嘱，他珍藏的百余幅画作全部无偿捐赠给了市美术馆。
@@ -506,6 +731,11 @@
 
 - 遗嘱 (yí zhǔ) — завещание (HSK 6)
 - 捐赠 (juān zèng) — жертвовать, дарить (HSK 6)
+
+Following the will drafted by the old painter before his death, all hundred-plus treasured works were donated free to the city art museum.
+
+- 遗嘱 (yí zhǔ) — will, testament (HSK 6)
+- 捐赠 (juān zèng) — to donate (HSK 6)
 
 ---
 
@@ -518,6 +748,11 @@
 - 营救 (yíng jiù) — спасать, выручать (HSK 6)
 - 冒险 (mào xiǎn) — рисковать (HSK 5)
 
+During that harrowing mine rescue, firefighters risked cave-ins with no thought for their own lives to pull every miner out safely.
+
+- 营救 (yíng jiù) — to rescue (HSK 6)
+- 冒险 (mào xiǎn) — to risk danger (HSK 5)
+
 ---
 
 经历过那次生死攸关的大手术后，他对名利看淡了许多，更加珍惜与家人相处的每一天。
@@ -526,6 +761,11 @@
 
 - 珍惜 (zhēn xī) — ценить, беречь (HSK 5)
 - 相处 (xiāng chǔ) — ладить, проводить время вместе (HSK 5)
+
+After surviving that life-or-death surgery, he stopped sweating fame and fortune and treasured every day spent with family far more.
+
+- 珍惜 (zhēn xī) — to cherish, to treasure (HSK 5)
+- 相处 (xiāng chǔ) — to get along, time together (HSK 5)
 
 ---
 
@@ -538,6 +778,11 @@
 - 细致 (xì zhì) — тщательный, детальный (HSK 6)
 - 锁定 (suǒ dìng) — установить, зафиксировать (HSK 6)
 
+Forensic examiners carefully analyzed the body found at the scene, quickly narrowing down the time of death and key leads.
+
+- 细致 (xì zhì) — meticulous, thorough (HSK 6)
+- 锁定 (suǒ dìng) — to pinpoint, to lock in (HSK 6)
+
 ---
 
 生物课老师解释说，森林里的真菌和细菌会分解动植物尸体，让养分重新回归土壤。
@@ -546,6 +791,11 @@
 
 - 分解 (fēn jiě) — разлагать (HSK 6)
 - 土壤 (tǔ rǎng) — почва (HSK 6)
+
+Biology class taught us that fungi and bacteria break down dead plants and animals, returning nutrients to the soil.
+
+- 分解 (fēn jiě) — to decompose (HSK 6)
+- 土壤 (tǔ rǎng) — soil (HSK 6)
 
 ---
 
@@ -558,6 +808,11 @@
 - 慈祥 (cí xiáng) — добрый, ласковый (о старших) (HSK 6)
 - 脑海 (nǎo hǎi) — сознание, память (HSK 6)
 
+Grandpa, who raised me, passed away peacefully last winter, yet his gentle smile stays etched vividly in my memory.
+
+- 慈祥 (cí xiáng) — kindly, benign (HSK 6)
+- 脑海 (nǎo hǎi) — mind, memory (HSK 6)
+
 ---
 
 这位为中国航天事业奉献一生的老总师逝世后，社会各界纷纷发文缅怀他的卓越贡献。
@@ -566,6 +821,11 @@
 
 - 缅怀 (miǎn huái) — чтить память, вспоминать (HSK 6)
 - 卓越 (zhuó yuè) — выдающийся (HSK 6)
+
+Following the passing of the veteran chief designer who gave his life to China's space program, tributes poured in honoring his remarkable legacy.
+
+- 缅怀 (miǎn huái) — to cherish memory of (HSK 6)
+- 卓越 (zhuó yuè) — outstanding, remarkable (HSK 6)
 
 ---
 
@@ -578,6 +838,11 @@
 - 确认 (què rèn) — проверить, подтвердить (HSK 5)
 - 出口 (chū kǒu) — выход (HSK 4)
 
+The first thing to check inside a hotel room is the fire escape map and emergency exit location posted behind the door.
+
+- 确认 (què rèn) — to confirm, to check (HSK 5)
+- 出口 (chū kǒu) — exit (HSK 4)
+
 ---
 
 大楼起火时千万不要贪恋财物或乘坐电梯，应立即用湿毛巾捂住口鼻沿楼梯迅速逃生。
@@ -586,6 +851,11 @@
 
 - 毛巾 (máo jīn) — полотенце (HSK 4)
 - 迅速 (xùn sù) — быстро, стремительно (HSK 5)
+
+If a building catches fire, never stop for belongings or take the elevator—cover your mouth and nose with a wet towel and escape down the stairs.
+
+- 毛巾 (máo jīn) — towel (HSK 4)
+- 迅速 (xùn sù) — swiftly (HSK 5)
 
 ---
 
@@ -598,6 +868,11 @@
 - 奇迹 (qí jì) — чудо (HSK 5)
 - 搜救 (sōu jiù) — поисково-спасательные работы (HSK 6)
 
+After seventy-two straight hours of searching, rescuers finally pulled a girl who had miraculously survived from a gap in the rubble.
+
+- 奇迹 (qí jì) — miracle (HSK 5)
+- 搜救 (sōu jiù) — search and rescue (HSK 6)
+
 ---
 
 那场大地震的幸存者们互相搀扶着重建家园，展现了令人动容的生命韧性。
@@ -606,6 +881,11 @@
 
 - 重建 (chóng jiàn) — отстроить заново (HSK 6)
 - 动容 (dòng róng) — трогательный, вызывать волнение (HSK 6)
+
+Survivors of that major earthquake leaned on one another to rebuild their homes, displaying deeply moving resilience.
+
+- 重建 (chóng jiàn) — to rebuild (HSK 6)
+- 动容 (dòng róng) — moved, touching (HSK 6)
 
 ---
 
@@ -618,6 +898,11 @@
 - 恶劣 (è liè) — суровый, скверный (HSK 5)
 - 要紧 (yào jǐn) — важный, серьёзный (HSK 6)
 
+Never gamble by crossing a flooded road during violent storms—saving your life is always the single thing that matters most.
+
+- 恶劣 (è liè) — harsh, severe (HSK 5)
+- 要紧 (yào jǐn) — important, crucial (HSK 6)
+
 ---
 
 多亏那位热心路人毫不犹豫地跳进冰冷的河水里，才从鬼门关拉回了落水男孩的性命。
@@ -626,6 +911,11 @@
 
 - 犹豫 (yóu yù) — колебаться (HSK 5)
 - 热心 (rè xīn) — отзывчивый (HSK 4)
+
+Thankfully a kind passerby plunged into the icy river without hesitating, pulling the drowning boy back from the brink of death.
+
+- 犹豫 (yóu yù) — to hesitate (HSK 5)
+- 热心 (rè xīn) — warm-hearted (HSK 4)
 
 ---
 
@@ -638,6 +928,11 @@
 - 仪式 (yí shì) — церемония (HSK 6)
 - 告别 (gào bié) — прощаться (HSK 5)
 
+White chrysanthemums lined the farewell hall as relatives and friends walked slowly past in a long line to pay their last respects to the deceased.
+
+- 仪式 (yí shì) — ceremony (HSK 6)
+- 告别 (gào bié) — to bid farewell (HSK 5)
+
 ---
 
 越来越多的爱心人士自愿签署遗体和器官捐献协议，用大爱为医学研究和他人生命续航。
@@ -646,6 +941,11 @@
 
 - 自愿 (zì yuàn) — добровольно (HSK 5)
 - 捐献 (juān xiàn) — жертвовать (HSK 6)
+
+More compassionate citizens are voluntarily signing body- and organ-donation pledges, extending medical progress and others' lives.
+
+- 自愿 (zì yuàn) — voluntarily (HSK 5)
+- 捐献 (juān xiàn) — to donate (HSK 6)
 
 ---
 
@@ -658,6 +958,11 @@
 - 尽管 (jǐn guǎn) — несмотря на, хотя (HSK 4)
 - 向导 (xiàng dǎo) — проводник, гид (HSK 6)
 
+The climbing team ran into an avalanche amid a blizzard; despite all-out rescue efforts, two experienced guides lost their lives.
+
+- 尽管 (jǐn guǎn) — although, despite (HSK 4)
+- 向导 (xiàng dǎo) — guide (HSK 6)
+
 ---
 
 当地政府为这次矿难的遇难者家属发放了抚恤金，并安排心理专家进行一对一安抚。
@@ -666,6 +971,11 @@
 
 - 家属 (jiā shǔ) — члены семьи (HSK 6)
 - 安抚 (ān fǔ) — успокаивать, утешать (HSK 6)
+
+Local authorities issued compensation to victims' families after the mine disaster and arranged one-on-one grief counselors.
+
+- 家属 (jiā shǔ) — family members (HSK 6)
+- 安抚 (ān fǔ) — to console, to comfort (HSK 6)
 
 ---
 
@@ -678,6 +988,11 @@
 - 相识 (xiāng shí) — познакомиться (HSK 6)
 - 挚友 (zhì yǒu) — близкий друг (HSK 6)
 
+In a world so vast, meeting amid a sea of faces and becoming lifelong friends feels like a truly rare twist of fate.
+
+- 相识 (xiāng shí) — to get to know (HSK 6)
+- 挚友 (zhì yǒu) — close friend (HSK 6)
+
 ---
 
 人与人之间的缘分需要双方共同用心珍惜，如果总是互相消耗，再深的感情也会变淡。
@@ -686,6 +1001,11 @@
 
 - 消耗 (xiāo hào) — истощать, тратить (HSK 5)
 - 感情 (gǎn qíng) — чувства, отношения (HSK 4)
+
+The bond between two people takes mutual care—constantly draining each other eventually thins even the deepest affection.
+
+- 消耗 (xiāo hào) — to drain, to wear down (HSK 5)
+- 感情 (gǎn qíng) — affection, bond (HSK 4)
 
 ---
 
@@ -698,6 +1018,11 @@
 - 入迷 (rù mí) — увлечься, заслушаться (HSK 6)
 - 记者 (jì zhě) — журналист (HSK 4)
 
+Chatting with this well-traveled old reporter is endlessly fascinating; his rich life experience keeps everyone absorbed.
+
+- 入迷 (rù mí) — to be captivated (HSK 6)
+- 记者 (jì zhě) — journalist, reporter (HSK 4)
+
 ---
 
 随着年龄增长和阅历增加，她不再像从前那样急躁冲动，处理复杂问题时愈发沉稳从容。
@@ -706,6 +1031,11 @@
 
 - 冲动 (chōng dòng) — импульсивный, порыв (HSK 5)
 - 从容 (cóng róng) — спокойный, неторопливый (HSK 6)
+
+With age and experience, she shed her old impatience and impulsiveness, handling thorny problems with growing poise.
+
+- 冲动 (chōng dòng) — impulsive, impulse (HSK 5)
+- 从容 (cóng róng) — composed, unhurried (HSK 6)
 
 ---
 
@@ -718,6 +1048,11 @@
 - 陪伴 (péi bàn) — сопровождать, быть рядом (HSK 5)
 - 亲手 (qīn shǒu) — своими руками (HSK 5)
 
+When the family dog of fourteen years passed away, Dad buried him with his own hands beneath the osmanthus tree in the courtyard.
+
+- 陪伴 (péi bàn) — to accompany (HSK 5)
+- 亲手 (qīn shǒu) — with one's own hands (HSK 5)
+
 ---
 
 山顶那座古老的石塔据说葬着一位高僧，如今成了游客登高望远时必访的文化古迹。
@@ -726,6 +1061,11 @@
 
 - 据说 (jù shuō) — говорят, по слухам (HSK 5)
 - 古迹 (gǔ jì) — исторический памятник (HSK 6)
+
+The ancient stone pagoda atop the hill is said to hold the remains of a revered monk, now a must-see cultural site for hikers.
+
+- 据说 (jù shuō) — it is said (HSK 5)
+- 古迹 (gǔ jì) — historic site (HSK 6)
 
 ---
 
@@ -738,6 +1078,11 @@
 - 素雅 (sù yǎ) — скромный, неброский (HSK 6)
 - 切忌 (qiè jì) — строго избегать (HSK 6)
 
+When attending a funeral, dress plainly and respectfully in dark colors, keep a solemn demeanor, and avoid loud chatter or casual photos.
+
+- 素雅 (sù yǎ) — plain and tasteful (HSK 6)
+- 切忌 (qiè jì) — strictly avoid (HSK 6)
+
 ---
 
 老厂长的葬礼虽然办得非常简朴，但厂里几百名新老员工都自发赶来送他最后一程。
@@ -746,6 +1091,11 @@
 
 - 简朴 (jiǎn pǔ) — скромный, простой (HSK 6)
 - 自发 (zì fā) — по собственной воле (HSK 6)
+
+Though the old factory director's funeral was very modest, hundreds of past and present workers turned out voluntarily to see him off.
+
+- 简朴 (jiǎn pǔ) — simple, modest (HSK 6)
+- 自发 (zì fā) — spontaneously, voluntarily (HSK 6)
 
 ---
 
@@ -758,6 +1108,11 @@
 - 意味 (yì wèi) — означать (HSK 5)
 - 负责 (fù zé) — отвечать, нести ответственность (HSK 4)
 
+By law, turning eighteen grants full legal capacity, meaning adults must take responsibility for their own choices.
+
+- 意味 (yì wèi) — to mean, to signify (HSK 5)
+- 负责 (fù zé) — to be responsible (HSK 4)
+
 ---
 
 昨天是弟弟十八岁成人礼，全家聚在一起庆祝他迈入成年阶段，祝愿他未来勇敢独立。
@@ -766,6 +1121,11 @@
 
 - 庆祝 (qìng zhù) — праздновать (HSK 5)
 - 阶段 (jiē duàn) — этап (HSK 5)
+
+Yesterday marked my little brother's coming-of-age at eighteen; the whole family celebrated and wished him courage and independence ahead.
+
+- 庆祝 (qìng zhù) — to celebrate (HSK 5)
+- 阶段 (jiē duàn) — stage, phase (HSK 5)
 
 ---
 
@@ -778,6 +1138,11 @@
 - 漫步 (màn bù) — неспешно прогуливаться (HSK 6)
 - 交织 (jiāo zhī) — переплетаться (HSK 6)
 
+Strolling through the lively night market at dusk, grill aromas and laughter mingle together, overflowing with warm everyday life.
+
+- 漫步 (màn bù) — to stroll leisurely (HSK 6)
+- 交织 (jiāo zhī) — to intertwine (HSK 6)
+
 ---
 
 这片高山湖泊湛蓝清澈、雪山倒映其间，美得宛如远离尘嚣的人间仙境。
@@ -786,6 +1151,11 @@
 
 - 清澈 (qīng chè) — прозрачный, чистый (HSK 6)
 - 仙境 (xiān jìng) — сказочный край, рай (HSK 6)
+
+With sapphire water reflecting snow-capped peaks, this alpine lake looks like an earthly paradise far from the bustle.
+
+- 清澈 (qīng chè) — crystal-clear (HSK 6)
+- 仙境 (xiān jìng) — fairyland, paradise (HSK 6)
 
 ---
 
@@ -798,6 +1168,11 @@
 - 匆匆 (cōng cōng) — стремительно, поспешно (HSK 5)
 - 回乡 (huí xiāng) — вернуться в родные края (HSK 5)
 
+As the proverb says, time is gold—returning home to sweep graves every Qingming reminds us all how swiftly the years slip by.
+
+- 匆匆 (cōng cōng) — hastily, fleetingly (HSK 5)
+- 回乡 (huí xiāng) — to return home (HSK 5)
+
 ---
 
 西安郊外的秦始皇兵马俑其实是庞大的陪葬坑，距离真正的帝王墓还有一段距离。
@@ -806,6 +1181,11 @@
 
 - 庞大 (páng dà) — огромный, колоссальный (HSK 6)
 - 距离 (jù lí) — расстояние (HSK 4)
+
+Xi'an's Terracotta Warriors are actually vast burial pits flanking the real imperial tomb still lying some distance away.
+
+- 庞大 (páng dà) — massive, huge (HSK 6)
+- 距离 (jù lí) — distance (HSK 4)
 
 ---
 
@@ -818,6 +1198,11 @@
 - 席卷 (xí juǎn) — охватить, пронестись (HSK 6)
 - 繁华 (fán huá) — оживлённый, процветающий (HSK 5)
 
+A sudden sandstorm swept over the ancient city; centuries later, the once bustling caravan post lay deeply buried beneath yellow sand.
+
+- 席卷 (xí juǎn) — to sweep across (HSK 6)
+- 繁华 (fán huá) — bustling, prosperous (HSK 5)
+
 ---
 
 与其整天沉溺在过去的遗憾里，不如把不愉快的记忆悄悄埋葬，轻装上阵迎接新生活。
@@ -826,6 +1211,11 @@
 
 - 遗憾 (yí hàn) — сожаление (HSK 5)
 - 迎接 (yíng jiē) — встречать (HSK 5)
+
+Rather than wallowing endlessly in old regrets, quietly bury unpleasant memories and step lightly into a fresh chapter.
+
+- 遗憾 (yí hàn) — regret (HSK 5)
+- 迎接 (yíng jiē) — to welcome, to greet (HSK 5)
 
 ---
 
@@ -838,6 +1228,11 @@
 - 低沉 (dī chén) — низкий, подавленный (HSK 6)
 - 送别 (sòng bié) — провожать (HSK 6)
 
+Soft, mournful music drifted through the auditorium as teachers and students dressed in plain attire gathered for a memorial honoring the beloved principal.
+
+- 低沉 (dī chén) — low, somber (HSK 6)
+- 送别 (sòng bié) — to see off (HSK 6)
+
 ---
 
 在悼词中，老同事深情追悼了他生前不计名利、默默耕耘四十年的感人往事。
@@ -846,3 +1241,8 @@
 
 - 深情 (shēn qíng) — глубокое чувство, душевно (HSK 6)
 - 感人 (gǎn rén) — трогательный (HSK 5)
+
+In his eulogy, an old colleague fondly recalled forty quiet years the principal spent working without chasing fame or gain.
+
+- 深情 (shēn qíng) — deeply affectionate (HSK 6)
+- 感人 (gǎn rén) — touching, moving (HSK 5)

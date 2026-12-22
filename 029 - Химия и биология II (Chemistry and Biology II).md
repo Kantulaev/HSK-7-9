@@ -40,6 +40,11 @@
 - 水蒸气 (shuǐ zhēng qì) — водяной пар (HSK 5)
 - 作响 (zuò xiǎng) — издавать звук, стучать (HSK 6)
 
+The kettle on the stove has finally come to a full boil, and billowy steam is making the lid rattle loudly.
+
+- 水蒸气 (shuǐ zhēng qì) — water vapor, steam (HSK 5)
+- 作响 (zuò xiǎng) — to make a sound, to clatter (HSK 6)
+
 ---
 
 夺冠的那一瞬间，整个体育馆彻底沸腾起来，全场观众齐声欢呼鼓掌。
@@ -48,6 +53,11 @@
 
 - 瞬间 (shùn jiān) — мгновение (HSK 5)
 - 欢呼 (huān hū) — ликовать, кричать «ура» (HSK 5)
+
+The instant they won the championship, the entire stadium erupted in excitement, and the whole crowd cheered and applauded in unison.
+
+- 瞬间 (shùn jiān) — instant, moment (HSK 5)
+- 欢呼 (huān hū) — to cheer (HSK 5)
 
 ---
 
@@ -60,6 +70,11 @@
 - 油脂 (yóu zhī) — жир, кожное сало (HSK 6)
 - 大汗淋漓 (dà hàn lín lí) — весь в поту (HSK 6)
 
+In summer, when you are drenched in sweat after exercising, oil and sweat secreted by the skin can easily clog pores, so take a shower promptly.
+
+- 油脂 (yóu zhī) — oil, grease, sebum (HSK 6)
+- 大汗淋漓 (dà hàn lín lí) — drenched in sweat (HSK 6)
+
 ---
 
 刚闻到楼下飘来的烤面包香味，我的口腔立刻忍不住开始分泌口水了。
@@ -68,6 +83,11 @@
 
 - 香味 (xiāng wèi) — аромат (HSK 4)
 - 口腔 (kǒu qiāng) — ротовая полость (HSK 6)
+
+As soon as I smelled the freshly baked bread drifting up from downstairs, my mouth immediately began to secrete saliva.
+
+- 香味 (xiāng wèi) — aroma, fragrance (HSK 4)
+- 口腔 (kǒu qiāng) — oral cavity, mouth (HSK 6)
 
 ---
 
@@ -80,6 +100,11 @@
 - 水稻 (shuǐ dào) — рис (культура) (HSK 5)
 - 粮食 (liáng shi) — зерно, продовольствие (HSK 5)
 
+Academician Yuan Longping devoted his entire life to researching hybrid rice, greatly increasing global grain production.
+
+- 水稻 (shuǐ dào) — paddy rice (crop) (HSK 5)
+- 粮食 (liáng shi) — grain, food (HSK 5)
+
 ---
 
 农科所通过不同品种的柑橘杂交，培育出了果肉甜脆且几乎无籽的新品种。
@@ -88,6 +113,11 @@
 
 - 培育 (péi yù) — выводить, выращивать (HSK 6)
 - 果肉 (guǒ ròu) — мякоть плода (HSK 5)
+
+By crossbreeding different varieties of citrus, the agricultural research institute developed a new variety with crisp, sweet flesh and almost no seeds.
+
+- 培育 (péi yù) — to breed, to cultivate (HSK 6)
+- 果肉 (guǒ ròu) — fruit pulp, flesh (HSK 5)
 
 ---
 
@@ -100,6 +130,11 @@
 - 补充 (bǔ chōng) — восполнять (HSK 4)
 - 处于 (chǔ yú) — находиться в (состоянии) (HSK 5)
 
+Teenagers are in the golden period of growing taller; drinking a glass of milk and getting some sun each day helps replenish calcium.
+
+- 补充 (bǔ chōng) — to replenish, to supplement (HSK 4)
+- 处于 (chǔ yú) — to be in (a state) (HSK 5)
+
 ---
 
 医生提醒中老年人平时多吃豆腐、虾皮和绿叶菜，可以有效预防缺钙。
@@ -108,6 +143,11 @@
 
 - 预防 (yù fáng) — предотвращать (HSK 5)
 - 豆腐 (dòu fu) — тофу (HSK 4)
+
+Doctors remind middle-aged and elderly people to regularly eat tofu, dried tiny shrimp, and leafy greens to effectively prevent calcium deficiency.
+
+- 预防 (yù fáng) — to prevent (HSK 5)
+- 豆腐 (dòu fu) — tofu (HSK 4)
 
 ---
 
@@ -120,6 +160,11 @@
 - 缓缓 (huǎn huǎn) — медленно, плавно (HSK 6)
 - 干净 (gān jìng) — чистый (HSK 3)
 
+When making pour-over coffee, hot water slowly passes through the filter paper, filtering out the fine coffee grounds before dripping into the server.
+
+- 缓缓 (huǎn huǎn) — slowly, gently (HSK 6)
+- 干净 (gān jìng) — clean (HSK 3)
+
 ---
 
 为了改善家里的饮水口感，爸爸在厨房水龙头底下装了一台净水过滤设备。
@@ -128,6 +173,11 @@
 
 - 口感 (kǒu gǎn) — вкус, вкусовые ощущения (HSK 5)
 - 水龙头 (shuǐ lóng tóu) — водопроводный кран (HSK 5)
+
+To improve the taste of drinking water at home, Dad installed a water filtration system under the kitchen faucet.
+
+- 口感 (kǒu gǎn) — taste, mouthfeel (HSK 5)
+- 水龙头 (shuǐ lóng tóu) — faucet, tap (HSK 5)
 
 ---
 
@@ -140,6 +190,11 @@
 - 零下 (líng xià) — ниже нуля (HSK 4)
 - 路面 (lù miàn) — дорожное покрытие (HSK 5)
 
+In winter, when outdoor temperatures drop to minus ten degrees, water just splashed on the road solidifies into thin ice within minutes.
+
+- 零下 (líng xià) — below zero (HSK 4)
+- 路面 (lù miàn) — road surface (HSK 5)
+
 ---
 
 做布丁时把煮好的牛奶液倒进小碗，放进冰箱冷藏两小时就会自然凝固成型。
@@ -148,6 +203,11 @@
 
 - 冷藏 (lěng cáng) — охлаждать (HSK 5)
 - 成型 (chéng xíng) — обрести форму (HSK 6)
+
+When making pudding, pour the cooked milk mixture into small bowls and refrigerate for two hours so it naturally sets into shape.
+
+- 冷藏 (lěng cáng) — to refrigerate, to chill (HSK 5)
+- 成型 (chéng xíng) — to take shape, to form (HSK 6)
 
 ---
 
@@ -160,6 +220,11 @@
 - 灰尘 (huī chén) — пыль (HSK 5)
 - 花粉 (huā fěn) — пыльца (HSK 5)
 
+The newly bought air purifier is very quiet; after running it all night, the dust and pollen in the bedroom are noticeably reduced.
+
+- 灰尘 (huī chén) — dust (HSK 5)
+- 花粉 (huā fěn) — pollen (HSK 5)
+
 ---
 
 大片的自然湿地就像地球的“肾脏”，能够源源不断地过滤并净化周边水源。
@@ -168,6 +233,11 @@
 
 - 湿地 (shī dì) — водно-болотные угодья (HSK 6)
 - 水源 (shuǐ yuán) — источник воды (HSK 5)
+
+Vast natural wetlands act like the Earth's "kidneys," continuously filtering and purifying surrounding water sources.
+
+- 湿地 (shī dì) — wetland (HSK 6)
+- 水源 (shuǐ yuán) — water source (HSK 5)
 
 ---
 
@@ -180,6 +250,11 @@
 - 墨水 (mò shuǐ) — чернила (HSK 5)
 - 四周 (sì zhōu) — вокруг, со всех сторон (HSK 5)
 
+When a drop of blue ink falls into a still glass of clear water, it quickly spreads slowly outward in all directions.
+
+- 墨水 (mò shuǐ) — ink (HSK 5)
+- 四周 (sì zhōu) — all around, in all directions (HSK 5)
+
 ---
 
 一旦发现森林局部起火，消防队必须在风势加大之前迅速扑灭以免火情扩散。
@@ -188,6 +263,11 @@
 
 - 局部 (jú bù) — локальный, местный (HSK 6)
 - 扑灭 (pū miè) — потушить (HSK 6)
+
+Once a localized forest fire is spotted, firefighters must quickly extinguish it before the wind picks up to prevent it from spreading.
+
+- 局部 (jú bù) — local, localized (HSK 6)
+- 扑灭 (pū miè) — to extinguish, to put out (HSK 6)
 
 ---
 
@@ -200,6 +280,11 @@
 - 水汽 (shuǐ qì) — водяной пар, влага (HSK 6)
 - 晶莹 (jīng yíng) — прозрачный, сверкающий (HSK 6)
 
+On a chilly autumn morning when temperatures drop sharply, moisture in the air condenses into sparkling little dewdrops on the tips of grass blades.
+
+- 水汽 (shuǐ qì) — water vapor, moisture (HSK 6)
+- 晶莹 (jīng yíng) — crystal-clear, sparkling (HSK 6)
+
 ---
 
 这场历经波折的集体演出，不仅圆满成功，还大大凝聚了全班同学的向心力。
@@ -208,6 +293,11 @@
 
 - 波折 (bō zhé) — перипетии, трудности (HSK 6)
 - 圆满 (yuán mǎn) — успешный, безупречный (HSK 6)
+
+This group performance, which went through many twists and turns, not only ended in complete success but also greatly united the whole class.
+
+- 波折 (bō zhé) — twists and turns, setbacks (HSK 6)
+- 圆满 (yuán mǎn) — satisfactory, complete (HSK 6)
 
 ---
 
@@ -220,6 +310,11 @@
 - 遗传 (yí chuán) — наследственность (HSK 6)
 - 奇怪 (qí guài) — странный (HSK 3)
 
+It is not surprising when two double-eyelid parents have a single-eyelid child; in genetics, this is a common case of recessive inheritance.
+
+- 遗传 (yí chuán) — heredity, genetics (HSK 6)
+- 奇怪 (qí guài) — strange, surprising (HSK 3)
+
 ---
 
 租房签约前别只盯着月租数字，还要问清楚物业费和取暖费这些隐性支出。
@@ -228,6 +323,11 @@
 
 - 月租 (yuè zū) — ежемесячная аренда (HSK 5)
 - 支出 (zhī chū) — расход, трата (HSK 5)
+
+Before signing a lease, do not just focus on the monthly rent—ask clearly about hidden expenses such as property management and heating fees.
+
+- 月租 (yuè zū) — monthly rent (HSK 5)
+- 支出 (zhī chū) — expense, expenditure (HSK 5)
 
 ---
 
@@ -240,6 +340,11 @@
 - 面团 (miàn tuán) — тесто (HSK 5)
 - 松软 (sōng ruǎn) — мягкий, пышный (HSK 6)
 
+Before steaming buns, place the kneaded dough in a warm spot to ferment for an hour so they come out soft, fluffy, and sweet.
+
+- 面团 (miàn tuán) — dough (HSK 5)
+- 松软 (sōng ruǎn) — soft and fluffy (HSK 6)
+
 ---
 
 酸奶、泡菜和葡萄酒都是人类利用有益微生物发酵制作出来的传统美味。
@@ -248,6 +353,11 @@
 
 - 酸奶 (suān nǎi) — йогурт (HSK 4)
 - 微生物 (wēi shēng wù) — микроорганизмы (HSK 6)
+
+Yogurt, pickled vegetables, and wine are all traditional delicacies crafted by humans using beneficial microorganisms for fermentation.
+
+- 酸奶 (suān nǎi) — yogurt (HSK 4)
+- 微生物 (wēi shēng wù) — microorganism (HSK 6)
 
 ---
 
@@ -260,6 +370,11 @@
 - 密集 (mì jí) — плотный, частый (HSK 6)
 - 放弃 (fàng qì) — отказаться (HSK 4)
 
+As charging stations become increasingly dense, many families are giving up traditional fuel cars and switching to electric vehicles when replacing their cars.
+
+- 密集 (mì jí) — dense, frequent (HSK 6)
+- 放弃 (fàng qì) — to give up, to abandon (HSK 4)
+
 ---
 
 最近国际原油价格波动较大，长途运输公司的燃油成本也随之上涨了不少。
@@ -268,6 +383,11 @@
 
 - 波动 (bō dòng) — колебание (HSK 6)
 - 上涨 (shàng zhǎng) — расти, подниматься (HSK 5)
+
+Recently, international crude oil prices have fluctuated significantly, driving up fuel costs for long-distance transport companies as well.
+
+- 波动 (bō dòng) — fluctuation (HSK 6)
+- 上涨 (shàng zhǎng) — to rise, to go up (HSK 5)
 
 ---
 
@@ -280,6 +400,11 @@
 - 冰糖 (bīng táng) — леденцовый сахар (HSK 5)
 - 搅 (jiǎo) — размешивать (HSK 5)
 
+Rock sugar dissolves too slowly in cold water, but poured into freshly brewed black tea and stirred lightly a few times, it dissolves completely.
+
+- 冰糖 (bīng táng) — rock sugar (HSK 5)
+- 搅 (jiǎo) — to stir (HSK 5)
+
 ---
 
 把泡腾片丢进温水里，几秒钟内就伴着气泡迅速溶解，变成一杯橘子味饮品。
@@ -288,6 +413,11 @@
 
 - 气泡 (qì pào) — пузырёк (HSK 6)
 - 饮品 (yǐn pǐn) — напиток (HSK 5)
+
+Drop an effervescent tablet into warm water and it dissolves rapidly with bubbles within seconds, turning into an orange-flavored drink.
+
+- 气泡 (qì pào) — bubble (HSK 6)
+- 饮品 (yǐn pǐn) — beverage, drink (HSK 5)
 
 ---
 
@@ -300,6 +430,11 @@
 - 回暖 (huí nuǎn) — потеплеть (HSK 5)
 - 屋檐 (wū yán) — карниз (HSK 6)
 
+When spring breezes bring warmer temperatures, the icicles hanging under the eaves all winter finally begin to drip and melt.
+
+- 回暖 (huí nuǎn) — to warm up again (HSK 5)
+- 屋檐 (wū yán) — eaves (HSK 6)
+
 ---
 
 这家新开的书店将阅读、咖啡与手作展览自然融为一体，周末人气特别旺。
@@ -308,6 +443,11 @@
 
 - 展览 (zhǎn lǎn) — выставка (HSK 5)
 - 人气 (rén qì) — популярность (HSK 5)
+
+This newly opened bookstore naturally blends reading, coffee, and handmade craft exhibitions into one, drawing huge crowds on weekends.
+
+- 展览 (zhǎn lǎn) — exhibition (HSK 5)
+- 人气 (rén qì) — popularity (HSK 5)
 
 ---
 
@@ -320,6 +460,11 @@
 - 撤离 (chè lí) — эвакуироваться (HSK 6)
 - 好在 (hǎo zài) — к счастью (HSK 5)
 
+That sudden forest fire burned down over a hundred mu of woodland; fortunately, nearby villagers had already evacuated safely.
+
+- 撤离 (chè lí) — to evacuate (HSK 6)
+- 好在 (hǎo zài) — fortunately, luckily (HSK 5)
+
 ---
 
 历史书上记载，这座古建筑曾在战乱中被大火烧毁，后来当地百姓集资重建了它。
@@ -328,6 +473,11 @@
 
 - 记载 (jì zǎi) — записывать, упоминать (HSK 6)
 - 重建 (chóng jiàn) — отстроить заново (HSK 6)
+
+History books record that this ancient building was once burned down during war, and local people later pooled funds to rebuild it.
+
+- 记载 (jì zǎi) — to record, to document (HSK 6)
+- 重建 (chóng jiàn) — to rebuild (HSK 6)
 
 ---
 
@@ -340,6 +490,11 @@
 - 静置 (jìng zhì) — оставить в покое (HSK 6)
 - 杯底 (bēi dǐ) — дно чашки (HSK 5)
 
+Let freshly brewed green tea sit for a minute so the leaves slowly settle to the bottom, and you won't get a mouthful of tea dregs when drinking.
+
+- 静置 (jìng zhì) — to let sit still (HSK 6)
+- 杯底 (bēi dǐ) — bottom of the cup (HSK 5)
+
 ---
 
 浮躁的时候写不出好作品，真正打动人的文字往往需要长时间的生活沉淀。
@@ -348,6 +503,11 @@
 
 - 浮躁 (fú zào) — суетливый, поверхностный (HSK 6)
 - 打动 (dǎ dòng) — тронуть (сердце) (HSK 5)
+
+Good writing cannot be produced when one is restless; words that truly move people often require a long period of life's distillation.
+
+- 浮躁 (fú zào) — restless, impatient (HSK 6)
+- 打动 (dǎ dòng) — to move, to touch (HSK 5)
 
 ---
 
@@ -360,6 +520,11 @@
 - 挽救 (wǎn jiù) — спасать (HSK 6)
 - 历经 (lì jīng) — пройти через (HSK 6)
 
+After going through over a hundred failures, Tu Youyou's team finally succeeded in extracting life-saving artemisinin from sweet wormwood.
+
+- 挽救 (wǎn jiù) — to save, to rescue (HSK 6)
+- 历经 (lì jīng) — to go through, to experience (HSK 6)
+
 ---
 
 听完两小时冗长的讨论后，主持人三言两语就提炼出了最关键的三个核心结论。
@@ -368,6 +533,11 @@
 
 - 冗长 (rǒng cháng) — затянутый, длинный (HSK 6)
 - 结论 (jié lùn) — вывод (HSK 5)
+
+After listening to two hours of lengthy discussion, the host distilled the three most critical core conclusions in just a few words.
+
+- 冗长 (rǒng cháng) — lengthy, drawn-out (HSK 6)
+- 结论 (jié lùn) — conclusion (HSK 5)
 
 ---
 
@@ -380,6 +550,11 @@
 - 有氧 (yǒu yǎng) — аэробный (HSK 6)
 - 精力 (jīng lì) — энергия, силы (HSK 5)
 
+Maintaining regular aerobic exercise and getting enough sleep can effectively speed up the body's metabolism and keep you energetic.
+
+- 有氧 (yǒu yǎng) — aerobic (HSK 6)
+- 精力 (jīng lì) — energy, vigor (HSK 5)
+
 ---
 
 细胞更新是人体的新陈代谢，老行业退出、新产业崛起同样是社会的新陈代谢。
@@ -388,6 +563,11 @@
 
 - 崛起 (jué qǐ) — стремительно подняться (HSK 6)
 - 更新 (gēng xīn) — обновление (HSK 5)
+
+Cellular renewal is the human body's metabolism, and old industries exiting while new industries rise is likewise society's metabolism.
+
+- 崛起 (jué qǐ) — to rise, to emerge (HSK 6)
+- 更新 (gēng xīn) — renewal, update (HSK 5)
 
 ---
 
@@ -400,6 +580,11 @@
 - 频繁 (pín fán) — часто (HSK 6)
 - 浇水 (jiāo shuǐ) — поливать (HSK 4)
 
+In late autumn when temperatures turn cold, the roses in the garden gradually shed their leaves and enter dormancy, so frequent watering is no longer needed.
+
+- 频繁 (pín fán) — frequently (HSK 6)
+- 浇水 (jiāo shuǐ) — to water (plants) (HSK 4)
+
 ---
 
 这家电脑只要超过二十分钟没有任何操作，屏幕就会自动暗下来进入省电休眠状态。
@@ -408,6 +593,11 @@
 
 - 操作 (cāo zuò) — действие, операция (HSK 5)
 - 自动 (zì dòng) — автоматически (HSK 4)
+
+Whenever this computer has no activity for over twenty minutes, the screen automatically dims and enters a power-saving sleep mode.
+
+- 操作 (cāo zuò) — operation, action (HSK 5)
+- 自动 (zì dòng) — automatically (HSK 4)
 
 ---
 
@@ -420,6 +610,11 @@
 - 淋 (lín) — мокнуть под дождём (HSK 5)
 - 链条 (liàn tiáo) — цепь (HSK 6)
 
+The old bicycle sat in the courtyard soaking in the rain all summer, and its chain and bell are completely covered in a thick layer of rust.
+
+- 淋 (lín) — to get drenched in rain (HSK 5)
+- 链条 (liàn tiáo) — chain (HSK 6)
+
 ---
 
 这把菜刀用的是高品质不锈钢，平时洗完随手擦干，用上好几年也不会生锈。
@@ -428,6 +623,11 @@
 
 - 不锈钢 (bù xiù gāng) — нержавеющая сталь (HSK 5)
 - 擦干 (cā gān) — вытереть насухо (HSK 4)
+
+This kitchen knife is made of high-quality stainless steel; if you wipe it dry after washing, it will not rust even after years of use.
+
+- 不锈钢 (bù xiù gāng) — stainless steel (HSK 5)
+- 擦干 (cā gān) — to wipe dry (HSK 4)
 
 ---
 
@@ -440,6 +640,11 @@
 - 严谨 (yán jǐn) — строгий, скрупулёзный (HSK 6)
 - 起初 (qǐ chū) — вначале (HSK 6)
 
+When medical freshmen took their first anatomy lab class, they were somewhat nervous at first, but were soon inspired by the rigorous scientific attitude.
+
+- 严谨 (yán jǐn) — rigorous, meticulous (HSK 6)
+- 起初 (qǐ chū) — at first, initially (HSK 6)
+
 ---
 
 这篇深度报道像手术刀一样冷静解剖了这家老牌企业由盛转衰的真正原因。
@@ -448,6 +653,11 @@
 
 - 报道 (bào dào) — репортаж, статья (HSK 5)
 - 冷静 (lěng jìng) — хладнокровно, спокойно (HSK 4)
+
+Like a scalpel, this in-depth report calmly dissects the real reasons behind this established company's decline from prosperity.
+
+- 报道 (bào dào) — news report, article (HSK 5)
+- 冷静 (lěng jìng) — calm, cool-headed (HSK 4)
 
 ---
 
@@ -460,6 +670,11 @@
 - 耐磨 (nài mó) — износостойкий (HSK 6)
 - 雨鞋 (yǔ xié) — резиновые сапоги (HSK 5)
 
+Car tires and non-slip rain boots are mostly made from wear-resistant, elastic natural rubber.
+
+- 耐磨 (nài mó) — wear-resistant (HSK 6)
+- 雨鞋 (yǔ xié) — rain boots (HSK 5)
+
 ---
 
 海南和云南南部气候湿热，非常适合大片种植高大的天然橡胶林。
@@ -468,3 +683,8 @@
 
 - 湿热 (shī rè) — влажный и жаркий (HSK 6)
 - 种植 (zhòng zhí) — выращивать, сажать (HSK 5)
+
+The humid, hot climate of Hainan and southern Yunnan is very suitable for planting large groves of tall natural rubber trees.
+
+- 湿热 (shī rè) — hot and humid (HSK 6)
+- 种植 (zhòng zhí) — to plant, to cultivate (HSK 5)

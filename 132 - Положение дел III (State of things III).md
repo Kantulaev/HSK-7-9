@@ -63,6 +63,12 @@
 - 依靠 (yī kào) — опора, опораться на (HSK 6)
 - 始终 (shǐ zhōng) — всегда, с начала до конца (HSK 5)
 
+No matter what setbacks or slights I run into working out of town, my parents always stand unconditionally behind me as my warmest anchor.
+
+- 委屈 (wěi qu) — grievance, slight (HSK 5)
+- 依靠 (yī kào) — rely on, anchor (HSK 6)
+- 始终 (shǐ zhōng) — always (HSK 5)
+
 ---
 
 这家品牌旗舰店承诺，顾客购买任何服饰在七天内只要吊牌完好、不影响二次销售，均可享受无条件退换货服务。
@@ -72,6 +78,12 @@
 - 承诺 (chéng nuò) — обещать, гарантировать (HSK 6)
 - 完好 (wán hǎo) — в полной сохранности (HSK 6)
 - 享受 (xiǎng shòu) — пользоваться (услугой, правом) (HSK 4)
+
+This flagship store promises unconditional returns or exchanges within seven days on any item with tags intact and resalable.
+
+- 承诺 (chéng nuò) — promise (HSK 6)
+- 完好 (wán hǎo) — intact (HSK 6)
+- 享受 (xiǎng shòu) — enjoy (service) (HSK 4)
 
 ---
 
@@ -85,6 +97,12 @@
 - 试点 (shì diǎn) — пилотный проект / регион (HSK 6)
 - 谨慎 (jǐn shèn) — осторожный, осмотрительный (HSK 6)
 
+This online cross-province direct medical-insurance settlement has zero national precedent yet, so pilot cities must roll it out cautiously.
+
+- 结算 (jié suàn) — settle accounts (HSK 6)
+- 试点 (shì diǎn) — pilot (HSK 6)
+- 谨慎 (jǐn shèn) — cautious (HSK 6)
+
 ---
 
 这家老牌出版社率先为畅销纸质书免费配套有声读物，开业内风气之先例，很快引发了众多同行效仿。
@@ -94,6 +112,12 @@
 - 率先 (shuài xiān) — первым, впереди всех (HSK 6)
 - 畅销 (chàng xiāo) — ходкий, бестселлер (HSK 6)
 - 效仿 (xiào fǎng) — подражать, брать пример (HSK 6)
+
+Breaking industry precedent by bundling free audiobooks with print bestsellers, this legacy publisher swiftly sparked rivals to follow suit.
+
+- 率先 (shuài xiān) — be first (HSK 6)
+- 畅销 (chàng xiāo) — bestseller (HSK 6)
+- 效仿 (xiào fǎng) — imitate (HSK 6)
 
 ---
 
@@ -107,6 +131,12 @@
 - 好处 (hǎo chu) — польза, преимущество (HSK 4)
 - 好转 (hǎo zhuǎn) — улучшаться, идти на поправку (HSK 6)
 
+The payoff of regular sleep and clean eating is unmistakable—within two months his skin and energy bounced right back.
+
+- 清淡 (qīng dàn) — light (food) (HSK 6)
+- 好处 (hǎo chu) — benefit (HSK 4)
+- 好转 (hǎo zhuǎn) — improve (HSK 6)
+
 ---
 
 把两家供应商的报价单和售后保障条款放在一起对比，哪一方的综合性价比更高简直显而易见。
@@ -116,6 +146,12 @@
 - 对比 (duì bǐ) — сравнивать (HSK 5)
 - 条款 (tiáo kuǎn) — пункт договора (HSK 6)
 - 综合 (zōng hé) — совокупный, комплексный (HSK 5)
+
+Lay both suppliers' quotes and warranty terms side by side—which one delivers better value is crystal clear.
+
+- 对比 (duì bǐ) — compare (HSK 5)
+- 条款 (tiáo kuǎn) — clause (HSK 6)
+- 综合 (zōng hé) — overall (HSK 5)
 
 ---
 
@@ -129,6 +165,12 @@
 - 修订 (xiū dìng) — пересматривать, редактировать (закон) (HSK 6)
 - 规范 (guī fàn) — нормы, регламент (HSK 6)
 
+As EV ownership climbs rapidly, regulators have started revising current rules for installing home chargers in apartment compounds.
+
+- 着手 (zhuó shǒu) — get started on (HSK 6)
+- 修订 (xiū dìng) — revise (HSK 6)
+- 规范 (guī fàn) — standard, rule (HSK 6)
+
 ---
 
 按照现行国家法定节假日安排，劳动节与国庆节期间全国高速公路继续对七座及以下小型客车免收通行费。
@@ -138,6 +180,12 @@
 - 法定 (fǎ dìng) — установленный законом (HSK 6)
 - 免收 (miǎn shōu) — освободить от уплаты (HSK 6)
 - 通行费 (tōng xíng fèi) — плата за проезд (HSK 6)
+
+Under current national holiday schedules, passenger cars seating seven or fewer ride expressways toll-free over May Day and National Day.
+
+- 法定 (fǎ dìng) — statutory (HSK 6)
+- 免收 (miǎn shōu) — waive fee (HSK 6)
+- 通行费 (tōng xíng fèi) — toll (HSK 6)
 
 ---
 
@@ -151,6 +199,12 @@
 - 摊位 (tān wèi) — прилавок, лоток (HSK 6)
 - 喜庆 (xǐ qìng) — праздничный, радостный (HSK 6)
 
+Lantern-lit and buzzing on the eve of Spring Festival, every stall at the New Year market overflows with joyous holiday cheer.
+
+- 年货 (nián huò) — New Year goods (HSK 5)
+- 摊位 (tān wèi) — stall (HSK 6)
+- 喜庆 (xǐ qìng) — festive (HSK 6)
+
 ---
 
 毕业典礼上，身穿学士服的大学生们高高抛起学位帽，一张张青春的脸庞上洋溢着对未来无限的憧憬与喜悦。
@@ -160,6 +214,12 @@
 - 典礼 (diǎn lǐ) — торжественная церемония (HSK 6)
 - 脸庞 (liǎn páng) — лицо (HSK 6)
 - 憧憬 (chōng jǐng) — мечтать о, светло ожидать (HSK 6)
+
+Tossing mortarboards skyward in graduation robes, young faces radiate boundless excitement and hope for the future.
+
+- 典礼 (diǎn lǐ) — ceremony (HSK 6)
+- 脸庞 (liǎn páng) — face (HSK 6)
+- 憧憬 (chōng jǐng) — long for (HSK 6)
 
 ---
 
@@ -173,6 +233,12 @@
 - 报表 (bào biǎo) — отчётная таблица (HSK 6)
 - 趋势 (qū shì) — тенденция (HSK 5)
 
+Color-coded line charts revamped five years of financials, making quarterly revenue and cost trends instantly clear at a glance.
+
+- 梳理 (shū lǐ) — organize (HSK 6)
+- 报表 (bào biǎo) — financial report (HSK 6)
+- 趋势 (qū shì) — trend (HSK 5)
+
 ---
 
 新改版的地铁站换乘导向标识字体醒目、箭头清晰，哪怕是第一次来这座城市的游客也能一看就一目了然。
@@ -182,6 +248,12 @@
 - 换乘 (huàn chéng) — пересаживаться (на транспорте) (HSK 5)
 - 醒目 (xǐng mù) — броский, чётко заметный (HSK 6)
 - 标识 (biāo zhì) — указатель, знак (HSK 6)
+
+Bold fonts and crisp arrows on the redesigned subway transfer signs guide even first-time visitors clearly at a glance.
+
+- 换乘 (huàn chéng) — transfer (HSK 5)
+- 醒目 (xǐng mù) — eye-catching (HSK 6)
+- 标识 (biāo zhì) — sign, marker (HSK 6)
 
 ---
 
@@ -195,6 +267,12 @@
 - 证人 (zhèng rén) — свидетель (HSK 6)
 - 明显 (míng xiǎn) — очевидный, явный (HSK 5)
 
+Rechecking the cold case's original transcripts closely, forensics spotted several glaring timeline discrepancies between two witness statements.
+
+- 笔录 (bǐ lù) — transcript (HSK 6)
+- 证人 (zhèng rén) — witness (HSK 6)
+- 明显 (míng xiǎn) — obvious (HSK 5)
+
 ---
 
 这份财务审计报告虽然表面上账平表合，但几笔大额海外咨询费的去向疑点重重，必须要求对方提供原始合同。
@@ -204,6 +282,12 @@
 - 去向 (qù xiàng) — направление, куда делось (HSK 6)
 - 大额 (dà é) — крупная сумма (HSK 6)
 - 合同 (hé tong) — договор, контракт (HSK 5)
+
+Balanced as this audit sheet looks on the surface, several hefty overseas consulting fees raise serious red flags—demand original contracts.
+
+- 去向 (qù xiàng) — destination (HSK 6)
+- 大额 (dà é) — large sum (HSK 6)
+- 合同 (hé tong) — contract (HSK 5)
 
 ---
 
@@ -217,6 +301,12 @@
 - 外卖 (wài mài) — еда навынос / доставка (HSK 5)
 - 茶几 (chá jī) — журнальный столик (HSK 6)
 
+Home from a two-week work trip, clothes piled mountain-high on the sofa and takeout boxes littered the table—my roommate had wrecked the place.
+
+- 堆 (duī) — pile up (HSK 5)
+- 外卖 (wài mài) — takeout (HSK 5)
+- 茶几 (chá jī) — coffee table (HSK 6)
+
 ---
 
 因为没有提前做好分工预案，今天的活动签到处一开始就挤成一团，现场秩序乱得一塌糊涂。
@@ -226,6 +316,12 @@
 - 分工 (fēn gōng) — разделение труда (HSK 6)
 - 签到 (qiān dào) — регистрироваться по прибытии (HSK 5)
 - 秩序 (zhì xù) — порядок (HSK 5)
+
+With zero role plan ready beforehand, check-in jammed into a mob immediately and the event descended into total chaos.
+
+- 分工 (fēn gōng) — division of labor (HSK 6)
+- 签到 (qiān dào) — sign in (HSK 5)
+- 秩序 (zhì xù) — order (HSK 5)
 
 ---
 
@@ -239,6 +335,12 @@
 - 干劲 (gàn jìn) — энтузиазм, энергия в работе (HSK 6)
 - 员工 (yuán gōng) — сотрудник (HSK 5)
 
+Arriving in Shenzhen thirty years ago practically empty-handed, grit and hustle built him a two-hundred-person tech firm.
+
+- 闯荡 (chuǎng dàng) — venture out (HSK 6)
+- 干劲 (gàn jìn) — drive, energy (HSK 6)
+- 员工 (yuán gōng) — employee (HSK 5)
+
 ---
 
 那场突如其来的山火吞噬了整座农场，让年迈的农场主一夜之间变得一无所有，幸亏乡亲们很快自发捐款帮他重建。
@@ -248,6 +350,12 @@
 - 吞噬 (tūn shì) — поглощать, пожирать (огнём) (HSK 6)
 - 捐款 (juān kuǎn) — жертвовать деньги (HSK 5)
 - 重建 (chóng jiàn) — отстраивать заново (HSK 6)
+
+The sudden wildfire devoured the whole ranch, leaving the elderly farmer penniless overnight—thankfully neighbors quickly chipped in to rebuild.
+
+- 吞噬 (tūn shì) — devour, engulf (HSK 6)
+- 捐款 (juān kuǎn) — donate money (HSK 5)
+- 重建 (chóng jiàn) — rebuild (HSK 6)
 
 ---
 
@@ -261,6 +369,12 @@
 - 百货 (bǎi huò) — товары широкого потребления (HSK 6)
 - 省心 (shěng xīn) — без хлопот, спокойно (HSK 6)
 
+Compact as the new neighborhood grocer outside our gate is, fresh produce, seafood, meats, and essentials are all stocked cleanly.
+
+- 生鲜 (shēng xiān) — fresh food (HSK 6)
+- 百货 (bǎi huò) — daily goods (HSK 6)
+- 省心 (shěng xīn) — worry-free (HSK 6)
+
 ---
 
 这座现代化体育中心配套设施一应俱全，不仅有标准恒温泳池和羽毛球馆，还专门配备了母婴室与急救医疗站。
@@ -270,6 +384,12 @@
 - 配套 (pèi tào) — сопутствующий, комплексный (HSK 6)
 - 恒温 (héng wēn) — с постоянной температурой (HSK 6)
 - 急救 (jí jiù) — неотложная помощь (HSK 6)
+
+This modern sports complex has everything—heated pool, badminton hall, even a nursing room and first-aid station.
+
+- 配套 (pèi tào) — supporting (HSK 6)
+- 恒温 (héng wēn) — constant temp (HSK 6)
+- 急救 (jí jiù) — first aid (HSK 6)
 
 ---
 
@@ -283,6 +403,12 @@
 - 期盼 (qī pàn) — с надеждой ждать (HSK 6)
 - 天边 (tiān biān) — край неба, горизонт (HSK 6)
 
+After months of drought, locals scanned the horizon daily waiting for dark clouds—this morning finally brought soaking rain.
+
+- 干旱 (gān hàn) — drought (HSK 6)
+- 期盼 (qī pàn) — look forward to (HSK 6)
+- 天边 (tiān biān) — horizon (HSK 6)
+
 ---
 
 凭借在固态电池与智能驾驶上的持续突破，这家年轻企业如今已成长为引领全球新能源行业风向的标杆。
@@ -292,6 +418,12 @@
 - 标杆 (biāo gān) — ориентир, эталон (HSK 6)
 - 风向 (fēng xiàng) — направление ветра, тренд (HSK 6)
 - 持续 (chí xù) — непрерывный (HSK 5)
+
+Sustained breakthroughs in solid-state batteries and smart driving lifted this young firm into a trend-setting global EV benchmark.
+
+- 标杆 (biāo gān) — benchmark (HSK 6)
+- 风向 (fēng xiàng) — wind direction, trend (HSK 6)
+- 持续 (chí xù) — continuous (HSK 5)
 
 ---
 
@@ -305,6 +437,12 @@
 - 药物 (yào wù) — лекарство, препарат (HSK 6)
 - 获批 (huò pī) — быть одобренным (HSK 6)
 
+With Phase III clinical data out, this homegrown targeted anti-cancer drug looks poised to win approval and launch next fall.
+
+- 临床 (lín chuáng) — clinical (HSK 6)
+- 药物 (yào wù) — drug (HSK 6)
+- 获批 (huò pī) — be approved (HSK 6)
+
 ---
 
 按照目前的施工进度顺利推进，连接两座海滨城市的跨海大桥有望提前三个月实现全线合龙通车。
@@ -314,6 +452,12 @@
 - 施工 (shī gōng) — строительные работы (HSK 6)
 - 连接 (lián jiē) — соединять (HSK 5)
 - 全线 (quán xiàn) — по всей линии (HSK 6)
+
+At current build pace, the cross-sea bridge linking the two coastal cities could link up and open three months ahead of schedule.
+
+- 施工 (shī gōng) — construction (HSK 6)
+- 连接 (lián jiē) — connect (HSK 5)
+- 全线 (quán xiàn) — entire line (HSK 6)
 
 ---
 
@@ -327,6 +471,12 @@
 - 世界级 (shì jiè jí) — мирового уровня (HSK 6)
 - 难忘 (nán wàng) — незабываемый (HSK 5)
 
+During a business trip to Vienna last year, I had the good fortune to hear a world-class orchestra live at the Musikverein—unforgettable to this day.
+
+- 聆听 (líng tīng) — listen attentively (HSK 6)
+- 世界级 (shì jiè jí) — world-class (HSK 6)
+- 难忘 (nán wàng) — unforgettable (HSK 5)
+
 ---
 
 读硕士期间能有幸师从这位治学严谨又爱护后辈的老教授，是我整个学术生涯中最宝贵的一段经历。
@@ -336,6 +486,12 @@
 - 硕士 (shuò shì) — магистр, магистратура (HSK 5)
 - 爱护 (ài hù) — беречь, заботиться (HSK 5)
 - 后辈 (hòu bèi) — младшее поколение, ученики (HSK 6)
+
+Studying under that rigorous yet caring veteran professor during my master's remains the most treasured chapter of my academic life.
+
+- 硕士 (shuò shì) — master's degree (HSK 5)
+- 爱护 (ài hù) — cherish, care for (HSK 5)
+- 后辈 (hòu bèi) — juniors, mentees (HSK 6)
 
 ---
 
@@ -349,6 +505,12 @@
 - 日后 (rì hòu) — впоследствии (HSK 6)
 - 情绪 (qíng xù) — эмоции (HSK 5)
 
+Always leave yourself and others breathing room—never burn bridges in the heat of emotion lest meeting again turns painful.
+
+- 说话 (shuō huà) — speak (HSK 2)
+- 日后 (rì hòu) — later on (HSK 6)
+- 情绪 (qíng xù) — emotion (HSK 5)
+
 ---
 
 这份年度项目报价已经压到了成本底线，实在没有继续大幅降价的余地了，还请贵方多加体谅。
@@ -358,6 +520,12 @@
 - 底线 (dǐ xiàn) — нижний предел (HSK 6)
 - 降价 (jiàng jià) — снижать цену (HSK 5)
 - 体谅 (tǐ liàng) — входить в положение, понимать (HSK 6)
+
+This annual quote is already squeezed down to bare cost—there's genuinely zero wiggle room for steeper cuts.
+
+- 底线 (dǐ xiàn) — bottom line (HSK 6)
+- 降价 (jiàng jià) — cut price (HSK 5)
+- 体谅 (tǐ liàng) — empathize (HSK 6)
 
 ---
 
@@ -371,6 +539,12 @@
 - 工坊 (gōng fāng) — мастерская, воркшоп (HSK 6)
 - 优秀 (yōu xiù) — выдающийся, прекрасный (HSK 4)
 
+To champion intangible heritage, the city museum launched free weekend workshops on paper-cutting, Suzhou embroidery, and woodblock prints.
+
+- 剪纸 (jiǎn zhǐ) — paper-cutting (HSK 5)
+- 工坊 (gōng fāng) — workshop (HSK 6)
+- 优秀 (yōu xiù) — excellent (HSK 4)
+
 ---
 
 这所百年高校通过设立纪念讲堂与出版口述历史丛书，持续弘扬前辈学者严谨求实、报效祖国的科学精神。
@@ -380,6 +554,12 @@
 - 讲堂 (jiǎng táng) — лекторий, аудитория (HSK 6)
 - 丛书 (cóng shū) — книжная серия (HSK 6)
 - 求实 (qiú shí) — стремиться к истине, практичный (HSK 6)
+
+Through memorial lectures and oral-history books, this century-old university carries forward past scholars' grounded scientific spirit.
+
+- 讲堂 (jiǎng táng) — lecture hall (HSK 6)
+- 丛书 (cóng shū) — book series (HSK 6)
+- 求实 (qiú shí) — seek truth (HSK 6)
 
 ---
 
@@ -393,6 +573,12 @@
 - 丰收 (fēng shōu) — богатый урожай (HSK 6)
 - 厚实 (hòu shi) — толстый, плотный (HSK 6)
 
+As the saying goes, 'Timely snow promises a rich harvest'—heavy early winter blankets had farmers smiling over next year's wheat.
+
+- 入冬 (rù dōng) — start of winter (HSK 6)
+- 丰收 (fēng shōu) — bumper harvest (HSK 6)
+- 厚实 (hòu shi) — thick, plush (HSK 6)
+
 ---
 
 连续三个月制造业采购经理指数稳步回升，这一关键经济信号预示着国内工业需求正在全面步入扩张区间。
@@ -402,6 +588,12 @@
 - 指数 (zhǐ shù) — индекс, показатель (HSK 6)
 - 回升 (huí shēng) — снова расти, подниматься (HSK 6)
 - 步入 (bù rù) — вступать в (фазу) (HSK 6)
+
+Three straight months of rising manufacturing PMI signal domestic industrial demand stepping squarely back into expansion.
+
+- 指数 (zhǐ shù) — index (HSK 6)
+- 回升 (huí shēng) — rebound (HSK 6)
+- 步入 (bù rù) — enter (HSK 6)
 
 ---
 
@@ -415,6 +607,12 @@
 - 骤增 (zhòu zēng) — резко возрасти (HSK 6)
 - 盛夏 (shèng xià) — разгар лета (HSK 6)
 
+With dark clouds hanging low, muggy still air, and spiking humidity, every sign points to a heavy summer storm brewing overhead.
+
+- 低垂 (dī chuí) — hang low (HSK 6)
+- 骤增 (zhòu zēng) — spike (HSK 6)
+- 盛夏 (shèng xià) — midsummer (HSK 6)
+
 ---
 
 关于这项涉及千万市民养老金调整的新政，相关部门其实早从去年冬天起就已经开始反复调研、慎重酝酿了。
@@ -424,6 +622,12 @@
 - 涉及 (shè jí) — затрагивать, касаться (HSK 6)
 - 养老金 (yǎng lǎo jīn) — пенсия (HSK 6)
 - 慎重 (shèn zhòng) — осмотрительно, взвешенно (HSK 6)
+
+Regulators actually began researching and carefully brewing this pension-adjustment policy affecting millions back last winter.
+
+- 涉及 (shè jí) — involve (HSK 6)
+- 养老金 (yǎng lǎo jīn) — pension (HSK 6)
+- 慎重 (shèn zhòng) — prudent (HSK 6)
 
 ---
 
@@ -437,6 +641,12 @@
 - 寻觅 (xún mì) — разыскивать, искать (HSK 6)
 - 遗憾 (yí hàn) — сожаление (HSK 5)
 
+Scars of age and wartime left this rare Song-dynasty volume missing scroll three—conservators are combing libraries nationwide for it.
+
+- 珍本 (zhēn běn) — rare edition (HSK 6)
+- 寻觅 (xún mì) — search for (HSK 6)
+- 遗憾 (yí hàn) — regret (HSK 5)
+
 ---
 
 儿童成长过程中如果长期存在高质量亲子陪伴的缺失，单纯靠昂贵的玩具和补习班是很难弥补心理空缺的。
@@ -446,6 +656,12 @@
 - 亲子 (qīn zǐ) — родители и дети (HSK 6)
 - 补习班 (bǔ xí bān) — дополнительные курсы / репетиторство (HSK 5)
 - 弥补 (mí bǔ) — восполнять (HSK 6)
+
+When kids miss steady, quality parent time long-term, pricey toys and cram schools barely fill the emotional gap.
+
+- 亲子 (qīn zǐ) — parent-child (HSK 6)
+- 补习班 (bǔ xí bān) — cram school (HSK 5)
+- 弥补 (mí bǔ) — make up for (HSK 6)
 
 ---
 
@@ -459,6 +675,12 @@
 - 风化 (fēng huà) — выветриваться, разрушаться временем (HSK 6)
 - 完整 (wán zhěng) — полный, целостный (HSK 5)
 
+Precision 3D laser scans and VR modeling fully restored weathered ancient Silk Road murals right before visitors' eyes.
+
+- 激光 (jī guāng) — laser (HSK 6)
+- 风化 (fēng huà) — weather away (HSK 6)
+- 完整 (wán zhěng) — complete (HSK 5)
+
 ---
 
 经过十年持续不断的退耕还湿与生态修复，曾一度绝迹的珍稀候鸟群如今又重新再现于这片碧波荡漾的湖畔。
@@ -468,6 +690,12 @@
 - 绝迹 (jué jì) — исчезнуть, вымереть (HSK 6)
 - 候鸟 (hòu niǎo) — перелётная птица (HSK 6)
 - 湖畔 (hú pàn) — берег озера (HSK 6)
+
+Ten years returning farmland to wetlands brought once-vanished rare migratory flocks gliding back over the shimmering lake.
+
+- 绝迹 (jué jì) — vanish, go extinct (HSK 6)
+- 候鸟 (hòu niǎo) — migratory bird (HSK 6)
+- 湖畔 (hú pàn) — lakeside (HSK 6)
 
 ---
 
@@ -481,6 +709,12 @@
 - 整改 (zhěng gǎi) — исправлять недостатки (HSK 6)
 - 消耗 (xiāo hào) — истощать, расходовать (HSK 6)
 
+Own up to work slips cleanly and fix them fast—using 'tight time' or 'poor comms' as excuses only burns trust.
+
+- 疏漏 (shū lòu) — oversight (HSK 6)
+- 整改 (zhěng gǎi) — rectify (HSK 6)
+- 消耗 (xiāo hào) — drain (HSK 6)
+
 ---
 
 她本来就不想去参加那场枯燥的应酬饭局，刚好借口家里宠物生病需要照看，礼貌地推掉了邀请。
@@ -490,6 +724,12 @@
 - 应酬 (yìng chou) — светские/деловые застолья (HSK 6)
 - 照看 (zhào kàn) — присматривать за (HSK 6)
 - 推掉 (tuī diào) — отклонить, отказаться от (HSK 6)
+
+Not wanting to sit through the dull networking dinner anyway, she blamed a sick pet to politely bow out.
+
+- 应酬 (yìng chou) — social obligation (HSK 6)
+- 照看 (zhào kàn) — look after (HSK 6)
+- 推掉 (tuī diào) — turn down (HSK 6)
 
 ---
 
@@ -503,6 +743,12 @@
 - 包装 (bāo zhuāng) — упаковка (HSK 5)
 - 吸引 (xī yǐn) — привлекать (HSK 4)
 
+Every sign shows shoppers valuing lasting durability and eco-materials far more than flashy outer packaging.
+
+- 看重 (kàn zhòng) — value highly (HSK 6)
+- 包装 (bāo zhuāng) — packaging (HSK 5)
+- 吸引 (xī yǐn) — attract (HSK 4)
+
 ---
 
 地质监测站最新回传的数据显示，这座休眠火山目前各项地下震动指标平稳，完全没有任何即将喷发的迹象。
@@ -512,6 +758,12 @@
 - 监测 (jiān cè) — вести мониторинг (HSK 6)
 - 火山 (huǒ shān) — вулкан (HSK 5)
 - 喷发 (pēn fā) — извергаться (HSK 6)
+
+Fresh telemetry from the monitoring station shows underground tremors calm—zero sign of this dormant volcano erupting.
+
+- 监测 (jiān cè) — monitor (HSK 6)
+- 火山 (huǒ shān) — volcano (HSK 5)
+- 喷发 (pēn fā) — erupt (HSK 6)
 
 ---
 
@@ -525,6 +777,12 @@
 - 揭开 (jiē kāi) — раскрыть, приподнять завесу (HSK 6)
 - 保健品 (bǎo jiàn pǐn) — биодобавки, товары для здоровья (HSK 6)
 
+After six months of undercover reporting, this bombshell exposé blew open the fake-ads playbook behind viral health supplements.
+
+- 暗访 (àn fǎng) — undercover check (HSK 6)
+- 揭开 (jiē kāi) — expose (HSK 6)
+- 保健品 (bǎo jiàn pǐn) — health supplement (HSK 6)
+
 ---
 
 在证券交易市场中，利用尚未公开的公司重大重组内幕消息提前买卖股票谋利，属于性质极其严重的违法行为。
@@ -534,6 +792,12 @@
 - 证券 (zhèng quàn) — ценные бумаги (HSK 6)
 - 股票 (gǔ piào) — акции (HSK 5)
 - 违法 (wéi fǎ) — нарушать закон (HSK 5)
+
+Trading stocks ahead of unreleased corporate restructuring news is dead-serious illegal insider trading.
+
+- 证券 (zhèng quàn) — securities (HSK 6)
+- 股票 (gǔ piào) — stock (HSK 5)
+- 违法 (wéi fǎ) — illegal (HSK 5)
 
 ---
 
@@ -547,6 +811,12 @@
 - 辐射 (fú shè) — охватывать, распространять влияние (HSK 6)
 - 枢纽 (shū niǔ) — транспортный узел, центр (HSK 6)
 
+Linked by sprawling rail and highways, this automated deepwater port quickly became a major trade hub radiating deep inland.
+
+- 港口 (gǎng kǒu) — port (HSK 5)
+- 辐射 (fú shè) — radiate (HSK 6)
+- 枢纽 (shū niǔ) — hub (HSK 6)
+
 ---
 
 当地果农不再单打独斗，而是依托新建的电商直播基地与冷链物流中心，把高山有机苹果卖向了全国各大城市。
@@ -556,6 +826,12 @@
 - 基地 (jī dì) — база, центр (HSK 6)
 - 有机 (yǒu jī) — органический (HSK 6)
 - 果农 (guǒ nóng) — садовод, фермер (HSK 6)
+
+Skipping solo hustling, local orchardists plugged into livestream hubs and cold-chain logistics to ship organic highland apples nationwide.
+
+- 基地 (jī dì) — base, hub (HSK 6)
+- 有机 (yǒu jī) — organic (HSK 6)
+- 果农 (guǒ nóng) — fruit grower (HSK 6)
 
 ---
 
@@ -569,6 +845,12 @@
 - 空腹 (kōng fù) — натощак (HSK 6)
 - 热腾腾 (rè téng téng) — пышущий жаром, горячий (HSK 6)
 
+Tonight's gala won't serve mains until late—grab a steaming bowl of beef noodles first so we don't drink on an empty stomach.
+
+- 主菜 (zhǔ cài) — main course (HSK 5)
+- 空腹 (kōng fù) — empty stomach (HSK 6)
+- 热腾腾 (rè téng téng) — steaming hot (HSK 6)
+
 ---
 
 虽然这支年轻球队上个赛季在积分榜上遗憾垫底，但经过休赛期刻苦换血磨合，今年已经一跃冲进了联赛前四。
@@ -578,6 +860,12 @@
 - 赛季 (sài jì) — спортивный сезон (HSK 6)
 - 磨合 (mó hé) — притираться, сыгрываться (HSK 6)
 - 联赛 (lián sài) — лига, чемпионат (HSK 6)
+
+Finishing dead last last season, this young squad rebuilt hard in the off-season and leaped straight into the top four.
+
+- 赛季 (sài jì) — season (HSK 6)
+- 磨合 (mó hé) — gel together (HSK 6)
+- 联赛 (lián sài) — league (HSK 6)
 
 ---
 
@@ -591,6 +879,12 @@
 - 单车 (dān chē) — велосипед (HSK 5)
 - 画面 (huà miàn) — картина, кадр (HSK 5)
 
+Whenever that familiar '90s hit drifts down the street, memories of biking home from school instantly flood my mind.
+
+- 脑海 (nǎo hǎi) — mind (HSK 6)
+- 单车 (dān chē) — bicycle (HSK 5)
+- 画面 (huà miàn) — scene (HSK 5)
+
 ---
 
 看到远道而来的老同学提着家乡特产站在门口，她惊喜得合不拢嘴，脸颊上立刻浮现出两朵灿烂的红晕。
@@ -600,6 +894,12 @@
 - 惊喜 (jīng xǐ) — приятное удивление (HSK 5)
 - 脸颊 (liǎn jiá) — щёки (HSK 6)
 - 灿烂 (càn làn) — сияющий, лучезарный (HSK 6)
+
+Spotting her old classmate at the door with hometown treats, radiant rose blushed straight across her delighted cheeks.
+
+- 惊喜 (jīng xǐ) — delight, surprise (HSK 5)
+- 脸颊 (liǎn jiá) — cheeks (HSK 6)
+- 灿烂 (càn làn) — radiant (HSK 6)
 
 ---
 
@@ -613,6 +913,12 @@
 - 手心 (shǒu xīn) — ладонь (HSK 6)
 - 松弛 (sōng chí) — расслабиться (HSK 6)
 
+Stepping solo onto a thousand-seat forum stage for the first time, my palms literally sweated until slide one passed.
+
+- 论坛 (lùn tán) — forum (HSK 6)
+- 手心 (shǒu xīn) — palms (HSK 6)
+- 松弛 (sōng chí) — relax (HSK 6)
+
 ---
 
 昨天突如其来的那场春季倒春寒着实厉害，早上出门没穿羽绒服的人在地铁口全都被北风吹得直打哆嗦。
@@ -622,6 +928,12 @@
 - 羽绒服 (yǔ róng fú) — пуховик (HSK 5)
 - 厉害 (lì hai) — сильный, суровый (HSK 4)
 - 哆嗦 (duō suo) — дрожать от холода (HSK 6)
+
+Yesterday's sudden spring cold snap packed a punch—everyone skipping a down jacket shivered straight through at the subway exit.
+
+- 羽绒服 (yǔ róng fú) — down jacket (HSK 5)
+- 厉害 (lì hai) — fierce (HSK 4)
+- 哆嗦 (duō suo) — shiver (HSK 6)
 
 ---
 
@@ -635,6 +947,12 @@
 - 财政 (cái zhèng) — финансы, бюджет (HSK 6)
 - 制定 (zhì dìng) — разрабатывать, устанавливать (HSK 5)
 
+This guideline sets overall direction only—cities can tailor exact subsidy rates and rules as local budgets allow.
+
+- 细则 (xì zé) — detailed rules (HSK 6)
+- 财政 (cái zhèng) — budget (HSK 6)
+- 制定 (zhì dìng) — formulate (HSK 5)
+
 ---
 
 医生在开具康复饮食建议时特别注明，患者需结合自身消化能力和季节变化酌情增减每日水果摄入量。
@@ -644,6 +962,12 @@
 - 注明 (zhù míng) — указать особо, пометить (HSK 6)
 - 消化 (xiāo huà) — пищеварение (HSK 5)
 - 摄入 (shè rù) — потреблять, принимать (пищу) (HSK 6)
+
+The doctor noted in her recovery plan to adjust daily fruit intake gently based on digestion and season.
+
+- 注明 (zhù míng) — note (HSK 6)
+- 消化 (xiāo huà) — digestion (HSK 5)
+- 摄入 (shè rù) — intake (HSK 6)
 
 ---
 
@@ -657,6 +981,12 @@
 - 概念 (gài niàn) — понятие, концепция (HSK 5)
 - 短视 (duǎn shì) — близорукий (HSK 6)
 
+Any shortsighted business chasing fast bucks by hyping buzzwords against real economics is doomed early.
+
+- 炒作 (chǎo zuò) — hype (HSK 6)
+- 概念 (gài niàn) — concept (HSK 5)
+- 短视 (duǎn shì) — shortsighted (HSK 6)
+
 ---
 
 虽然这趟探索极地冰川的科考航行注定充满未知与艰险，但年轻队员们眼中闪烁的全是无畏与期待。
@@ -666,6 +996,12 @@
 - 极地 (jí dì) — полярные районы (HSK 6)
 - 艰险 (jiān xiǎn) — трудности и опасности (HSK 6)
 - 闪烁 (shǎn shuò) — сверкать, мерцать (HSK 6)
+
+Bound to face unknown peril sailing into polar glaciers, young crew members' eyes shone purely with fearless excitement.
+
+- 极地 (jí dì) — polar regions (HSK 6)
+- 艰险 (jiān xiǎn) — peril (HSK 6)
+- 闪烁 (shǎn shuò) — sparkle (HSK 6)
 
 ---
 
@@ -679,6 +1015,12 @@
 - 表态 (biǎo tài) — выразить позицию, заявить (HSK 6)
 - 交付 (jiāo fù) — передавать, сдавать работу (HSK 6)
 
+Accepting every client revision note, the lead promised on the spot to execute strictly and hit Friday's final drop.
+
+- 采纳 (cǎi nà) — adopt (HSK 6)
+- 表态 (biǎo tài) — declare stance (HSK 6)
+- 交付 (jiāo fù) — deliver (HSK 6)
+
 ---
 
 医生在出院医嘱上逐条写明了复查时间和服药剂量，你回家以后一定要按清单严格照办，千万别自己减药。
@@ -688,6 +1030,12 @@
 - 剂量 (jì liàng) — дозировка (HSK 6)
 - 逐条 (zhú tiáo) — пункт за пунктом (HSK 6)
 - 写明 (xiě míng) — чётко прописать (HSK 5)
+
+Follow the discharge sheet's follow-up dates and dosage item by item—never cut meds on your own.
+
+- 剂量 (jì liàng) — dosage (HSK 6)
+- 逐条 (zhú tiáo) — item by item (HSK 6)
+- 写明 (xiě míng) — spell out (HSK 5)
 
 ---
 
@@ -701,6 +1049,12 @@
 - 主干道 (zhǔ gàn dào) — главная магистраль (HSK 6)
 - 运行 (yùn xíng) — функционировать, курсировать (HSK 6)
 
+Despite last night's rare blizzard, city crews cleared main roads overnight so buses and subways ran normally by morning.
+
+- 清除 (qīng chú) — clear (HSK 6)
+- 主干道 (zhǔ gàn dào) — main arterial road (HSK 6)
+- 运行 (yùn xíng) — operate (HSK 6)
+
 ---
 
 公告栏贴出通知说，清明小长假期间市立图书馆和科技馆不仅不闭馆，还将照常免费向所有市民开放。
@@ -710,6 +1064,12 @@
 - 闭馆 (bì guǎn) — закрываться (о музее, библиотеке) (HSK 6)
 - 免费 (miǎn fèi) — бесплатно (HSK 4)
 - 开放 (kāi fàng) — быть открытым для посещения (HSK 5)
+
+Posted notices confirm city libraries and science museums stay open free as usual over the Qingming holiday.
+
+- 闭馆 (bì guǎn) — close (museum) (HSK 6)
+- 免费 (miǎn fèi) — free (HSK 4)
+- 开放 (kāi fàng) — open (HSK 5)
 
 ---
 
@@ -723,6 +1083,12 @@
 - 取消 (qǔ xiāo) — отменять (HSK 5)
 - 改签 (gǎi qiān) — переоформить билет (HSK 6)
 
+With flights canceled by the typhoon and replacement rail tickets sold out, he helplessly booked one extra night at the airport hotel.
+
+- 被迫 (bèi pò) — forced (HSK 6)
+- 取消 (qǔ xiāo) — cancel (HSK 5)
+- 改签 (gǎi qiān) — rebook (HSK 6)
+
 ---
 
 劝了好几次弟弟都不肯放下手里的游戏机去做作业，妈妈无可奈何地摇了摇头，只好拔掉了客厅的路由器电源。
@@ -732,6 +1098,12 @@
 - 摇头 (yáo tóu) — качать головой (HSK 5)
 - 电源 (diàn yuán) — источник питания (HSK 5)
 - 放下 (fàng xià) — отложить (HSK 4)
+
+When repeated pleas failed to pry her brother off his console for homework, Mom helplessly shook her head and unplugged the router.
+
+- 摇头 (yáo tóu) — shake head (HSK 5)
+- 电源 (diàn yuán) — power plug (HSK 5)
+- 放下 (fàng xià) — put down (HSK 4)
 
 ---
 
@@ -745,6 +1117,12 @@
 - 寓意 (yù yì) — символический смысл (HSK 6)
 - 丰足 (fēng zú) — обильный, в достатке (HSK 6)
 
+Chinese New Year's Eve tables always feature braised fish—symbolizing plenty and surplus flowing into every new year.
+
+- 年夜饭 (nián yè fàn) — NYE dinner (HSK 5)
+- 寓意 (yù yì) — symbolize (HSK 6)
+- 丰足 (fēng zú) — abundant (HSK 6)
+
 ---
 
 凭着他扎实过硬的体能和长年累月的山路拉练经验，走完这条二十公里的徒步环线对他来说简直绰绰有余。
@@ -754,6 +1132,12 @@
 - 长年累月 (cháng nián lěi yuè) — годами, из года в год (HSK 6)
 - 环线 (huán xiàn) — кольцевой маршрут (HSK 6)
 - 体能 (tǐ néng) — физическая форма (HSK 6)
+
+With rock-solid conditioning and years of mountain trekking, the twenty-kilometer loop felt easy with plenty to spare.
+
+- 长年累月 (cháng nián lěi yuè) — year after year (HSK 6)
+- 环线 (huán xiàn) — loop trail (HSK 6)
+- 体能 (tǐ néng) — fitness (HSK 6)
 
 ---
 
@@ -767,6 +1151,12 @@
 - 克制 (kè zhì) — сдерживать (эмоции) (HSK 6)
 - 值班 (zhí bān) — дежурить (HSK 5)
 
+Facing outrageous demands from an out-of-control passenger, the station manager stayed composed, explaining rules patiently while security kept order.
+
+- 索赔 (suǒ péi) — claim damages (HSK 6)
+- 克制 (kè zhì) — restrain (HSK 6)
+- 值班 (zhí bān) — on duty (HSK 5)
+
 ---
 
 在友好平等的国际交往中，任何企图干涉别国内政、肆意加征惩罚性关税的无理行径最终都不得人心。
@@ -776,6 +1166,12 @@
 - 企图 (qǐ tú) — пытаться, замышлять (HSK 6)
 - 干涉 (gān shè) — вмешиваться (HSK 6)
 - 关税 (guān shuì) — таможенная пошлина (HSK 6)
+
+Among equal nations, bullying moves meddling in domestic affairs or slapping punitive tariffs never win hearts.
+
+- 企图 (qǐ tú) — attempt (HSK 6)
+- 干涉 (gān shè) — interfere (HSK 6)
+- 关税 (guān shuì) — tariff (HSK 6)
 
 ---
 
@@ -789,6 +1185,12 @@
 - 门户 (mén hù) — ворота, ключевой вход (HSK 6)
 - 战略 (zhàn lüè) — стратегический (HSK 6)
 
+Commanding the canyon throat, this ancient fortress pass guarded the strategic gateway to the Guanzhong Plain.
+
+- 峡谷 (xiá gǔ) — canyon (HSK 6)
+- 门户 (mén hù) — gateway (HSK 6)
+- 战略 (zhàn lüè) — strategic (HSK 6)
+
 ---
 
 老专家听完冗长汇报后仅用三句话便切中了项目成本居高不下的要害，令在场所有人豁然开朗。
@@ -798,6 +1200,12 @@
 - 冗长 (rǒng cháng) — затянутый, длинный (HSK 6)
 - 居高不下 (jū gāo bù xià) — держаться на высоком уровне (HSK 6)
 - 豁然开朗 (huò rán kāi lǎng) — вдруг всё прояснилось (HSK 6)
+
+After listening to the rambling report, the old expert nailed why costs refused to drop in just three sharp sentences.
+
+- 冗长 (rǒng cháng) — rambling (HSK 6)
+- 居高不下 (jū gāo bù xià) — stubbornly high (HSK 6)
+- 豁然开朗 (huò rán kāi lǎng) — suddenly clear (HSK 6)
 
 ---
 
@@ -811,6 +1219,12 @@
 - 方向 (fāng xiàng) — направление (HSK 4)
 - 尝试 (cháng shì) — пробовать (HSK 5)
 
+Trying out a few industries early out of college to find work you truly love is completely natural and beyond reproach.
+
+- 职业 (zhí yè) — career (HSK 4)
+- 方向 (fāng xiàng) — direction (HSK 4)
+- 尝试 (cháng shì) — try (HSK 5)
+
 ---
 
 企业在合法合规的前提下追求更高商业利润固然无可厚非，但同时绝不能忽视自身应当承担的社会责任。
@@ -820,6 +1234,12 @@
 - 利润 (lì rùn) — прибыль (HSK 5)
 - 承担 (chéng dān) — нести (ответственность) (HSK 5)
 - 合法 (hé fǎ) — законный (HSK 6)
+
+Pursuing higher profits legally is perfectly fair—just never neglect real social responsibility alongside it.
+
+- 利润 (lì rùn) — profit (HSK 5)
+- 承担 (chéng dān) — shoulder (HSK 5)
+- 合法 (hé fǎ) — legal (HSK 6)
 
 ---
 
@@ -833,6 +1253,12 @@
 - 开业 (kāi yè) — открываться (о бизнесе) (HSK 5)
 - 兴隆 (xīng lóng) — процветающий (о торговле) (HSK 6)
 
+Skies cleared to a rainbow on opening morning—the grinning owner called it a sure omen of booming business.
+
+- 彩虹 (cǎi hóng) — rainbow (HSK 5)
+- 开业 (kāi yè) — grand opening (HSK 5)
+- 兴隆 (xīng lóng) — booming (HSK 6)
+
 ---
 
 春天傍晚如果看见燕子贴着地面低飞、成群蚂蚁忙着往高处搬家，往往都是即将下大雨的自然兆头。
@@ -842,6 +1268,12 @@
 - 燕子 (yàn zi) — ласточка (HSK 6)
 - 蚂蚁 (mǎ yǐ) — муравей (HSK 6)
 - 贴着 (tiē zhe) — вплотную к, прижимаясь (HSK 5)
+
+Swallows skimming low and ants marching uphill on spring evenings almost always signal heavy rain ahead.
+
+- 燕子 (yàn zi) — swallow (HSK 6)
+- 蚂蚁 (mǎ yǐ) — ant (HSK 6)
+- 贴着 (tiē zhe) — hugging close (HSK 5)
 
 ---
 
@@ -855,6 +1287,12 @@
 - 补救 (bǔ jiù) — исправлять, спасать положение (HSK 6)
 - 可行 (kě xíng) — осуществимый, реальный (HSK 6)
 
+What's done is done—pointing fingers and groaning solves nothing; focus immediately on a workable fix.
+
+- 埋怨 (mán yuàn) — blame (HSK 6)
+- 补救 (bǔ jiù) — remedy (HSK 6)
+- 可行 (kě xíng) — workable (HSK 6)
+
 ---
 
 如果平时从不重视日常复习，光靠考前最后一晚通宵临时抱佛脚，对于难度极高的专业考试往往无济于事。
@@ -864,6 +1302,12 @@
 - 临时抱佛脚 (lín shí bào fó jiǎo) — браться за дело в последнюю минуту (HSK 6)
 - 重视 (zhòng shì) — придавать значение (HSK 4)
 - 复习 (fù xí) — повторять (материал) (HSK 3)
+
+Skipping daily study all term and pulling one frantic cramming night before a tough professional exam rarely helps at all.
+
+- 临时抱佛脚 (lín shí bào fó jiǎo) — cram last minute (HSK 6)
+- 重视 (zhòng shì) — value (HSK 4)
+- 复习 (fù xí) — review (HSK 3)
 
 ---
 
@@ -877,6 +1321,12 @@
 - 待遇 (dài yù) — условия оплаты и труда (HSK 5)
 - 放弃 (fàng qì) — отказаться от (HSK 4)
 
+Turning down cushy provincial-lab perks, this agronomy PhD dug roots into the northwest desert front line for fifteen straight years.
+
+- 博士 (bó shì) — PhD (HSK 4)
+- 待遇 (dài yù) — compensation/perks (HSK 5)
+- 放弃 (fàng qì) — give up (HSK 4)
+
 ---
 
 一颗好种子只有深深扎根在肥沃的土壤里吸收养分，日后才能经受住狂风暴雨、长成参天大树。
@@ -886,6 +1336,12 @@
 - 土壤 (tǔ rǎng) — почва (HSK 6)
 - 养分 (yǎng fèn) — питательные вещества (HSK 6)
 - 经受 (jīng shòu) — выдержать, перенести (HSK 6)
+
+Only a seed rooted deep in fertile soil draws enough strength to weather fierce storms and tower tall.
+
+- 土壤 (tǔ rǎng) — soil (HSK 6)
+- 养分 (yǎng fèn) — nutrients (HSK 6)
+- 经受 (jīng shòu) — withstand (HSK 6)
 
 ---
 
@@ -899,6 +1355,12 @@
 - 放大镜 (fàng dà jìng) — лупа (HSK 6)
 - 清理 (qīng lǐ) — очищать, убирать (HSK 6)
 
+In white gloves with magnifier and fine brush, the conservator gingerly lifted paper-thin dust off the Han lacquerware.
+
+- 文物 (wén wù) — artifact (HSK 5)
+- 放大镜 (fàng dà jìng) — magnifier (HSK 6)
+- 清理 (qīng lǐ) — clean (HSK 6)
+
 ---
 
 刚学步的小宝宝伸出两只小手保持平衡，一步一摇晃地小心翼翼朝着张开双臂的爸爸走去。
@@ -908,6 +1370,12 @@
 - 平衡 (píng héng) — равновесие, баланс (HSK 5)
 - 摇晃 (yáo huang) — покачиваться (HSK 6)
 - 双臂 (shuāng bì) — обе руки (HSK 6)
+
+Arms out wide for balance, the toddler wobbled cautiously step by step straight toward Dad's open arms.
+
+- 平衡 (píng héng) — balance (HSK 5)
+- 摇晃 (yáo huang) — wobble (HSK 6)
+- 双臂 (shuāng bì) — both arms (HSK 6)
 
 ---
 
@@ -921,6 +1389,12 @@
 - 操控 (cāo kòng) — управлять (машиной) (HSK 6)
 - 落地 (luò dì) — приземлиться (HSK 5)
 
+Smacked by violent crosswinds on final approach, the veteran pilot calmly aborted, adjusted angle, and landed safely—turning peril into peace.
+
+- 降落 (jiàng luò) — land (HSK 5)
+- 操控 (cāo kòng) — pilot/steer (HSK 6)
+- 落地 (luò dì) — touch down (HSK 5)
+
 ---
 
 多亏救援队员在洪水漫过堤坝前连夜筑起了两米高的沙袋防线，全镇居民才得以有惊无险、化险为夷。
@@ -930,6 +1404,12 @@
 - 堤坝 (dī bà) — дамба, плотина (HSK 6)
 - 防线 (fáng xiàn) — линия обороны / защиты (HSK 6)
 - 有惊无险 (yǒu jīng wú xiǎn) — перепугаться, но обошлось без беды (HSK 6)
+
+Thanks to rescuers throwing up two-meter sandbag walls overnight before floodwaters topped the levee, the whole town came through safely.
+
+- 堤坝 (dī bà) — levee, dike (HSK 6)
+- 防线 (fáng xiàn) — defense line (HSK 6)
+- 有惊无险 (yǒu jīng wú xiǎn) — safe after scare (HSK 6)
 
 ---
 
@@ -943,6 +1423,12 @@
 - 标明 (biāo míng) — чётко указывать (HSK 6)
 - 导游 (dǎo yóu) — гид, экскурсовод (HSK 4)
 
+Beyond savoring sights and snacks at unfamiliar tourist spots, stay wary of unlicensed touts quoting zero clear prices.
+
+- 消费 (xiāo fèi) — spend (HSK 5)
+- 标明 (biāo míng) — clearly label (HSK 6)
+- 导游 (dǎo yóu) — tour guide (HSK 4)
+
 ---
 
 深秋早晚温差高达十几度，老人和小孩出门一定要添件防风外套，时刻提防着凉引起感冒发烧。
@@ -952,6 +1438,12 @@
 - 温差 (wēn chā) — перепад температур (HSK 6)
 - 着凉 (zháo liáng) — простудиться (HSK 5)
 - 深秋 (shēn qiū) — поздняя осень (HSK 6)
+
+With late-autumn daily swings topping a dozen degrees, layer seniors and kids in windbreakers against catching a chill.
+
+- 温差 (wēn chā) — temp swing (HSK 6)
+- 着凉 (zháo liáng) — catch a chill (HSK 5)
+- 深秋 (shēn qiū) — late autumn (HSK 6)
 
 ---
 
@@ -965,6 +1457,12 @@
 - 试剂 (shì jì) — реактив (HSK 6)
 - 佩戴 (pèi dài) — надевать, носить (очки/снаряжение) (HSK 6)
 
+Before handling corrosive reagents in chemistry lab, every student must wear a lab coat, safety goggles, and acid-proof gloves.
+
+- 腐蚀 (fǔ shí) — corrode (HSK 6)
+- 试剂 (shì jì) — reagent (HSK 6)
+- 佩戴 (pèi dài) — wear (gear) (HSK 6)
+
 ---
 
 为了让大西北沙漠边缘的农田免受沙尘暴侵袭，几代治沙人在风口种下了长达数百公里的绿色防护林。
@@ -974,6 +1472,12 @@
 - 沙尘暴 (shā chén bào) — песчаная буря (HSK 6)
 - 侵袭 (qīn xí) — обрушиваться, поражать (HSK 6)
 - 边缘 (biān yuán) — край, окраина (HSK 6)
+
+Shielding farmland along the northwest desert edge from dust storms, generations planted green shelterbelts stretching hundreds of kilometers.
+
+- 沙尘暴 (shā chén bào) — sandstorm (HSK 6)
+- 侵袭 (qīn xí) — strike, invade (HSK 6)
+- 边缘 (biān yuán) — edge (HSK 6)
 
 ---
 
@@ -987,6 +1491,12 @@
 - 严密 (yán mì) — строгий, плотный (HSK 6)
 - 代表团 (dài biǎo tuán) — делегация (HSK 5)
 
+Throughout the international summit, the host city kept tight security around main venues ensuring delegations met smoothly.
+
+- 峰会 (fēng huì) — summit (HSK 6)
+- 严密 (yán mì) — tight, strict (HSK 6)
+- 代表团 (dài biǎo tuán) — delegation (HSK 5)
+
 ---
 
 刚被救助回来的小流浪猫起初对陌生人充满戒备，躲在床底不肯出来，经过一周轻声喂食才终于放下了防备。
@@ -996,6 +1506,12 @@
 - 救助 (jiù zhù) — спасать, помогать (HSK 6)
 - 防备 (fáng bèi) — остерегаться, быть начеку (HSK 6)
 - 起初 (qǐ chū) — поначалу (HSK 6)
+
+Wary of strangers at first and hiding beneath the bed, the rescued stray kitten finally dropped its guard after a week of gentle feeding.
+
+- 救助 (jiù zhù) — rescue (HSK 6)
+- 防备 (fáng bèi) — guard, wariness (HSK 6)
+- 起初 (qǐ chū) — at first (HSK 6)
 
 ---
 
@@ -1009,6 +1525,12 @@
 - 骗术 (piàn shù) — уловка мошенников (HSK 6)
 - 来电 (lái diàn) — входящий звонок (HSK 6)
 
+Anti-fraud officers briefed seniors on new scams—stay extra vigilant against surprise calls pitching 'jackpots' or 'high-yield wealth plans.'
+
+- 民警 (mín jǐng) — police officer (HSK 6)
+- 骗术 (piàn shù) — scam trick (HSK 6)
+- 来电 (lái diàn) — incoming call (HSK 6)
+
 ---
 
 夏季雷雨多发季节在山区露营，除了提前关注天气预报，还要时刻警惕河谷水位突然上涨的危险信号。
@@ -1018,3 +1540,9 @@
 - 多发 (duō fā) — частый, склонный к частым случаям (HSK 6)
 - 水位 (shuǐ wèi) — уровень воды (HSK 6)
 - 信号 (xìn hào) — сигнал (HSK 5)
+
+Camping in the mountains during summer storm season, watch weather forecasts early and stay alert to sudden river surges.
+
+- 多发 (duō fā) — frequent (HSK 6)
+- 水位 (shuǐ wèi) — water level (HSK 6)
+- 信号 (xìn hào) — signal (HSK 5)

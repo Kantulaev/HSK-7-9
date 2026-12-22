@@ -67,6 +67,12 @@
 - 松动 (sōng dòng) — разбалтываться, ослабевать (HSK 6)
 - 顺手 (shùn shǒu) — попутно, заодно (HSK 6)
 
+The bathroom door handle has gotten a bit loose from long use—grab a screwdriver and tighten it when you get home from work today.
+
+- 卫生间 (wèi shēng jiān) — bathroom, restroom (HSK 4)
+- 松动 (sōng dòng) — come loose (HSK 6)
+- 顺手 (shùn shǒu) — along the way, conveniently (HSK 6)
+
 ---
 
 这口铸铁炒锅的木质把手隔热效果很好，哪怕大火炖煮半小时也不会烫手。
@@ -76,6 +82,12 @@
 - 炖 (dùn) — тушить (HSK 6)
 - 隔热 (gé rè) — теплоизолирующий (HSK 6)
 - 烫 (tàng) — обжигать, горячий (HSK 5)
+
+The wooden handle on this cast-iron wok insulates heat wonderfully—even simmering on high for half an hour won't burn your hand.
+
+- 炖 (dùn) — stew, simmer (HSK 6)
+- 隔热 (gé rè) — heat-insulating (HSK 6)
+- 烫 (tàng) — scald, hot (HSK 5)
 
 ---
 
@@ -89,6 +101,12 @@
 - 改造 (gǎi zào) — перестраивать, реконструировать (HSK 6)
 - 居民 (jū mín) — жители (HSK 5)
 
+To support the old quarter's comprehensive renovation, dozens of households living in this hutong relocated last year.
+
+- 配合 (pèi hé) — cooperate with, support (HSK 5)
+- 改造 (gǎi zào) — renovate, redevelop (HSK 6)
+- 居民 (jū mín) — residents (HSK 5)
+
 ---
 
 随着业务规模不断扩大，我们公司决定下个月把总部从市区搬迁到环境优美的科技园区。
@@ -98,6 +116,12 @@
 - 规模 (guī mó) — масштаб (HSK 5)
 - 总部 (zǒng bù) — штаб-квартира (HSK 6)
 - 优美 (yōu měi) — живописный, прекрасный (HSK 5)
+
+As our business keeps expanding, our company decided to relocate its headquarters next month from downtown to the scenic tech park.
+
+- 规模 (guī mó) — scale, size (HSK 5)
+- 总部 (zǒng bù) — headquarters (HSK 6)
+- 优美 (yōu měi) — beautiful, scenic (HSK 5)
 
 ---
 
@@ -111,6 +135,12 @@
 - 摊主 (tān zhǔ) — владелец прилавка (HSK 6)
 - 麻利 (má li) — проворный, ловкий (HSK 6)
 
+After we picked fresh live fish and greens at the wet market, the stall owner briskly tossed them onto the electronic scale to weigh them.
+
+- 菜市场 (cài shì chǎng) — wet market (HSK 5)
+- 摊主 (tān zhǔ) — stall owner (HSK 6)
+- 麻利 (má li) — nimble, brisk (HSK 6)
+
 ---
 
 自从下定决心控制体重以来，他每天早上起床后的第一件事就是站上体重秤看看数字。
@@ -120,6 +150,12 @@
 - 决心 (jué xīn) — решимость (HSK 5)
 - 控制 (kòng zhì) — контролировать (HSK 5)
 - 体重 (tǐ zhòng) — вес тела (HSK 5)
+
+Ever since resolving to manage his weight, the very first thing he does after waking up each morning is step onto the bathroom scale to check the number.
+
+- 决心 (jué xīn) — determination (HSK 5)
+- 控制 (kòng zhì) — control (HSK 5)
+- 体重 (tǐ zhòng) — body weight (HSK 5)
 
 ---
 
@@ -133,6 +169,12 @@
 - 钥匙 (yào shi) — ключ (HSK 4)
 - 拉开 (lā kāi) — выдвинуть, отдёрнуть (HSK 5)
 
+That spare set of keys you're frantically looking for is sitting in the far-left drawer of the living-room TV stand—just pull it open and you'll see it.
+
+- 备用 (bèi yòng) — spare, backup (HSK 6)
+- 钥匙 (yào shi) — key (HSK 4)
+- 拉开 (lā kāi) — pull open (HSK 5)
+
 ---
 
 周末大扫除时，我把书桌抽屉里积攒了好几年的旧发票和废纸全都彻底清理了一遍。
@@ -142,6 +184,12 @@
 - 积攒 (jī zǎn) — накапливать (HSK 6)
 - 发票 (fā piào) — чек, квитанция (HSK 5)
 - 彻底 (chè dǐ) — основательно, полностью (HSK 5)
+
+During weekend deep cleaning, I thoroughly cleared out years' worth of old receipts and scrap paper stacked inside my desk drawers.
+
+- 积攒 (jī zǎn) — accumulate, save up (HSK 6)
+- 发票 (fā piào) — receipt, invoice (HSK 5)
+- 彻底 (chè dǐ) — thoroughly (HSK 5)
 
 ---
 
@@ -155,6 +203,12 @@
 - 节能 (jié néng) — энергосберегающий (HSK 6)
 - 灭 (miè) — гаснуть, тухнуть (HSK 6)
 
+The energy-saving lightbulb in the hallway ceiling flickered a few times last night and burned out completely—let's drop by the hardware store to grab a new one.
+
+- 走廊 (zǒu láng) — hallway, corridor (HSK 6)
+- 节能 (jié néng) — energy-saving (HSK 6)
+- 灭 (miè) — go out, extinguish (HSK 6)
+
 ---
 
 为了在夜间阅读时更好地保护眼睛，我特意把书房台灯换成了光线柔和的暖色灯泡。
@@ -164,6 +218,12 @@
 - 夜间 (yè jiān) — ночное время (HSK 6)
 - 书房 (shū fáng) — кабинет (HSK 5)
 - 柔和 (róu hé) — мягкий, нежный (HSK 6)
+
+To better protect my eyes while reading at night, I specifically swapped my study desk lamp to a soft, warm-toned bulb.
+
+- 夜间 (yè jiān) — nighttime (HSK 6)
+- 书房 (shū fáng) — study (room) (HSK 5)
+- 柔和 (róu hé) — soft, gentle (HSK 6)
 
 ---
 
@@ -177,6 +237,12 @@
 - 阳台 (yáng tái) — балкон (HSK 5)
 - 折叠 (zhé dié) — складной (HSK 6)
 
+With so many guests showing up all at once, there clearly aren't enough chairs—hurry out to the balcony and bring over a few folding stools.
+
+- 明显 (míng xiǎn) — clearly, obviously (HSK 5)
+- 阳台 (yáng tái) — balcony (HSK 5)
+- 折叠 (zhé dié) — folding (HSK 6)
+
 ---
 
 夏天的傍晚，老人们总喜欢搬个小木凳子坐在大树底下乘凉、摇着蒲扇聊天。
@@ -186,6 +252,12 @@
 - 傍晚 (bàng wǎn) — под вечер, сумерки (HSK 5)
 - 乘凉 (chéng liáng) — отдыхать в прохладе (HSK 6)
 - 摇 (yáo) — махать, качать (HSK 5)
+
+On summer evenings, seniors love carrying little wooden stools out beneath the big trees to catch the breeze, wave palm fans, and chat.
+
+- 傍晚 (bàng wǎn) — dusk, early evening (HSK 5)
+- 乘凉 (chéng liáng) — cool off in the shade (HSK 6)
+- 摇 (yáo) — wave, fan (HSK 5)
 
 ---
 
@@ -199,6 +271,12 @@
 - 油渍 (yóu zì) — жирное пятно (HSK 6)
 - 搓 (cuō) — тереть руками (HSK 6)
 
+This white shirt's collar picked up a grease stain—scrub it carefully with clear soap for a few minutes first, then toss it in the washer to come clean.
+
+- 衣领 (yī lǐng) — collar (HSK 6)
+- 油渍 (yóu zì) — grease stain (HSK 6)
+- 搓 (cuō) — scrub, rub (HSK 6)
+
 ---
 
 外婆喜欢自己在家用橄榄油和干花制作天然手工肥皂，洗完手不仅不紧绷，还留着淡淡的花香。
@@ -208,6 +286,12 @@
 - 天然 (tiān rán) — натуральный, природный (HSK 6)
 - 手工 (shǒu gōng) — ручная работа (HSK 5)
 - 淡淡 (dàn dàn) — лёгкий, едва уловимый (HSK 6)
+
+Grandma loves making natural handmade soap at home with olive oil and dried flowers; after washing, your hands never feel tight and carry a faint floral scent.
+
+- 天然 (tiān rán) — natural (HSK 6)
+- 手工 (shǒu gōng) — handmade (HSK 5)
+- 淡淡 (dàn dàn) — faint, delicate (HSK 6)
 
 ---
 
@@ -221,6 +305,12 @@
 - 讲究 (jiǎng jiu) — уделять особое внимание, придавать значение (HSK 5)
 - 充足 (chōng zú) — достаточный, обильный (HSK 6)
 
+When siting villages and courtyards in ancient China, builders paid close attention to feng shui, favoring terrain backed by mountains, facing water, and bathed in sunlight.
+
+- 村落 (cūn luò) — village, hamlet (HSK 6)
+- 讲究 (jiǎng jiu) — be particular about (HSK 5)
+- 充足 (chōng zú) — ample, sufficient (HSK 6)
+
 ---
 
 爷爷挑新房的时候很在意房屋的风水格局，觉得大门不能正对着走廊尽头的电梯口。
@@ -230,6 +320,12 @@
 - 在意 (zài yì) — придавать значение, волноваться (HSK 5)
 - 格局 (gé jú) — планировка, структура (HSK 6)
 - 尽头 (jìn tóu) — конец, край (HSK 6)
+
+When choosing a new home, Grandpa cared deeply about feng shui layout, insisting the front door shouldn't directly face the elevator at the end of the hall.
+
+- 在意 (zài yì) — care about, mind (HSK 5)
+- 格局 (gé jú) — layout, structure (HSK 6)
+- 尽头 (jìn tóu) — end, extremity (HSK 6)
 
 ---
 
@@ -243,6 +339,12 @@
 - 厚实 (hòu shi) — плотный, толстый (HSK 6)
 - 踩 (cǎi) — наступать, ступать (HSK 5)
 
+Laying a thick wool rug in front of the living-room sofa in winter feels both soft and toasty warm underfoot.
+
+- 铺 (pū) — lay, spread (HSK 5)
+- 厚实 (hòu shi) — thick, plush (HSK 6)
+- 踩 (cǎi) — step on (HSK 5)
+
 ---
 
 不小心把红酒洒在了米白色的地毯上，得趁着酒渍还没干赶紧用苏打水吸附干净。
@@ -252,6 +354,12 @@
 - 洒 (sǎ) — проливать, рассыпать (HSK 6)
 - 趁着 (chèn zhe) — пока, пользуясь случаем (HSK 5)
 - 吸附 (xī fù) — впитывать, адсорбировать (HSK 6)
+
+I accidentally spilled red wine on the cream-white rug—better grab club soda to soak it clean right away before the stain dries.
+
+- 洒 (sǎ) — spill (HSK 6)
+- 趁着 (chèn zhe) — while (taking advantage of) (HSK 5)
+- 吸附 (xī fù) — absorb (HSK 6)
 
 ---
 
@@ -265,6 +373,12 @@
 - 分类 (fēn lèi) — сортировать, классифицировать (HSK 5)
 - 存放 (cún fàng) — хранить, складывать (HSK 6)
 
+To make all my tiny loose tools easy to find, I bought a plastic organizer box with a dozen-plus compartments for sorting and storing them.
+
+- 零碎 (líng suì) — miscellaneous, loose (HSK 6)
+- 分类 (fēn lèi) — classify, sort (HSK 5)
+- 存放 (cún fàng) — store (HSK 6)
+
 ---
 
 这座江南古镇的木质老房子至今保留着雕花精致的窗格，阳光透过它们在地上投下好看的影子。
@@ -274,6 +388,12 @@
 - 古镇 (gǔ zhèn) — старинный городок (HSK 6)
 - 至今 (zhì jīn) — до сих пор (HSK 6)
 - 透过 (tòu guò) — сквозь, через (HSK 6)
+
+The old wooden homes of this Jiangnan water town still retain intricately carved window lattices that cast gorgeous patterns of sunlight across the floor.
+
+- 古镇 (gǔ zhèn) — ancient town (HSK 6)
+- 至今 (zhì jīn) — to this day (HSK 6)
+- 透过 (tòu guò) — through (HSK 6)
 
 ---
 
@@ -287,6 +407,12 @@
 - 排队 (pái duì) — стоять в очереди (HSK 4)
 - 轮到 (lún dào) — дошла очередь до (HSK 5)
 
+This clothing store is packed on weekends—long lines formed outside every fitting room, and I waited over ten minutes before getting my turn to try things on.
+
+- 服装 (fú zhuāng) — clothing (HSK 5)
+- 排队 (pái duì) — line up (HSK 4)
+- 轮到 (lún dào) — be one's turn (HSK 5)
+
 ---
 
 游泳馆的更衣室里配备了带密码锁的储物柜和免费吹风机，游完泳换衣服非常方便。
@@ -296,6 +422,12 @@
 - 配备 (pèi bèi) — оснащать, оборудовать (HSK 6)
 - 密码 (mì mǎ) — пароль, код (HSK 4)
 - 吹风机 (chuī fēng jī) — фен (HSK 6)
+
+The pool locker rooms come equipped with combination-lock lockers and free hair dryers, making changing after a swim super convenient.
+
+- 配备 (pèi bèi) — equip (HSK 6)
+- 密码 (mì mǎ) — password, code (HSK 4)
+- 吹风机 (chuī fēng jī) — hair dryer (HSK 6)
 
 ---
 
@@ -309,6 +441,12 @@
 - 重担 (zhòng dàn) — тяжёлая ноша (HSK 6)
 - 打理 (dǎ lǐ) — управлять, приводить в порядок (HSK 6)
 
+Since Mom took time off last year to recover from her leg injury, Dad stepped up to handle the household, keeping groceries and accounts running like clockwork.
+
+- 休养 (xiū yǎng) — recuperate (HSK 6)
+- 重担 (zhòng dàn) — heavy burden (HSK 6)
+- 打理 (dǎ lǐ) — manage, tidy up (HSK 6)
+
 ---
 
 以前觉得管家不过是扫扫地做做饭，真轮到自己独自当家过日子，才发现样样都得精打细算。
@@ -318,6 +456,12 @@
 - 独自 (dú zì) — в одиночку, самостоятельно (HSK 5)
 - 过日子 (guò rì zi) — жить, вести быт (HSK 5)
 - 精打细算 (jīng dǎ xì suàn) — вести строгий расчёт, экономить (HSK 6)
+
+I used to think running a home was just sweeping and cooking; only once I had to manage daily life on my own did I realize every single detail takes careful budgeting.
+
+- 独自 (dú zì) — alone, independently (HSK 5)
+- 过日子 (guò rì zi) — make a living, keep house (HSK 5)
+- 精打细算 (jīng dǎ xì suàn) — budget carefully (HSK 6)
 
 ---
 
@@ -331,6 +475,12 @@
 - 涂层 (tú céng) — покрытие, слой (HSK 6)
 - 刮 (guā) — царапать, скрести (HSK 5)
 
+Use a soft kitchen sponge when washing a nonstick pan—never steel wool, or you'll scratch up the protective coating on the bottom.
+
+- 刷洗 (shuā xǐ) — scrub, wash (HSK 6)
+- 涂层 (tú céng) — coating (HSK 6)
+- 刮 (guā) — scratch (HSK 5)
+
 ---
 
 这张新买的床垫里填充了高密度记忆海绵，能很好地贴合脊椎曲线，睡起来格外解乏。
@@ -340,6 +490,12 @@
 - 填充 (tián chōng) — наполнять, набивать (HSK 6)
 - 密度 (mì dù) — плотность (HSK 6)
 - 曲线 (qū xiàn) — кривая, изгиб (HSK 6)
+
+This new mattress is filled with high-density memory foam that hugs the curve of your spine comfortably and really melts away fatigue.
+
+- 填充 (tián chōng) — fill, stuff (HSK 6)
+- 密度 (mì dù) — density (HSK 6)
+- 曲线 (qū xiàn) — curve (HSK 6)
 
 ---
 
@@ -353,6 +509,12 @@
 - 燃烧 (rán shāo) — гореть, пылать (HSK 6)
 - 欢呼 (huān hū) — ликовать, приветствовать криками (HSK 6)
 
+At the Olympic opening ceremony, the final torchbearer raised the blazing torch high and sprinted toward the cauldron as thunderous cheers erupted across the stadium.
+
+- 开幕式 (kāi mù shì) — opening ceremony (HSK 5)
+- 燃烧 (rán shāo) — burn, blaze (HSK 6)
+- 欢呼 (huān hū) — cheer (HSK 6)
+
 ---
 
 每年农历六月，彝族同胞都会点燃无数火炬欢庆火把节，熊熊火光将整个夜空映照得一片通红。
@@ -362,6 +524,12 @@
 - 点燃 (diǎn rán) — зажигать (HSK 6)
 - 同胞 (tóng bāo) — соотечественники (HSK 6)
 - 夜空 (yè kōng) — ночное небо (HSK 6)
+
+Every sixth lunar month, Yi compatriots ignite countless torches to celebrate the Torch Festival, blazing firelight painting the entire night sky crimson.
+
+- 点燃 (diǎn rán) — ignite, light (HSK 6)
+- 同胞 (tóng bāo) — compatriot (HSK 6)
+- 夜空 (yè kōng) — night sky (HSK 6)
 
 ---
 
@@ -375,6 +543,12 @@
 - 均衡 (jūn héng) — сбалансированный (HSK 6)
 - 实惠 (shí huì) — выгодный, недорогой (HSK 6)
 
+Our school's Third Dining Hall serves diverse, balanced, and affordable meals—every single seat is packed at noon.
+
+- 食堂 (shí táng) — cafeteria, dining hall (HSK 5)
+- 均衡 (jūn héng) — balanced (HSK 6)
+- 实惠 (shí huì) — affordable, good value (HSK 6)
+
 ---
 
 这家科技公司非常重视员工福利，不仅提供免费班车，每个月还会发放一笔可观的伙食补贴。
@@ -384,6 +558,12 @@
 - 福利 (fú lì) — льготы, соцпакет (HSK 6)
 - 发放 (fā fàng) — выдавать, выплачивать (HSK 6)
 - 补贴 (bǔ tiē) — субсидия, дотация (HSK 6)
+
+This tech company prioritizes employee perks, offering not only free shuttle buses but also a generous monthly meal stipend.
+
+- 福利 (fú lì) — benefits, perks (HSK 6)
+- 发放 (fā fàng) — distribute, issue (HSK 6)
+- 补贴 (bǔ tiē) — subsidy, allowance (HSK 6)
 
 ---
 
@@ -397,6 +577,12 @@
 - 擦拭 (cā shì) — протирать (HSK 6)
 - 逐一 (zhú yī) — по очереди, один за другим (HSK 6)
 
+Before starting work, the old carpenter always wiped down his planes, chisels, and saws—the tools of his trade—and lined them neatly on the bench.
+
+- 木匠 (mù jiang) — carpenter (HSK 6)
+- 擦拭 (cā shì) — wipe clean (HSK 6)
+- 逐一 (zhú yī) — one by one (HSK 6)
+
 ---
 
 修理水管的时候必须带上扳手和生料带等趁手的家伙，光靠两只手根本拧不动生锈的阀门。
@@ -406,6 +592,12 @@
 - 修理 (xiū lǐ) — ремонтировать, чинить (HSK 4)
 - 生锈 (shēng xiù) — заржаветь (HSK 6)
 - 阀门 (fá mén) — вентиль, клапан (HSK 6)
+
+When fixing a water pipe, bring handy tools like a wrench and plumber's tape—bare hands won't budge a rusted valve.
+
+- 修理 (xiū lǐ) — repair (HSK 4)
+- 生锈 (shēng xiù) — rust (HSK 6)
+- 阀门 (fá mén) — valve (HSK 6)
 
 ---
 
@@ -419,6 +611,12 @@
 - 分担 (fēn dān) — разделить (бремя, расходы) (HSK 6)
 - 开支 (kāi zhī) — расходы, траты (HSK 6)
 
+As soon as he received his very first paycheck after starting work, he wired part of it home to his mother to help shoulder household expenses.
+
+- 工资 (gōng zī) — salary, wages (HSK 4)
+- 分担 (fēn dān) — share (a burden) (HSK 6)
+- 开支 (kāi zhī) — expenses (HSK 6)
+
 ---
 
 为了避免月底手头紧张，夫妻俩商量好每月固定拿出一部分收入作为共同家用，专门支付水电和买菜钱。
@@ -428,6 +626,12 @@
 - 手头 (shǒu tóu) — под рукой, в распоряжении (о деньгах) (HSK 6)
 - 固定 (gù dìng) — фиксированный, постоянный (HSK 5)
 - 支付 (zhī fù) — оплачивать (HSK 5)
+
+To avoid running tight at month-end, the couple agreed to set aside a fixed slice of income each month as shared household money dedicated to utilities and groceries.
+
+- 手头 (shǒu tóu) — on hand (money) (HSK 6)
+- 固定 (gù dìng) — fixed (HSK 5)
+- 支付 (zhī fù) — pay (HSK 5)
 
 ---
 
@@ -441,6 +645,12 @@
 - 专业 (zhuān yè) — профессиональный (HSK 4)
 - 上门 (shàng mén) — приходить на дом (HSK 6)
 
+Juggling hectic dual-income schedules, many young couples hire a professional housekeeper over the weekend for a deep home clean.
+
+- 节奏 (jié zòu) — pace, rhythm (HSK 6)
+- 专业 (zhuān yè) — professional (HSK 4)
+- 上门 (shàng mén) — come to one's door (HSK 6)
+
 ---
 
 近年来，随着社会对居家养老和育儿服务需求的增加，正规化的现代家政行业迎来了快速发展。
@@ -450,6 +660,12 @@
 - 养老 (yǎng lǎo) — уход за пожилыми (HSK 6)
 - 正规 (zhèng guī) — официальный, упорядоченный (HSK 6)
 - 迎来 (yíng lái) — встречать, вступать в (этап) (HSK 6)
+
+In recent years, rising demand for in-home eldercare and childcare has propelled the formal modern domestic-services industry into rapid growth.
+
+- 养老 (yǎng lǎo) — elder care (HSK 6)
+- 正规 (zhèng guī) — formal, regulated (HSK 6)
+- 迎来 (yíng lái) — usher in, greet (HSK 6)
 
 ---
 
@@ -463,6 +679,12 @@
 - 挤 (jǐ) — тесниться (HSK 4)
 - 地下室 (dì xià shì) — подвал (HSK 6)
 
+Conditions were spartan in the early startup days—several co-founders squeezed into a basement under twenty square meters coding and pitching clients.
+
+- 初期 (chū qī) — early stage (HSK 6)
+- 挤 (jǐ) — squeeze, crowd (HSK 4)
+- 地下室 (dì xià shì) — basement (HSK 6)
+
 ---
 
 别看这家藏在巷子深处的小面馆门面简陋，它家的手擀牛肉面却凭着地道汤头火遍了全城。
@@ -472,6 +694,12 @@
 - 巷子 (xiàng zi) — переулок (HSK 6)
 - 地道 (dì dao) — подлинный, настоящий (HSK 5)
 - 深处 (shēn chù) — глубина, глубь (HSK 6)
+
+Modest as this tiny noodle shop tucked deep inside an alley looks, its hand-pulled beef noodles and authentic broth went viral across the entire city.
+
+- 巷子 (xiàng zi) — alley, lane (HSK 6)
+- 地道 (dì dao) — authentic (HSK 5)
+- 深处 (shēn chù) — deep inside (HSK 6)
 
 ---
 
@@ -485,6 +713,12 @@
 - 凌晨 (líng chén) — предрассветные часы (HSK 5)
 - 陡峭 (dǒu qiào) — крутой, обрывистый (HSK 6)
 
+To reach the summit platform for sunrise, we set off with flashlights at 4 a.m., climbing the steep stone steps one by one.
+
+- 日出 (rì chū) — sunrise (HSK 5)
+- 凌晨 (líng chén) — early hours before dawn (HSK 5)
+- 陡峭 (dǒu qiào) — steep (HSK 6)
+
 ---
 
 有人说书籍是人类进步的阶梯，广泛阅读确实能帮我们开阔眼界、提升看待问题的高度。
@@ -494,6 +728,12 @@
 - 书籍 (shū jí) — книги (HSK 6)
 - 开阔 (kāi kuò) — расширять (HSK 6)
 - 眼界 (yǎn jiè) — кругозор (HSK 6)
+
+It's said books are the ladder of human progress—reading widely genuinely broadens our horizons and elevates how we view problems.
+
+- 书籍 (shū jí) — books (HSK 6)
+- 开阔 (kāi kuò) — broaden (HSK 6)
+- 眼界 (yǎn jiè) — horizon, perspective (HSK 6)
 
 ---
 
@@ -507,6 +747,12 @@
 - 煮 (zhǔ) — варить (HSK 5)
 - 烂 (làn) — развариться, стать мягким (HSK 5)
 
+Before cooking mung-bean soup, soak the beans in clean water for two hours so they quickly simmer soft and split open in the pot.
+
+- 清水 (qīng shuǐ) — clean water (HSK 5)
+- 煮 (zhǔ) — boil, simmer (HSK 5)
+- 烂 (làn) — soft, mushy (HSK 5)
+
 ---
 
 昨晚突降特大暴雨，低洼路段的积水迅速上涨，好几辆停在路边的私家车都被雨水浸泡了。
@@ -516,6 +762,12 @@
 - 路段 (lù duàn) — участок дороги (HSK 6)
 - 积水 (jī shuǐ) — скопившаяся вода (HSK 6)
 - 上涨 (shàng zhǎng) — подниматься (о воде, ценах) (HSK 5)
+
+During last night's sudden cloudburst, pooling water rose fast along low-lying streets, soaking several cars parked along the curb.
+
+- 路段 (lù duàn) — road section (HSK 6)
+- 积水 (jī shuǐ) — standing water (HSK 6)
+- 上涨 (shàng zhǎng) — rise (HSK 5)
 
 ---
 
@@ -529,6 +781,12 @@
 - 一尘不染 (yī chén bù rǎn) — ни пылинки, идеально чистый (HSK 6)
 - 朝南 (cháo nán) — выходящий на юг (HSK 5)
 
+Hearing a distant cousin is visiting the city on business next week, Mom tidied up the south-facing guest room spotless well ahead of time.
+
+- 收拾 (shōu shi) — tidy up (HSK 4)
+- 一尘不染 (yī chén bù rǎn) — spotless (HSK 6)
+- 朝南 (cháo nán) — south-facing (HSK 5)
+
 ---
 
 国庆黄金周期间景区游客爆满，这家海景酒店的所有标准客房提前半个月就被预订一空了。
@@ -538,6 +796,12 @@
 - 景区 (jǐng qū) — туристическая зона (HSK 5)
 - 游客 (yóu kè) — турист (HSK 5)
 - 预订 (yù dìng) — бронировать (HSK 5)
+
+During National Day Golden Week the attraction was packed—every standard guest room at this ocean-view hotel sold out two weeks in advance.
+
+- 景区 (jǐng qū) — scenic area (HSK 5)
+- 游客 (yóu kè) — tourist (HSK 5)
+- 预订 (yù dìng) — book ahead (HSK 5)
 
 ---
 
@@ -551,6 +815,12 @@
 - 采光 (cǎi guāng) — естественное освещение (HSK 6)
 - 原先 (yuán xiān) — прежде, изначально (HSK 6)
 
+After knocking down the non-load-bearing wall between living room and balcony, natural light flooded in and the entire apartment felt far more spacious and bright.
+
+- 打通 (dǎ tōng) — knock through, open up (HSK 6)
+- 采光 (cǎi guāng) — natural lighting (HSK 6)
+- 原先 (yuán xiān) — originally, before (HSK 6)
+
 ---
 
 这辆七座商务车的后排空间十分宽敞，哪怕长途旅行把双腿伸直也不会觉得拥挤难受。
@@ -560,6 +830,12 @@
 - 长途 (cháng tú) — дальний, на длинные дистанции (HSK 5)
 - 伸直 (shēn zhí) — выпрямить, вытянуть (HSK 5)
 - 拥挤 (yōng jǐ) — тесный, переполненный (HSK 5)
+
+The rear cabin of this seven-seat minivan is wonderfully spacious—even stretching your legs straight out on a long drive never feels cramped.
+
+- 长途 (cháng tú) — long-distance (HSK 5)
+- 伸直 (shēn zhí) — stretch straight (HSK 5)
+- 拥挤 (yōng jǐ) — crowded, cramped (HSK 5)
 
 ---
 
@@ -573,6 +849,12 @@
 - 采摘 (cǎi zhāi) — собирать (плоды, листья) (HSK 6)
 - 熟透 (shú tòu) — полностью созреть (HSK 5)
 
+Before the morning dew had even dried in the orchard, farmers were already strapping on big bamboo baskets to pick ripe honey peaches off the branches.
+
+- 露水 (lù shui) — dew (HSK 6)
+- 采摘 (cǎi zhāi) — pick, harvest (HSK 6)
+- 熟透 (shú tòu) — fully ripe (HSK 5)
+
 ---
 
 请把换下来的脏衣服统一丢进洗衣机旁边的脏衣筐里，不要随手乱扔在沙发上。
@@ -582,6 +864,12 @@
 - 丢 (diū) — бросать, кидать (HSK 4)
 - 随手 (suí shǒu) — небрежно, между делом (HSK 6)
 - 乱扔 (luàn rēng) — разбрасывать (HSK 5)
+
+Please toss dirty laundry straight into the hamper next to the washer instead of casually flinging it onto the sofa.
+
+- 丢 (diū) — toss, throw (HSK 4)
+- 随手 (suí shǒu) — casually (HSK 6)
+- 乱扔 (luàn rēng) — litter, leave lying around (HSK 5)
 
 ---
 
@@ -595,6 +883,12 @@
 - 黑暗 (hēi àn) — темнота (HSK 6)
 - 温馨 (wēn xīn) — уютный, душевный (HSK 6)
 
+When power suddenly went out in the neighborhood last night, our family lit a few spare candles in the dark and chatted around the dining table—it felt unexpectedly cozy.
+
+- 停电 (tíng diàn) — power outage (HSK 5)
+- 黑暗 (hēi àn) — darkness (HSK 6)
+- 温馨 (wēn xīn) — cozy, warm (HSK 6)
+
 ---
 
 生日晚会上，大家齐声唱完生日歌，小寿星闭上眼睛默默许了个愿，一口气吹灭了蛋糕上的蜡烛。
@@ -604,6 +898,12 @@
 - 齐声 (qí shēng) — хором, в один голос (HSK 6)
 - 许愿 (xǔ yuàn) — загадывать желание (HSK 6)
 - 吹灭 (chuī miè) — задуть (огонь) (HSK 5)
+
+After everyone sang 'Happy Birthday' together, the birthday boy closed his eyes to make a quiet wish and blew out the candles in one breath.
+
+- 齐声 (qí shēng) — in unison (HSK 6)
+- 许愿 (xǔ yuàn) — make a wish (HSK 6)
+- 吹灭 (chuī miè) — blow out (HSK 5)
 
 ---
 
@@ -617,6 +917,12 @@
 - 备注 (bèi zhù) — примечание (HSK 6)
 - 下方 (xià fāng) — внизу, нижняя часть (HSK 6)
 
+When filling out this shipping slip, if you have special delivery instructions, write them in the remarks box at the very bottom.
+
+- 填写 (tián xiě) — fill out (a form) (HSK 4)
+- 备注 (bèi zhù) — remarks, note (HSK 6)
+- 下方 (xià fāng) — bottom, lower area (HSK 6)
+
 ---
 
 这份生活周报每周五都会在健康专栏里邀请三甲医院的专家解答读者关心的养生问题。
@@ -626,6 +932,12 @@
 - 专栏 (zhuān lán) — специальная рубрика, колонка (HSK 6)
 - 解答 (jiě dá) — отвечать, разъяснять (HSK 6)
 - 养生 (yǎng shēng) — забота о здоровье, ЗОЖ (HSK 6)
+
+Every Friday in its health column, this lifestyle weekly invites specialists from top-tier hospitals to answer readers' wellness questions.
+
+- 专栏 (zhuān lán) — column, section (HSK 6)
+- 解答 (jiě dá) — answer, explain (HSK 6)
+- 养生 (yǎng shēng) — wellness, health preservation (HSK 6)
 
 ---
 
@@ -639,6 +951,12 @@
 - 灯塔 (dēng tǎ) — маяк (HSK 6)
 - 尽收眼底 (jìn shōu yǎn dǐ) — быть как на ладони (HSK 6)
 
+Gazing into the distance from the wooden railing of the viewing deck, the entire azure bay and distant white lighthouse unfold cleanly before your eyes.
+
+- 海湾 (hǎi wān) — bay, gulf (HSK 6)
+- 灯塔 (dēng tǎ) — lighthouse (HSK 6)
+- 尽收眼底 (jìn shōu yǎn dǐ) — all in view (HSK 6)
+
 ---
 
 小区物业特意在每栋居民楼的楼梯拐角加装了防滑栏杆，方便老年人上下楼时扶握。
@@ -648,6 +966,12 @@
 - 物业 (wù yè) — управляющая компания (ЖКХ) (HSK 6)
 - 拐角 (guǎi jiǎo) — угол, поворот (HSK 6)
 - 加装 (jiā zhuāng) — дополнительно установить (HSK 6)
+
+Property management thoughtfully added slip-resistant handrails along every stairwell landing to give elderly residents sturdy support going up and down.
+
+- 物业 (wù yè) — property management (HSK 6)
+- 拐角 (guǎi jiǎo) — corner, turn (HSK 6)
+- 加装 (jiā zhuāng) — retrofit, install extra (HSK 6)
 
 ---
 
@@ -661,6 +985,12 @@
 - 蚊虫 (wén chóng) — комары и мошки (HSK 6)
 - 耽误 (dān wu) — мешать, задерживать (HSK 5)
 
+To keep mosquitoes out in summer without blocking airflow, Grandma hung a woven bamboo curtain across the kitchen doorway.
+
+- 阻挡 (zǔ dǎng) — block, bar (HSK 6)
+- 蚊虫 (wén chóng) — mosquitoes and bugs (HSK 6)
+- 耽误 (dān wu) — hinder, delay (HSK 5)
+
 ---
 
 外面下起了暴雨，你快把书房的布帘子拉上，顺便把窗户关紧，别让雨水飘进来打湿了书架。
@@ -670,6 +1000,12 @@
 - 顺便 (shùn biàn) — заодно, попутно (HSK 4)
 - 飘 (piāo) — лететь по ветру, залетать (HSK 5)
 - 书架 (shū jià) — книжная полка (HSK 5)
+
+It's pouring outside—draw the cloth curtains in the study and latch the window tight so rain doesn't blow in and soak the bookshelves.
+
+- 顺便 (shùn biàn) — while you're at it (HSK 4)
+- 飘 (piāo) — drift, blow in (HSK 5)
+- 书架 (shū jià) — bookshelf (HSK 5)
 
 ---
 
@@ -683,6 +1019,12 @@
 - 事务 (shì wù) — дела, хлопоты (HSK 6)
 - 懂事 (dǒng shì) — рассудительный, смышлёный (HSK 6)
 
+During the two weeks my parents traveled abroad to visit relatives, my thoughtful older sister single-handedly handled every household chore big and small.
+
+- 探亲 (tàn qīn) — visit relatives (HSK 6)
+- 事务 (shì wù) — affairs, chores (HSK 6)
+- 懂事 (dǒng shì) — sensible, mature (HSK 6)
+
 ---
 
 这位老人家虽然已经七十岁了，但依然独自料理着院子里的花草和小菜园，日子过得充实极了。
@@ -692,6 +1034,12 @@
 - 院子 (yuàn zi) — двор (HSK 5)
 - 充实 (chōng shí) — насыщенный, содержательный (HSK 5)
 - 依然 (yī rán) — по-прежнему (HSK 5)
+
+Even at seventy, this elder still tends her courtyard flowers and little vegetable garden all by herself, living full and happy days.
+
+- 院子 (yuàn zi) — courtyard (HSK 5)
+- 充实 (chōng shí) — fulfilling, rich (HSK 5)
+- 依然 (yī rán) — still, as before (HSK 5)
 
 ---
 
@@ -705,6 +1053,12 @@
 - 地基 (dì jī) — фундамент (HSK 6)
 - 修补 (xiū bǔ) — чинить, заделывать (HSK 6)
 
+Due to age and slight foundation settling, a long thin crack appeared across the old building's outer wall and needs prompt patching.
+
+- 久远 (jiǔ yuǎn) — ancient, longstanding (HSK 6)
+- 地基 (dì jī) — foundation (HSK 6)
+- 修补 (xiū bǔ) — patch, repair (HSK 6)
+
 ---
 
 连续两个月没有下雨，干涸的农田表层晒得硬邦邦的，裂开了一道道宽窄不一的裂缝。
@@ -714,6 +1068,12 @@
 - 干涸 (gān hé) — пересыхать (HSK 6)
 - 农田 (nóng tián) — сельскохозяйственные поля (HSK 6)
 - 表层 (biǎo céng) — поверхностный слой (HSK 6)
+
+After two straight months without rain, the parched farmland crust baked rock-hard, splitting into cracks of every width.
+
+- 干涸 (gān hé) — dry up (HSK 6)
+- 农田 (nóng tián) — farmland (HSK 6)
+- 表层 (biǎo céng) — surface layer (HSK 6)
 
 ---
 
@@ -727,6 +1087,12 @@
 - 滑落 (huá luò) — соскользнуть (HSK 6)
 - 摔碎 (shuāi suì) — разбиться вдребезги (HSK 5)
 
+That treasured celadon vase slipped off the table by accident; though it didn't shatter, a clear hairline crack remained across its body.
+
+- 珍藏 (zhēn cáng) — treasure, cherish (HSK 6)
+- 滑落 (huá luò) — slip off (HSK 6)
+- 摔碎 (shuāi suì) — shatter (HSK 5)
+
 ---
 
 一次次缺乏真诚的敷衍和隐瞒，最终让两人原本亲密无间的信任关系产生了难以弥补的裂痕。
@@ -736,6 +1102,12 @@
 - 敷衍 (fū yǎn) — отделываться отговорками (HSK 6)
 - 隐瞒 (yǐn mán) — скрывать, утаивать (HSK 6)
 - 弥补 (mí bǔ) — восполнять, исправлять (HSK 6)
+
+Repeated insincere brush-offs and cover-ups eventually drove an irreparable rift through their once rock-solid trust.
+
+- 敷衍 (fū yǎn) — perfunctory, brush off (HSK 6)
+- 隐瞒 (yǐn mán) — conceal, hide (HSK 6)
+- 弥补 (mí bǔ) — mend, bridge (HSK 6)
 
 ---
 
@@ -749,6 +1121,12 @@
 - 路过 (lù guò) — проходить мимо (HSK 5)
 - 喊 (hǎn) — кричать, звать (HSK 4)
 
+The neighbor's pet myna bird is super smart—whenever someone passes the balcony, it pipes up brightly from its bamboo cage with a crisp 'Hello!'
+
+- 邻居 (lín jū) — neighbor (HSK 3)
+- 路过 (lù guò) — pass by (HSK 5)
+- 喊 (hǎn) — shout, call out (HSK 4)
+
 ---
 
 带宠物猫去兽医诊所打疫苗时，最好把它放进透气结实的航空笼子里，免得它在路上受惊乱跑。
@@ -758,6 +1136,12 @@
 - 宠物 (chǒng wù) — домашний питомец (HSK 5)
 - 诊所 (zhěn suǒ) — клиника (HSK 6)
 - 疫苗 (yì miáo) — вакцина, прививка (HSK 6)
+
+When taking a pet cat to the vet for shots, put it in a sturdy, breathable travel carrier lest it spook and bolt on the way.
+
+- 宠物 (chǒng wù) — pet (HSK 5)
+- 诊所 (zhěn suǒ) — clinic (HSK 6)
+- 疫苗 (yì miáo) — vaccine (HSK 6)
 
 ---
 
@@ -771,6 +1155,12 @@
 - 维修 (wéi xiū) — ремонт, обслуживание (HSK 5)
 - 师傅 (shī fu) — мастер (HSK 4)
 
+The bathroom toilet suddenly wouldn't flush this morning, so I booked a plumber on my phone to come clear it this afternoon.
+
+- 预约 (yù yuē) — book, schedule (HSK 5)
+- 维修 (wéi xiū) — repair (HSK 5)
+- 师傅 (shī fu) — technician, master (HSK 4)
+
 ---
 
 装修新房时，父母特意挑选了一款带自动加热和节水冲水功能的智能马桶，冬天用起来特别舒服。
@@ -780,6 +1170,12 @@
 - 加热 (jiā rè) — подогревать, нагревать (HSK 6)
 - 节水 (jié shuǐ) — водосберегающий (HSK 6)
 - 功能 (gōng néng) — функция (HSK 5)
+
+When renovating the new apartment, my parents specifically picked a smart toilet with a heated seat and water-saving flush—heavenly in winter.
+
+- 加热 (jiā rè) — heat up (HSK 6)
+- 节水 (jié shuǐ) — water-saving (HSK 6)
+- 功能 (gōng néng) — feature, function (HSK 5)
 
 ---
 
@@ -793,6 +1189,12 @@
 - 留神 (liú shén) — быть внимательным, остерегаться (HSK 6)
 - 古朴 (gǔ pǔ) — старинный и простой (HSK 6)
 
+Stepping inside this traditional Beijing siheyuan courtyard, the guide warned everyone to watch their feet and avoid stepping right on the tall rustic wooden threshold.
+
+- 四合院 (sì hé yuàn) — courtyard house (HSK 6)
+- 留神 (liú shén) — watch out (HSK 6)
+- 古朴 (gǔ pǔ) — rustic, timeworn (HSK 6)
+
 ---
 
 为了鼓励更多青年学者参与课题申报，今年这项科研基金特意降低了申请者的职称门槛。
@@ -802,6 +1204,12 @@
 - 课题 (kè tí) — тема исследования, проект (HSK 6)
 - 申报 (shēn bào) — подавать заявку (HSK 6)
 - 基金 (jī jīn) — фонд (HSK 6)
+
+To encourage more young scholars to apply for grants, this research foundation deliberately lowered the academic-rank threshold this year.
+
+- 课题 (kè tí) — research topic, grant (HSK 6)
+- 申报 (shēn bào) — apply, submit (HSK 6)
+- 基金 (jī jīn) — foundation (HSK 6)
 
 ---
 
@@ -815,6 +1223,12 @@
 - 滚烫 (gǔn tàng) — обжигающе горячий (HSK 6)
 - 额头 (é tóu) — лоб (HSK 6)
 
+She wrung out the soaked towel hard and gently wiped the burning forehead of her feverish daughter.
+
+- 毛巾 (máo jīn) — towel (HSK 4)
+- 滚烫 (gǔn tàng) — burning hot (HSK 6)
+- 额头 (é tóu) — forehead (HSK 6)
+
 ---
 
 洗完的真丝衬衫不能像普通棉衣那样使劲拧，应该轻轻挤去多余水分后平铺在阴凉处晾干。
@@ -824,6 +1238,12 @@
 - 使劲 (shǐ jìn) — изо всех сил (HSK 5)
 - 多余 (duō yú) — лишний (HSK 5)
 - 阴凉 (yīn liáng) — тенистый и прохладный (HSK 6)
+
+Never wring a freshly washed silk shirt hard like cotton—gently squeeze out excess water and lay it flat to air-dry in the shade.
+
+- 使劲 (shǐ jìn) — with full force (HSK 5)
+- 多余 (duō yú) — excess, surplus (HSK 5)
+- 阴凉 (yīn liáng) — cool and shady (HSK 6)
 
 ---
 
@@ -837,6 +1257,12 @@
 - 卧室 (wò shì) — спальня (HSK 5)
 - 实木 (shí mù) — массив дерева (HSK 6)
 
+For easy upkeep and lasting durability, we laid light-gray ceramic tile in the living room and warm solid-wood flooring in the bedrooms.
+
+- 瓷砖 (cí zhuān) — ceramic tile (HSK 6)
+- 卧室 (wò shì) — bedroom (HSK 5)
+- 实木 (shí mù) — solid wood (HSK 6)
+
 ---
 
 刚刚用湿拖把擦过的地板非常滑，家里的小朋友跑来跑去的时候千万要提醒他们放慢脚步。
@@ -846,6 +1272,12 @@
 - 拖把 (tuō bǎ) — швабра (HSK 6)
 - 脚步 (jiǎo bù) — шаги (HSK 5)
 - 提醒 (tí xǐng) — напоминать, предупреждать (HSK 4)
+
+A freshly mopped floor is super slick—remind kids running around the house to slow down.
+
+- 拖把 (tuō bǎ) — mop (HSK 6)
+- 脚步 (jiǎo bù) — footsteps (HSK 5)
+- 提醒 (tí xǐng) — remind (HSK 4)
 
 ---
 
@@ -859,6 +1291,12 @@
 - 妥善 (tuǒ shàn) — надлежащим образом (HSK 6)
 - 受灾 (shòu zāi) — пострадать от бедствия (HSK 6)
 
+Less than two hours after the quake hit, rescue crews pitched hundreds of tents in a safe zone and properly sheltered every displaced resident.
+
+- 救援 (jiù yuán) — rescue (HSK 6)
+- 妥善 (tuǒ shàn) — properly (HSK 6)
+- 受灾 (shòu zāi) — disaster-affected (HSK 6)
+
 ---
 
 搬进新租的公寓后，我花了一整个周六才把带过来的行李、书箱和厨具全部安置妥当。
@@ -868,6 +1306,12 @@
 - 公寓 (gōng yù) — квартира, апартаменты (HSK 5)
 - 厨具 (chú jù) — кухонная утварь (HSK 6)
 - 妥当 (tuǒ dang) — как следует, в порядке (HSK 6)
+
+After moving into the newly rented apartment, it took me a whole Saturday to get my luggage, book boxes, and cookware settled nicely.
+
+- 公寓 (gōng yù) — apartment (HSK 5)
+- 厨具 (chú jù) — cookware (HSK 6)
+- 妥当 (tuǒ dang) — in proper order (HSK 6)
 
 ---
 
@@ -881,6 +1325,12 @@
 - 拔 (bá) — выдергивать, вытаскивать (HSK 5)
 - 插头 (chā tóu) — электрическая вилка (HSK 6)
 
+Before leaving on a trip, double-check the kitchen: shut the main gas valve tight and unplug unnecessary appliance cords.
+
+- 务必 (wù bì) — be sure to (HSK 6)
+- 拔 (bá) — pull out, unplug (HSK 5)
+- 插头 (chā tóu) — plug (HSK 6)
+
 ---
 
 厨房里一旦闻到刺鼻的煤气味，千万不要开关电灯或使用明火，应当立即开窗通风并迅速撤离。
@@ -890,6 +1340,12 @@
 - 刺鼻 (cì bí) — резкий, бьющий в нос (HSK 6)
 - 立即 (lì jí) — немедленно (HSK 5)
 - 撤离 (chè lí) — эвакуироваться, покидать (HSK 6)
+
+If you ever smell pungent gas in the kitchen, never flip light switches or strike an open flame—immediately open windows to ventilate and evacuate.
+
+- 刺鼻 (cì bí) — pungent (HSK 6)
+- 立即 (lì jí) — immediately (HSK 5)
+- 撤离 (chè lí) — evacuate (HSK 6)
 
 ---
 
@@ -903,6 +1359,12 @@
 - 安心 (ān xīn) — спокойный, со спокойной душой (HSK 5)
 - 懒觉 (lǎn jiào) — поспать подольше (HSK 5)
 
+Since the bedroom window faces due east, I installed dark-gray blackout curtains so I can sleep in peacefully on weekends.
+
+- 遮光 (zhē guāng) — blackout, light-blocking (HSK 6)
+- 安心 (ān xīn) — at ease (HSK 5)
+- 懒觉 (lǎn jiào) — sleep in (HSK 5)
+
 ---
 
 早晨醒来拉开窗帘，明媚的阳光一下子洒满了整个房间，让人一整天都心情舒畅。
@@ -912,6 +1374,12 @@
 - 明媚 (míng mèi) — яркий, светлый, погожий (HSK 6)
 - 洒满 (sǎ mǎn) — заливать (светом) (HSK 6)
 - 舒畅 (shū chàng) — радостный, лёгкий на душе (HSK 6)
+
+Drawing back the curtains on waking, bright morning sunshine flooded the entire room and put me in a sunny mood all day.
+
+- 明媚 (míng mèi) — bright, radiant (HSK 6)
+- 洒满 (sǎ mǎn) — flood with (light) (HSK 6)
+- 舒畅 (shū chàng) — comfortable, carefree (HSK 6)
 
 ---
 
@@ -925,6 +1393,12 @@
 - 疲惫 (pí bèi) — усталый, измотанный (HSK 6)
 - 消散 (xiāo sàn) — рассеиваться, исчезать (HSK 6)
 
+After rushing around busy all day, soaking comfortably in a hot bath back home instantly washed away most of my fatigue.
+
+- 奔波 (bēn bō) — rush around, hustle (HSK 6)
+- 疲惫 (pí bèi) — exhausted (HSK 6)
+- 消散 (xiāo sàn) — dissipate, fade (HSK 6)
+
 ---
 
 初春的午后，微风拂面，老人们坐在长椅上静静地沐浴着温暖和煦的阳光。
@@ -934,6 +1408,12 @@
 - 微风 (wēi fēng) — лёгкий ветерок (HSK 5)
 - 和煦 (hé xù) — тёплый, ласковый (HSK 6)
 - 长椅 (cháng yǐ) — скамейка (HSK 6)
+
+On a soft early-spring afternoon, elderly residents sat on benches quietly basking in the warm, gentle sunlight.
+
+- 微风 (wēi fēng) — breeze (HSK 5)
+- 和煦 (hé xù) — balmy, gentle (HSK 6)
+- 长椅 (cháng yǐ) — bench (HSK 6)
 
 ---
 
@@ -947,6 +1427,12 @@
 - 通常 (tōng cháng) — обычно (HSK 5)
 - 提前 (tí qián) — заранее (HSK 4)
 
+Lines for the office-pantry microwave always stretch long at noon, so I usually head over ten minutes early to heat my lunch.
+
+- 茶水间 (chá shuǐ jiān) — break room, pantry (HSK 6)
+- 通常 (tōng cháng) — usually (HSK 5)
+- 提前 (tí qián) — in advance (HSK 4)
+
 ---
 
 使用微波炉加热食物时，千万不要把金属餐具或者带壳的生鸡蛋放进去，那样非常危险。
@@ -956,6 +1442,12 @@
 - 餐具 (cān jù) — посуда, столовые приборы (HSK 5)
 - 金属 (jīn shǔ) — металл (HSK 5)
 - 危险 (wēi xiǎn) — опасный (HSK 4)
+
+Never put metal utensils or unpeeled raw eggs into a microwave when heating food—it's seriously dangerous.
+
+- 餐具 (cān jù) — tableware, utensils (HSK 5)
+- 金属 (jīn shǔ) — metal (HSK 5)
+- 危险 (wēi xiǎn) — dangerous (HSK 4)
 
 ---
 
@@ -969,6 +1461,12 @@
 - 闻名 (wén míng) — славиться, быть известным (HSK 6)
 - 作坊 (zuō fang) — мастерская (HSK 6)
 
+This Italian town is world-famous for traditional leather craft; exquisite handbag and shoemaking workshops pop up down every lane.
+
+- 工艺 (gōng yì) — craft, technique (HSK 6)
+- 闻名 (wén míng) — be famous (HSK 6)
+- 作坊 (zuō fang) — workshop (HSK 6)
+
 ---
 
 天然皮革制成的沙发需要定期涂抹专用护理油，这样才能保持表面柔软光泽、防止干裂。
@@ -978,6 +1476,12 @@
 - 定期 (dìng qī) — регулярно, периодически (HSK 6)
 - 涂抹 (tú mǒ) — наносить, смазывать (HSK 6)
 - 光泽 (guāng zé) — блеск, лоск (HSK 6)
+
+Natural leather sofas need periodic conditioning oil to stay supple and glossy and prevent cracking.
+
+- 定期 (dìng qī) — regularly (HSK 6)
+- 涂抹 (tú mǒ) — apply, smear (HSK 6)
+- 光泽 (guāng zé) — luster, sheen (HSK 6)
 
 ---
 
@@ -991,6 +1495,12 @@
 - 床单 (chuáng dān) — простыня (HSK 6)
 - 牢 (láo) — крепко, прочно (HSK 5)
 
+It's pretty breezy on the balcony today—clip your sheets and socks with a few extra windproof clothespins so they don't blow away.
+
+- 晾晒 (liàng shài) — air-dry in the sun (HSK 6)
+- 床单 (chuáng dān) — bedsheet (HSK 6)
+- 牢 (láo) — firm, secure (HSK 5)
+
 ---
 
 吃不完的薯片袋口别忘了用密封夹子夹紧，不然放到明天受潮变软就不好吃了。
@@ -1000,6 +1510,12 @@
 - 密封 (mì fēng) — герметично закрывать (HSK 6)
 - 受潮 (shòu cháo) — отсыревать (HSK 6)
 - 不然 (bù rán) — иначе, а то (HSK 5)
+
+Don't forget to seal the half-eaten chip bag with a clip, or they'll absorb moisture and turn stale and soggy by tomorrow.
+
+- 密封 (mì fēng) — seal airtight (HSK 6)
+- 受潮 (shòu cháo) — get damp (HSK 6)
+- 不然 (bù rán) — otherwise (HSK 5)
 
 ---
 
@@ -1013,6 +1529,12 @@
 - 特意 (tè yì) — специально, нарочно (HSK 5)
 - 平整 (píng zhěng) — ровный, гладкий (HSK 6)
 
+With a major business negotiation tomorrow morning, he spent the night before carefully ironing his suit and white shirt crisp and flat.
+
+- 西装 (xī zhuāng) — business suit (HSK 5)
+- 特意 (tè yì) — specifically (HSK 5)
+- 平整 (píng zhěng) — smooth, flat (HSK 6)
+
 ---
 
 用蒸汽挂烫机熨这种娇贵的真丝裙子时，记得把温度调低一些，以免把面料烫坏。
@@ -1022,6 +1544,12 @@
 - 蒸汽 (zhēng qì) — пар (HSK 6)
 - 娇贵 (jiāo guì) — деликатный, требующий бережного ухода (HSK 6)
 - 面料 (miàn liào) — ткань, материал (HSK 6)
+
+When steaming a delicate silk dress with a garment steamer, turn the heat down slightly so you don't scorch the fabric.
+
+- 蒸汽 (zhēng qì) — steam (HSK 6)
+- 娇贵 (jiāo guì) — delicate, fragile (HSK 6)
+- 面料 (miàn liào) — fabric (HSK 6)
 
 ---
 
@@ -1035,6 +1563,12 @@
 - 扯 (chě) — тянуть, дёргать (HSK 6)
 - 静电 (jìng diàn) — статическое электричество (HSK 6)
 
+After washing long hair, detangle the ends gently first with a wide-tooth wooden comb to prevent breakage and cut down static.
+
+- 理顺 (lǐ shùn) — detangle, straighten (HSK 6)
+- 扯 (chě) — tug, pull (HSK 6)
+- 静电 (jìng diàn) — static electricity (HSK 6)
+
 ---
 
 去常州旅游时，我特意给妈妈挑了一把雕着荷花图案的传统手工木梳子作为伴手礼。
@@ -1044,6 +1578,12 @@
 - 荷花 (hé huā) — лотос (HSK 6)
 - 图案 (tú àn) — узор, рисунок (HSK 5)
 - 伴手礼 (bàn shǒu lǐ) — сувенир, гостинец (HSK 6)
+
+Visiting Changzhou, I picked out a traditional handcrafted wooden comb carved with lotus blossoms as a souvenir for Mom.
+
+- 荷花 (hé huā) — lotus (HSK 6)
+- 图案 (tú àn) — pattern, motif (HSK 5)
+- 伴手礼 (bàn shǒu lǐ) — souvenir gift (HSK 6)
 
 ---
 
@@ -1057,6 +1597,12 @@
 - 外套 (wài tào) — кофта, куртка, верхняя одежда (HSK 5)
 - 搭 (dā) — накинуть (HSK 5)
 
+Subway air-conditioning blasts super cold in summer; bringing a light jacket to drape over your shoulders makes the ride much comfier if you chill easily.
+
+- 车厢 (chē xiāng) — train car (HSK 5)
+- 外套 (wài tào) — jacket, coat (HSK 5)
+- 搭 (dā) — drape over (HSK 5)
+
 ---
 
 刚从烈日炎炎的室外走进商场的瞬间，扑面而来的凉爽冷气立刻让人精神一振。
@@ -1066,6 +1612,12 @@
 - 烈日 (liè rì) — палящее солнце (HSK 6)
 - 扑面 (pū miàn) — пахнуть в лицо, обдать (HSK 6)
 - 瞬间 (shùn jiān) — мгновение (HSK 6)
+
+The instant you step out of the blazing outdoor sun into a mall, the rush of cool air-conditioning instantly perks you right up.
+
+- 烈日 (liè rì) — scorching sun (HSK 6)
+- 扑面 (pū miàn) — hit one's face (HSK 6)
+- 瞬间 (shùn jiān) — instant (HSK 6)
 
 ---
 
@@ -1079,6 +1631,12 @@
 - 抵达 (dǐ dá) — прибывать (HSK 6)
 - 调整 (tiáo zhěng) — регулировать, налаживать (HSK 5)
 
+To beat jet lag fast, he fought off sleepiness after landing until 10 p.m., quickly resetting onto the new local schedule.
+
+- 时差 (shí chā) — jet lag (HSK 5)
+- 抵达 (dǐ dá) — arrive (HSK 6)
+- 调整 (tiáo zhěng) — adjust (HSK 5)
+
 ---
 
 医生提醒他，长期熬夜和饮食不规律打乱了正常的作息时间，是导致免疫力下降的主要原因。
@@ -1088,6 +1646,12 @@
 - 规律 (guī lǜ) — регулярный, закономерность (HSK 5)
 - 打乱 (dǎ luàn) — нарушать, сбивать (HSK 6)
 - 免疫力 (miǎn yì lì) — иммунитет (HSK 6)
+
+The doctor warned that chronic late nights and irregular meals throw off your normal routine—the top reason immunity dips.
+
+- 规律 (guī lǜ) — regular, routine (HSK 5)
+- 打乱 (dǎ luàn) — disrupt (HSK 6)
+- 免疫力 (miǎn yì lì) — immunity (HSK 6)
 
 ---
 
@@ -1101,6 +1665,12 @@
 - 住宿 (zhù sù) — проживание, ночлег (HSK 5)
 - 下铺 (xià pù) — нижняя полка (HSK 6)
 
+Taking an overnight sleeper train for business trips and booking a lower bunk lets you sleep comfortably while saving both time and hotel fees.
+
+- 过夜 (guò yè) — overnight (HSK 5)
+- 住宿 (zhù sù) — lodging (HSK 5)
+- 下铺 (xià pù) — lower bunk (HSK 6)
+
 ---
 
 春运期间火车票非常紧俏，我守在手机前准点抢票，总算帮年迈的父母买到了两张相邻的软卧卧铺。
@@ -1110,3 +1680,9 @@
 - 紧俏 (jǐn qiào) — дефицитный, нарасхват (HSK 6)
 - 准点 (zhǔn diǎn) — точно по времени (HSK 6)
 - 相邻 (xiāng lín) — соседний, смежный (HSK 6)
+
+Train tickets run fiercely tight during Spring Festival rush; watching my phone right at release time, I finally snagged two adjacent soft-sleeper berths for my aging parents.
+
+- 紧俏 (jǐn qiào) — scarce, in high demand (HSK 6)
+- 准点 (zhǔn diǎn) — right on time (HSK 6)
+- 相邻 (xiāng lín) — adjacent (HSK 6)

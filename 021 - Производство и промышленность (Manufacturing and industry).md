@@ -67,6 +67,11 @@
 - 货车 (huò chē) — грузовик (HSK 5)
 - 达标 (dá biāo) — соответствовать стандарту (HSK 6)
 
+This aging truck has been on the road for over ten years and no longer meets safety standards, so it must be scrapped by regulation this year.
+
+- 货车 (huò chē) — truck (HSK 5)
+- 达标 (dá biāo) — to meet standards (HSK 6)
+
 ---
 
 那批零件在高温测试中发生了变形，只能全部报废重新生产。
@@ -75,6 +80,11 @@
 
 - 变形 (biàn xíng) — деформироваться (HSK 6)
 - 测试 (cè shì) — тестировать (HSK 5)
+
+That batch of parts deformed during high-temperature testing and had to be scrapped completely and remade.
+
+- 变形 (biàn xíng) — to deform (HSK 6)
+- 测试 (cè shì) — to test (HSK 5)
 
 ---
 
@@ -87,6 +97,11 @@
 - 精密 (jīng mì) — точный, прецизионный (HSK 6)
 - 马虎 (mǎ hu) — небрежный (HSK 4)
 
+This precision instrument consists of over a hundred tiny components—there's zero room for sloppiness during assembly.
+
+- 精密 (jīng mì) — precision (HSK 6)
+- 马虎 (mǎ hu) — careless, sloppy (HSK 4)
+
 ---
 
 发动机里有个关键部件老化了，师傅说换个原厂配件就能恢复正常。
@@ -95,6 +110,11 @@
 
 - 发动机 (fā dòng jī) — двигатель (HSK 5)
 - 配件 (pèi jiàn) — запчасть, комплектующая (HSK 5)
+
+A critical component in the engine has worn out; the mechanic says swapping in an OEM replacement part will get it running normally again.
+
+- 发动机 (fā dòng jī) — engine (HSK 5)
+- 配件 (pèi jiàn) — spare part, accessory (HSK 5)
 
 ---
 
@@ -107,6 +127,11 @@
 - 普及 (pǔ jí) — распространение (HSK 6)
 - 支付 (zhī fù) — оплачивать (HSK 5)
 
+Bike-sharing and mobile payments are both products of the rapid rise of internet technology.
+
+- 普及 (pǔ jí) — popularization, spread (HSK 6)
+- 支付 (zhī fù) — to pay (HSK 5)
+
 ---
 
 这栋中西合璧的老洋房，是上世纪初两地文化交流留下的历史产物。
@@ -115,6 +140,11 @@
 
 - 洋房 (yáng fáng) — дом в западном стиле (HSK 6)
 - 交流 (jiāo liú) — обмен, общение (HSK 4)
+
+This old Western-style house blending Chinese and Western elements is a historical product of cultural exchange from the early last century.
+
+- 洋房 (yáng fáng) — Western-style house (HSK 6)
+- 交流 (jiāo liú) — exchange (HSK 4)
 
 ---
 
@@ -127,6 +157,11 @@
 - 流水线 (liú shuǐ xiàn) — конвейер (HSK 6)
 - 翻一番 (fān yī fān) — удвоиться (HSK 6)
 
+After introducing a fully automated assembly line, this small factory doubled its total industrial output value this year.
+
+- 流水线 (liú shuǐ xiàn) — assembly line (HSK 6)
+- 翻一番 (fān yī fān) — to double (HSK 6)
+
 ---
 
 镇上新建了农产品深加工园区，带动当地农业产值连续三年增长。
@@ -135,6 +170,11 @@
 
 - 加工 (jiā gōng) — перерабатывать, обрабатывать (HSK 5)
 - 增长 (zēng zhǎng) — расти, увеличиваться (HSK 5)
+
+The town built a new agricultural processing park, driving local farm output up for three consecutive years.
+
+- 加工 (jiā gōng) — to process (HSK 5)
+- 增长 (zēng zhǎng) — to grow, to increase (HSK 5)
 
 ---
 
@@ -147,6 +187,11 @@
 - 消毒 (xiāo dú) — дезинфицировать (HSK 5)
 - 员工 (yuán gōng) — сотрудник (HSK 4)
 
+Before entering the food production workshop, all employees must wear dust caps and disinfect thoroughly.
+
+- 消毒 (xiāo dú) — to disinfect (HSK 5)
+- 员工 (yuán gōng) — employee (HSK 4)
+
 ---
 
 如今的现代化汽车车间非常干净整洁，大部分焊接工作都由机械臂完成。
@@ -155,6 +200,11 @@
 
 - 整洁 (zhěng jié) — опрятный, чистый (HSK 5)
 - 焊接 (hàn jiē) — сварка (HSK 6)
+
+Today's modern auto workshops are spotless and orderly, with robotic arms handling most of the welding.
+
+- 整洁 (zhěng jié) — neat, tidy (HSK 5)
+- 焊接 (hàn jiē) — welding (HSK 6)
 
 ---
 
@@ -167,6 +217,11 @@
 - 严格 (yán gé) — строгий (HSK 4)
 - 抽样 (chōu yàng) — выборочная проверка (HSK 6)
 
+Every batch of products undergoes multiple strict sampling checks by quality inspectors before officially leaving the factory.
+
+- 严格 (yán gé) — strict (HSK 4)
+- 抽样 (chōu yàng) — sampling inspection (HSK 6)
+
 ---
 
 手机出厂时默认自带了几款基础软件，不需要的可以自行卸载。
@@ -175,6 +230,11 @@
 
 - 默认 (mò rèn) — по умолчанию (HSK 6)
 - 卸载 (xiè zài) — удалять (программу) (HSK 5)
+
+Phones come with a few basic apps preinstalled from the factory; anything you don't need can be uninstalled yourself.
+
+- 默认 (mò rèn) — by default (HSK 6)
+- 卸载 (xiè zài) — to uninstall (HSK 5)
 
 ---
 
@@ -187,6 +247,11 @@
 - 光滑 (guāng huá) — гладкий (HSK 5)
 - 反复 (fǎn fù) — многократно (HSK 5)
 
+The carpenter sanded the tabletop repeatedly with fine sandpaper until it felt silky smooth without a single splinter.
+
+- 光滑 (guāng huá) — smooth (HSK 5)
+- 反复 (fǎn fù) — repeatedly (HSK 5)
+
 ---
 
 这篇演讲稿她前前后后打磨了半个月，每一句话都改得既简练又有力。
@@ -195,6 +260,11 @@
 
 - 演讲稿 (yǎn jiǎng gǎo) — текст выступления (HSK 5)
 - 简练 (jiǎn liàn) — лаконичный (HSK 6)
+
+She polished this speech over half a month, refining every sentence until it was both crisp and powerful.
+
+- 演讲稿 (yǎn jiǎng gǎo) — speech draft (HSK 5)
+- 简练 (jiǎn liàn) — concise, crisp (HSK 6)
 
 ---
 
@@ -207,6 +277,11 @@
 - 闻名 (wén míng) — славиться (HSK 5)
 - 远销 (yuǎn xiāo) — продаваться далеко за рубеж (HSK 6)
 
+This coastal city was once famous for its textile industry, exporting cotton cloth to numerous countries overseas.
+
+- 闻名 (wén míng) — to be famous (HSK 5)
+- 远销 (yuǎn xiāo) — to export far and wide (HSK 6)
+
 ---
 
 随着智能织布机的普及，传统纺织工厂的效率和品质都大幅提升了。
@@ -215,6 +290,11 @@
 
 - 效率 (xiào lǜ) — эффективность (HSK 5)
 - 提升 (tí shēng) — повышать (HSK 5)
+
+As smart looms became widespread, both efficiency and quality at traditional textile mills rose sharply.
+
+- 效率 (xiào lǜ) — efficiency (HSK 5)
+- 提升 (tí shēng) — to improve, to raise (HSK 5)
 
 ---
 
@@ -227,6 +307,11 @@
 - 油门 (yóu mén) — педаль газа (HSK 6)
 - 尽量 (jìn liàng) — по возможности (HSK 4)
 
+A brand-new car's first two thousand kilometers are the break-in period—avoid slamming the gas pedal hard during normal driving.
+
+- 油门 (yóu mén) — gas pedal (HSK 6)
+- 尽量 (jìn liàng) — as much as possible (HSK 4)
+
 ---
 
 新组建的跨部门团队刚开始总有分歧，经过两个月磨合现在配合很默契。
@@ -235,6 +320,11 @@
 
 - 分歧 (fēn qí) — разногласие (HSK 6)
 - 默契 (mò qì) — взаимопонимание (HSK 6)
+
+The newly formed cross-department team had frequent disagreements at first, yet after two months of adjustment they now work together seamlessly.
+
+- 分歧 (fēn qí) — disagreement, divergence (HSK 6)
+- 默契 (mò qì) — tacit understanding (HSK 6)
 
 ---
 
@@ -247,6 +337,11 @@
 - 污水 (wū shuǐ) — сточные воды (HSK 5)
 - 环保 (huán bǎo) — охрана окружающей среды (HSK 5)
 
+Yesterday morning, the provincial official in charge of environmental protection personally inspected wastewater treatment at the industrial park.
+
+- 污水 (wū shuǐ) — wastewater, sewage (HSK 5)
+- 环保 (huán bǎo) — environmental protection (HSK 5)
+
 ---
 
 总设计师每天早上都会去各个车间视察一圈，及时了解一线生产难题。
@@ -255,6 +350,11 @@
 
 - 一线 (yī xiàn) — передовая, производство (HSK 5)
 - 难题 (nán tí) — сложная задача (HSK 5)
+
+The chief designer visits every workshop each morning to spot frontline production bottlenecks early.
+
+- 一线 (yī xiàn) — front line (HSK 5)
+- 难题 (nán tí) — difficult problem (HSK 5)
 
 ---
 
@@ -267,6 +367,11 @@
 - 节俭 (jié jiǎn) — бережливый (HSK 6)
 - 攒 (zǎn) — копить, собирать (HSK 5)
 
+Grandma is wonderfully frugal, saving shipping boxes and old plastic bottles to sell to the recycling station.
+
+- 节俭 (jié jiǎn) — frugal, thrifty (HSK 6)
+- 攒 (zǎn) — to save up (HSK 5)
+
 ---
 
 机器参数调错了一个小数点，结果半小时内生产出来的杯子全成了废品。
@@ -275,6 +380,11 @@
 
 - 参数 (cān shù) — параметр (HSK 6)
 - 小数点 (xiǎo shù diǎn) — десятичная точка (HSK 5)
+
+One decimal point was entered wrong in the machine settings, turning half an hour's worth of cups into defective scrap.
+
+- 参数 (cān shù) — parameter (HSK 6)
+- 小数点 (xiǎo shù diǎn) — decimal point (HSK 5)
 
 ---
 
@@ -287,6 +397,11 @@
 - 索性 (suǒ xìng) — просто, уж лучше (HSK 6)
 - 处理 (chǔ lǐ) — утилизировать, обработать (HSK 5)
 
+Fixing this old computer costs more than buying a new one, so I might as well dispose of it as scrap.
+
+- 索性 (suǒ xìng) — simply, might as well (HSK 6)
+- 处理 (chǔ lǐ) — to handle, to dispose of (HSK 5)
+
 ---
 
 工厂引进了废热回收系统，把冷却水里的余热用来给冬天宿舍供暖。
@@ -295,6 +410,11 @@
 
 - 冷却 (lěng què) — охлаждение (HSK 6)
 - 供暖 (gōng nuǎn) — отопление (HSK 5)
+
+The factory installed a waste-heat recovery system that repurposes excess heat from cooling water to warm dormitories in winter.
+
+- 冷却 (lěng què) — cooling (HSK 6)
+- 供暖 (gōng nuǎn) — heating (HSK 5)
 
 ---
 
@@ -307,6 +427,11 @@
 - 标准 (biāo zhǔn) — стандарт, норма (HSK 4)
 - 允许 (yǔn xǔ) — разрешать (HSK 4)
 
+Chemical plants must treat industrial waste strictly in line with environmental standards—secret dumping is never allowed.
+
+- 标准 (biāo zhǔn) — standard (HSK 4)
+- 允许 (yǔn xǔ) — to allow, to permit (HSK 4)
+
 ---
 
 只要善于动脑改造，很多看似无用的生活废物都能变废为宝。
@@ -315,6 +440,11 @@
 
 - 善于 (shàn yú) — уметь, быть способным (HSK 5)
 - 改造 (gǎi zào) — переделывать (HSK 5)
+
+With a bit of creative repurposing, lots of seemingly useless household waste can be turned into treasure.
+
+- 善于 (shàn yú) — to be good at (HSK 5)
+- 改造 (gǎi zào) — to transform, to remodel (HSK 5)
 
 ---
 
@@ -327,6 +457,11 @@
 - 拿捏 (ná niē) — точно чувствовать меру (HSK 6)
 - 精准 (jīng zhǔn) — точный (HSK 6)
 
+The veteran tea master nails the heat control when pan-firing tea leaves—without twenty years of skill, you could never get that aroma.
+
+- 拿捏 (ná niē) — to gauge just right (HSK 6)
+- 精准 (jīng zhǔn) — precise (HSK 6)
+
 ---
 
 这部纪录片解说词短小精悍，一看就透着作者深厚的文字功力。
@@ -335,6 +470,11 @@
 
 - 短小精悍 (duǎn xiǎo jīng hàn) — краткий и содержательный (HSK 6)
 - 深厚 (shēn hòu) — глубокий (HSK 6)
+
+This documentary's narration is tight and punchy, clearly revealing the writer's deep command of language.
+
+- 短小精悍 (duǎn xiǎo jīng hàn) — short and pithy (HSK 6)
+- 深厚 (shēn hòu) — deep, profound (HSK 6)
 
 ---
 
@@ -347,6 +487,11 @@
 - 节能 (jié néng) — энергосберегающий (HSK 5)
 - 产量 (chǎn liàng) — объём выпуска (HSK 5)
 
+Modern steel mills use energy-saving blast furnaces, boosting output while slashing smoke and dust.
+
+- 节能 (jié néng) — energy-saving (HSK 5)
+- 产量 (chǎn liàng) — output volume (HSK 5)
+
 ---
 
 以前乡下逢年过节，奶奶总会买块肥猪肉在铁锅里慢慢炼出雪白的猪油。
@@ -355,6 +500,11 @@
 
 - 逢年过节 (féng nián guò jié) — по праздникам (HSK 6)
 - 铁锅 (tiě guō) — чугунный вок/котёл (HSK 5)
+
+Back in the countryside during holidays, Grandma used to buy fatty pork and slowly render snowy-white lard in an iron wok.
+
+- 逢年过节 (féng nián guò jié) — during holidays (HSK 6)
+- 铁锅 (tiě guō) — iron wok (HSK 5)
 
 ---
 
@@ -367,6 +517,11 @@
 - 链条 (liàn tiáo) — цепь (HSK 6)
 - 拆开 (chāi kāi) — разобрать (HSK 5)
 
+The bike chain jammed; when the repairman opened it up, he found a tiny part missing inside.
+
+- 链条 (liàn tiáo) — chain (HSK 6)
+- 拆开 (chāi kāi) — to take apart (HSK 5)
+
 ---
 
 仓库里按照编号整齐摆放着上千种备用零件，找起来非常省事。
@@ -375,6 +530,11 @@
 
 - 编号 (biān hào) — номер, маркировка (HSK 5)
 - 备用 (bèi yòng) — запасной (HSK 6)
+
+Thousands of spare parts sit neatly labeled by code in the warehouse, making them a breeze to find.
+
+- 编号 (biān hào) — serial number, code (HSK 5)
+- 备用 (bèi yòng) — spare, backup (HSK 6)
 
 ---
 
@@ -387,6 +547,11 @@
 - 替代 (tì dài) — заменять (HSK 6)
 - 取暖 (qǔ nuǎn) — обогреваться (HSK 5)
 
+To improve air quality, many northern regions are gradually replacing traditional coal with clean energy for heating.
+
+- 替代 (tì dài) — to replace (HSK 6)
+- 取暖 (qǔ nuǎn) — to heat, to keep warm (HSK 5)
+
 ---
 
 这列长长的货运火车装满了刚从矿区开采出来的优质煤炭。
@@ -395,6 +560,11 @@
 
 - 货运 (huò yùn) — грузовые перевозки (HSK 6)
 - 优质 (yōu zhì) — высококачественный (HSK 5)
+
+This long freight train is packed with high-grade coal freshly mined from the coalfields.
+
+- 货运 (huò yùn) — freight (HSK 6)
+- 优质 (yōu zhì) — high-quality (HSK 5)
 
 ---
 
@@ -407,6 +577,11 @@
 - 轮胎 (lún tāi) — шина (HSK 5)
 - 更换 (gēng huàn) — заменять (HSK 5)
 
+After fifty thousand kilometers, the tire tread shows clear wear and must be replaced for safe wet-weather driving.
+
+- 轮胎 (lún tāi) — tire (HSK 5)
+- 更换 (gēng huàn) — to replace (HSK 5)
+
 ---
 
 定期给机器轴承涂抹润滑油，能有效减少金属之间的摩擦与磨损。
@@ -415,6 +590,11 @@
 
 - 定期 (dìng qī) — регулярно (HSK 5)
 - 摩擦 (mó cā) — трение (HSK 6)
+
+Regularly lubricating machine bearings effectively cuts down metal-on-metal friction and wear.
+
+- 定期 (dìng qī) — regularly (HSK 5)
+- 摩擦 (mó cā) — friction (HSK 6)
 
 ---
 
@@ -427,6 +607,11 @@
 - 铁钉 (tiě dīng) — железный гвоздь (HSK 5)
 - 衣柜 (yī guì) — шкаф для одежды (HSK 4)
 
+Without a single iron nail, the village's old carpenter builds sturdy wardrobes using traditional mortise-and-tenon joints alone.
+
+- 铁钉 (tiě dīng) — iron nail (HSK 5)
+- 衣柜 (yī guì) — wardrobe (HSK 4)
+
 ---
 
 他从小喜欢摆弄木头，大学毕业后竟然辞职拜师学做起了手艺木匠。
@@ -435,6 +620,11 @@
 
 - 摆弄 (bǎi nòng) — вертеть, мастерить (HSK 6)
 - 手艺 (shǒu yì) — ремесло, мастерство (HSK 5)
+
+He loved tinkering with wood from childhood; after graduating college, he actually quit his job to apprentice as a craftsman carpenter.
+
+- 摆弄 (bǎi nòng) — to tinker with (HSK 6)
+- 手艺 (shǒu yì) — craftsmanship (HSK 5)
 
 ---
 
@@ -447,6 +637,11 @@
 - 水质 (shuǐ zhì) — качество воды (HSK 5)
 - 自古以来 (zì gǔ yǐ lái) — с древних времён (HSK 6)
 
+This small city's water is crisp and sweet, making it a prized place for brewing fine yellow rice wine and aged vinegar since antiquity.
+
+- 水质 (shuǐ zhì) — water quality (HSK 5)
+- 自古以来 (zì gǔ yǐ lái) — since ancient times (HSK 6)
+
 ---
 
 用纯粮食慢慢发酵酿造出来的酱油，闻起来有一股自然醇厚的豆香。
@@ -455,6 +650,11 @@
 
 - 发酵 (fā jiào) — бродить (HSK 6)
 - 醇厚 (chún hòu) — насыщенный, мягкий (HSK 6)
+
+Soy sauce brewed slowly from pure whole grains carries a rich, mellow natural bean aroma.
+
+- 发酵 (fā jiào) — to ferment (HSK 6)
+- 醇厚 (chún hòu) — mellow, rich (HSK 6)
 
 ---
 
@@ -467,6 +667,11 @@
 - 香料 (xiāng liào) — специи, пряности (HSK 5)
 - 受欢迎 (shòu huān yíng) — пользоваться популярностью (HSK 4)
 
+This noodle shop's chili oil is custom-made by the owner from over a dozen spices—fragrant without choking you, and wildly popular.
+
+- 香料 (xiāng liào) — spices (HSK 5)
+- 受欢迎 (shòu huān yíng) — popular (HSK 4)
+
 ---
 
 为了保护文物不受潮，博物馆专门定做了一批恒温恒湿的特制玻璃展柜。
@@ -475,6 +680,11 @@
 
 - 受潮 (shòu cháo) — отсыреть (HSK 6)
 - 定做 (dìng zuò) — изготовить на заказ (HSK 5)
+
+To protect relics from dampness, the museum commissioned a batch of custom glass display cases with constant temperature and humidity.
+
+- 受潮 (shòu cháo) — to get damp (HSK 6)
+- 定做 (dìng zuò) — to custom-make (HSK 5)
 
 ---
 
@@ -487,6 +697,11 @@
 - 安装 (ān zhuāng) — устанавливать (HSK 5)
 - 健身 (jiàn shēn) — фитнес, физкультура (HSK 4)
 
+The newly opened community park installed over twenty pieces of fitness equipment, drawing plenty of residents morning and evening.
+
+- 安装 (ān zhuāng) — to install (HSK 5)
+- 健身 (jiàn shēn) — fitness (HSK 4)
+
 ---
 
 摄影社团每次外出采风前，都会提前清点好三脚架、镜头和电池等器材。
@@ -495,6 +710,11 @@
 
 - 镜头 (jìng tóu) — объектив (HSK 5)
 - 清点 (qīng diǎn) — пересчитывать, проверять (HSK 6)
+
+Before every photo walk, the club double-checks all its gear—tripods, lenses, batteries, and more.
+
+- 镜头 (jìng tóu) — lens (HSK 5)
+- 清点 (qīng diǎn) — to inventory, to count (HSK 6)
 
 ---
 
@@ -507,6 +727,11 @@
 - 灭菌 (miè jūn) — стерилизовать (HSK 6)
 - 万无一失 (wàn wú yī shī) — без малейшего сбоя (HSK 6)
 
+Medical staff sterilize all surgical instruments at high heat every day before operations to ensure zero mishaps.
+
+- 灭菌 (miè jūn) — to sterilize (HSK 6)
+- 万无一失 (wàn wú yī shī) — foolproof (HSK 6)
+
 ---
 
 刚来健身房的新手使用力量器械时，最好先请教练演示正确动作避免拉伤。
@@ -515,6 +740,11 @@
 
 - 演示 (yǎn shì) — показывать, демонстрировать (HSK 5)
 - 拉伤 (lā shāng) — потянуть (мышцу) (HSK 5)
+
+Beginners at the gym should ask a trainer to demonstrate proper form on weight machines first to avoid pulling a muscle.
+
+- 演示 (yǎn shì) — to demonstrate (HSK 5)
+- 拉伤 (lā shāng) — to pull (a muscle) (HSK 5)
 
 ---
 
@@ -527,6 +757,11 @@
 - 精度 (jīng dù) — точность (HSK 6)
 - 钢板 (gāng bǎn) — стальной лист (HSK 6)
 
+Laser cutting achieves ultra-high precision, slicing thick steel plates into exact shapes in seconds.
+
+- 精度 (jīng dù) — precision (HSK 6)
+- 钢板 (gāng bǎn) — steel plate (HSK 6)
+
 ---
 
 装修师傅正在用切割机把瓷砖切齐，声音有点吵，先把卧室门关上吧。
@@ -535,6 +770,11 @@
 
 - 瓷砖 (cí zhuān) — керамическая плитка (HSK 5)
 - 吵 (chǎo) — шумный (HSK 3)
+
+The installer is using a tile cutter to trim the ceramics—it's pretty loud, so let's shut the bedroom door first.
+
+- 瓷砖 (cí zhuān) — ceramic tile (HSK 5)
+- 吵 (chǎo) — noisy (HSK 3)
 
 ---
 
@@ -547,6 +787,11 @@
 - 折叠 (zhé dié) — складной, складывать (HSK 5)
 - 拎 (līn) — поднять, нести в руке (HSK 5)
 
+Made with carbon fiber, this lightweight folding bike can easily be lifted onto the subway with one hand.
+
+- 折叠 (zhé dié) — folding, to fold (HSK 5)
+- 拎 (līn) — to lift, to carry (HSK 5)
+
 ---
 
 为了方便老年人出行，社区添置了几辆轻型电动摆渡车专门接送买菜的居民。
@@ -555,6 +800,11 @@
 
 - 添置 (tiān zhì) — приобрести, докупить (HSK 6)
 - 出行 (chū xíng) — передвигаться, выходить из дома (HSK 5)
+
+To help seniors get around, the neighborhood added several light electric shuttles specifically for grocery runs.
+
+- 添置 (tiān zhì) — to acquire, to add (HSK 6)
+- 出行 (chū xíng) — getting around, travel (HSK 5)
 
 ---
 
@@ -567,6 +817,11 @@
 - 陡坡 (dǒu pō) — крутой склон (HSK 6)
 - 刹车 (shā chē) — тормоз, тормозить (HSK 5)
 
+Always check your brakes before riding down a steep hill—if the brakes fail, the consequences are unthinkable.
+
+- 陡坡 (dǒu pō) — steep slope (HSK 6)
+- 刹车 (shā chē) — brake (HSK 5)
+
 ---
 
 遥控器按了半天没反应，我还以为电视失灵了，结果只是电池没电了。
@@ -575,6 +830,11 @@
 
 - 遥控器 (yáo kòng qì) — пульт дистанционного управления (HSK 5)
 - 反应 (fǎn yìng) — реакция (HSK 5)
+
+I mashed the remote for ages with no response and thought the TV had stopped working, but the batteries were just dead.
+
+- 遥控器 (yáo kòng qì) — remote control (HSK 5)
+- 反应 (fǎn yìng) — response (HSK 5)
 
 ---
 
@@ -587,6 +847,11 @@
 - 弹性 (tán xìng) — гибкий (HSK 6)
 - 推广 (tuī guǎng) — распространять, внедрять (HSK 5)
 
+This flexible-hours policy will be piloted in R&D for three months first; if it works well, we'll roll it out company-wide.
+
+- 弹性 (tán xìng) — flexible (HSK 6)
+- 推广 (tuī guǎng) — to roll out, to promote (HSK 5)
+
 ---
 
 新的垃圾分类办法试行以来，小区里的废纸和塑料回收率明显提高了。
@@ -595,6 +860,11 @@
 
 - 分类 (fēn lèi) — сортировка, классификация (HSK 5)
 - 明显 (míng xiǎn) — заметно, очевидно (HSK 4)
+
+Since the new waste-sorting rules went on trial, recycling rates for paper and plastic in the complex have jumped noticeably.
+
+- 分类 (fēn lèi) — sorting, classification (HSK 5)
+- 明显 (míng xiǎn) — noticeably (HSK 4)
 
 ---
 
@@ -607,6 +877,11 @@
 - 偏爱 (piān ài) — отдавать предпочтение (HSK 6)
 - 驾驶 (jià shǐ) — водить (транспорт) (HSK 5)
 
+Although automatic cars are everywhere today, some veteran drivers still prefer stick shift for the driving feel.
+
+- 偏爱 (piān ài) — to prefer (HSK 6)
+- 驾驶 (jià shǐ) — to drive (HSK 5)
+
 ---
 
 如果自动对焦总对不准，可以把相机切换成手动模式自己慢慢调节焦距。
@@ -615,6 +890,11 @@
 
 - 切换 (qiē huàn) — переключать (HSK 5)
 - 调节 (tiáo jié) — регулировать (HSK 5)
+
+If autofocus keeps missing, switch the camera to manual mode and fine-tune focus slowly yourself.
+
+- 切换 (qiē huàn) — to switch (HSK 5)
+- 调节 (tiáo jié) — to adjust (HSK 5)
 
 ---
 
@@ -627,6 +907,11 @@
 - 炉子 (lú zi) — печь, жаровня (HSK 5)
 - 红薯 (hóng shǔ) — батат, сладкий картофель (HSK 5)
 
+Sitting around a brazier roasting tangerines and sweet potatoes in winter with glowing charcoal fire creates such a cozy vibe.
+
+- 炉子 (lú zi) — stove, brazier (HSK 5)
+- 红薯 (hóng shǔ) — sweet potato (HSK 5)
+
 ---
 
 刚装修完的新衣柜里放上几包竹炭，有助于吸附空气里残留的异味。
@@ -635,6 +920,11 @@
 
 - 残留 (cán liú) — остаточный (HSK 6)
 - 异味 (yì wèi) — посторонний запах (HSK 6)
+
+Tucking a few bamboo charcoal bags inside a newly built wardrobe helps absorb lingering chemical odors.
+
+- 残留 (cán liú) — residual (HSK 6)
+- 异味 (yì wèi) — odd odor (HSK 6)
 
 ---
 
@@ -647,6 +937,11 @@
 - 音响 (yīn xiǎng) — акустика, звук (HSK 5)
 - 效果 (xiào guǒ) — эффект (HSK 4)
 
+Two hours before showtime, the sound engineer was still onstage repeatedly testing the microphones and lighting.
+
+- 音响 (yīn xiǎng) — sound system (HSK 5)
+- 效果 (xiào guǒ) — effect (HSK 4)
+
 ---
 
 这批新到的机器安装完毕后，还需要工程师连续调试一周才能正式投产。
@@ -655,6 +950,11 @@
 
 - 完毕 (wán bì) — завершён (HSK 5)
 - 投产 (tóu chǎn) — запустить в производство (HSK 6)
+
+Once this batch of new machinery is installed, engineers still need a full week of calibration before production starts.
+
+- 完毕 (wán bì) — completed (HSK 5)
+- 投产 (tóu chǎn) — to put into production (HSK 6)
 
 ---
 
@@ -667,6 +967,11 @@
 - 采光 (cǎi guāng) — естественное освещение (HSK 6)
 - 极致 (jí zhì) — предел совершенства (HSK 6)
 
+The architect pulled an all-nighter revising the blueprints three times, refining natural lighting and ventilation to perfection.
+
+- 采光 (cǎi guāng) — daylighting (HSK 6)
+- 极致 (jí zhì) — the utmost (HSK 6)
+
 ---
 
 老师傅对照着泛黄的机械图纸，一点点把这台老式钟表修回了原样。
@@ -675,6 +980,11 @@
 
 - 对照 (duì zhào) — сверяться (HSK 5)
 - 原样 (yuán yàng) — первоначальный вид (HSK 5)
+
+Consulting the yellowed mechanical drawings, the master craftsman carefully restored the vintage timepiece to its original state.
+
+- 对照 (duì zhào) — to check against (HSK 5)
+- 原样 (yuán yàng) — original state (HSK 5)
 
 ---
 
@@ -687,6 +997,11 @@
 - 瓷器 (cí qì) — фарфор (HSK 5)
 - 技艺 (jì yì) — мастерство, ремесло (HSK 6)
 
+Veteran artisans in Jingdezhen still preserve the ancient craft of firing porcelain in traditional wood kilns.
+
+- 瓷器 (cí qì) — porcelain (HSK 5)
+- 技艺 (jì yì) — craft, artistry (HSK 6)
+
 ---
 
 这家郊区面包房主打现烤窑炉面包，刚出炉时外皮酥脆麦香四溢。
@@ -695,6 +1010,11 @@
 
 - 酥脆 (sū cuì) — хрустящий (HSK 6)
 - 出炉 (chū lú) — выйти из печи (HSK 5)
+
+This suburban bakery specializes in wood-fired oven loaves—crusty outside and bursting with wheat aroma straight from the oven.
+
+- 酥脆 (sū cuì) — crisp (HSK 6)
+- 出炉 (chū lú) — fresh out of the oven (HSK 5)
 
 ---
 
@@ -707,6 +1027,11 @@
 - 充电 (chōng diàn) — заряжать (HSK 4)
 - 杂牌 (zá pái) — неизвестной марки (HSK 6)
 
+Stick to the original charger when charging your phone—off-brand accessories charge slower and wear down the battery.
+
+- 充电 (chōng diàn) — to charge (HSK 4)
+- 杂牌 (zá pái) — off-brand (HSK 6)
+
 ---
 
 这款高端咖啡机虽然价格偏高，但核心水泵都是意大利原装进口的。
@@ -715,6 +1040,11 @@
 
 - 核心 (hé xīn) — ключевой, ядро (HSK 5)
 - 进口 (jìn kǒu) — импортный (HSK 4)
+
+Though this high-end espresso machine is pricey, its core pump is imported straight from Italy as an original factory part.
+
+- 核心 (hé xīn) — core (HSK 5)
+- 进口 (jìn kǒu) — imported (HSK 4)
 
 ---
 
@@ -727,6 +1057,11 @@
 - 抢修 (qiǎng xiū) — аварийный ремонт (HSK 6)
 - 恢复 (huī fù) — восстанавливать (HSK 5)
 
+Thanks to power crews braving the snow for emergency repairs, the plant's generators were back up and running in under two hours.
+
+- 抢修 (qiǎng xiū) — emergency repair (HSK 6)
+- 恢复 (huī fù) — to restore (HSK 5)
+
 ---
 
 长时间熬夜工作后，我觉得自己大脑都停止运转了，连简单数字都能算错。
@@ -735,6 +1070,11 @@
 
 - 大脑 (dà nǎo) — мозг (HSK 5)
 - 停止 (tíng zhǐ) — остановиться (HSK 4)
+
+After staying up late working for hours, my brain feels like it's completely stopped running—I'm even messing up simple math.
+
+- 大脑 (dà nǎo) — brain (HSK 5)
+- 停止 (tíng zhǐ) — to stop (HSK 4)
 
 ---
 
@@ -747,6 +1087,11 @@
 - 青铜 (qīng tóng) — бронза (HSK 6)
 - 精美 (jīng měi) — изысканный (HSK 5)
 
+The museum's crown jewel is an exquisite great tripod cast from bronze three thousand years ago.
+
+- 青铜 (qīng tóng) — bronze (HSK 6)
+- 精美 (jīng měi) — exquisite (HSK 5)
+
 ---
 
 一代代科研工作者用青春与汗水，铸造了我国航天事业的辉煌成就。
@@ -755,6 +1100,11 @@
 
 - 航天 (háng tiān) — космонавтика (HSK 6)
 - 辉煌 (huī huáng) — блестящий, славный (HSK 6)
+
+Generations of researchers poured their youth and sweat into forging our nation's brilliant achievements in spaceflight.
+
+- 航天 (háng tiān) — aerospace (HSK 6)
+- 辉煌 (huī huáng) — brilliant, glorious (HSK 6)
 
 ---
 
@@ -767,6 +1117,11 @@
 - 说明书 (shuō míng shū) — инструкция (HSK 4)
 - 室友 (shì yǒu) — сосед по комнате (HSK 4)
 
+The bookshelf I bought online arrived as a pile of loose planks—my roommate and I wrestled with the manual for an hour to assemble it.
+
+- 说明书 (shuō míng shū) — manual, instructions (HSK 4)
+- 室友 (shì yǒu) — roommate (HSK 4)
+
 ---
 
 他在电脑城亲自挑选了主板和显卡，帮弟弟组装了一台性价比超高的主机。
@@ -775,6 +1130,11 @@
 
 - 挑选 (tiāo xuǎn) — выбирать (HSK 5)
 - 性价比 (xìng jià bǐ) — соотношение цены и качества (HSK 5)
+
+He personally picked out the motherboard and GPU at the electronics market to build his little brother a high-value PC.
+
+- 挑选 (tiāo xuǎn) — to select (HSK 5)
+- 性价比 (xìng jià bǐ) — value for money (HSK 5)
 
 ---
 
@@ -787,6 +1147,11 @@
 - 贪图 (tān tú) — гнаться за (выгодой) (HSK 6)
 - 风险 (fēng xiǎn) — риск (HSK 5)
 
+Buying a cheap, shoddy power strip didn't just break in two days—it also posed serious shock and fire risks.
+
+- 贪图 (tān tú) — to chase petty gain (HSK 6)
+- 风险 (fēng xiǎn) — risk (HSK 5)
+
 ---
 
 市场监管部门开展专项检查，严厉打击销售劣质儿童玩具的不法商家。
@@ -795,6 +1160,11 @@
 
 - 监管 (jiān guǎn) — надзор, контроль (HSK 6)
 - 严厉 (yán lì) — суровый, строгий (HSK 5)
+
+Market regulators launched targeted inspections to crack down hard on unscrupulous sellers hawking substandard toys.
+
+- 监管 (jiān guǎn) — regulation, oversight (HSK 6)
+- 严厉 (yán lì) — severe, stern (HSK 5)
 
 ---
 
@@ -807,6 +1177,11 @@
 - 意识 (yì shí) — сознание, осознанность (HSK 5)
 - 皮革 (pí gé) — кожа (выделанная) (HSK 6)
 
+As eco-awareness rises, many brands are switching to soft, durable artificial leather instead of genuine hide.
+
+- 意识 (yì shí) — awareness (HSK 5)
+- 皮革 (pí gé) — leather (HSK 6)
+
 ---
 
 1970年我国成功发射了第一颗人造地球卫星“东方红一号”。
@@ -815,6 +1190,11 @@
 
 - 发射 (fā shè) — запускать (ракету/спутник) (HSK 5)
 - 卫星 (wèi xīng) — спутник (HSK 5)
+
+In 1970, China successfully launched its very first artificial Earth satellite, Dong Fang Hong 1.
+
+- 发射 (fā shè) — to launch (HSK 5)
+- 卫星 (wèi xīng) — satellite (HSK 5)
 
 ---
 
@@ -827,6 +1207,11 @@
 - 鞭炮 (biān pào) — хлопушки, петарды (HSK 5)
 - 精神抖擞 (jīng shén dǒu sǒu) — бодрый, полный сил (HSK 6)
 
+The moment the Spring Festival break ended, firecrackers crackled across the job site as workers returned energetically to start work.
+
+- 鞭炮 (biān pào) — firecrackers (HSK 5)
+- 精神抖擞 (jīng shén dǒu sǒu) — in high spirits (HSK 6)
+
 ---
 
 城南那座大型儿童医院预计下个月破土开工，两年后就能投入使用。
@@ -835,6 +1220,11 @@
 
 - 预计 (yù jì) — ожидается, планируется (HSK 5)
 - 投入使用 (tóu rù shǐ yòng) — ввести в эксплуатацию (HSK 5)
+
+The large children's hospital in the south district is set to break ground next month and open in two years.
+
+- 预计 (yù jì) — expected (HSK 5)
+- 投入使用 (tóu rù shǐ yòng) — to put into use (HSK 5)
 
 ---
 
@@ -847,6 +1237,11 @@
 - 生态 (shēng tài) — экология (HSK 6)
 - 修复 (xiū fù) — восстанавливать (HSK 6)
 
+Modern green mining emphasizes ecological restoration, replanting trees and grass once extraction wraps up.
+
+- 生态 (shēng tài) — ecology (HSK 6)
+- 修复 (xiū fù) — to restore (HSK 6)
+
 ---
 
 以前这座小城几乎全靠采矿维持经济，如今已成功转型发展旅游业。
@@ -855,6 +1250,11 @@
 
 - 维持 (wéi chí) — поддерживать (HSK 5)
 - 旅游业 (lǚ yóu yè) — туристическая индустрия (HSK 4)
+
+This small city once relied almost entirely on mining; today it has smoothly pivoted toward tourism.
+
+- 维持 (wéi chí) — to sustain, to maintain (HSK 5)
+- 旅游业 (lǚ yóu yè) — tourism industry (HSK 4)
 
 ---
 
@@ -867,6 +1267,11 @@
 - 天然气 (tiān rán qì) — природный газ (HSK 5)
 - 先进 (xiān jìn) — передовой (HSK 5)
 
+Extracting deep-sea oil and natural gas is enormously challenging and demands highly advanced drilling platforms.
+
+- 天然气 (tiān rán qì) — natural gas (HSK 5)
+- 先进 (xiān jìn) — advanced (HSK 5)
+
 ---
 
 矿产资源属于不可再生财富，绝不能为了眼前利润盲目过度开采。
@@ -875,6 +1280,11 @@
 
 - 资源 (zī yuán) — ресурсы (HSK 5)
 - 利润 (lì rùn) — прибыль (HSK 5)
+
+Mineral resources are non-renewable wealth—never recklessly over-extract them just for short-term profit.
+
+- 资源 (zī yuán) — resources (HSK 5)
+- 利润 (lì rùn) — profit (HSK 5)
 
 ---
 
@@ -887,6 +1297,11 @@
 - 分工 (fēn gōng) — разделение труда (HSK 5)
 - 高效 (gāo xiào) — эффективный (HSK 5)
 
+Though this volunteer nonprofit is small, clear roles and transparent books keep its operations remarkably efficient.
+
+- 分工 (fēn gōng) — division of labor (HSK 5)
+- 高效 (gāo xiào) — efficient (HSK 5)
+
 ---
 
 经过半年实习，她已经完全摸清了跨境电商仓库的整体运作流程。
@@ -895,6 +1310,11 @@
 
 - 实习 (shí xí) — стажировка (HSK 5)
 - 流程 (liú chéng) — процесс, порядок действий (HSK 5)
+
+After six months as an intern, she has completely mastered the end-to-end workflow of a cross-border e-commerce warehouse.
+
+- 实习 (shí xí) — internship (HSK 5)
+- 流程 (liú chéng) — workflow, process (HSK 5)
 
 ---
 
@@ -907,6 +1327,11 @@
 - 品种 (pǐn zhǒng) — сорт, порода (HSK 5)
 - 实现 (shí xiàn) — осуществить (HSK 5)
 
+After agricultural experts introduced a drought-resistant wheat variety, this dry hillside actually achieved steady, higher yields this year.
+
+- 品种 (pǐn zhǒng) — variety, strain (HSK 5)
+- 实现 (shí xiàn) — to achieve (HSK 5)
+
 ---
 
 旺季订单太多，工厂一边升级机器效率，一边招聘新工人加紧增产。
@@ -915,6 +1340,11 @@
 
 - 升级 (shēng jí) — модернизировать (HSK 5)
 - 加紧 (jiā jǐn) — ускорить, усилить (HSK 6)
+
+With peak-season orders piling up, the factory is upgrading machine efficiency while hiring new hands to ramp up output.
+
+- 升级 (shēng jí) — to upgrade (HSK 5)
+- 加紧 (jiā jǐn) — to step up, to accelerate (HSK 6)
 
 ---
 
@@ -927,6 +1357,11 @@
 - 毛线 (máo xiàn) — шерстяная пряжа (HSK 5)
 - 转凉 (zhuǎn liáng) — похолодать (HSK 5)
 
+As soon as the weather turned chilly, Mom started picking out yarn to hand-knit Dad a warm scarf.
+
+- 毛线 (máo xiàn) — knitting yarn (HSK 5)
+- 转凉 (zhuǎn liáng) — to turn cool (HSK 5)
+
 ---
 
 清晨的花园里，一只小蜘蛛正在两根树枝之间忙着织一张晶莹的网。
@@ -935,6 +1370,11 @@
 
 - 蜘蛛 (zhī zhū) — паук (HSK 5)
 - 树枝 (shù zhī) — ветка дерева (HSK 5)
+
+In the morning garden, a tiny spider was busy weaving a glistening web between two branches.
+
+- 蜘蛛 (zhī zhū) — spider (HSK 5)
+- 树枝 (shù zhī) — tree branch (HSK 5)
 
 ---
 
@@ -947,6 +1387,11 @@
 - 大厦 (dà shà) — высотное здание (HSK 5)
 - 高速 (gāo sù) — скоростной (HSK 4)
 
+Skyscrapers, cross-sea bridges, and bullet trains—none of them could exist without quality steel.
+
+- 大厦 (dà shà) — skyscraper (HSK 5)
+- 高速 (gāo sù) — high-speed (HSK 4)
+
 ---
 
 面对接二连三的挫折，她凭借钢铁般的意志硬是挺了过来。
@@ -955,6 +1400,11 @@
 
 - 挫折 (cuò zhé) — неудача, препятствие (HSK 6)
 - 意志 (yì zhì) — сила воли (HSK 6)
+
+Facing setback after setback, she pushed right through on iron willpower alone.
+
+- 挫折 (cuò zhé) — setback (HSK 6)
+- 意志 (yì zhì) — willpower (HSK 6)
 
 ---
 
@@ -967,6 +1417,11 @@
 - 内存 (nèi cún) — оперативная память (HSK 5)
 - 清晰 (qīng xī) — чёткий (HSK 5)
 
+This new laptop not only has a crisp display—its RAM and graphics specs are more than enough for video editing.
+
+- 内存 (nèi cún) — memory, RAM (HSK 5)
+- 清晰 (qīng xī) — clear, sharp (HSK 5)
+
 ---
 
 学校重新优化了各年级师资配置，让每个班都能均衡享受到优质教学。
@@ -975,6 +1430,11 @@
 
 - 均衡 (jūn héng) — равномерный, сбалансированный (HSK 6)
 - 教学 (jiào xué) — преподавание (HSK 5)
+
+The school rebalanced faculty allocation across grades so every classroom enjoys equally strong teaching.
+
+- 均衡 (jūn héng) — balanced (HSK 6)
+- 教学 (jiào xué) — teaching (HSK 5)
 
 ---
 
@@ -987,6 +1447,11 @@
 - 手巧 (shǒu qiǎo) — умелый, золотые руки (HSK 5)
 - 精致 (jīng zhì) — изящный (HSK 5)
 
+Grandma's nimble hands wove sun-dried straw and bamboo strips into several dainty, sturdy fruit baskets.
+
+- 手巧 (shǒu qiǎo) — deft, skillful (HSK 5)
+- 精致 (jīng zhì) — exquisite (HSK 5)
+
 ---
 
 大学毕业那天，大家聚在草坪上谈笑风生，一起编织着对未来的美好梦想。
@@ -995,6 +1460,11 @@
 
 - 草坪 (cǎo píng) — лужайка, газон (HSK 5)
 - 梦想 (mèng xiǎng) — мечта (HSK 4)
+
+On graduation day, everyone gathered on the lawn laughing and chatting, weaving bright dreams for the future together.
+
+- 草坪 (cǎo píng) — lawn (HSK 5)
+- 梦想 (mèng xiǎng) — dream (HSK 4)
 
 ---
 
@@ -1007,6 +1477,11 @@
 - 拖拉机 (tuō lā jī) — трактор (HSK 5)
 - 春耕 (chūn gēng) — весенняя пахота (HSK 6)
 
+The village tractors and harvesters all run on diesel, consuming huge amounts during spring plowing.
+
+- 拖拉机 (tuō lā jī) — tractor (HSK 5)
+- 春耕 (chūn gēng) — spring plowing (HSK 6)
+
 ---
 
 加油站里分清楚了汽油和柴油加注口，加错油会对汽车发动机造成损伤。
@@ -1015,6 +1490,11 @@
 
 - 加油站 (jiā yóu zhàn) — автозаправка (HSK 4)
 - 损伤 (sǔn shāng) — повреждение (HSK 6)
+
+Gas stations clearly separate gasoline and diesel nozzles—putting the wrong fuel in seriously damages an engine.
+
+- 加油站 (jiā yóu zhàn) — gas station (HSK 4)
+- 损伤 (sǔn shāng) — damage (HSK 6)
 
 ---
 
@@ -1027,6 +1507,11 @@
 - 原料 (yuán liào) — сырьё (HSK 5)
 - 把关 (bǎ guān) — контролировать качество (HSK 6)
 
+From picking raw materials and sampling designs to boxing finished goods, this apparel line checks quality at every step.
+
+- 原料 (yuán liào) — raw material (HSK 5)
+- 把关 (bǎ guān) — to gatekeep quality (HSK 6)
+
 ---
 
 学了一下午陶艺后，虽然我捏的杯子有点歪，但看到烧好的成品还是超有成就感。
@@ -1035,3 +1520,8 @@
 
 - 捏 (niē) — лепить (HSK 5)
 - 成就感 (chéng jiù gǎn) — чувство удовлетворения (HSK 5)
+
+After an afternoon pottery class, even though my mug turned out slightly lopsided, seeing the finished fired piece felt awesome.
+
+- 捏 (niē) — to mold, to pinch (HSK 5)
+- 成就感 (chéng jiù gǎn) — sense of accomplishment (HSK 5)

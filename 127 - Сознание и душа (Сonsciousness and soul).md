@@ -42,6 +42,12 @@
 - 荒废 (huāng fèi) — забросить, запустить (HSK 6)
 - 现实 (xiàn shí) — реальность, действительность (HSK 5)
 
+Obsessively losing yourself in illusory online game worlds not only derails your studies, it can gradually sap the courage to face real life.
+
+- 沉迷 (chén mí) — indulge obsessively (HSK 6)
+- 荒废 (huāng fèi) — neglect, waste (HSK 6)
+- 现实 (xiàn shí) — reality (HSK 5)
+
 ---
 
 在炎热的沙漠中长途跋涉时，前方地平线上偶尔浮现出的绿洲倒影其实只是虚幻的海市蜃楼。
@@ -51,6 +57,12 @@
 - 跋涉 (bá shè) — совершать трудный переход (HSK 6)
 - 地平线 (dì píng xiàn) — линия горизонта (HSK 6)
 - 浮现 (fú xiàn) — всплывать, возникать перед глазами (HSK 6)
+
+Trekking across scorching deserts, that oasis reflection shimmering on the horizon ahead is really just an illusory mirage.
+
+- 跋涉 (bá shè) — trek, trudge (HSK 6)
+- 地平线 (dì píng xiàn) — horizon (HSK 6)
+- 浮现 (fú xiàn) — appear, emerge (HSK 6)
 
 ---
 
@@ -64,6 +76,12 @@
 - 流动 (liú dòng) — течь, струиться (HSK 6)
 - 真实 (zhēn shí) — реальный, подлинный (HSK 5)
 
+Across winter skies in Iceland, emerald and violet ribbons of aurora drift lazily—gorgeous as an unreal dreamworld.
+
+- 交织 (jiāo zhī) — intertwine (HSK 6)
+- 流动 (liú dòng) — flow, drift (HSK 6)
+- 真实 (zhēn shí) — real, genuine (HSK 5)
+
 ---
 
 舞台设计师巧妙运用全息投影与干冰雾气，为这场芭蕾舞剧营造出了如梦似幻的梦幻意境。
@@ -73,6 +91,12 @@
 - 巧妙 (qiǎo miào) — искусный, ловкий (HSK 6)
 - 营造 (yíng zào) — создавать (атмосферу) (HSK 6)
 - 投影 (tóu yǐng) — проекция (HSK 6)
+
+Cleverly pairing holographic projection with dry-ice mist, the set designer conjured a dreamlike atmosphere for the ballet.
+
+- 巧妙 (qiǎo miào) — ingenious, clever (HSK 6)
+- 营造 (yíng zào) — create (atmosphere) (HSK 6)
+- 投影 (tóu yǐng) — projection (HSK 6)
 
 ---
 
@@ -86,6 +110,12 @@
 - 疲惫 (pí bèi) — измотанный, усталый (HSK 6)
 - 轻微 (qīng wēi) — лёгкий, незначительный (HSK 6)
 
+After forty-eight straight hours without closing his eyes, extreme exhaustion even brought mild hallucinations—he kept hearing someone call his name.
+
+- 极度 (jí dù) — extreme (HSK 6)
+- 疲惫 (pí bèi) — exhausted (HSK 6)
+- 轻微 (qīng wēi) — slight, mild (HSK 6)
+
 ---
 
 医生提醒患者，服用这种处方镇痛药期间如果出现头晕、嗜睡或幻觉等不良反应，应立即停药就医。
@@ -95,6 +125,12 @@
 - 服用 (fú yòng) — принимать (лекарство) (HSK 6)
 - 不良 (bù liáng) — неблагоприятный, побочный (HSK 6)
 - 就医 (jiù yī) — обращаться к врачу (HSK 6)
+
+Doctors warn patients to stop this prescription painkiller immediately and seek care if dizziness, drowsiness, or hallucinations appear.
+
+- 服用 (fú yòng) — take (medicine) (HSK 6)
+- 不良 (bù liáng) — adverse, side-effect (HSK 6)
+- 就医 (jiù yī) — see a doctor (HSK 6)
 
 ---
 
@@ -108,6 +144,12 @@
 - 普遍 (pǔ biàn) — повсеместный, всеобщий (HSK 5)
 - 一次性 (yī cì xìng) — одноразовый (HSK 5)
 
+As public environmental awareness awakens everywhere, sorting trash and cutting single-use plastics have become daily habits for many citizens.
+
+- 公众 (gōng zhòng) — the public (HSK 6)
+- 普遍 (pǔ biàn) — widespread (HSK 5)
+- 一次性 (yī cì xìng) — single-use (HSK 5)
+
 ---
 
 那次严重的健康危机像一记警钟，促使他彻底觉醒，从此下定决心戒烟戒酒、规律锻炼身体。
@@ -117,6 +159,12 @@
 - 危机 (wēi jī) — кризис (HSK 6)
 - 促使 (cù shǐ) — побуждать, подталкивать (HSK 5)
 - 锻炼 (duàn liàn) — тренироваться (HSK 3)
+
+That severe health scare sounded like a wake-up alarm, jolting him to quit smoking and drinking and start exercising regularly.
+
+- 危机 (wēi jī) — crisis (HSK 6)
+- 促使 (cù shǐ) — spur, prompt (HSK 5)
+- 锻炼 (duàn liàn) — work out, exercise (HSK 3)
 
 ---
 
@@ -130,6 +178,12 @@
 - 枕头 (zhěn tou) — подушка (HSK 6)
 - 打雷 (dǎ léi) — гремит гром (HSK 5)
 
+Back from an exhausting full-day mountain hike, his head barely hit the pillow before he sank into deep sleep, missing even the thunder outside.
+
+- 折腾 (zhē teng) — tire out, hustle (HSK 6)
+- 枕头 (zhěn tou) — pillow (HSK 6)
+- 打雷 (dǎ léi) — thunder (HSK 5)
+
 ---
 
 午后的阳光暖洋洋地洒在阳台上，两只小猫蜷缩在软垫上呼呼酣睡，模样安静极了。
@@ -139,6 +193,12 @@
 - 暖洋洋 (nuǎn yáng yáng) — тепло и уютно (HSK 6)
 - 蜷缩 (quán suō) — свернуться калачиком (HSK 6)
 - 安静 (ān jìng) — тихий, спокойный (HSK 3)
+
+Warm afternoon sunlight bathed the balcony where two kittens curled on a soft cushion fast asleep—utterly peaceful.
+
+- 暖洋洋 (nuǎn yáng yáng) — warm and cozy (HSK 6)
+- 蜷缩 (quán suō) — curl up (HSK 6)
+- 安静 (ān jìng) — quiet, serene (HSK 3)
 
 ---
 
@@ -152,6 +212,12 @@
 - 折磨 (zhé mo) — мучить, терзать (HSK 6)
 - 疗法 (liáo fǎ) — метод лечения, терапия (HSK 6)
 
+Using gentle verbal guidance and soft hypnotic relaxation therapy, the psychologist helped the insomnia-plagued patient gradually drift off.
+
+- 失眠 (shī mián) — insomnia (HSK 5)
+- 折磨 (zhé mo) — torment, plague (HSK 6)
+- 疗法 (liáo fǎ) — therapy (HSK 6)
+
 ---
 
 听着窗外滴滴答答、节奏均匀的雨声，躺在沙发上看书的我不知不觉像被催眠了一样打起了瞌睡。
@@ -161,6 +227,12 @@
 - 不知不觉 (bù zhī bù jué) — незаметно для себя (HSK 5)
 - 瞌睡 (kē shuì) — дремать, сонливость (HSK 6)
 - 均匀 (jūn yún) — равномерный (HSK 5)
+
+Listening to the steady, rhythmic patter of rain outside while reading on the sofa, I unknowingly dozed off as if hypnotized.
+
+- 不知不觉 (bù zhī bù jué) — unawares (HSK 5)
+- 瞌睡 (kē shuì) — drowsy, doze off (HSK 6)
+- 均匀 (jūn yún) — even, rhythmic (HSK 5)
 
 ---
 
@@ -174,6 +246,12 @@
 - 静止 (jìng zhǐ) — неподвижный (HSK 6)
 - 倒退 (dào tuì) — двигаться назад, отступать (HSK 6)
 
+When the train on the adjacent platform slowly pulls out, passengers seated in a stationary carriage often get the illusion they're rolling backward.
+
+- 站台 (zhàn tái) — platform (HSK 5)
+- 静止 (jìng zhǐ) — stationary (HSK 6)
+- 倒退 (dào tuì) — move backward (HSK 6)
+
 ---
 
 不要因为对方平时总是笑脸相迎，就产生他什么条件都会无条件答应的错觉。
@@ -183,6 +261,12 @@
 - 条件 (tiáo jiàn) — условие (HSK 4)
 - 无条件 (wú tiáo jiàn) — безоговорочно (HSK 6)
 - 答应 (dā ying) — соглашаться (HSK 4)
+
+Never assume that just because someone greets you with a smile, they'll unconditionally agree to every term.
+
+- 条件 (tiáo jiàn) — condition, term (HSK 4)
+- 无条件 (wú tiáo jiàn) — unconditionally (HSK 6)
+- 答应 (dā ying) — agree (HSK 4)
 
 ---
 
@@ -196,6 +280,12 @@
 - 抢救 (qiǎng jiù) — спасать, реанимировать (HSK 5)
 - 措施 (cuò shī) — меры (HSK 5)
 
+The elderly man collapsed from heatstroke into a coma under the scorching sun; thankfully a passing ER doctor cooled and resuscitated him immediately.
+
+- 中暑 (zhòng shǔ) — heatstroke (HSK 6)
+- 抢救 (qiǎng jiù) — resuscitate (HSK 5)
+- 措施 (cuò shī) — measures (HSK 5)
+
 ---
 
 经历了一场持续五小时的颅脑手术后，伤者昏迷了两天两夜，今天清晨终于缓缓睁开了眼睛。
@@ -205,6 +295,12 @@
 - 伤者 (shāng zhě) — пострадавший, раненый (HSK 6)
 - 睁开 (zhēng kāi) — открыть (глаза) (HSK 5)
 - 清晨 (qīng chén) — раннее утро (HSK 5)
+
+After a five-hour brain surgery, the injured patient stayed in a coma two full days and nights before finally fluttering his eyes open this morning.
+
+- 伤者 (shāng zhě) — injured person (HSK 6)
+- 睁开 (zhēng kāi) — open (eyes) (HSK 5)
+- 清晨 (qīng chén) — early morning (HSK 5)
 
 ---
 
@@ -218,6 +314,12 @@
 - 疲惫 (pí bèi) — усталый (HSK 6)
 - 温柔 (wēn róu) — нежный, мягкий (HSK 5)
 
+Whenever I listen alone to Chopin's nocturnes in the dead of night, those gentle water-like notes softly soothe my weary soul.
+
+- 抚慰 (fǔ wèi) — soothe, comfort (HSK 6)
+- 疲惫 (pí bèi) — weary, exhausted (HSK 6)
+- 温柔 (wēn róu) — gentle, tender (HSK 5)
+
 ---
 
 清明节当天，无数市民自发来到烈士陵园敬献白菊，深切缅怀为国捐躯的革命先灵。
@@ -227,6 +329,12 @@
 - 烈士 (liè shì) — павший герой, мученик (HSK 6)
 - 缅怀 (miǎn huái) — глубоко чтить память (HSK 6)
 - 深切 (shēn qiè) — глубокий, сердечный (HSK 6)
+
+On Qingming Festival, countless citizens came spontaneously to the martyrs' cemetery laying white chrysanthemums in deep remembrance of fallen heroes.
+
+- 烈士 (liè shì) — martyr (HSK 6)
+- 缅怀 (miǎn huái) — cherish the memory of (HSK 6)
+- 深切 (shēn qiè) — deep, heartfelt (HSK 6)
 
 ---
 
@@ -240,6 +348,12 @@
 - 来源 (lái yuán) — источник, происходить из (HSK 5)
 - 起伏 (qǐ fú) — вздыматься и опускаться (HSK 6)
 
+The streamlined roof inspiration for this modern stadium came straight from white seashells and curling surf along the shore.
+
+- 体育馆 (tǐ yù guǎn) — stadium, arena (HSK 4)
+- 来源 (lái yuán) — originate from (HSK 5)
+- 起伏 (qǐ fú) — rise and fall (HSK 6)
+
 ---
 
 写作遇到瓶颈时千万别硬坐在电脑前苦想，去公园散散步或者看看画展，说不定灵感就突然来了。
@@ -249,6 +363,12 @@
 - 瓶颈 (píng jǐng) — узкое место, творческий тупик (HSK 6)
 - 画展 (huà zhǎn) — выставка живописи (HSK 5)
 - 说不定 (shuō bu dìng) — может быть, как знать (HSK 5)
+
+When you hit a writing block, don't force yourself staring miserably at the screen—take a park walk or catch an art show, and inspiration might strike out of nowhere.
+
+- 瓶颈 (píng jǐng) — bottleneck (HSK 6)
+- 画展 (huà zhǎn) — art exhibit (HSK 5)
+- 说不定 (shuō bu dìng) — maybe, who knows (HSK 5)
 
 ---
 
@@ -262,6 +382,12 @@
 - 不可或缺 (bù kě huò quē) — неотъемлемый, совершенно необходимый (HSK 6)
 - 动人 (dòng rén) — трогательный (HSK 6)
 
+People say eyes are windows to the soul—and sincere emotional expression is the indispensable soul of any moving song.
+
+- 情感 (qíng gǎn) — emotion (HSK 6)
+- 不可或缺 (bù kě huò quē) — indispensable (HSK 6)
+- 动人 (dòng rén) — moving (HSK 6)
+
 ---
 
 这位老队长不仅是球队战术体系的灵魂人物，更是年轻球员在逆境中永不言弃的精神支柱。
@@ -271,6 +397,12 @@
 - 战术 (zhàn shù) — тактика (HSK 6)
 - 体系 (tǐ xì) — система (HSK 6)
 - 支柱 (zhī zhù) — опора, стержень (HSK 6)
+
+This veteran captain isn't just the soul of the team's tactics—he's the spiritual pillar keeping young players fighting through adversity.
+
+- 战术 (zhàn shù) — tactics (HSK 6)
+- 体系 (tǐ xì) — system (HSK 6)
+- 支柱 (zhī zhù) — pillar (HSK 6)
 
 ---
 
@@ -284,6 +416,12 @@
 - 诱人 (yòu rén) — заманчивый, соблазнительный (HSK 6)
 - 隐藏 (yǐn cáng) — скрываться (HSK 6)
 
+Tempting as this partnership offer looks on paper, years of business intuition tell me risk definitely lurks underneath.
+
+- 报价 (bào jià) — quote, offer (HSK 6)
+- 诱人 (yòu rén) — tempting (HSK 6)
+- 隐藏 (yǐn cáng) — hide, lurk (HSK 6)
+
 ---
 
 经验丰富的老刑警往往在踏进案发现场的第一眼，就能凭着敏锐的直觉发现常人忽略的蛛丝马迹。
@@ -293,6 +431,12 @@
 - 敏锐 (mǐn ruì) — острый, чуткий (HSK 6)
 - 忽略 (hū lüè) — упускать из виду, игнорировать (HSK 5)
 - 现场 (xiàn chǎng) — место происшествия (HSK 5)
+
+Veteran detectives can often step into a crime scene and spot tiny clues everyone else misses purely on sharp intuition.
+
+- 敏锐 (mǐn ruì) — keen, sharp (HSK 6)
+- 忽略 (hū lüè) — overlook (HSK 5)
+- 现场 (xiàn chǎng) — crime scene (HSK 5)
 
 ---
 
@@ -306,6 +450,12 @@
 - 后台 (hòu tái) — закулисье (HSK 6)
 - 眼看 (yǎn kàn) — вот-вот, на глазах (HSK 6)
 
+Five minutes before curtain when the lead's prop fan snapped, the backstage designer had a flash of inspiration and whipped up a substitute from bamboo sticks and gold paper.
+
+- 道具 (dào jù) — prop (HSK 6)
+- 后台 (hòu tái) — backstage (HSK 6)
+- 眼看 (yǎn kàn) — about to, right before (HSK 6)
+
 ---
 
 正愁没有办法打开这把卡住的老箱子锁时，弟弟灵机一动，拿来几滴食用油滴进锁孔，果然轻轻一拧就开了。
@@ -315,6 +465,12 @@
 - 卡住 (kǎ zhù) — заедать, застревать (HSK 6)
 - 果然 (guǒ rán) — и вправду, действительно (HSK 4)
 - 拧 (nǐng) — повернуть, открутить (HSK 6)
+
+Just as we worried over opening the jammed old trunk lock, my little brother had a bright idea—a few drops of cooking oil in the keyhole and it clicked right open.
+
+- 卡住 (kǎ zhù) — jam, stick (HSK 6)
+- 果然 (guǒ rán) — sure enough (HSK 4)
+- 拧 (nǐng) — twist, turn (HSK 6)
 
 ---
 
@@ -328,6 +484,12 @@
 - 调皮 (tiáo pí) — озорной, шаловливый (HSK 5)
 - 格外 (gé wài) — особенно (HSK 6)
 
+Dressed in a tailored navy little suit and red scarf, my usually mischievous son looked extraordinarily sharp and proud standing at the school gate.
+
+- 定制 (dìng zhì) — custom-made (HSK 6)
+- 调皮 (tiáo pí) — mischievous (HSK 5)
+- 格外 (gé wài) — especially (HSK 6)
+
 ---
 
 刚赢了两局象棋他就得意洋洋地翘起尾巴，那副神气活现的模样把围观的老邻居们都逗乐了。
@@ -337,6 +499,12 @@
 - 象棋 (xiàng qí) — китайские шахматы (HSK 5)
 - 得意洋洋 (dé yì yáng yáng) — самодовольно, с торжествующим видом (HSK 6)
 - 围观 (wéi guān) — стоять вокруг и наблюдать (HSK 6)
+
+Winning just two games of Chinese chess left him strutting proudly—his smug little grin cracked up every neighbor watching.
+
+- 象棋 (xiàng qí) — Chinese chess (HSK 5)
+- 得意洋洋 (dé yì yáng yáng) — smugly pleased (HSK 6)
+- 围观 (wéi guān) — look on, gather round (HSK 6)
 
 ---
 
@@ -350,6 +518,12 @@
 - 救治 (jiù zhì) — спасать и лечить (HSK 6)
 - 脱离 (tuō lí) — выбраться из, оторваться от (HSK 6)
 
+After three days and nights of round-the-clock care in the ICU, the construction worker who fell from height finally pulled clear of danger and slowly regained consciousness.
+
+- 医护 (yī hù) — medical staff (HSK 6)
+- 救治 (jiù zhì) — rescue and treat (HSK 6)
+- 脱离 (tuō lí) — escape, clear (HSK 6)
+
 ---
 
 春雷阵阵响过，沉睡了一整个漫长冬天的万物开始悄然苏醒，田野和山坡很快披上了嫩绿的新装。
@@ -359,6 +533,12 @@
 - 沉睡 (chén shuì) — крепко спать (HSK 6)
 - 万物 (wàn wù) — всё сущее, природа (HSK 6)
 - 悄然 (qiǎo rán) — тихо, незаметно (HSK 6)
+
+As spring thunder rolled past, all life sleeping through the long winter quietly stirred awake, quickly dressing fields and hills in tender green.
+
+- 沉睡 (chén shuì) — deep slumber (HSK 6)
+- 万物 (wàn wù) — all living things (HSK 6)
+- 悄然 (qiǎo rán) — quietly (HSK 6)
 
 ---
 
@@ -372,6 +552,12 @@
 - 方向盘 (fāng xiàng pán) — руль (HSK 6)
 - 惊险 (jīng xiǎn) — опасный, захватывающий дух (HSK 6)
 
+An e-bike darted abruptly out from the curb; instinctively slamming the brake and yanking the wheel left, he narrowly avoided a crash.
+
+- 刹车 (shā chē) — brake (HSK 6)
+- 方向盘 (fāng xiàng pán) — steering wheel (HSK 6)
+- 惊险 (jīng xiǎn) — narrow, thrilling (HSK 6)
+
 ---
 
 每次听见手机响起特别提示音，很多人都会下意识地伸手去摸口袋，哪怕明知道可能只是广告推送。
@@ -381,6 +567,12 @@
 - 提示 (tí shì) — уведомление, подсказка (HSK 5)
 - 口袋 (kǒu dài) — карман (HSK 5)
 - 伸手 (shēn shǒu) — протянуть руку (HSK 5)
+
+Hearing a special notification ping, countless people instinctively reach for their pockets even knowing it's probably just an ad.
+
+- 提示 (tí shì) — notification, alert (HSK 5)
+- 口袋 (kǒu dài) — pocket (HSK 5)
+- 伸手 (shēn shǒu) — reach out (HSK 5)
 
 ---
 
@@ -394,6 +586,12 @@
 - 严肃 (yán sù) — серьёзный, строгий (HSK 5)
 - 嗓门 (sǎng mén) — голос (по громкости) (HSK 6)
 
+Loud-voiced and stern-looking as the building's security guard is, he's deeply kindhearted—always jumping in unasked to help carry heavy loads upstairs.
+
+- 保安 (bǎo ān) — security guard (HSK 5)
+- 严肃 (yán sù) — stern, serious (HSK 5)
+- 嗓门 (sǎng mén) — voice volume (HSK 6)
+
 ---
 
 奶奶心肠特别软，每次在小区里看见瘦弱的流浪猫，总要专门买些猫粮和水端到楼下喂它们。
@@ -403,6 +601,12 @@
 - 瘦弱 (shòu ruò) — худой и слабый (HSK 6)
 - 专门 (zhuān mén) — специально (HSK 4)
 - 喂 (wèi) — кормить (HSK 5)
+
+Grandma is wonderfully softhearted—whenever she spots skinny stray cats around the compound, she buys special kibble and brings water downstairs to feed them.
+
+- 瘦弱 (shòu ruò) — skinny and frail (HSK 6)
+- 专门 (zhuān mén) — especially (HSK 4)
+- 喂 (wèi) — feed (HSK 5)
 
 ---
 
@@ -416,6 +620,12 @@
 - 凝结 (níng jié) — кристаллизоваться, воплощать в себе (HSK 6)
 - 考察 (kǎo chá) — обследовать, изучать на месте (HSK 6)
 
+This 800-page monograph on Chinese architectural history crystallizes twenty full years of the elder's field surveys across the land.
+
+- 专著 (zhuān zhù) — monograph (HSK 6)
+- 凝结 (níng jié) — crystallize, embody (HSK 6)
+- 考察 (kǎo chá) — field survey (HSK 6)
+
 ---
 
 为了把这座百年老剧院按原貌修复如初，几十位修缮工匠倾注了无数心血，连一块花砖都不肯将就。
@@ -425,6 +635,12 @@
 - 原貌 (yuán mào) — первозданный облик (HSK 6)
 - 倾注 (qīng zhù) — вкладывать (душу, силы) (HSK 6)
 - 将就 (jiāng jiu) — довольствоваться кое-как (HSK 6)
+
+To restore the century-old theater to its original glory, dozens of artisans poured their hearts in, refusing to settle on even a single patterned tile.
+
+- 原貌 (yuán mào) — original look (HSK 6)
+- 倾注 (qīng zhù) — pour into (HSK 6)
+- 将就 (jiāng jiu) — make do, settle (HSK 6)
 
 ---
 
@@ -438,6 +654,12 @@
 - 猛然 (měng rán) — внезапно, резко (HSK 6)
 - 劝告 (quàn gào) — увещевание, совет (HSK 6)
 
+Not until his hard-earned retirement savings vanished into a fraudulent investment platform did the stubborn elder suddenly wake up, wishing he'd listened to his kids.
+
+- 虚假 (xū jiǎ) — fake, fraudulent (HSK 6)
+- 猛然 (měng rán) — suddenly (HSK 6)
+- 劝告 (quàn gào) — advice, warning (HSK 6)
+
 ---
 
 经历那场重病住院之后，他幡然醒悟过来，意识到名利都是身外之物，家人的健康与陪伴才最珍贵。
@@ -447,6 +669,12 @@
 - 住院 (zhù yuàn) — лежать в больнице (HSK 4)
 - 名利 (míng lì) — слава и выгода (HSK 6)
 - 珍贵 (zhēn guì) — драгоценный (HSK 5)
+
+After surviving that serious hospitalization, he abruptly realized fame and fortune are fleeting—family health and presence matter most.
+
+- 住院 (zhù yuàn) — be hospitalized (HSK 4)
+- 名利 (míng lì) — fame and wealth (HSK 6)
+- 珍贵 (zhēn guì) — precious (HSK 5)
 
 ---
 
@@ -460,6 +688,12 @@
 - 户外 (hù wài) — на открытом воздухе (HSK 6)
 - 缓过来 (huǎn guò lái) — отойти, прийти в себя (HSK 6)
 
+Working outdoors over an hour in bitter cold froze both his feet completely numb—it took warming by the fire indoors for ages to feel them again.
+
+- 严寒 (yán hán) — severe cold (HSK 6)
+- 户外 (hù wài) — outdoors (HSK 6)
+- 缓过来 (huǎn guò lái) — recover, come back (HSK 6)
+
 ---
 
 局部麻醉药起效很快，拔智齿的整个过程中患者意识清醒，只是牙龈周围暂时没有了痛觉知觉。
@@ -469,6 +703,12 @@
 - 局部 (jú bù) — местный, частичный (HSK 6)
 - 麻醉 (má zuì) — анестезия, наркоз (HSK 6)
 - 拔 (bá) — удалять, вырывать (зуб) (HSK 5)
+
+Local anesthetic kicked in quickly; throughout the wisdom-tooth extraction the patient stayed fully alert, simply feeling zero pain around the gums.
+
+- 局部 (jú bù) — local, partial (HSK 6)
+- 麻醉 (má zuì) — anesthesia (HSK 6)
+- 拔 (bá) — extract, pull (HSK 5)
 
 ---
 
@@ -482,6 +722,12 @@
 - 体能 (tǐ néng) — физическая выносливость (HSK 6)
 - 极限 (jí xiàn) — предел, максимум (HSK 6)
 
+Summiting Mount Everest tests more than fitness and gear—it's a brutal test of the absolute limits of human willpower.
+
+- 攀登 (pān dēng) — climb, ascend (HSK 6)
+- 体能 (tǐ néng) — physical stamina (HSK 6)
+- 极限 (jí xiàn) — limit, extreme (HSK 6)
+
 ---
 
 虽然手术后的康复训练疼得满头大汗，但凭着钢铁般的顽强意志，她不到半年就重新站起来走路了。
@@ -491,6 +737,12 @@
 - 钢铁 (gāng tiě) — сталь, железный (HSK 6)
 - 顽强 (wán qiáng) — несгибаемый, упорный (HSK 6)
 - 重新 (chóng xīn) — заново, снова (HSK 4)
+
+Post-op rehab drenched her in sweat from pain, yet iron willpower had her walking on her own again in under six months.
+
+- 钢铁 (gāng tiě) — steel, iron (HSK 6)
+- 顽强 (wán qiáng) — tenacious (HSK 6)
+- 重新 (chóng xīn) — again, anew (HSK 4)
 
 ---
 
@@ -504,6 +756,12 @@
 - 拥挤 (yōng jǐ) — тесный, переполненный (HSK 5)
 - 当场 (dāng chǎng) — прямо на месте (HSK 6)
 
+Low blood sugar plus skipping breakfast sent everything black in the packed, muggy rush-hour subway car—she nearly fainted right on the spot.
+
+- 早高峰 (zǎo gāo fēng) — morning rush hour (HSK 5)
+- 拥挤 (yōng jǐ) — crowded (HSK 5)
+- 当场 (dāng chǎng) — on the spot (HSK 6)
+
 ---
 
 连续开了六个小时长途车又没进服务区休息，他下车时觉得头昏眼花，赶紧在休息室躺下缓了半小时。
@@ -513,6 +771,12 @@
 - 服务区 (fú wù qū) — зона отдыха на трассе (HSK 5)
 - 头昏眼花 (tóu hūn yǎn huā) — голова кружится и рябит в глазах (HSK 6)
 - 长途 (cháng tú) — дальний путь (HSK 5)
+
+After six straight hours driving without a highway rest stop, he stepped out dizzy and lightheaded and quickly lay down inside the lounge for half an hour.
+
+- 服务区 (fú wù qū) — service area (HSK 5)
+- 头昏眼花 (tóu hūn yǎn huā) — dizzy, spinning (HSK 6)
+- 长途 (cháng tú) — long-distance (HSK 5)
 
 ---
 
@@ -526,6 +790,12 @@
 - 清扫 (qīng sǎo) — убирать, расчищать (HSK 6)
 - 积雪 (jī xuě) — наметённый снег (HSK 6)
 
+That veteran neighborhood volunteer has remarkable civic spirit—every heavy snowfall finds him out before dawn shoveling the compound gate clear.
+
+- 暴雪 (bào xuě) — blizzard (HSK 6)
+- 清扫 (qīng sǎo) — sweep, clear (HSK 6)
+- 积雪 (jī xuě) — accumulated snow (HSK 6)
+
 ---
 
 经历过几次创业挫折之后，他终于觉悟到，盲目追逐风口远远不如踏踏实实打磨好自己的产品。
@@ -535,3 +805,9 @@
 - 追逐 (zhuī zhú) — гнаться за (HSK 6)
 - 踏实 (tā shi) — основательно, добросовестно (HSK 6)
 - 远远 (yuǎn yuǎn) — гораздо, намного (HSK 5)
+
+After several startup setbacks, he finally woke up to a simple truth: blindly chasing hot trends never beats patiently perfecting your own product.
+
+- 追逐 (zhuī zhú) — chase (HSK 6)
+- 踏实 (tā shi) — grounded, steady (HSK 6)
+- 远远 (yuǎn yuǎn) — far, by far (HSK 5)
